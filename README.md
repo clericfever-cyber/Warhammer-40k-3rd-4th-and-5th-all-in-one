@@ -1,2 +1,70 @@
-# Warhammer-40k-3rd-4th-and-5th-all-in-one
-Entirely AI by Qwen. This is a attempt to create a list that draws from different editions. Did you want to use Celetine's 5th edition stats in 3rd/4th edition? Or a 3rd edition unit that isn't listed in 5th?  Here's where you can do so easily. 
+# Warhammer 40,000 — Combined Editions (3rd / 4th / 5th)
+
+One army list per faction, combining every edition's version of that faction.
+Each top-level unit and character is labeled with its edition in parentheses,
+and with its source when an edition contributes several lists to the same
+faction — e.g. **Saint Celestine (5th Edition)** next to **Saint Celestine
+(3rd Edition - Witch Hunters)**, or **Ursarkar Creed (3rd Edition - Cadian)** /
+**(3rd Edition - 2003 / Eye of Terror)** alongside the 5th-edition Creed.
+
+Force-organisation slots exist **per edition**, including the Independent
+Character slot: `Independent Character (3rd Edition)`, `Character (4th Edition)`,
+`Independent Character (5th Edition)`, plus `HQ (3rd Edition)`, `Troops (5th
+Edition)`, etc. (The 5E source data models Independent Character as a rule
+rather than a slot, so the combined system synthesizes the 5E IC slot and
+assigns every 5E character carrying that rule to it.) A **Combined Force (all
+editions)** entry lets a single roster mix editions; per-edition mission forces
+from the original game systems are kept as well (labeled with their edition).
+
+Naming: every top-level unit/character gets `(<edition>)`; the source is added
+— `(<edition> - <source>)` — only when the same name would otherwise appear
+twice from the same edition (e.g. Battle Sisters Squad from Witch Hunters and
+from CA2001).
+
+## Files
+
+| File | Role |
+|------|------|
+| `Warhammer 40,000 Combined Editions.gst` | Combined game system: union of the 3E/4E/5E profile types, per-edition force slots, single Points cost type |
+| `<faction> (Combined).cat` | One merged catalogue per faction (62 families) |
+| `generator/combine_generate.py` | The merger script (rebuilds everything from the source repos) |
+| `generator/combine_validate.py` | ID/link/condition validator for the merged output |
+
+## Sources
+
+- 3rd Edition: `ksnyder1986/Warhammer-40k-3rd-Edition` data (Codex 1999/2000/2001/2002/2003 lists, Witch Hunters, Daemon Hunters, Eye of Terror, Chapter Approved, Imperial Armour…).
+- 4th Edition: `TrappedInAmber/…4th-Edition…` data (Kothra-based), including the 3E-codex-content files hosted there (labeled 3rd Edition).
+- 5th Edition: `AnonymousCheese/WH40K5E` (the full 23-catalogue 5E set used by NewRecruit, incl. Sisters of Battle and Witch Hunters); the user-provided `5e compressed` pack and `Matt-Tansley/wh40k-5th-edition` are fallbacks.
+- Reference PDFs: the user's 3E/4E/3E-addition/5E MediaFire packs (all four are scanned-codex collections, used for verification).
+
+## How it works
+
+- Every source catalogue is copied into its faction's merged catalogue with
+  edition-prefixed IDs (no ID collisions), keeping all nested options, rules
+  and profiles intact.
+- Points are unified to a single **Points** cost type so a mixed-edition roster
+  totals correctly; each entry keeps its edition's printed points.
+- Categories: force slots are duplicated per edition with the edition suffix;
+  unit-type tags (Infantry, Vehicle, Psyker, …) are shared across editions.
+- Cross-catalogue references (e.g. White Scars → Daemon Hunters armoury) are
+  resolved by pulling the referenced catalogue in as a hidden library.
+- Duplicates are intentional: the same character can appear once per edition /
+  source, exactly as requested.
+
+## Installing in NewRecruit
+
+Add the folder as a custom data source / GitHub repository; the game system is
+**"Warhammer 40,000 Combined Editions"**. Pick a faction catalogue, then either
+the *Combined Force (all editions)* to mix, or a single-edition force.
+
+## Notes & limitations
+
+- Rules text is each edition's own; mixing editions in one roster is a
+  homebrew/house-rule choice — agree with your opponent.
+- Edition-specific special rules (e.g. 3E vs 5E morale) are not reconciled;
+  the list presents both editions' entries side by side as requested.
+- Conditions that tested "is this force catalogue X" (allied-contingent
+  gating) are remapped to the merged catalogue, so in a combined force they
+  evaluate against the combined list itself.
+- 5E coverage depends on the 5E pack; rerun the generator after it lands to
+  refresh every family with the full 5E set.
