@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-armoured-battle-group-ia-2003" name="Armoured Battle Group Ia 2003 (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry id="3e0-f298-79ae-84f3-7cf5" name="Company Command Tank" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-f298-79ae-84f3-7cf5" name="Company Command Tank (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-26cc-2252-918d-5d4f" type="max" />
       </constraints>
@@ -15,32 +15,32 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-db4e-93d9-7b1a-d2c7" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-1182-fda5-3b4a-8ee5" name="Leman Russ Battle Tank" hidden="false" collective="false" import="true" targetId="3eL1-28bb-1d07-4c9e-99fd" type="selectionEntry">
+            <entryLink id="3e0-1182-fda5-3b4a-8ee5" name="Leman Russ Battle Tank (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-28bb-1d07-4c9e-99fd" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-306e-7b7f-4571-66f1" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
             </entryLink>
-            <entryLink id="3e0-e820-396f-57e2-9bfc" name="Leman Russ Demolisher" hidden="false" collective="false" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry">
+            <entryLink id="3e0-e820-396f-57e2-9bfc" name="Leman Russ Demolisher (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-fc1e-d2f6-d025-79c3" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
             </entryLink>
-            <entryLink id="3e0-7f3a-05e2-a14c-200e" name="Leman Russ Exterminator (IA)" hidden="false" collective="false" import="true" targetId="3eL1-4023-f9e5-10b2-b681" type="selectionEntry">
+            <entryLink id="3e0-7f3a-05e2-a14c-200e" name="Leman Russ Exterminator (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-4023-f9e5-10b2-b681" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-b667-1ffe-d5be-f3de" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
             </entryLink>
-            <entryLink id="3e0-0452-34f3-780f-9ab6" name="Leman Russ Vanquisher (IA)" hidden="false" collective="false" import="true" targetId="3eL1-2a2e-11fa-8765-46dd" type="selectionEntry">
+            <entryLink id="3e0-0452-34f3-780f-9ab6" name="Leman Russ Vanquisher (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-2a2e-11fa-8765-46dd" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-737a-1343-89b1-163f" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
             </entryLink>
-            <entryLink id="3e0-efcc-d5a6-9d18-2ba4" name="Leman Russ Executioner (IA)" hidden="false" collective="false" import="true" targetId="3eL1-7751-0fcb-7fa3-a937" type="selectionEntry">
+            <entryLink id="3e0-efcc-d5a6-9d18-2ba4" name="Leman Russ Executioner (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-7751-0fcb-7fa3-a937" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-2f56-a0f9-0e80-7dd2" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
             </entryLink>
-            <entryLink id="3e0-72f8-9054-5a61-7c02" name="Leman Russ Conqueror (IA)" hidden="false" collective="false" import="true" targetId="3eL1-ba67-d2c8-7807-1429" type="selectionEntry">
+            <entryLink id="3e0-72f8-9054-5a61-7c02" name="Leman Russ Conqueror (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-ba67-d2c8-7807-1429" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-cbce-b0ec-63fd-806a" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
@@ -55,7 +55,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-f5b1-1f08-e131-4a9c" name="Armoured Fist Company HQ" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-f5b1-1f08-e131-4a9c" name="Armoured Fist Company HQ (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-3490-a328-8fd8-b58c" type="max" />
       </constraints>
@@ -82,7 +82,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-1da0-fc2e-aa0b-c0b6" name="Artillery Company Forward Observer" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-1da0-fc2e-aa0b-c0b6" name="Artillery Company Forward Observer (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-10b3-0898-2f25-743b" type="max" />
       </constraints>
@@ -109,7 +109,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-7a35-4674-95d8-118c" name="Squadron Command Tank" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-7a35-4674-95d8-118c" name="Squadron Command Tank (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-4e20-831f-bc9e-387d" name="Tank" hidden="false" collective="false" import="true">
           <constraints>
@@ -117,12 +117,12 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-326b-7334-cef4-43d9" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-247e-06eb-58cf-a787" name="Leman Russ Battle Tank" hidden="false" collective="false" import="true" targetId="3eL1-28bb-1d07-4c9e-99fd" type="selectionEntry" />
-            <entryLink id="3e0-b0dc-1e0f-7eb4-8e32" name="Leman Russ Demolisher" hidden="false" collective="false" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry" />
-            <entryLink id="3e0-bb2f-ae38-d7a8-39ab" name="Leman Russ Exterminator (IA)" hidden="false" collective="false" import="true" targetId="3eL1-4023-f9e5-10b2-b681" type="selectionEntry" />
-            <entryLink id="3e0-3075-3018-85e8-7139" name="Leman Russ Vanquisher (IA)" hidden="false" collective="false" import="true" targetId="3eL1-2a2e-11fa-8765-46dd" type="selectionEntry" />
-            <entryLink id="3e0-a5fb-5f24-31b9-5679" name="Leman Russ Executioner (IA)" hidden="false" collective="false" import="true" targetId="3eL1-7751-0fcb-7fa3-a937" type="selectionEntry" />
-            <entryLink id="3e0-29fe-cffb-5f72-0995" name="Leman Russ Conqueror (IA)" hidden="false" collective="false" import="true" targetId="3eL1-ba67-d2c8-7807-1429" type="selectionEntry" />
+            <entryLink id="3e0-247e-06eb-58cf-a787" name="Leman Russ Battle Tank (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-28bb-1d07-4c9e-99fd" type="selectionEntry" />
+            <entryLink id="3e0-b0dc-1e0f-7eb4-8e32" name="Leman Russ Demolisher (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry" />
+            <entryLink id="3e0-bb2f-ae38-d7a8-39ab" name="Leman Russ Exterminator (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-4023-f9e5-10b2-b681" type="selectionEntry" />
+            <entryLink id="3e0-3075-3018-85e8-7139" name="Leman Russ Vanquisher (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-2a2e-11fa-8765-46dd" type="selectionEntry" />
+            <entryLink id="3e0-a5fb-5f24-31b9-5679" name="Leman Russ Executioner (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-7751-0fcb-7fa3-a937" type="selectionEntry" />
+            <entryLink id="3e0-29fe-cffb-5f72-0995" name="Leman Russ Conqueror (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-ba67-d2c8-7807-1429" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -133,7 +133,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-e5c9-40f3-f32d-ccfa" name="Armoured Fist Platoon Command Section" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-e5c9-40f3-f32d-ccfa" name="Armoured Fist Platoon Command Section (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="3e0-d9e9-d035-b478-ca01" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
@@ -196,7 +196,7 @@
             <cost name="pts" typeId="4deb-313d-6685-f48b" value="5" />
           </costs>
         </selectionEntry>
-        <selectionEntry id="3e0-74d0-9085-00ea-b698" name="Veteran Sergeant" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3e0-74d0-9085-00ea-b698" name="Veteran Sergeant (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-020a-bd50-a133-7a79" type="max" />
           </constraints>
@@ -335,7 +335,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="3e0-31f2-5960-d4dc-da7f" name="Chimera" hidden="false" collective="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
+        <entryLink id="3e0-31f2-5960-d4dc-da7f" name="Chimera (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-5a1a-dd6c-e3e3-8ce4" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-ca92-ccc8-b2f7-0f65" type="min" />
@@ -344,7 +344,7 @@
             <cost name="pts" typeId="4deb-313d-6685-f48b" value="70" />
           </costs>
         </entryLink>
-        <entryLink id="3e0-9b41-91bc-4102-fe18" name="Junior Officer" hidden="false" collective="false" import="true" targetId="3eL1-6b73-4fe5-e12a-25ec" type="selectionEntry">
+        <entryLink id="3e0-9b41-91bc-4102-fe18" name="Junior Officer (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-6b73-4fe5-e12a-25ec" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="4deb-313d-6685-f48b" value="0" />
           </modifiers>
@@ -353,7 +353,7 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-41de-9e4f-af90-1c75" type="min" />
           </constraints>
         </entryLink>
-        <entryLink id="3e0-d1e6-5c1e-72e1-89f6" name="Commissars" hidden="false" collective="false" import="true" targetId="3eL1-f4c2-1a41-63e6-f5db" type="selectionEntry">
+        <entryLink id="3e0-d1e6-5c1e-72e1-89f6" name="Commissars (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-f4c2-1a41-63e6-f5db" type="selectionEntry">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-0766-5f38-cf07-f303" type="max" />
           </constraints>
@@ -363,7 +363,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-63a1-ac1b-6851-5899" name="Commissar Tank" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-63a1-ac1b-6851-5899" name="Commissar Tank (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-4cea-c5fc-29d3-cd8b" type="max" />
       </constraints>
@@ -377,32 +377,32 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-56d5-a466-01c5-f32c" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-e98e-dbf3-9dd9-c84e" name="Leman Russ Battle Tank" hidden="false" collective="false" import="true" targetId="3eL1-28bb-1d07-4c9e-99fd" type="selectionEntry">
+            <entryLink id="3e0-e98e-dbf3-9dd9-c84e" name="Leman Russ Battle Tank (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-28bb-1d07-4c9e-99fd" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-eefe-5066-a4c4-1142" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
             </entryLink>
-            <entryLink id="3e0-3a6f-fb98-dd2a-f481" name="Leman Russ Demolisher" hidden="false" collective="false" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry">
+            <entryLink id="3e0-3a6f-fb98-dd2a-f481" name="Leman Russ Demolisher (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-0fe8-6544-403d-0559" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
             </entryLink>
-            <entryLink id="3e0-922d-30a6-06d2-a868" name="Leman Russ Exterminator (IA)" hidden="false" collective="false" import="true" targetId="3eL1-4023-f9e5-10b2-b681" type="selectionEntry">
+            <entryLink id="3e0-922d-30a6-06d2-a868" name="Leman Russ Exterminator (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-4023-f9e5-10b2-b681" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-64b2-6e8c-818b-76ae" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
             </entryLink>
-            <entryLink id="3e0-d2a9-1a5c-e21e-0746" name="Leman Russ Vanquisher (IA)" hidden="false" collective="false" import="true" targetId="3eL1-2a2e-11fa-8765-46dd" type="selectionEntry">
+            <entryLink id="3e0-d2a9-1a5c-e21e-0746" name="Leman Russ Vanquisher (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-2a2e-11fa-8765-46dd" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-b1db-6438-1195-d05f" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
             </entryLink>
-            <entryLink id="3e0-31a3-3f7d-8880-0c25" name="Leman Russ Executioner (IA)" hidden="false" collective="false" import="true" targetId="3eL1-7751-0fcb-7fa3-a937" type="selectionEntry">
+            <entryLink id="3e0-31a3-3f7d-8880-0c25" name="Leman Russ Executioner (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-7751-0fcb-7fa3-a937" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-03ee-adf5-597f-8080" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
             </entryLink>
-            <entryLink id="3e0-50de-aa3f-5d9f-eb60" name="Leman Russ Conqueror (IA)" hidden="false" collective="false" import="true" targetId="3eL1-ba67-d2c8-7807-1429" type="selectionEntry">
+            <entryLink id="3e0-50de-aa3f-5d9f-eb60" name="Leman Russ Conqueror (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-ba67-d2c8-7807-1429" type="selectionEntry">
               <categoryLinks>
                 <categoryLink id="3e0-04c1-adbd-8703-405a" name="Tank Ace" hidden="false" targetId="3eL1-6f5f-c0d4-0b12-4253" primary="false" />
               </categoryLinks>
@@ -425,12 +425,12 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-b229-e73a-04b8-4a93" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-a693-cc81-1019-1a48" name="Leman Russ Battle Tank" hidden="false" collective="false" import="true" targetId="3eL1-28bb-1d07-4c9e-99fd" type="selectionEntry" />
-            <entryLink id="3e0-d353-2e85-546a-2203" name="Leman Russ Demolisher" hidden="false" collective="false" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry" />
-            <entryLink id="3e0-b18d-bb2d-f1c7-2ec1" name="Leman Russ Exterminator (IA)" hidden="false" collective="false" import="true" targetId="3eL1-4023-f9e5-10b2-b681" type="selectionEntry" />
-            <entryLink id="3e0-0331-32e3-d9b4-38f9" name="Leman Russ Vanquisher (IA)" hidden="false" collective="false" import="true" targetId="3eL1-2a2e-11fa-8765-46dd" type="selectionEntry" />
-            <entryLink id="3e0-4dca-537b-bfe2-c1fe" name="Leman Russ Executioner (IA)" hidden="false" collective="false" import="true" targetId="3eL1-7751-0fcb-7fa3-a937" type="selectionEntry" />
-            <entryLink id="3e0-5625-032f-64b3-cbc2" name="Leman Russ Conqueror (IA)" hidden="false" collective="false" import="true" targetId="3eL1-ba67-d2c8-7807-1429" type="selectionEntry" />
+            <entryLink id="3e0-a693-cc81-1019-1a48" name="Leman Russ Battle Tank (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-28bb-1d07-4c9e-99fd" type="selectionEntry" />
+            <entryLink id="3e0-d353-2e85-546a-2203" name="Leman Russ Demolisher (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry" />
+            <entryLink id="3e0-b18d-bb2d-f1c7-2ec1" name="Leman Russ Exterminator (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-4023-f9e5-10b2-b681" type="selectionEntry" />
+            <entryLink id="3e0-0331-32e3-d9b4-38f9" name="Leman Russ Vanquisher (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-2a2e-11fa-8765-46dd" type="selectionEntry" />
+            <entryLink id="3e0-4dca-537b-bfe2-c1fe" name="Leman Russ Executioner (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-7751-0fcb-7fa3-a937" type="selectionEntry" />
+            <entryLink id="3e0-5625-032f-64b3-cbc2" name="Leman Russ Conqueror (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-ba67-d2c8-7807-1429" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -441,7 +441,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-e567-a835-e649-6325" name="Salamander Reconnaissance Squadron" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-e567-a835-e649-6325" name="Salamander Reconnaissance Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="3e0-8b67-f717-f3df-4a7b" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
@@ -452,7 +452,7 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-ea0b-226a-fd27-01d6" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-b6a8-d65a-c9c0-c8b4" name="Salamander Scout Vehicle (IA)" hidden="false" collective="false" import="true" targetId="3eL1-ffa7-484a-4aa7-1d4d" type="selectionEntry">
+            <entryLink id="3e0-b6a8-d65a-c9c0-c8b4" name="Salamander Scout Vehicle (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-ffa7-484a-4aa7-1d4d" type="selectionEntry">
               <entryLinks>
                 <entryLink id="3e0-6da7-d369-1847-15a0" name="Tank Ace Skills" hidden="false" collective="false" import="true" targetId="3eL1-c09c-e9ae-1fbb-10f5" type="selectionEntryGroup" />
               </entryLinks>
@@ -464,7 +464,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-7892-68b5-3847-91fd" name="Storm Troopers" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-7892-68b5-3847-91fd" name="Storm Troopers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-48be-bafa-53e9-9224" name="Hellgun" hidden="false" targetId="efe9-35a9-ba8f-99a9" type="profile" />
         <infoLink id="3e0-97c1-bb98-f4fe-bce9" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile" />
@@ -574,7 +574,7 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-68bd-b233-79ca-460c" type="max" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-f5fe-347f-2abf-00cf" name="Chimera" hidden="false" collective="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
+            <entryLink id="3e0-f5fe-347f-2abf-00cf" name="Chimera (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-414a-43ed-fd5a-9411" type="max" />
               </constraints>
@@ -591,7 +591,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-c296-a03a-693a-5578" name="Cyclops" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-c296-a03a-693a-5578" name="Cyclops (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-e495-ab7e-8f4f-f3ea" name="Remote Controlled" hidden="false">
           <description>The Cyclops is controlled by a single guardsman, or by the crew of a transporting Chimera. It moves independently of its controller, but it must remain with 48" of the controller, otherwise it simple stops and cannot do anything until control is restored.
@@ -627,7 +627,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-7968-4c73-9d01-a09b" type="max" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-fd0d-5dce-f0ef-2815" name="Chimera" hidden="false" collective="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
+            <entryLink id="3e0-fd0d-5dce-f0ef-2815" name="Chimera (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-75e3-47a8-935c-963f" type="max" />
               </constraints>
@@ -655,9 +655,9 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-9e87-ccf5-9894-5f8c" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-e115-ade8-513d-a2eb" name="Hydra Flak Platform (IA)" hidden="false" collective="false" import="true" targetId="3eL1-e816-76c5-4936-731d" type="selectionEntry" />
-            <entryLink id="3e0-d72f-efac-cb2e-3b22" name="Manticore Platform (IA)" hidden="false" collective="false" import="true" targetId="3eL1-32f9-d99a-4605-a0c0" type="selectionEntry" />
-            <entryLink id="3e0-1645-a279-da64-fb3d" name="Earthshaker Platform (IA)" hidden="false" collective="false" import="true" targetId="3eL1-a1aa-d6f4-064a-3514" type="selectionEntry" />
+            <entryLink id="3e0-e115-ade8-513d-a2eb" name="Hydra Flak Platform (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-e816-76c5-4936-731d" type="selectionEntry" />
+            <entryLink id="3e0-d72f-efac-cb2e-3b22" name="Manticore Platform (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-32f9-d99a-4605-a0c0" type="selectionEntry" />
+            <entryLink id="3e0-1645-a279-da64-fb3d" name="Earthshaker Platform (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-a1aa-d6f4-064a-3514" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -665,7 +665,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-f579-7dc4-b90c-94e8" name="Armoured Fist Heavy Weapons Squad" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-f579-7dc4-b90c-94e8" name="Armoured Fist Heavy Weapons Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="3e0-4604-16b3-8451-e5db" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
@@ -769,7 +769,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="3e0-10b3-91c3-4139-c654" name="Chimera" hidden="false" collective="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
+        <entryLink id="3e0-10b3-91c3-4139-c654" name="Chimera (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-7fe4-fd21-97a5-b8c2" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-83ed-0821-6374-b376" type="min" />
@@ -780,7 +780,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-4a82-92c8-767d-87cd" name="Close Support Artillery" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-4a82-92c8-767d-87cd" name="Close Support Artillery (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="3e0-43e6-211d-ecde-7a3f" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
@@ -791,10 +791,10 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-3e47-69e4-cfb0-da56" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-ed52-d1ec-117e-d4a7" name="Basilisk" hidden="false" collective="false" import="true" targetId="3eL1-bd69-5faa-e4ed-c076" type="selectionEntry" />
-            <entryLink id="3e0-5757-3d9f-5738-1b50" name="Manticore (IA)" hidden="false" collective="false" import="true" targetId="3eL1-c95b-c897-719c-ee10" type="selectionEntry" />
-            <entryLink id="3e0-287d-eb5a-b5e2-9aae" name="Medusa (IA)" hidden="false" collective="false" import="true" targetId="3eL1-49c0-66fa-4bf0-af05" type="selectionEntry" />
-            <entryLink id="3e0-a28f-85e7-1aa9-b670" name="Griffon (IA)" hidden="false" collective="false" import="true" targetId="3eL1-0aa4-275b-24ff-710b" type="selectionEntry" />
+            <entryLink id="3e0-ed52-d1ec-117e-d4a7" name="Basilisk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-bd69-5faa-e4ed-c076" type="selectionEntry" />
+            <entryLink id="3e0-5757-3d9f-5738-1b50" name="Manticore (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-c95b-c897-719c-ee10" type="selectionEntry" />
+            <entryLink id="3e0-287d-eb5a-b5e2-9aae" name="Medusa (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-49c0-66fa-4bf0-af05" type="selectionEntry" />
+            <entryLink id="3e0-a28f-85e7-1aa9-b670" name="Griffon (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-0aa4-275b-24ff-710b" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -816,9 +816,9 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-4375-9261-e517-1432" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-1538-38a5-4471-f251" name="Thunderer Siege Tank (IA)" hidden="false" collective="false" import="true" targetId="3eL1-678b-1f22-52be-a405" type="selectionEntry" />
-            <entryLink id="3e0-9584-e6e1-088c-66c6" name="Leman Russ Demolisher" hidden="false" collective="false" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry" />
-            <entryLink id="3e0-f7fe-c1a7-72f1-2202" name="Hellhound" hidden="false" collective="false" import="true" targetId="3eL1-6dc2-58fe-28b2-a0f3" type="selectionEntry" />
+            <entryLink id="3e0-1538-38a5-4471-f251" name="Thunderer Siege Tank (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-678b-1f22-52be-a405" type="selectionEntry" />
+            <entryLink id="3e0-9584-e6e1-088c-66c6" name="Leman Russ Demolisher (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry" />
+            <entryLink id="3e0-f7fe-c1a7-72f1-2202" name="Hellhound (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-6dc2-58fe-28b2-a0f3" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -893,7 +893,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-7cc3-71b9-9cb4-834e" name="Imperial Navy Air Support" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-7cc3-71b9-9cb4-834e" name="Imperial Navy Air Support (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="3e0-2f65-bdcb-9d1a-2e2c" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
@@ -904,9 +904,9 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-51c0-bbf0-fac9-d5db" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-84f6-6e39-64a0-9aa0" name="Thunderbolt (IA)" hidden="false" collective="false" import="true" targetId="3eL1-4916-2143-0b47-d951" type="selectionEntry" />
-            <entryLink id="3e0-bc72-38ac-65c1-cc2e" name="Lightning (IA)" hidden="false" collective="false" import="true" targetId="3eL1-97f5-b08e-fd2e-8440" type="selectionEntry" />
-            <entryLink id="3e0-f1e4-dcdb-c256-be78" name="Vulture (IA)" hidden="false" collective="false" import="true" targetId="3eL1-7525-0f6e-647b-f492" type="selectionEntry" />
+            <entryLink id="3e0-84f6-6e39-64a0-9aa0" name="Thunderbolt (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-4916-2143-0b47-d951" type="selectionEntry" />
+            <entryLink id="3e0-bc72-38ac-65c1-cc2e" name="Lightning (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-97f5-b08e-fd2e-8440" type="selectionEntry" />
+            <entryLink id="3e0-f1e4-dcdb-c256-be78" name="Vulture (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-7525-0f6e-647b-f492" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -914,7 +914,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-5d81-14bb-40f4-9a89" name="Sentry Gun Battery" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-5d81-14bb-40f4-9a89" name="Sentry Gun Battery (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <entryLinks>
         <entryLink id="3e0-532b-f31f-1f41-d791" name="Tarantula Sentry Gun (IA)" hidden="false" collective="false" import="true" targetId="3eL1-82c5-8065-6903-5174" type="selectionEntry">
           <constraints>
@@ -927,7 +927,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry name="Command Platoon" id="3eL1-f6c9-305b-8827-2cb6" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Command Platoon (3rd Edition)" id="3eL1-f6c9-305b-8827-2cb6" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -945,27 +945,27 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-4f9d-9575-b555-60e3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
           </constraints>
           <entryLinks>
-            <entryLink name="Anti-tank Support Squad" id="3eL1-3a7c-2c49-1f2c-cf25" collective="false" hidden="false" import="true" sortIndex="1" targetId="3eL1-9562-a1c4-c700-b69d" type="selectionEntry">
+            <entryLink name="Anti-tank Support Squad (3rd Edition)" id="3eL1-3a7c-2c49-1f2c-cf25" collective="false" hidden="false" import="true" sortIndex="1" targetId="3eL1-9562-a1c4-c700-b69d" type="selectionEntry">
               <constraints>
                 <constraint id="3eL1-2b2b-0c69-9f86-5749" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2" />
               </constraints>
             </entryLink>
-            <entryLink name="Fire Support Squad" id="3eL1-4e3d-91cd-8880-2109" collective="false" hidden="false" import="true" sortIndex="2" targetId="3eL1-c8e8-1fed-4ed6-849f" type="selectionEntry">
+            <entryLink name="Fire Support Squad (3rd Edition)" id="3eL1-4e3d-91cd-8880-2109" collective="false" hidden="false" import="true" sortIndex="2" targetId="3eL1-c8e8-1fed-4ed6-849f" type="selectionEntry">
               <constraints>
                 <constraint id="3eL1-b190-7838-25ce-8348" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2" />
               </constraints>
             </entryLink>
-            <entryLink name="Mortar Support Squad" id="3eL1-db9e-a5fd-592b-1b26" collective="false" hidden="false" import="true" sortIndex="3" targetId="3eL1-f5f9-766c-112d-641b" type="selectionEntry">
+            <entryLink name="Mortar Support Squad (3rd Edition)" id="3eL1-db9e-a5fd-592b-1b26" collective="false" hidden="false" import="true" sortIndex="3" targetId="3eL1-f5f9-766c-112d-641b" type="selectionEntry">
               <constraints>
                 <constraint id="3eL1-de6c-02d1-b225-3180" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2" />
               </constraints>
             </entryLink>
-            <entryLink name="Sentinel Squadron" id="3eL1-8711-6932-59b8-f63d" collective="false" hidden="false" import="true" sortIndex="5" targetId="3eL1-9cf6-483f-4c58-b590" type="selectionEntry">
+            <entryLink name="Sentinel Squadron (3rd Edition)" id="3eL1-8711-6932-59b8-f63d" collective="false" hidden="false" import="true" sortIndex="5" targetId="3eL1-9cf6-483f-4c58-b590" type="selectionEntry">
               <constraints>
                 <constraint id="3eL1-c5dd-5d64-10f7-dae1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Special Weapons Support Squad" id="3eL1-8091-e288-ce9d-3d2b" collective="false" hidden="false" import="true" sortIndex="4" targetId="3eL1-c5be-04ab-2894-2f1a" type="selectionEntry">
+            <entryLink name="Special Weapons Support Squad (3rd Edition)" id="3eL1-8091-e288-ce9d-3d2b" collective="false" hidden="false" import="true" sortIndex="4" targetId="3eL1-c5be-04ab-2894-2f1a" type="selectionEntry">
               <constraints>
                 <constraint id="3eL1-3195-92d2-d370-0daa" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -974,7 +974,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Fire Support Squad" id="3eL1-c8e8-1fed-4ed6-849f" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Fire Support Squad (3rd Edition)" id="3eL1-c8e8-1fed-4ed6-849f" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
@@ -1358,8 +1358,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-48a8-989a-88d9-0fbd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="-1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-8dc8-11f6-571c-b6a2" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox (Homebrew)" id="3eL1-0082-8d24-5ff8-5aef" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-8dc8-11f6-571c-b6a2" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox (Homebrew) (3rd Edition)" id="3eL1-0082-8d24-5ff8-5aef" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
           </entryLinks>
           <modifiers>
             <modifier field="3eL1-48a8-989a-88d9-0fbd" type="set" value="1">
@@ -1412,7 +1412,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Anti-tank Support Squad" id="3eL1-9562-a1c4-c700-b69d" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Anti-tank Support Squad (3rd Edition)" id="3eL1-9562-a1c4-c700-b69d" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
@@ -1804,8 +1804,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-dc75-d5de-3987-09e9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="-1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-d4a7-384b-4755-0423" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox (Homebrew)" id="3eL1-e9c0-41de-faca-454d" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-d4a7-384b-4755-0423" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox (Homebrew) (3rd Edition)" id="3eL1-e9c0-41de-faca-454d" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
           </entryLinks>
           <modifiers>
             <modifier field="3eL1-dc75-d5de-3987-09e9" type="set" value="1">
@@ -1858,7 +1858,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Mortar Support Squad" id="3eL1-f5f9-766c-112d-641b" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mortar Support Squad (3rd Edition)" id="3eL1-f5f9-766c-112d-641b" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -2234,8 +2234,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-affc-deaa-e2db-31bf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="-1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-089e-a688-edb9-59b7" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox (Homebrew)" id="3eL1-598f-42ee-fa6f-ef9e" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-089e-a688-edb9-59b7" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox (Homebrew) (3rd Edition)" id="3eL1-598f-42ee-fa6f-ef9e" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
           </entryLinks>
           <modifiers>
             <modifier field="3eL1-affc-deaa-e2db-31bf" type="set" value="1">
@@ -2288,7 +2288,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Special Weapons Support Squad" id="3eL1-c5be-04ab-2894-2f1a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Special Weapons Support Squad (3rd Edition)" id="3eL1-c5be-04ab-2894-2f1a" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-4783-326b-95e6-9805" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -2445,7 +2445,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <infoLink name="Melta Bombs" id="3eL1-1034-3d34-6f85-7621" hidden="false" targetId="87d0-8c40-7bcb-8cbb" type="profile" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry name="Guardsman" id="3eL1-d42a-1766-b732-d209" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Guardsman (3rd Edition)" id="3eL1-d42a-1766-b732-d209" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3eL1-cedd-db38-09e2-cf7b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="6" />
             <constraint id="3eL1-459e-55ae-d9f9-e12d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="6" />
@@ -2730,8 +2730,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-7e74-1911-30b7-3647" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="-1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-6390-afeb-568e-cf73" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox (Homebrew)" id="3eL1-6e7e-ede6-cf78-8e3b" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-6390-afeb-568e-cf73" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox (Homebrew) (3rd Edition)" id="3eL1-6e7e-ede6-cf78-8e3b" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
           </entryLinks>
           <modifiers>
             <modifier field="3eL1-7e74-1911-30b7-3647" type="set" value="1">
@@ -2758,7 +2758,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Sanctioned Psykers" id="3eL1-4934-7059-dbb3-0b7a" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Sanctioned Psykers (3rd Edition)" id="3eL1-4934-7059-dbb3-0b7a" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Psyker" id="3eL1-38d8-636a-90c7-ef2d" hidden="false" primary="false" targetId="3cb1-645b-8bbb-3d49" />
         <categoryLink name="Infantry" id="3eL1-7469-de95-15aa-39c7" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -2810,7 +2810,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Commissars" id="3eL1-f4c2-1a41-63e6-f5db" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Commissars (3rd Edition)" id="3eL1-f4c2-1a41-63e6-f5db" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Officer" id="3eL1-f53c-b142-f8b8-d4b2" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
       </categoryLinks>
@@ -2836,7 +2836,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Priests" id="3eL1-b19d-8b01-61c4-141b" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Priests (3rd Edition)" id="3eL1-b19d-8b01-61c4-141b" collective="false" hidden="false" import="true" type="model">
       <constraints>
         <constraint id="3eL1-19e6-fb33-4b84-6249" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -2875,7 +2875,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Hardened Veterans" id="3eL1-8031-faaf-ab87-704e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hardened Veterans (3rd Edition)" id="3eL1-8031-faaf-ab87-704e" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3546,8 +3546,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-bc96-25d2-572d-3c4e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="-1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-7a17-5122-3b66-d8f8" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox (Homebrew)" id="3eL1-f4a3-15ef-190a-3e97" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-7a17-5122-3b66-d8f8" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox (Homebrew) (3rd Edition)" id="3eL1-f4a3-15ef-190a-3e97" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
             <entryLink name="Valkrie (IA)" id="3eL1-a058-b3f4-e0f6-d1a7" hidden="false" import="true" targetId="3eL1-15fa-a2a9-33a2-7a5e" type="selectionEntry">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
@@ -3578,7 +3578,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ogryns" id="3eL1-a276-947d-3a1f-67da" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ogryns (3rd Edition)" id="3eL1-a276-947d-3a1f-67da" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-c2a4-7684-9ae7-7663" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -3658,8 +3658,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-16df-266f-26cc-cc2c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-8a91-6c7e-0f16-f5b1" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox (Homebrew)" id="3eL1-ed98-1892-60c6-740c" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-8a91-6c7e-0f16-f5b1" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox (Homebrew) (3rd Edition)" id="3eL1-ed98-1892-60c6-740c" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
             <entryLink name="Valkrie (IA)" id="3eL1-e24e-14cf-64f9-d512" hidden="false" import="true" targetId="3eL1-15fa-a2a9-33a2-7a5e" type="selectionEntry">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
@@ -3678,7 +3678,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Storm Troopers" id="3eL1-df6f-6678-6589-6d19" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Storm Troopers (3rd Edition)" id="3eL1-df6f-6678-6589-6d19" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-6d58-a0ae-efad-fb25" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -3888,8 +3888,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-172b-0b2a-f330-037b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-553f-3311-aef2-5899" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox Prime (Homebrew)" id="3eL1-6a1b-6f88-0dcc-1b15" collective="false" hidden="false" import="true" targetId="3eL1-c704-d712-a01b-2eed" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-553f-3311-aef2-5899" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox Prime (Homebrew) (3rd Edition)" id="3eL1-6a1b-6f88-0dcc-1b15" collective="false" hidden="false" import="true" targetId="3eL1-c704-d712-a01b-2eed" type="selectionEntry" />
             <entryLink name="Valkrie (IA)" id="3eL1-37b8-893d-ce29-aafe" hidden="false" import="true" targetId="3eL1-15fa-a2a9-33a2-7a5e" type="selectionEntry" />
           </entryLinks>
           <modifiers>
@@ -3908,7 +3908,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ratling Squad" id="3eL1-64b7-42bd-2a85-aa5e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ratling Squad (3rd Edition)" id="3eL1-64b7-42bd-2a85-aa5e" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-b71a-3c6b-5795-0722" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -3953,7 +3953,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Techpriest Enginseers" id="3eL1-f501-a657-8fb9-c662" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Techpriest Enginseers (3rd Edition)" id="3eL1-f501-a657-8fb9-c662" collective="false" hidden="false" import="true" type="model">
       <constraints>
         <constraint id="3eL1-18de-466b-2ec2-7da4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -3982,7 +3982,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
           </costs>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-c2c0-358c-7420-5f51" collective="false" hidden="false" import="true" sortIndex="2" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-c2c0-358c-7420-5f51" collective="false" hidden="false" import="true" sortIndex="2" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
               <constraints>
                 <constraint id="3eL1-fb44-1bc1-46b8-956c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4004,7 +4004,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Infantry Platoon" id="3eL1-115c-6cdf-7c28-1c16" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Infantry Platoon (3rd Edition)" id="3eL1-115c-6cdf-7c28-1c16" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-d198-ca63-3d8f-66cd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
       </constraints>
@@ -4012,7 +4012,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Infantry Squad" id="3eL1-04f8-57a2-d5ec-8800" collective="false" defaultAmount="1,1" hidden="false" import="true" sortIndex="2" targetId="3eL1-7a48-88b9-da2c-2e4b" type="selectionEntry">
+        <entryLink name="Infantry Squad (3rd Edition)" id="3eL1-04f8-57a2-d5ec-8800" collective="false" defaultAmount="1,1" hidden="false" import="true" sortIndex="2" targetId="3eL1-7a48-88b9-da2c-2e4b" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-a20b-d0ce-5c74-f6bf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
             <constraint id="3eL1-66fb-467c-80a4-dc30" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2" />
@@ -4024,7 +4024,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-1ef5-b796-2ce1-04a5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
           </constraints>
         </entryLink>
-        <entryLink name="Remnants" id="3eL1-660f-9d3f-c8ad-b46a" collective="false" hidden="false" import="true" sortIndex="3" targetId="3eL1-0719-6f65-d744-1c89" type="selectionEntry">
+        <entryLink name="Remnants (3rd Edition)" id="3eL1-660f-9d3f-c8ad-b46a" collective="false" hidden="false" import="true" sortIndex="3" targetId="3eL1-0719-6f65-d744-1c89" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-0bb6-5b88-f6f3-f170" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -4038,7 +4038,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry name="Infantry Squad" id="3eL1-7a48-88b9-da2c-2e4b" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Infantry Squad (3rd Edition)" id="3eL1-7a48-88b9-da2c-2e4b" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -4741,8 +4741,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-92c6-a5d5-2261-87cf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="-1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-8bf0-93cf-b363-e216" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox (Homebrew)" id="3eL1-0218-b18d-d6d3-6327" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-8bf0-93cf-b363-e216" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox (Homebrew) (3rd Edition)" id="3eL1-0218-b18d-d6d3-6327" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
           </entryLinks>
           <modifiers>
             <modifier field="3eL1-92c6-a5d5-2261-87cf" type="set" value="1">
@@ -4795,7 +4795,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Conscript Infantry Platoon" id="3eL1-143b-6537-b9e9-0348" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Conscript Infantry Platoon (3rd Edition)" id="3eL1-143b-6537-b9e9-0348" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-8836-49d7-fe92-386d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="0" />
         <constraint id="3eL1-3abc-8289-565b-847a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
@@ -4837,7 +4837,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Armoured Fist Squad" id="3eL1-ec9a-e3d2-21e5-b14d" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Armoured Fist Squad (3rd Edition)" id="3eL1-ec9a-e3d2-21e5-b14d" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -5422,13 +5422,13 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-454d-2e4c-4874-f777" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-2f10-d045-2332-5c26" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox (Homebrew)" id="3eL1-adb6-6a75-892e-2143" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-2f10-d045-2332-5c26" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox (Homebrew) (3rd Edition)" id="3eL1-adb6-6a75-892e-2143" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Chimera" id="3eL1-c74d-d67b-4511-8b3a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Chimera (3rd Edition)" id="3eL1-c74d-d67b-4511-8b3a" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Vehicle" id="3eL1-7600-e027-d6c9-154d" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
       </categoryLinks>
@@ -5526,7 +5526,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Hellhound" id="3eL1-6dc2-58fe-28b2-a0f3" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Hellhound (3rd Edition)" id="3eL1-6dc2-58fe-28b2-a0f3" collective="false" hidden="false" import="true" type="model">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -5539,7 +5539,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <infoLink name="Heavy Bolter" id="3eL1-9118-4615-4d79-e624" hidden="false" targetId="b9aa-366b-bd62-4692" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Rough Rider Squadron" id="3eL1-8cfc-c8e9-3332-4100" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Rough Rider Squadron (3rd Edition)" id="3eL1-8cfc-c8e9-3332-4100" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-17b6-b576-8bb5-3ea7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -5757,7 +5757,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Rough Rider Veteran Sergeant" id="3eL1-da66-5ea4-f5ab-6fe4" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Rough Rider Veteran Sergeant (3rd Edition)" id="3eL1-da66-5ea4-f5ab-6fe4" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="14" />
               </costs>
@@ -5977,12 +5977,12 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Sentinel Squadron" id="3eL1-9cf6-483f-4c58-b590" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Sentinel Squadron (3rd Edition)" id="3eL1-9cf6-483f-4c58-b590" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Sentinel" id="3eL1-cd8a-189a-cbc0-e049" collective="false" hidden="false" import="true" targetId="3eL1-8b15-8a09-58d7-cae0" type="selectionEntry">
+        <entryLink name="Sentinel (3rd Edition)" id="3eL1-cd8a-189a-cbc0-e049" collective="false" hidden="false" import="true" targetId="3eL1-8b15-8a09-58d7-cae0" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-c3c9-7b47-e2b1-5b14" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
             <constraint id="3eL1-3384-c4b6-0099-e889" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -5990,7 +5990,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry name="Heavy Weapons Platoon" id="3eL1-5747-8a51-e0e9-f5c4" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Heavy Weapons Platoon (3rd Edition)" id="3eL1-5747-8a51-e0e9-f5c4" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-3032-fb20-fe08-2d76" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -6028,14 +6028,14 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-ba38-0a53-7682-b1e8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="5747-8a51-e0e9-f5c4" shared="true" type="max" value="3" />
           </constraints>
           <entryLinks>
-            <entryLink name="Anti-tank Support Squad" id="3eL1-ff6d-6524-b4a4-4445" collective="false" hidden="false" import="true" targetId="3eL1-9562-a1c4-c700-b69d" type="selectionEntry" />
-            <entryLink name="Fire Support Squad" id="3eL1-b050-3a82-a111-80b2" collective="false" hidden="false" import="true" targetId="3eL1-c8e8-1fed-4ed6-849f" type="selectionEntry" />
-            <entryLink name="Mortar Support Squad" id="3eL1-2b78-6301-f5e7-f353" collective="false" hidden="false" import="true" targetId="3eL1-f5f9-766c-112d-641b" type="selectionEntry" />
+            <entryLink name="Anti-tank Support Squad (3rd Edition)" id="3eL1-ff6d-6524-b4a4-4445" collective="false" hidden="false" import="true" targetId="3eL1-9562-a1c4-c700-b69d" type="selectionEntry" />
+            <entryLink name="Fire Support Squad (3rd Edition)" id="3eL1-b050-3a82-a111-80b2" collective="false" hidden="false" import="true" targetId="3eL1-c8e8-1fed-4ed6-849f" type="selectionEntry" />
+            <entryLink name="Mortar Support Squad (3rd Edition)" id="3eL1-2b78-6301-f5e7-f353" collective="false" hidden="false" import="true" targetId="3eL1-f5f9-766c-112d-641b" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Battle Tank" id="3eL1-28bb-1d07-4c9e-99fd" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Leman Russ Battle Tank (3rd Edition)" id="3eL1-28bb-1d07-4c9e-99fd" collective="false" hidden="false" import="true" type="model">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -6114,7 +6114,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Demolisher" id="3eL1-b8b7-d252-86bc-3699" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Leman Russ Demolisher (3rd Edition)" id="3eL1-b8b7-d252-86bc-3699" collective="false" hidden="false" import="true" type="model">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -6196,7 +6196,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Basilisk" id="3eL1-bd69-5faa-e4ed-c076" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Basilisk (3rd Edition)" id="3eL1-bd69-5faa-e4ed-c076" collective="false" hidden="false" import="true" type="model">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -6225,7 +6225,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Lord Castellan Ursarkar E. Creed" id="3eL1-7378-a24b-e655-ba2b" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lord Castellan Ursarkar E. Creed (3rd Edition)" id="3eL1-7378-a24b-e655-ba2b" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Officer" id="3eL1-6b3d-3bc0-368a-92b6" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
       </categoryLinks>
@@ -6298,7 +6298,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Commissar Yarrick" id="3eL1-ff1f-4122-1b75-541e" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Commissar Yarrick (3rd Edition)" id="3eL1-ff1f-4122-1b75-541e" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Officer" id="3eL1-8ba2-8689-2731-5b77" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
         <categoryLink name="HQ" id="3eL1-de6a-36c7-282b-550e" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -6329,7 +6329,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Colonel-Commissar Ibram Gaunt" id="3eL1-fa26-0ec2-d7c8-1cde" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Colonel-Commissar Ibram Gaunt (3rd Edition)" id="3eL1-fa26-0ec2-d7c8-1cde" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Officer" id="3eL1-5718-dc62-ccc6-c238" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
         <categoryLink name="HQ" id="3eL1-440b-f49e-905b-d731" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -6357,7 +6357,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Colonel Schaffer's Last Chancers" id="3eL1-716e-a8f1-ad1c-56d1" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Colonel Schaffer's Last Chancers (3rd Edition)" id="3eL1-716e-a8f1-ad1c-56d1" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-0a61-c8a7-ebb8-d6f8" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Infantry" id="3eL1-82ac-90a4-3486-39c9" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -6366,7 +6366,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Chimera" id="3eL1-eccb-4233-fa23-9c18" collective="false" hidden="false" import="true" sortIndex="4" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
+        <entryLink name="Chimera (3rd Edition)" id="3eL1-eccb-4233-fa23-9c18" collective="false" hidden="false" import="true" sortIndex="4" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-005e-0a6d-f155-8436" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
           </constraints>
@@ -6854,7 +6854,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Heroic Senior Officer" id="3eL1-8a0d-2767-eab3-7f34" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Heroic Senior Officer (3rd Edition)" id="3eL1-8a0d-2767-eab3-7f34" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Infantry" id="3eL1-edc3-67d6-3827-4a5d" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
         <categoryLink name="Independent Character" id="3eL1-af58-9088-b119-3742" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -6924,7 +6924,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <infoLink name="Technical Servitor" id="3eL1-80ec-e8dd-b1e8-39c7" hidden="false" targetId="3eL1-624c-53f4-3272-14ba" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Senior Officer" id="3eL1-e480-ea74-dd4d-687d" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Senior Officer (3rd Edition)" id="3eL1-e480-ea74-dd4d-687d" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Infantry" id="3eL1-8c5a-a9a7-2290-c42f" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
         <categoryLink name="Independent Character" id="3eL1-3b3c-0285-e199-0748" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -6969,7 +6969,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Junior Officer" id="3eL1-6b73-4fe5-e12a-25ec" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Junior Officer (3rd Edition)" id="3eL1-6b73-4fe5-e12a-25ec" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Infantry" id="3eL1-65ff-7ae4-3cad-9c08" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
         <categoryLink name="Independent Character" id="3eL1-bc66-144d-4036-620d" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -7203,7 +7203,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <infoLink name="Plasma Cannon" id="3eL1-82ef-00d4-5523-4ffb" hidden="false" targetId="9a19-ea1c-3d75-94aa" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Sentinel" id="3eL1-8b15-8a09-58d7-cae0" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Sentinel (3rd Edition)" id="3eL1-8b15-8a09-58d7-cae0" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Vehicle" id="3eL1-00c4-1e6e-57a7-7066" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
         <categoryLink name="Open-Topped" id="3eL1-4f3c-400b-14c4-c398" hidden="false" primary="false" targetId="3b60-8955-571e-912d" />
@@ -7353,7 +7353,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Atlas Recovery Vehicle (IA)" id="3eL1-0036-ed55-ec77-6189" collective="false" hidden="false" import="true" sortIndex="6" targetId="3eL1-a368-8d72-199b-23aa" type="selectionEntry">
+        <entryLink name="Atlas Recovery Vehicle (IA) (3rd Edition)" id="3eL1-0036-ed55-ec77-6189" collective="false" hidden="false" import="true" sortIndex="6" targetId="3eL1-a368-8d72-199b-23aa" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-7118-4960-4832-5ad8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -7672,7 +7672,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-0d59-4786-7610-b735" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Heroic Senior Officer" id="3eL1-c62c-ff91-9fe3-33b4" collective="false" hidden="false" import="true" sortIndex="3" targetId="3eL1-8a0d-2767-eab3-7f34" type="selectionEntry">
+            <entryLink name="Heroic Senior Officer (3rd Edition)" id="3eL1-c62c-ff91-9fe3-33b4" collective="false" hidden="false" import="true" sortIndex="3" targetId="3eL1-8a0d-2767-eab3-7f34" type="selectionEntry">
               <categoryLinks>
                 <categoryLink name="Officer" id="3eL1-9f54-fe38-4233-12ea" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
               </categoryLinks>
@@ -7711,7 +7711,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink name="Close Combat Weapon" id="3eL1-0d7b-9f9d-658e-9a3e" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile" />
               </infoLinks>
             </entryLink>
-            <entryLink name="Senior Officer" id="3eL1-e414-fd10-7cf2-796b" collective="false" hidden="false" import="true" sortIndex="2" targetId="3eL1-e480-ea74-dd4d-687d" type="selectionEntry">
+            <entryLink name="Senior Officer (3rd Edition)" id="3eL1-e414-fd10-7cf2-796b" collective="false" hidden="false" import="true" sortIndex="2" targetId="3eL1-e480-ea74-dd4d-687d" type="selectionEntry">
               <categoryLinks>
                 <categoryLink name="Officer" id="3eL1-5641-bafd-a308-715f" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
               </categoryLinks>
@@ -7745,7 +7745,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink name="Close Combat Weapon" id="3eL1-dab7-1cfd-f339-27b9" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile" />
               </infoLinks>
             </entryLink>
-            <entryLink name="Junior Officer" id="3eL1-16a0-2587-e78b-6a06" collective="false" hidden="false" import="true" sortIndex="1" targetId="3eL1-6b73-4fe5-e12a-25ec" type="selectionEntry">
+            <entryLink name="Junior Officer (3rd Edition)" id="3eL1-16a0-2587-e78b-6a06" collective="false" hidden="false" import="true" sortIndex="1" targetId="3eL1-6b73-4fe5-e12a-25ec" type="selectionEntry">
               <categoryLinks>
                 <categoryLink name="Officer" id="3eL1-8031-99a9-c9f0-5e9e" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
               </categoryLinks>
@@ -7808,7 +7808,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             </modifierGroup>
           </modifierGroups>
           <selectionEntries>
-            <selectionEntry name="Guardsman" id="3eL1-0526-1dcf-9d22-5112" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Guardsman (3rd Edition)" id="3eL1-0526-1dcf-9d22-5112" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
               </costs>
@@ -7879,7 +7879,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Veteran" id="3eL1-aeb9-244d-7576-70fd" collective="false" hidden="false" import="true" sortIndex="6" type="model">
+            <selectionEntry name="Veteran (3rd Edition)" id="3eL1-aeb9-244d-7576-70fd" collective="false" hidden="false" import="true" sortIndex="6" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="6" />
               </costs>
@@ -7923,7 +7923,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
               </costs>
               <selectionEntries>
-                <selectionEntry name="Guardsman" id="3eL1-4473-bd21-f724-6f65" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Guardsman (3rd Edition)" id="3eL1-4473-bd21-f724-6f65" collective="false" hidden="false" import="true" type="model">
                   <constraints>
                     <constraint id="3eL1-cfc8-aeea-21ca-162e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2" />
                     <constraint id="3eL1-a547-d56a-5d7c-5a0a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2" />
@@ -8096,7 +8096,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
               </costs>
               <selectionEntries>
-                <selectionEntry name="Guardsman" id="3eL1-0b0e-b73d-c339-0796" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Guardsman (3rd Edition)" id="3eL1-0b0e-b73d-c339-0796" collective="false" hidden="false" import="true" type="model">
                   <constraints>
                     <constraint id="3eL1-67fb-2005-50ab-574c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
                     <constraint id="3eL1-031a-83d3-9db2-d2c9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -8199,7 +8199,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                     <infoLink name="Master Vox-Caster" id="3eL1-a53e-a8ae-df52-a82b" hidden="false" targetId="3eL1-7cff-18d6-5084-12d1" type="rule" />
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Guardsman" id="3eL1-6679-b242-9611-18f1" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Guardsman (3rd Edition)" id="3eL1-6679-b242-9611-18f1" collective="false" hidden="false" import="true" type="model">
                   <constraints>
                     <constraint id="3eL1-ef56-6e51-fc0d-29f5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
                     <constraint id="3eL1-3b35-cfaf-56b2-fc17" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -8451,8 +8451,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-6328-076c-eb27-5559" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="-1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-2e1a-7fe7-0d39-3de0" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox (Homebrew)" id="3eL1-6c90-b557-b42e-297c" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-2e1a-7fe7-0d39-3de0" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox (Homebrew) (3rd Edition)" id="3eL1-6c90-b557-b42e-297c" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
             <entryLink name="Valkrie (IA)" id="3eL1-efe4-1488-986b-286b" hidden="false" import="true" targetId="3eL1-15fa-a2a9-33a2-7a5e" type="selectionEntry">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
@@ -8488,7 +8488,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Atlas Recovery Vehicle (IA)" id="3eL1-c241-a142-033e-5a4d" collective="false" hidden="false" import="true" sortIndex="5" targetId="3eL1-a368-8d72-199b-23aa" type="selectionEntry">
+        <entryLink name="Atlas Recovery Vehicle (IA) (3rd Edition)" id="3eL1-c241-a142-033e-5a4d" collective="false" hidden="false" import="true" sortIndex="5" targetId="3eL1-a368-8d72-199b-23aa" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-aaf2-8f97-3648-8f55" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -8823,7 +8823,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-f14d-405e-30ab-1ccc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Junior Officer" id="3eL1-9e9c-9a45-6ed2-daaa" collective="false" hidden="false" import="true" targetId="3eL1-6b73-4fe5-e12a-25ec" type="selectionEntry">
+            <entryLink name="Junior Officer (3rd Edition)" id="3eL1-9e9c-9a45-6ed2-daaa" collective="false" hidden="false" import="true" targetId="3eL1-6b73-4fe5-e12a-25ec" type="selectionEntry">
               <categoryLinks>
                 <categoryLink name="Officer" id="3eL1-869d-4b4e-655e-b8d5" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
               </categoryLinks>
@@ -8882,7 +8882,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             </modifierGroup>
           </modifierGroups>
           <selectionEntries>
-            <selectionEntry name="Guardsman" id="3eL1-5ab8-6252-fc00-a869" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Guardsman (3rd Edition)" id="3eL1-5ab8-6252-fc00-a869" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
               </costs>
@@ -8953,7 +8953,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Veteran" id="3eL1-5377-e10b-0e0a-6274" collective="false" hidden="false" import="true" sortIndex="5" type="model">
+            <selectionEntry name="Veteran (3rd Edition)" id="3eL1-5377-e10b-0e0a-6274" collective="false" hidden="false" import="true" sortIndex="5" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="6" />
               </costs>
@@ -8997,7 +8997,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
               </costs>
               <selectionEntries>
-                <selectionEntry name="Guardsman" id="3eL1-dc01-896e-963a-07b1" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Guardsman (3rd Edition)" id="3eL1-dc01-896e-963a-07b1" collective="false" hidden="false" import="true" type="model">
                   <constraints>
                     <constraint id="3eL1-f2a0-c42c-5580-eff2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2" />
                     <constraint id="3eL1-de69-8468-c2b7-9190" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2" />
@@ -9145,7 +9145,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
               </costs>
               <selectionEntries>
-                <selectionEntry name="Guardsman" id="3eL1-a42a-f302-f01a-4b28" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Guardsman (3rd Edition)" id="3eL1-a42a-f302-f01a-4b28" collective="false" hidden="false" import="true" type="model">
                   <constraints>
                     <constraint id="3eL1-ac96-a966-f5e9-f6ff" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
                     <constraint id="3eL1-f100-3f13-08a4-9620" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -9237,7 +9237,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
                 <infoLink name="Vox-Caster" id="3eL1-0688-2fe9-2737-e36b" hidden="false" targetId="3eL1-1c1f-a642-487e-047c" type="rule" />
               </infoLinks>
               <selectionEntries>
-                <selectionEntry name="Guardsman" id="3eL1-24b7-e983-32de-1a70" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Guardsman (3rd Edition)" id="3eL1-24b7-e983-32de-1a70" collective="false" hidden="false" import="true" type="model">
                   <constraints>
                     <constraint id="3eL1-183f-3728-09d8-0afa" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
                     <constraint id="3eL1-2364-a504-b07d-9fb6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -9363,8 +9363,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-a7f8-d105-6de9-2e2f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="-1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-c916-2149-307d-aaf9" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox (Homebrew)" id="3eL1-c7db-a7d0-117e-c3d0" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-c916-2149-307d-aaf9" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox (Homebrew) (3rd Edition)" id="3eL1-c7db-a7d0-117e-c3d0" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
             <entryLink name="Valkrie (IA)" id="3eL1-7674-8430-5876-9908" hidden="false" import="true" targetId="3eL1-15fa-a2a9-33a2-7a5e" type="selectionEntry">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
@@ -9395,7 +9395,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Grenadiers" id="3eL1-54c0-9145-28d2-3ebf" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grenadiers (3rd Edition)" id="3eL1-54c0-9145-28d2-3ebf" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-c803-5a4f-f423-2b78" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="3" />
       </constraints>
@@ -9533,8 +9533,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-7a2c-c33d-85e8-ea2e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-f163-6308-011f-d65a" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox Prime (Homebrew)" id="3eL1-2833-b267-90ff-319b" collective="false" hidden="false" import="true" targetId="3eL1-c704-d712-a01b-2eed" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-f163-6308-011f-d65a" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox Prime (Homebrew) (3rd Edition)" id="3eL1-2833-b267-90ff-319b" collective="false" hidden="false" import="true" targetId="3eL1-c704-d712-a01b-2eed" type="selectionEntry" />
             <entryLink name="Valkrie (IA)" id="3eL1-6d5d-5215-05d9-0319" hidden="false" import="true" targetId="3eL1-15fa-a2a9-33a2-7a5e" type="selectionEntry" />
           </entryLinks>
           <modifiers>
@@ -9564,7 +9564,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Commissars" id="3eL1-e98c-dc73-dbec-3e3c" collective="false" hidden="false" import="true" targetId="3eL1-f4c2-1a41-63e6-f5db" type="selectionEntry">
+        <entryLink name="Commissars (3rd Edition)" id="3eL1-e98c-dc73-dbec-3e3c" collective="false" hidden="false" import="true" targetId="3eL1-f4c2-1a41-63e6-f5db" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-0ece-1c1d-5d91-a7ed" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
             <constraint id="3eL1-e63e-0a68-5b79-6ed5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
@@ -9588,7 +9588,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Remnants" id="3eL1-0719-6f65-d744-1c89" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Remnants (3rd Edition)" id="3eL1-0719-6f65-d744-1c89" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -10222,8 +10222,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3eL1-7ddc-cd5f-23c4-7fc1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="-1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="3eL1-d33b-366d-50fd-ae1a" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
-            <entryLink name="Taurox (Homebrew)" id="3eL1-da6f-e6d7-55de-f6af" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
+            <entryLink name="Chimera (3rd Edition)" id="3eL1-d33b-366d-50fd-ae1a" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry" />
+            <entryLink name="Taurox (Homebrew) (3rd Edition)" id="3eL1-da6f-e6d7-55de-f6af" collective="false" hidden="false" import="true" targetId="3eL1-4fcb-7628-5a3f-287f" type="selectionEntry" />
           </entryLinks>
           <modifiers>
             <modifier field="3eL1-7ddc-cd5f-23c4-7fc1" type="set" value="1">
@@ -10276,7 +10276,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Conqueror (IA)" id="3eL1-ba67-d2c8-7807-1429" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Leman Russ Conqueror (IA) (3rd Edition)" id="3eL1-ba67-d2c8-7807-1429" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -10362,7 +10362,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Thunderer Siege Tank (IA)" id="3eL1-678b-1f22-52be-a405" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Thunderer Siege Tank (IA) (3rd Edition)" id="3eL1-678b-1f22-52be-a405" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -10386,7 +10386,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Destroyer Tank Hunter (IA)" id="3eL1-9861-283f-0380-3030" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Destroyer Tank Hunter (IA) (3rd Edition)" id="3eL1-9861-283f-0380-3030" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -10423,7 +10423,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Vanquisher (IA)" id="3eL1-2a2e-11fa-8765-46dd" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Leman Russ Vanquisher (IA) (3rd Edition)" id="3eL1-2a2e-11fa-8765-46dd" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -10529,7 +10529,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Executioner (IA)" id="3eL1-7751-0fcb-7fa3-a937" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Leman Russ Executioner (IA) (3rd Edition)" id="3eL1-7751-0fcb-7fa3-a937" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="165" />
       </costs>
@@ -10615,7 +10615,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Baneblade (IA)" id="3eL1-0e4b-7bca-acca-8824" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Baneblade (IA) (3rd Edition)" id="3eL1-0e4b-7bca-acca-8824" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="634" />
       </costs>
@@ -10704,7 +10704,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Salamander Command Vehicle (IA)" id="3eL1-a780-e004-8d28-030f" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Salamander Command Vehicle (IA) (3rd Edition)" id="3eL1-a780-e004-8d28-030f" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -10731,7 +10731,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Salamander Scout Vehicle (IA)" id="3eL1-ffa7-484a-4aa7-1d4d" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Salamander Scout Vehicle (IA) (3rd Edition)" id="3eL1-ffa7-484a-4aa7-1d4d" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -10776,12 +10776,12 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Sentinel Powerlifter Squadron (IA)" id="3eL1-4999-2b7c-a426-e5f0" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Sentinel Powerlifter Squadron (IA) (3rd Edition)" id="3eL1-4999-2b7c-a426-e5f0" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Sentinel Powerlifter (IA)" id="3eL1-ee2b-990b-3056-9279" collective="false" hidden="false" import="true" targetId="3eL1-118f-2e0e-6b9a-541a" type="selectionEntry">
+        <entryLink name="Sentinel Powerlifter (IA) (3rd Edition)" id="3eL1-ee2b-990b-3056-9279" collective="false" hidden="false" import="true" targetId="3eL1-118f-2e0e-6b9a-541a" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-6e6c-86d7-3174-f750" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
             <constraint id="3eL1-e121-d695-5163-316e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -10796,7 +10796,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Trojan Towing Vehicle (IA)" id="3eL1-0c34-69e3-aabf-b53c" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Trojan Towing Vehicle (IA) (3rd Edition)" id="3eL1-0c34-69e3-aabf-b53c" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
@@ -10821,7 +10821,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Turret Emplacement (IA)" id="3eL1-6e17-cba2-a269-bf1d" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Turret Emplacement (IA) (3rd Edition)" id="3eL1-6e17-cba2-a269-bf1d" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -10973,13 +10973,13 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Earthshaker Platform (IA)" id="3eL1-a1aa-d6f4-064a-3514" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Earthshaker Platform (IA) (3rd Edition)" id="3eL1-a1aa-d6f4-064a-3514" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
       <entryLinks>
         <entryLink name="Vehicle Upgrades" id="3eL1-e782-5359-a9b2-8528" collective="false" hidden="false" import="true" targetId="3eL1-0ad0-e8db-2347-229f" type="selectionEntryGroup" />
-        <entryLink name="Trojan Towing Vehicle (IA)" id="3eL1-03fa-6578-1792-00a3" collective="false" hidden="false" import="true" targetId="3eL1-0c34-69e3-aabf-b53c" type="selectionEntry">
+        <entryLink name="Trojan Towing Vehicle (IA) (3rd Edition)" id="3eL1-03fa-6578-1792-00a3" collective="false" hidden="false" import="true" targetId="3eL1-0c34-69e3-aabf-b53c" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-8cb3-1fa8-a1cd-9723" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -11014,7 +11014,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Hydra (IA)" id="3eL1-580e-5f01-017e-c7fa" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hydra (IA) (3rd Edition)" id="3eL1-580e-5f01-017e-c7fa" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -11040,12 +11040,12 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Hydra Flak Platform (IA)" id="3eL1-e816-76c5-4936-731d" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hydra Flak Platform (IA) (3rd Edition)" id="3eL1-e816-76c5-4936-731d" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
       <entryLinks>
-        <entryLink name="Trojan Towing Vehicle (IA)" id="3eL1-5266-b92c-c555-daf6" collective="false" hidden="false" import="true" targetId="3eL1-0c34-69e3-aabf-b53c" type="selectionEntry">
+        <entryLink name="Trojan Towing Vehicle (IA) (3rd Edition)" id="3eL1-5266-b92c-c555-daf6" collective="false" hidden="false" import="true" targetId="3eL1-0c34-69e3-aabf-b53c" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-49c5-8d4d-f590-6093" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -11080,7 +11080,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Manticore (IA)" id="3eL1-c95b-c897-719c-ee10" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Manticore (IA) (3rd Edition)" id="3eL1-c95b-c897-719c-ee10" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -11101,12 +11101,12 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Manticore Platform (IA)" id="3eL1-32f9-d99a-4605-a0c0" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Manticore Platform (IA) (3rd Edition)" id="3eL1-32f9-d99a-4605-a0c0" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="110" />
       </costs>
       <entryLinks>
-        <entryLink name="Trojan Towing Vehicle (IA)" id="3eL1-b073-080b-e26a-85f8" collective="false" hidden="false" import="true" targetId="3eL1-0c34-69e3-aabf-b53c" type="selectionEntry">
+        <entryLink name="Trojan Towing Vehicle (IA) (3rd Edition)" id="3eL1-b073-080b-e26a-85f8" collective="false" hidden="false" import="true" targetId="3eL1-0c34-69e3-aabf-b53c" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-f68e-7f5e-c2ba-a986" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -11139,7 +11139,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Medusa (IA)" id="3eL1-49c0-66fa-4bf0-af05" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Medusa (IA) (3rd Edition)" id="3eL1-49c0-66fa-4bf0-af05" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -11165,7 +11165,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Lightning (IA)" id="3eL1-97f5-b08e-fd2e-8440" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lightning (IA) (3rd Edition)" id="3eL1-97f5-b08e-fd2e-8440" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -11500,7 +11500,7 @@ Sentry Mode: The gun will fire at the nearest enemy target within 12" that it ca
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Atlas Recovery Vehicle (IA)" id="3eL1-a368-8d72-199b-23aa" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Atlas Recovery Vehicle (IA) (3rd Edition)" id="3eL1-a368-8d72-199b-23aa" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="85" />
       </costs>
@@ -11524,12 +11524,12 @@ Sentry Mode: The gun will fire at the nearest enemy target within 12" that it ca
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Cyclops (IA)" id="3eL1-11d2-9ada-a903-a290" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Cyclops (IA) (3rd Edition)" id="3eL1-11d2-9ada-a903-a290" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
       <entryLinks>
-        <entryLink name="Chimera" id="3eL1-2798-0aad-7e01-2144" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
+        <entryLink name="Chimera (3rd Edition)" id="3eL1-2798-0aad-7e01-2144" collective="false" hidden="false" import="true" targetId="3eL1-c74d-d67b-4511-8b3a" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-cb1d-0fa1-a7de-a40c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -11703,7 +11703,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Sentinel Powerlifter (IA)" id="3eL1-118f-2e0e-6b9a-541a" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Sentinel Powerlifter (IA) (3rd Edition)" id="3eL1-118f-2e0e-6b9a-541a" collective="false" hidden="false" import="true" type="model">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
@@ -11733,7 +11733,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Exterminator (IA)" id="3eL1-4023-f9e5-10b2-b681" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Leman Russ Exterminator (IA) (3rd Edition)" id="3eL1-4023-f9e5-10b2-b681" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
@@ -11885,7 +11885,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Captain Obadiah Schfeer (IA)" id="3eL1-0f62-9403-92b7-0e71" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Captain Obadiah Schfeer (IA) (3rd Edition)" id="3eL1-0f62-9403-92b7-0e71" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="234" />
       </costs>
@@ -11919,7 +11919,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Colonel 'Snake' Stranski (IA)" id="3eL1-093f-18d8-3420-4501" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Colonel 'Snake' Stranski (IA) (3rd Edition)" id="3eL1-093f-18d8-3420-4501" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="263" />
       </costs>
@@ -11964,7 +11964,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             </rule>
           </rules>
         </selectionEntry>
-        <selectionEntry name="Chimera" id="3eL1-8eed-33d4-a74e-d8ad" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Chimera (3rd Edition)" id="3eL1-8eed-33d4-a74e-d8ad" collective="false" hidden="false" import="true" type="model">
           <categoryLinks>
             <categoryLink name="Vehicle" id="3eL1-580a-ab06-c2ab-bbb9" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
           </categoryLinks>
@@ -12051,7 +12051,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="General Grizmund (IA)" id="3eL1-24fe-bc4d-29e9-ae6e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="General Grizmund (IA) (3rd Edition)" id="3eL1-24fe-bc4d-29e9-ae6e" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="194" />
       </costs>
@@ -12080,7 +12080,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Thunderbolt (IA)" id="3eL1-4916-2143-0b47-d951" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Thunderbolt (IA) (3rd Edition)" id="3eL1-4916-2143-0b47-d951" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="180" />
       </costs>
@@ -12228,7 +12228,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Vulture (IA)" id="3eL1-7525-0f6e-647b-f492" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Vulture (IA) (3rd Edition)" id="3eL1-7525-0f6e-647b-f492" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -12395,7 +12395,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Griffon (IA)" id="3eL1-0aa4-275b-24ff-710b" collective="false" hidden="false" import="true" page="233" publicationId="444a-9c67-bea1-590a" type="unit">
+    <selectionEntry name="Griffon (IA) (3rd Edition)" id="3eL1-0aa4-275b-24ff-710b" collective="false" hidden="false" import="true" page="233" publicationId="444a-9c67-bea1-590a" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -12431,7 +12431,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Taurox (Homebrew)" id="3eL1-4fcb-7628-5a3f-287f" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Taurox (Homebrew) (3rd Edition)" id="3eL1-4fcb-7628-5a3f-287f" collective="false" hidden="false" import="true" type="model">
       <comment>Based on 7th edition and vehicle design rules
 Normal-Normal
 Armor: 11-10-10 = 5+20+10=35
@@ -12465,7 +12465,7 @@ Transport = 10</comment>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Taurox Prime (Homebrew)" id="3eL1-c704-d712-a01b-2eed" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Taurox Prime (Homebrew) (3rd Edition)" id="3eL1-c704-d712-a01b-2eed" collective="false" hidden="false" import="true" type="model">
       <comment>Based on 7th edition and vehicle design rules
 Normal-Normal
 Armor: 11-10-10 = 5+20+10=35
@@ -12560,7 +12560,7 @@ Transport = 10</comment>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Wyvern (Homebrew)" id="3eL1-8656-cf49-e54a-f329" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Wyvern (Homebrew) (3rd Edition)" id="3eL1-8656-cf49-e54a-f329" collective="false" hidden="false" import="true" type="unit">
       <comment>Armor:12-10-10=10+10+10=30
 Fully Armoured Upcharge for &lt; 43 armour = 20
 Normal Speed = 10
@@ -12598,7 +12598,7 @@ Stormshard Mortar(4x mortars) = 100</comment>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Deathstrike (Homebrew)" id="3eL1-ed4a-1c1c-add9-add6" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Deathstrike (Homebrew) (3rd Edition)" id="3eL1-ed4a-1c1c-add9-add6" collective="false" hidden="false" import="true" type="unit">
       <comment>Armor:12-10-10=10+10+10=30
 Fully Armoured Upcharge for &lt; 43 armour = 20
 Normal Speed = 10
@@ -12651,7 +12651,7 @@ On a roll of 6 or more, the Deathstrike Missile can be fired. A natural roll of 
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Rogal Dorn Battle Tank (Homebrew)" id="3eL1-6c7f-0481-5c89-073c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Rogal Dorn Battle Tank (Homebrew) (3rd Edition)" id="3eL1-6c7f-0481-5c89-073c" hidden="false" import="true" type="unit">
       <comment>Rogal Dorm Battle Tank
 - Normal Tank
 - 14-14-13 (30+80+40 = 150pts)
@@ -15776,7 +15776,7 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
     <entryLink import="true" name="Cypher (White Dwarf 281) (3rd Edition)" hidden="false" id="3e0-a85c-5668-555d-bb64" type="selectionEntry" targetId="8fef-9ae0-66c3-1628" />
     <entryLink import="true" name="Fallen Angels (White Dwarf 281) (3rd Edition)" hidden="false" id="3e0-d42f-399c-a539-32e4" type="selectionEntry" targetId="0f82-b6c4-2a66-d15f" />
     <entryLink import="true" name="Rogal Dorn Battle Tank (Homebrew) (3rd Edition)" hidden="false" id="3e0-d77a-ebff-01b5-a1bb" type="selectionEntry" targetId="3eL1-6c7f-0481-5c89-073c" />
-    <entryLink name="Command Platoon" id="3eL1-03b6-5ab6-0a1d-2a51" collective="false" hidden="true" import="true" targetId="3eL1-f6c9-305b-8827-2cb6" type="selectionEntry">
+    <entryLink name="Command Platoon (3rd Edition)" id="3eL1-03b6-5ab6-0a1d-2a51" collective="false" hidden="true" import="true" targetId="3eL1-f6c9-305b-8827-2cb6" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-dfd4-40c1-d15e-1d9c" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Infantry" id="3eL1-7d04-563d-17ab-042d" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -15786,7 +15786,7 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         <constraint id="3eL1-c29c-34d2-e9fd-9dd4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="min" value="1" />
       </constraints>
     </entryLink>
-    <entryLink name="Sanctioned Psykers" id="3eL1-9487-8d9b-373a-57fc" collective="false" hidden="true" import="true" targetId="3eL1-4934-7059-dbb3-0b7a" type="selectionEntry">
+    <entryLink name="Sanctioned Psykers (3rd Edition)" id="3eL1-9487-8d9b-373a-57fc" collective="false" hidden="true" import="true" targetId="3eL1-4934-7059-dbb3-0b7a" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-f2bb-5e6e-76a7-c885" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3eL1-0912-b28b-916c-6750" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -15796,7 +15796,7 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         <constraint id="3eL1-3f0d-cc9d-31b6-1ff0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
       </constraints>
     </entryLink>
-    <entryLink name="Commissars" id="3eL1-797a-6a80-71d1-661d" collective="false" hidden="true" import="true" targetId="3eL1-f4c2-1a41-63e6-f5db" type="selectionEntry">
+    <entryLink name="Commissars (3rd Edition)" id="3eL1-797a-6a80-71d1-661d" collective="false" hidden="true" import="true" targetId="3eL1-f4c2-1a41-63e6-f5db" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-62ac-6535-98d6-5c53" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3eL1-5366-4d5c-acc0-1cbc" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -15819,7 +15819,7 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Priests" id="3eL1-3ab2-50ec-dfdb-13e8" collective="false" hidden="true" import="true" targetId="3eL1-b19d-8b01-61c4-141b" type="selectionEntry">
+    <entryLink name="Priests (3rd Edition)" id="3eL1-3ab2-50ec-dfdb-13e8" collective="false" hidden="true" import="true" targetId="3eL1-b19d-8b01-61c4-141b" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-32cb-6838-60fe-59a4" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3eL1-ad08-7cf3-30b7-d56d" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -15829,7 +15829,7 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         <constraint id="3eL1-1b9a-917e-a20c-2cd4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
       </constraints>
     </entryLink>
-    <entryLink name="Hardened Veterans" id="3eL1-c097-057b-b0ce-2ad5" collective="false" hidden="true" import="true" targetId="3eL1-8031-faaf-ab87-704e" type="selectionEntry">
+    <entryLink name="Hardened Veterans (3rd Edition)" id="3eL1-c097-057b-b0ce-2ad5" collective="false" hidden="true" import="true" targetId="3eL1-8031-faaf-ab87-704e" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-1438-8707-801f-f203" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Infantry" id="3eL1-6b5a-d6c3-6bdb-88d3" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -15852,19 +15852,19 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Ogryns" id="3eL1-d99f-3752-2b0d-ebda" collective="false" hidden="true" import="true" targetId="3eL1-a276-947d-3a1f-67da" type="selectionEntry">
+    <entryLink name="Ogryns (3rd Edition)" id="3eL1-d99f-3752-2b0d-ebda" collective="false" hidden="true" import="true" targetId="3eL1-a276-947d-3a1f-67da" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-91ac-b0ee-d90c-23b3" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Infantry" id="3eL1-3c6c-71de-5757-16a4" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Storm Troopers" id="3eL1-0c98-6224-0e82-f1b2" collective="false" hidden="true" import="true" targetId="3eL1-df6f-6678-6589-6d19" type="selectionEntry">
+    <entryLink name="Storm Troopers (3rd Edition)" id="3eL1-0c98-6224-0e82-f1b2" collective="false" hidden="true" import="true" targetId="3eL1-df6f-6678-6589-6d19" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-8749-8ed5-65da-4659" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Infantry" id="3eL1-f3be-04e8-9859-f69b" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Ratling Squad" id="3eL1-9cd6-2d3b-23bf-11e2" collective="false" hidden="true" import="true" targetId="3eL1-64b7-42bd-2a85-aa5e" type="selectionEntry">
+    <entryLink name="Ratling Squad (3rd Edition)" id="3eL1-9cd6-2d3b-23bf-11e2" collective="false" hidden="true" import="true" targetId="3eL1-64b7-42bd-2a85-aa5e" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-0323-f35a-5986-ba1b" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Infantry" id="3eL1-d78c-d909-c08f-191a" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -15873,7 +15873,7 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         <constraint id="3eL1-137f-ec6a-845f-21b1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
     </entryLink>
-    <entryLink name="Techpriest Enginseers" id="3eL1-14a2-0d05-ce59-d194" collective="false" hidden="true" import="true" targetId="3eL1-f501-a657-8fb9-c662" type="selectionEntry">
+    <entryLink name="Techpriest Enginseers (3rd Edition)" id="3eL1-14a2-0d05-ce59-d194" collective="false" hidden="true" import="true" targetId="3eL1-f501-a657-8fb9-c662" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-3a3a-0700-85c2-03ac" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3eL1-cfc3-b226-97bc-018d" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -15883,19 +15883,19 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         <constraint id="3eL1-d924-46a0-455f-d39d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
     </entryLink>
-    <entryLink name="Infantry Platoon" id="3eL1-d8f9-2a48-1f0c-0cfe" collective="false" hidden="true" import="true" targetId="3eL1-115c-6cdf-7c28-1c16" type="selectionEntry">
+    <entryLink name="Infantry Platoon (3rd Edition)" id="3eL1-d8f9-2a48-1f0c-0cfe" collective="false" hidden="true" import="true" targetId="3eL1-115c-6cdf-7c28-1c16" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-7cc1-8411-dee8-bcad" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Infantry" id="3eL1-25f0-365f-5dd7-4244" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Conscript Infantry Platoon" id="3eL1-dcc5-9f06-369c-fd3d" collective="false" hidden="true" import="true" targetId="3eL1-143b-6537-b9e9-0348" type="selectionEntry">
+    <entryLink name="Conscript Infantry Platoon (3rd Edition)" id="3eL1-dcc5-9f06-369c-fd3d" collective="false" hidden="true" import="true" targetId="3eL1-143b-6537-b9e9-0348" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-99ff-6a91-29f5-3d5e" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Infantry" id="3eL1-b965-3213-f2fb-11d3" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Armoured Fist Squad" id="3eL1-ef3e-f6a6-0cab-7950" collective="false" hidden="true" import="true" targetId="3eL1-ec9a-e3d2-21e5-b14d" type="selectionEntry">
+    <entryLink name="Armoured Fist Squad (3rd Edition)" id="3eL1-ef3e-f6a6-0cab-7950" collective="false" hidden="true" import="true" targetId="3eL1-ec9a-e3d2-21e5-b14d" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-85a3-123d-3c20-154e" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Infantry" id="3eL1-798f-c20c-18c0-bd0c" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -15911,56 +15911,56 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Hellhound" id="3eL1-73fa-ca3e-e7d5-4461" collective="false" hidden="true" import="true" targetId="3eL1-6dc2-58fe-28b2-a0f3" type="selectionEntry">
+    <entryLink name="Hellhound (3rd Edition)" id="3eL1-73fa-ca3e-e7d5-4461" collective="false" hidden="true" import="true" targetId="3eL1-6dc2-58fe-28b2-a0f3" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-8aca-52c6-a5c6-91e7" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Vehicle" id="3eL1-fa9b-176f-b9f3-e5ed" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Rough Rider Squadron" id="3eL1-5cd2-a7a9-a80c-c327" collective="false" hidden="true" import="true" targetId="3eL1-8cfc-c8e9-3332-4100" type="selectionEntry">
+    <entryLink name="Rough Rider Squadron (3rd Edition)" id="3eL1-5cd2-a7a9-a80c-c327" collective="false" hidden="true" import="true" targetId="3eL1-8cfc-c8e9-3332-4100" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-f117-cc8e-7dd8-9745" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Cavalry" id="3eL1-d27d-0ed6-4971-9a78" hidden="false" primary="false" targetId="eb69-c8af-f212-635f" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Sentinel Squadron" id="3eL1-cea6-4974-f0b9-8497" collective="false" hidden="true" import="true" targetId="3eL1-9cf6-483f-4c58-b590" type="selectionEntry">
+    <entryLink name="Sentinel Squadron (3rd Edition)" id="3eL1-cea6-4974-f0b9-8497" collective="false" hidden="true" import="true" targetId="3eL1-9cf6-483f-4c58-b590" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-d018-7243-5f7b-864c" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Heavy Weapons Platoon" id="3eL1-e4ee-eeec-80eb-1a7a" collective="false" hidden="true" import="true" targetId="3eL1-5747-8a51-e0e9-f5c4" type="selectionEntry">
+    <entryLink name="Heavy Weapons Platoon (3rd Edition)" id="3eL1-e4ee-eeec-80eb-1a7a" collective="false" hidden="true" import="true" targetId="3eL1-5747-8a51-e0e9-f5c4" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-6c9a-5b57-ad46-14fa" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Infantry" id="3eL1-8841-3f26-8b85-f165" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Leman Russ Battle Tank" id="3eL1-eebc-db27-35e1-6954" collective="false" hidden="true" import="true" targetId="3eL1-28bb-1d07-4c9e-99fd" type="selectionEntry">
+    <entryLink name="Leman Russ Battle Tank (3rd Edition)" id="3eL1-eebc-db27-35e1-6954" collective="false" hidden="true" import="true" targetId="3eL1-28bb-1d07-4c9e-99fd" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-256a-08f1-8ece-2d8f" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Vehicle" id="3eL1-f471-91df-338a-5978" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Leman Russ Demolisher" id="3eL1-e258-c585-5ec3-50ae" collective="false" hidden="true" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry">
+    <entryLink name="Leman Russ Demolisher (3rd Edition)" id="3eL1-e258-c585-5ec3-50ae" collective="false" hidden="true" import="true" targetId="3eL1-b8b7-d252-86bc-3699" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-5fbb-0716-5c1b-d73d" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Vehicle" id="3eL1-9987-66fa-9dd8-40f5" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Basilisk" id="3eL1-ac85-6d27-d114-25bb" collective="false" hidden="true" import="true" targetId="3eL1-bd69-5faa-e4ed-c076" type="selectionEntry">
+    <entryLink name="Basilisk (3rd Edition)" id="3eL1-ac85-6d27-d114-25bb" collective="false" hidden="true" import="true" targetId="3eL1-bd69-5faa-e4ed-c076" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-dfe3-b0f4-f051-ba95" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Vehicle" id="3eL1-767d-bfab-78a3-8e7d" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
         <categoryLink name="Open-Topped" id="3eL1-4cd6-b501-f8b2-b766" hidden="false" primary="false" targetId="3b60-8955-571e-912d" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Lord Castellan Ursarkar E. Creed" id="3eL1-19af-5394-511e-5838" collective="false" hidden="true" import="true" targetId="3eL1-7378-a24b-e655-ba2b" type="selectionEntry">
+    <entryLink name="Lord Castellan Ursarkar E. Creed (3rd Edition)" id="3eL1-19af-5394-511e-5838" collective="false" hidden="true" import="true" targetId="3eL1-7378-a24b-e655-ba2b" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-a3db-d478-681f-c85f" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Infantry" id="3eL1-2a4c-7a94-d379-d3eb" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
         <categoryLink name="Independent Character" id="3eL1-919f-c96f-3e10-3ad7" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Commissar Yarrick" id="3eL1-d31b-b340-bc5d-e971" collective="false" hidden="true" import="true" targetId="3eL1-ff1f-4122-1b75-541e" type="selectionEntry">
+    <entryLink name="Commissar Yarrick (3rd Edition)" id="3eL1-d31b-b340-bc5d-e971" collective="false" hidden="true" import="true" targetId="3eL1-ff1f-4122-1b75-541e" type="selectionEntry">
       <modifiers>
         <modifier field="error" type="add" value="2000+ points required to add Yarrick">
           <conditions>
@@ -15969,7 +15969,7 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Colonel-Commissar Ibram Gaunt" id="3eL1-c0c4-6fa8-95df-969d" collective="false" hidden="true" import="true" targetId="3eL1-fa26-0ec2-d7c8-1cde" type="selectionEntry">
+    <entryLink name="Colonel-Commissar Ibram Gaunt (3rd Edition)" id="3eL1-c0c4-6fa8-95df-969d" collective="false" hidden="true" import="true" targetId="3eL1-fa26-0ec2-d7c8-1cde" type="selectionEntry">
       <modifiers>
         <modifier field="error" type="add" value="1500+ points required to add Gaunt">
           <conditions>
@@ -15978,8 +15978,8 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Colonel Schaffer's Last Chancers" id="3eL1-6904-dd64-42a3-cb09" collective="false" hidden="true" import="true" targetId="3eL1-716e-a8f1-ad1c-56d1" type="selectionEntry" />
-    <entryLink name="Grenadiers" id="3eL1-45d8-c175-e5cb-2354" collective="false" hidden="true" import="true" targetId="3eL1-54c0-9145-28d2-3ebf" type="selectionEntry">
+    <entryLink name="Colonel Schaffer's Last Chancers (3rd Edition)" id="3eL1-6904-dd64-42a3-cb09" collective="false" hidden="true" import="true" targetId="3eL1-716e-a8f1-ad1c-56d1" type="selectionEntry" />
+    <entryLink name="Grenadiers (3rd Edition)" id="3eL1-45d8-c175-e5cb-2354" collective="false" hidden="true" import="true" targetId="3eL1-54c0-9145-28d2-3ebf" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-6167-c43e-5d0f-caad" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -16014,7 +16014,7 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         <categoryLink name="Super-Heavy" id="3eL1-be86-88af-fc88-1929" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Cyclops (IA)" id="3eL1-83b2-a7bf-b406-fc7f" collective="false" hidden="true" import="true" targetId="3eL1-11d2-9ada-a903-a290" type="selectionEntry">
+    <entryLink name="Cyclops (IA) (3rd Edition)" id="3eL1-83b2-a7bf-b406-fc7f" collective="false" hidden="true" import="true" targetId="3eL1-11d2-9ada-a903-a290" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-3b89-1cf4-e226-4ab2" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -16027,17 +16027,17 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         <constraint id="3eL1-f954-b270-c08d-7148" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
     </entryLink>
-    <entryLink name="Leman Russ Conqueror (IA)" id="3eL1-2b57-0185-e2f5-b64c" collective="false" hidden="true" import="true" targetId="3eL1-ba67-d2c8-7807-1429" type="selectionEntry">
+    <entryLink name="Leman Russ Conqueror (IA) (3rd Edition)" id="3eL1-2b57-0185-e2f5-b64c" collective="false" hidden="true" import="true" targetId="3eL1-ba67-d2c8-7807-1429" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-1bae-b303-f73c-20c9" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Thunderer Siege Tank (IA)" id="3eL1-7e6e-9a7c-f057-4242" collective="false" hidden="true" import="true" targetId="3eL1-678b-1f22-52be-a405" type="selectionEntry">
+    <entryLink name="Thunderer Siege Tank (IA) (3rd Edition)" id="3eL1-7e6e-9a7c-f057-4242" collective="false" hidden="true" import="true" targetId="3eL1-678b-1f22-52be-a405" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-7f7f-8ab5-7163-1b56" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Destroyer Tank Hunter (IA)" id="3eL1-a7a5-16fe-29c7-577a" collective="false" hidden="true" import="true" targetId="3eL1-9861-283f-0380-3030" type="selectionEntry">
+    <entryLink name="Destroyer Tank Hunter (IA) (3rd Edition)" id="3eL1-a7a5-16fe-29c7-577a" collective="false" hidden="true" import="true" targetId="3eL1-9861-283f-0380-3030" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-1e05-ee82-13f6-caa7" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -16045,17 +16045,17 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         <constraint id="3eL1-b0bd-bdd2-e116-e1ec" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1" />
       </constraints>
     </entryLink>
-    <entryLink name="Leman Russ Vanquisher (IA)" id="3eL1-bde7-1455-294d-dda1" collective="false" hidden="true" import="true" targetId="3eL1-2a2e-11fa-8765-46dd" type="selectionEntry">
+    <entryLink name="Leman Russ Vanquisher (IA) (3rd Edition)" id="3eL1-bde7-1455-294d-dda1" collective="false" hidden="true" import="true" targetId="3eL1-2a2e-11fa-8765-46dd" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-1044-8df4-478c-bb53" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Leman Russ Executioner (IA)" id="3eL1-44df-e010-0a1a-a496" collective="false" hidden="true" import="true" targetId="3eL1-7751-0fcb-7fa3-a937" type="selectionEntry">
+    <entryLink name="Leman Russ Executioner (IA) (3rd Edition)" id="3eL1-44df-e010-0a1a-a496" collective="false" hidden="true" import="true" targetId="3eL1-7751-0fcb-7fa3-a937" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-6389-0f9b-4d2d-2003" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Baneblade (IA)" id="3eL1-1fb7-2aa1-314c-ca30" collective="false" hidden="true" import="true" targetId="3eL1-0e4b-7bca-acca-8824" type="selectionEntry">
+    <entryLink name="Baneblade (IA) (3rd Edition)" id="3eL1-1fb7-2aa1-314c-ca30" collective="false" hidden="true" import="true" targetId="3eL1-0e4b-7bca-acca-8824" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Super-Heavy" id="3eL1-c628-0050-836c-5fd2" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
@@ -16065,62 +16065,62 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         <categoryLink name="Super-Heavy" id="3eL1-df28-48d4-e00f-41a5" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Salamander Command Vehicle (IA)" id="3eL1-02ad-5859-c578-b528" collective="false" hidden="true" import="true" targetId="3eL1-a780-e004-8d28-030f" type="selectionEntry">
+    <entryLink name="Salamander Command Vehicle (IA) (3rd Edition)" id="3eL1-02ad-5859-c578-b528" collective="false" hidden="true" import="true" targetId="3eL1-a780-e004-8d28-030f" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-3aec-8f86-ae37-8f6c" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Salamander Scout Vehicle (IA)" id="3eL1-ab50-4c1e-f683-bbe8" collective="false" hidden="true" import="true" targetId="3eL1-ffa7-484a-4aa7-1d4d" type="selectionEntry">
+    <entryLink name="Salamander Scout Vehicle (IA) (3rd Edition)" id="3eL1-ab50-4c1e-f683-bbe8" collective="false" hidden="true" import="true" targetId="3eL1-ffa7-484a-4aa7-1d4d" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-90ae-e5a8-186e-579b" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Sentinel Powerlifter Squadron (IA)" id="3eL1-0e1c-c1e5-1d0a-aeee" collective="false" hidden="true" import="true" targetId="3eL1-4999-2b7c-a426-e5f0" type="selectionEntry">
+    <entryLink name="Sentinel Powerlifter Squadron (IA) (3rd Edition)" id="3eL1-0e1c-c1e5-1d0a-aeee" collective="false" hidden="true" import="true" targetId="3eL1-4999-2b7c-a426-e5f0" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-c4d5-34d5-3bbd-6aba" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Trojan Towing Vehicle (IA)" id="3eL1-9a50-4105-95ab-25d9" collective="false" hidden="true" import="true" targetId="3eL1-0c34-69e3-aabf-b53c" type="selectionEntry">
+    <entryLink name="Trojan Towing Vehicle (IA) (3rd Edition)" id="3eL1-9a50-4105-95ab-25d9" collective="false" hidden="true" import="true" targetId="3eL1-0c34-69e3-aabf-b53c" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-760d-2af1-0853-ce5c" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Turret Emplacement (IA)" id="3eL1-26fa-aee4-aee3-44a7" collective="false" hidden="true" import="true" targetId="3eL1-6e17-cba2-a269-bf1d" type="selectionEntry">
+    <entryLink name="Turret Emplacement (IA) (3rd Edition)" id="3eL1-26fa-aee4-aee3-44a7" collective="false" hidden="true" import="true" targetId="3eL1-6e17-cba2-a269-bf1d" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-be8f-7700-e807-e4ee" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Earthshaker Platform (IA)" id="3eL1-824e-163f-8bdd-6592" collective="false" hidden="true" import="true" targetId="3eL1-a1aa-d6f4-064a-3514" type="selectionEntry">
+    <entryLink name="Earthshaker Platform (IA) (3rd Edition)" id="3eL1-824e-163f-8bdd-6592" collective="false" hidden="true" import="true" targetId="3eL1-a1aa-d6f4-064a-3514" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-9b65-68ca-85f0-6480" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Hydra (IA)" id="3eL1-2c03-58b9-bfc0-5f9d" collective="false" hidden="true" import="true" targetId="3eL1-580e-5f01-017e-c7fa" type="selectionEntry">
+    <entryLink name="Hydra (IA) (3rd Edition)" id="3eL1-2c03-58b9-bfc0-5f9d" collective="false" hidden="true" import="true" targetId="3eL1-580e-5f01-017e-c7fa" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-b2c7-ec06-535f-be52" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Hydra Flak Platform (IA)" id="3eL1-32dd-63f4-61f1-2d34" collective="false" hidden="true" import="true" targetId="3eL1-e816-76c5-4936-731d" type="selectionEntry">
+    <entryLink name="Hydra Flak Platform (IA) (3rd Edition)" id="3eL1-32dd-63f4-61f1-2d34" collective="false" hidden="true" import="true" targetId="3eL1-e816-76c5-4936-731d" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-82d5-82e1-d0fd-560c" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Manticore (IA)" id="3eL1-41e2-a2bc-2a17-0775" collective="false" hidden="true" import="true" targetId="3eL1-c95b-c897-719c-ee10" type="selectionEntry">
+    <entryLink name="Manticore (IA) (3rd Edition)" id="3eL1-41e2-a2bc-2a17-0775" collective="false" hidden="true" import="true" targetId="3eL1-c95b-c897-719c-ee10" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-1a4e-b721-14d3-0cea" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Manticore Platform (IA)" id="3eL1-45e5-2a13-78d7-43f9" collective="false" hidden="true" import="true" targetId="3eL1-32f9-d99a-4605-a0c0" type="selectionEntry">
+    <entryLink name="Manticore Platform (IA) (3rd Edition)" id="3eL1-45e5-2a13-78d7-43f9" collective="false" hidden="true" import="true" targetId="3eL1-32f9-d99a-4605-a0c0" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-5d0d-743d-8071-3251" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Medusa (IA)" id="3eL1-b85c-9129-1095-643f" collective="false" hidden="true" import="true" targetId="3eL1-49c0-66fa-4bf0-af05" type="selectionEntry">
+    <entryLink name="Medusa (IA) (3rd Edition)" id="3eL1-b85c-9129-1095-643f" collective="false" hidden="true" import="true" targetId="3eL1-49c0-66fa-4bf0-af05" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-7e64-e021-1c88-e07f" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Lightning (IA)" id="3eL1-88b0-7a7c-a7bc-cf0b" collective="false" hidden="true" import="true" targetId="3eL1-97f5-b08e-fd2e-8440" type="selectionEntry">
+    <entryLink name="Lightning (IA) (3rd Edition)" id="3eL1-88b0-7a7c-a7bc-cf0b" collective="false" hidden="true" import="true" targetId="3eL1-97f5-b08e-fd2e-8440" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-cba3-937c-99a7-2961" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -16135,12 +16135,12 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         <categoryLink name="Super-Heavy" id="3eL1-0e60-9011-28c9-1658" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Vulture (IA)" id="3eL1-bf4f-1132-8f98-e595" collective="false" hidden="true" import="true" targetId="3eL1-7525-0f6e-647b-f492" type="selectionEntry">
+    <entryLink name="Vulture (IA) (3rd Edition)" id="3eL1-bf4f-1132-8f98-e595" collective="false" hidden="true" import="true" targetId="3eL1-7525-0f6e-647b-f492" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-484b-ce0c-3a2f-9626" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="General Grizmund (IA)" id="3eL1-d729-95cf-7da1-9779" collective="false" hidden="true" import="true" targetId="3eL1-24fe-bc4d-29e9-ae6e" type="selectionEntry">
+    <entryLink name="General Grizmund (IA) (3rd Edition)" id="3eL1-d729-95cf-7da1-9779" collective="false" hidden="true" import="true" targetId="3eL1-24fe-bc4d-29e9-ae6e" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-8b1c-742a-f4ef-8499" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -16150,32 +16150,32 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
         <categoryLink name="Super-Heavy" id="3eL1-b1ea-9a3b-b5c2-b512" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Leman Russ Exterminator (IA)" id="3eL1-ca42-bd13-82c4-9b3e" collective="false" hidden="true" import="true" targetId="3eL1-4023-f9e5-10b2-b681" type="selectionEntry">
+    <entryLink name="Leman Russ Exterminator (IA) (3rd Edition)" id="3eL1-ca42-bd13-82c4-9b3e" collective="false" hidden="true" import="true" targetId="3eL1-4023-f9e5-10b2-b681" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-a171-206b-25ae-f792" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Thunderbolt (IA)" id="3eL1-955b-a8c6-52cd-c43b" collective="false" hidden="true" import="true" targetId="3eL1-4916-2143-0b47-d951" type="selectionEntry">
+    <entryLink name="Thunderbolt (IA) (3rd Edition)" id="3eL1-955b-a8c6-52cd-c43b" collective="false" hidden="true" import="true" targetId="3eL1-4916-2143-0b47-d951" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-6044-45c7-9a55-6641" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Captain Obadiah Schfeer (IA)" id="3eL1-cce0-23b2-0466-9d10" collective="false" hidden="true" import="true" targetId="3eL1-0f62-9403-92b7-0e71" type="selectionEntry">
+    <entryLink name="Captain Obadiah Schfeer (IA) (3rd Edition)" id="3eL1-cce0-23b2-0466-9d10" collective="false" hidden="true" import="true" targetId="3eL1-0f62-9403-92b7-0e71" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-5cce-28fb-512d-36be" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Colonel 'Snake' Stranski (IA)" id="3eL1-8fe7-0d29-bb00-184d" collective="false" hidden="true" import="true" targetId="3eL1-093f-18d8-3420-4501" type="selectionEntry">
+    <entryLink name="Colonel 'Snake' Stranski (IA) (3rd Edition)" id="3eL1-8fe7-0d29-bb00-184d" collective="false" hidden="true" import="true" targetId="3eL1-093f-18d8-3420-4501" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-6968-53fa-923d-4289" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Wyvern (Homebrew)" id="3eL1-2561-6d48-308e-6ec1" collective="false" hidden="true" import="true" targetId="3eL1-8656-cf49-e54a-f329" type="selectionEntry">
+    <entryLink name="Wyvern (Homebrew) (3rd Edition)" id="3eL1-2561-6d48-308e-6ec1" collective="false" hidden="true" import="true" targetId="3eL1-8656-cf49-e54a-f329" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-7f85-6a48-7ad2-6ad1" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Deathstrike (Homebrew)" id="3eL1-1c06-8da2-af02-7166" collective="false" hidden="true" import="true" targetId="3eL1-ed4a-1c1c-add9-add6" type="selectionEntry" />
+    <entryLink name="Deathstrike (Homebrew) (3rd Edition)" id="3eL1-1c06-8da2-af02-7166" collective="false" hidden="true" import="true" targetId="3eL1-ed4a-1c1c-add9-add6" type="selectionEntry" />
     <entryLink name="Deathwatch Kill Team (Chapter Approved)" id="3eL1-8f40-6c31-1d25-697a" collective="false" hidden="true" import="true" targetId="1004-74e9-5ee6-c51f" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-5caa-e705-05a2-7411" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -16186,12 +16186,12 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
     </entryLink>
     <entryLink name="Cypher (White Dwarf 281)" id="3eL1-4ca5-f4e1-1688-bb54" hidden="true" import="true" targetId="8fef-9ae0-66c3-1628" type="selectionEntry" />
     <entryLink name="Fallen Angels (White Dwarf 281)" id="3eL1-f175-a48d-3d20-d135" hidden="true" import="true" targetId="0f82-b6c4-2a66-d15f" type="selectionEntry" />
-    <entryLink name="Griffon (IA)" id="3eL1-a658-baa5-72c8-1689" hidden="true" import="true" targetId="3eL1-0aa4-275b-24ff-710b" type="selectionEntry">
+    <entryLink name="Griffon (IA) (3rd Edition)" id="3eL1-a658-baa5-72c8-1689" hidden="true" import="true" targetId="3eL1-0aa4-275b-24ff-710b" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-0020-3ada-05e1-9fd8" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Rogal Dorn Battle Tank (Homebrew)" id="3eL1-2a81-0771-1bb3-6f88" hidden="true" import="true" targetId="3eL1-6c7f-0481-5c89-073c" type="selectionEntry" />
+    <entryLink name="Rogal Dorn Battle Tank (Homebrew) (3rd Edition)" id="3eL1-2a81-0771-1bb3-6f88" hidden="true" import="true" targetId="3eL1-6c7f-0481-5c89-073c" type="selectionEntry" />
   </entryLinks>
   <selectionEntryGroups />
   <categoryEntries>
@@ -16208,31 +16208,31 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
   <forceEntries>
     <forceEntry id="comb-force-armoured-battle-group-ia-2003" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-armoured-battle-group-ia-2003-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-battle-group-ia-2003-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

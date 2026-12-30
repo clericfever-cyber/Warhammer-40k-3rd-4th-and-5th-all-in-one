@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-adeptus-mechanicus-homebrew" name="Adeptus Mechanicus Homebrew (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry id="3e0-4a1e-aa8d-557f-d504" name="Skitarii" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-4a1e-aa8d-557f-d504" name="Skitarii (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Skitarii Rangers and Skitarii Vanguard combined into a single entry</comment>
       <categoryLinks>
         <categoryLink id="3e0-60f5-05df-4119-3799" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
@@ -30,7 +30,7 @@
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-8b87-2419-b380-df31" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-0914-c49b-257b-883c" name="Skitarii" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-0914-c49b-257b-883c" name="Skitarii (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <comment>Guardsman = 6
 Chem Inhalers = +1
 Cyber-Enhancement = +2
@@ -124,7 +124,7 @@ Total = 12 Each</comment>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="3e0-ed01-b22f-7d58-12b0" name="Skorpius Dunerider" hidden="false" collective="false" import="true" targetId="3e0-0a89-0b21-2264-033c" type="selectionEntry">
+        <entryLink id="3e0-ed01-b22f-7d58-12b0" name="Skorpius Dunerider (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-0a89-0b21-2264-033c" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="3e0-a804-d85a-b6ad-1520" value="0">
               <conditions>
@@ -141,7 +141,7 @@ Total = 12 Each</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-7f36-c7e5-4d91-59bc" name="Tech-Priest Dominus" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-7f36-c7e5-4d91-59bc" name="Tech-Priest Dominus (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-bac6-086b-b104-7a49" name="Blessing of the Machine-God" hidden="false">
           <description>If the Enginseer starts the turn in contact with a damaged vehicle he may attempt to make a repair. If the vehicle is Immoblisied or has a Weapon Destroyed, one of these is repaired on a roll of 6+. The Techpriest gains +1 on this roll for each Technical Servitor he has with him.</description>
@@ -217,7 +217,7 @@ Total = 12 Each</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-2357-c4a2-d575-d071" name="Belisarius Cawl" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-2357-c4a2-d575-d071" name="Belisarius Cawl (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-11f9-768a-d65c-e584" type="max" />
       </constraints>
@@ -285,7 +285,7 @@ Total = 12 Each</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-5bba-16f9-727e-483f" name="Kataphron Squad" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-5bba-16f9-727e-483f" name="Kataphron Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>These are going to be treated as heavy weapon teams. They are taken as part of heavy support with each slot containing up to three units, or as an attachment to the HQ choice's slot (up to five units).
 
 The extra arm for these guys do nothing (they heavy stubber is just for looks)</comment>
@@ -296,7 +296,7 @@ The extra arm for these guys do nothing (they heavy stubber is just for looks)</
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-dc05-2e48-aa54-608b" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-9d69-9c71-48c2-e17e" name="Kataphron" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-9d69-9c71-48c2-e17e" name="Kataphron (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <rules>
                 <rule id="3e0-0b6f-b992-d42b-cd50" name="Bulky" hidden="false">
                   <description>Kataphron take up two spaces each in a transport vehicle.</description>
@@ -350,7 +350,7 @@ The extra arm for these guys do nothing (they heavy stubber is just for looks)</
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-69c7-890b-a76c-c9f3" name="Electro-Priests" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-69c7-890b-a76c-c9f3" name="Electro-Priests (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Ogryns maybe</comment>
       <categoryLinks>
         <categoryLink id="3e0-3869-c4ca-e300-9fac" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
@@ -362,7 +362,7 @@ The extra arm for these guys do nothing (they heavy stubber is just for looks)</
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f829-a61d-1f6e-095d" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-9114-13fd-2100-5982" name="Electro-Priest" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-9114-13fd-2100-5982" name="Electro-Priest (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3e0-163b-9efb-c804-40bd" name="Electro-Priest" hidden="false" targetId="3e0-9ccb-78e3-d132-d286" type="profile" />
                 <infoLink id="3e0-9bf3-7825-c0b3-af43" name="Chem-inhaler" hidden="false" targetId="3e0-f958-be95-5a44-3f15" type="rule" />
@@ -381,7 +381,7 @@ The extra arm for these guys do nothing (they heavy stubber is just for looks)</
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-e6e9-c049-2c76-dc74" name="Kastelan Maniple" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-e6e9-c049-2c76-dc74" name="Kastelan Maniple (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>These will just be smaller versions of dreadnoughts. Sorta of like KillaKans</comment>
       <categoryLinks>
         <categoryLink id="3e0-ffc3-1913-94d2-6e79" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
@@ -393,7 +393,7 @@ The extra arm for these guys do nothing (they heavy stubber is just for looks)</
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f201-6be6-7a0f-08ff" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-89b2-fa17-2281-e398" name="Kastelan Robot" hidden="false" collective="false" import="true" type="model" collapsible="true" defaultAmount="1,1">
+            <selectionEntry id="3e0-89b2-fa17-2281-e398" name="Kastelan Robot (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true" defaultAmount="1,1">
               <comment>Walker - Small - 12 - 11 - 10
 Armour = 10 + 30 + 10 = 50
 Speed = Normal = 5
@@ -495,7 +495,7 @@ Fully Armoured = 10
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-8bb6-55e6-ccc6-6a56" name="Sicarian" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-8bb6-55e6-ccc6-6a56" name="Sicarian (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Hardened Veterans - Perhaps with hardened fights as an add-on</comment>
       <infoLinks>
         <infoLink id="3e0-abcc-0e98-5c33-2af6" name="Infiltrators" hidden="false" targetId="b4ea-750c-d9a4-e398" type="rule" />
@@ -545,7 +545,7 @@ Fully Armoured = 10
             <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-90ad-1a0b-5168-d2e0" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-17cf-4a39-09a9-4256" name="Sicarian" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-17cf-4a39-09a9-4256" name="Sicarian (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <comment>Base 8
 Sharpshooters does not work on BS 4
 Cyber-Enhancement 2
@@ -570,7 +570,7 @@ Total: 15</comment>
                 </rule>
               </rules>
             </selectionEntry>
-            <selectionEntry type="model" import="true" name="Sicarian Alpha" hidden="false" id="3e0-69f0-7689-1168-4387" collective="false">
+            <selectionEntry type="model" import="true" name="Sicarian Alpha (3rd Edition)" hidden="false" id="3e0-69f0-7689-1168-4387" collective="false">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e0-57f0-c88a-070d-ccb6" percentValue="false" includeChildSelections="false" includeChildForces="false" />
               </constraints>
@@ -593,7 +593,7 @@ Total: 15</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-734d-98bd-a75e-2a73" name="Ironstrider" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-734d-98bd-a75e-2a73" name="Ironstrider (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Sentinels
 
 Small Walker - 10-10-10 - Open-topped - Agile
@@ -679,7 +679,7 @@ Close Combat Weapon = 1x3x1 = 3</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="48" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-679a-3179-fe2e-e085" name="Onager Dunecrawler" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-679a-3179-fe2e-e085" name="Onager Dunecrawler (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Leman Russ walker (use VDR)
 
 Walker - Normal
@@ -760,7 +760,7 @@ Speed: Normal = 10</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="83" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-0a89-0b21-2264-033c" name="Skorpius Dunerider" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-0a89-0b21-2264-033c" name="Skorpius Dunerider (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Base off of Chimera, but use the VDR to modify:
 
 Normal - Light Vehicle - Open Topped
@@ -825,7 +825,7 @@ Cyber Enhancement 2</comment>
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-fa7f-1569-9f92-cd4a" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-ae8b-378a-c6a7-da02" name="Pteraxii" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-ae8b-378a-c6a7-da02" name="Pteraxii (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <comment>Ten base</comment>
               <infoLinks>
                 <infoLink id="3e0-cc20-3dd5-b998-13ed" name="Pteraxii" hidden="false" targetId="3e0-df10-cd3c-a7e8-fd8e" type="profile" />
@@ -839,7 +839,7 @@ Cyber Enhancement 2</comment>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="14" />
               </costs>
             </selectionEntry>
-            <selectionEntry type="model" import="true" name="Pteraxii Alpha" hidden="false" id="3e0-fe71-63bc-11c3-66ab" collective="false" collapsible="true">
+            <selectionEntry type="model" import="true" name="Pteraxii Alpha (3rd Edition)" hidden="false" id="3e0-fe71-63bc-11c3-66ab" collective="false" collapsible="true">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e0-fe31-4251-4f16-80ba" percentValue="false" includeChildSelections="false" includeChildForces="false" />
               </constraints>
@@ -861,7 +861,7 @@ Cyber Enhancement 2</comment>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink import="true" name="Skorpius Dunerider" hidden="false" id="3e0-2a6e-5234-7a91-eda3" collective="false" targetId="3e0-0a89-0b21-2264-033c" type="selectionEntry">
+        <entryLink import="true" name="Skorpius Dunerider (3rd Edition)" hidden="false" id="3e0-2a6e-5234-7a91-eda3" collective="false" targetId="3e0-0a89-0b21-2264-033c" type="selectionEntry">
           <modifiers>
             <modifier type="set" value="0" field="3e0-3eb3-4a89-0a13-6b28">
               <conditions>
@@ -944,7 +944,7 @@ Cyber Enhancement 2</comment>
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-e288-e8a2-41e1-cdbf" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-759f-1761-e9ac-2fb7" name="Serbery" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-759f-1761-e9ac-2fb7" name="Serbery (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <comment>Base 8
 Sharpshooters +1
 Chem-inhaler +1
@@ -1141,9 +1141,9 @@ Armour 12-10-10 = Total = 42</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="136" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-4dd5-f2de-af98-9cd2" name="Kataphron Platoon" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-4dd5-f2de-af98-9cd2" name="Kataphron Platoon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <entryLinks>
-        <entryLink id="3e0-d0d4-5d3e-4445-e326" name="Kataphron Squad" hidden="false" collective="false" import="true" targetId="3e0-5bba-16f9-727e-483f" type="selectionEntry">
+        <entryLink id="3e0-d0d4-5d3e-4445-e326" name="Kataphron Squad (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-5bba-16f9-727e-483f" type="selectionEntry">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-4d16-ae90-6432-807a" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-aba7-18aa-e47b-388a" type="min" />
@@ -1156,7 +1156,7 @@ Armour 12-10-10 = Total = 42</comment>
         <categoryLink id="3e0-e51e-3bfa-7ffc-11a2" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
       <entryLinks>
-        <entryLink id="3e0-cafe-03b8-ed72-7a04" name="Ironstrider" hidden="false" collective="false" import="true" targetId="3e0-734d-98bd-a75e-2a73" type="selectionEntry" collapsible="true">
+        <entryLink id="3e0-cafe-03b8-ed72-7a04" name="Ironstrider (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-734d-98bd-a75e-2a73" type="selectionEntry" collapsible="true">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-0f7b-3682-7e45-1fff" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-c6b7-55c6-a012-0486" type="min" />
@@ -1974,31 +1974,31 @@ Armour 12-10-10 = Total = 42</comment>
   <forceEntries>
     <forceEntry id="comb-force-adeptus-mechanicus-homebrew" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-homebrew-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-homebrew-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

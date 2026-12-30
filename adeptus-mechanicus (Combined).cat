@@ -268,7 +268,7 @@
         </selectionEntryGroup>
         <selectionEntryGroup name="Dedicated Transport" id="5e0-1057-e67a-281a-ecf5" hidden="false">
           <entryLinks>
-            <entryLink name="Skorpius Dunerider" id="5e0-6ee1-e217-adab-7f14" hidden="false" import="true" targetId="5e0-1122-7a74-b6a9-c43f" type="selectionEntry">
+            <entryLink name="Skorpius Dunerider (5th Edition)" id="5e0-6ee1-e217-adab-7f14" hidden="false" import="true" targetId="5e0-1122-7a74-b6a9-c43f" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-879d-7379-73b7-143c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -537,7 +537,7 @@
         </selectionEntryGroup>
         <selectionEntryGroup name="Dedicated Transport" id="5e0-1bf0-5a44-a550-cef2" hidden="false">
           <entryLinks>
-            <entryLink name="Skorpius Dunerider" id="5e0-68d8-60b3-1b2f-ac2e" hidden="false" import="true" targetId="5e0-1122-7a74-b6a9-c43f" type="selectionEntry">
+            <entryLink name="Skorpius Dunerider (5th Edition)" id="5e0-68d8-60b3-1b2f-ac2e" hidden="false" import="true" targetId="5e0-1122-7a74-b6a9-c43f" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-02da-a5e0-eeae-ec21" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -946,7 +946,7 @@
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Onager" id="5e0-653c-dcd5-4f70-b4dd" hidden="false" import="true" type="model">
+        <selectionEntry name="Onager (5th Edition)" id="5e0-653c-dcd5-4f70-b4dd" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e0-6b09-2fde-1139-b7b3" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e0-f0e0-e48d-4444-8f67" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -1064,7 +1064,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Tech-priest Dominus" id="5e0-04fc-4293-c190-9a35" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tech-priest Dominus (5th Edition)" id="5e0-04fc-4293-c190-9a35" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -1569,7 +1569,7 @@ Battle Protocols: Conqueror Protocol, Aegis Protocol, Protector Protocol</charac
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Skorpius Dunerider" id="5e0-1122-7a74-b6a9-c43f" hidden="false" import="true" type="unit">
+    <selectionEntry name="Skorpius Dunerider (5th Edition)" id="5e0-1122-7a74-b6a9-c43f" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="85" />
       </costs>
@@ -1596,7 +1596,7 @@ Battle Protocols: Conqueror Protocol, Aegis Protocol, Protector Protocol</charac
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Skorpius Disintegrator" id="5e0-310a-18f6-331c-acb3" hidden="false" import="true" type="unit">
+    <selectionEntry name="Skorpius Disintegrator (5th Edition)" id="5e0-310a-18f6-331c-acb3" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="165" />
       </costs>
@@ -3259,31 +3259,31 @@ Cover save bonuses from the Shrouded and Stealth special rules are cumulative (t
   <forceEntries>
     <forceEntry id="comb-force-adeptus-mechanicus" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-adeptus-mechanicus-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-mechanicus-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-mechanicus-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

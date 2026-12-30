@@ -467,7 +467,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         <modifier type="increment" value="1" field="4.923232344415441e+21" affects="self.entries.profiles.Unit" scope="parent" />
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Ku'gath, The Plaguefather" hidden="false" id="5e1-473f-098f-09ac-d246">
+    <selectionEntry type="unit" import="true" name="Ku'gath, The Plaguefather (5th Edition)" hidden="false" id="5e1-473f-098f-09ac-d246">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="300" />
       </costs>
@@ -504,7 +504,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         <constraint type="max" value="1" field="selections" scope="force" shared="true" id="5e1-645e-376b-38b5-3ea6" includeChildSelections="true" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Fateweaver, Oracle of Tzeentch" hidden="false" id="5e1-efc9-6d6a-bfd2-0336">
+    <selectionEntry type="unit" import="true" name="Fateweaver, Oracle of Tzeentch (5th Edition)" hidden="false" id="5e1-efc9-6d6a-bfd2-0336">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="333" />
       </costs>
@@ -535,7 +535,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         <constraint type="max" value="1" field="selections" scope="force" shared="true" id="5e1-a9cb-ed71-e87a-fa70" includeChildSelections="true" includeChildForces="true" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Skarbrand, The Exiled One" hidden="false" id="5e1-008d-c557-ade8-4acc">
+    <selectionEntry type="unit" import="true" name="Skarbrand, The Exiled One (5th Edition)" hidden="false" id="5e1-008d-c557-ade8-4acc">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="300" />
       </costs>
@@ -562,7 +562,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         <constraint type="max" value="1" field="selections" scope="force" shared="true" id="5e1-1c19-d9db-7117-4e79" includeChildSelections="true" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Keeper of Secrets" hidden="false" id="5e1-0fb4-23c3-dd5c-ece6">
+    <selectionEntry type="unit" import="true" name="Keeper of Secrets (5th Edition)" hidden="false" id="5e1-0fb4-23c3-dd5c-ece6">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -648,7 +648,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Great Unclean One" hidden="false" id="5e1-2af2-be4b-fe2f-e6b5">
+    <selectionEntry type="unit" import="true" name="Great Unclean One (5th Edition)" hidden="false" id="5e1-2af2-be4b-fe2f-e6b5">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -724,7 +724,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Bloodthirster" hidden="false" id="5e1-3564-b4f1-0fb6-8e83">
+    <selectionEntry type="unit" import="true" name="Bloodthirster (5th Edition)" hidden="false" id="5e1-3564-b4f1-0fb6-8e83">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -789,7 +789,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Lord of Change" hidden="false" id="5e1-b7b0-8dd2-1bdc-f3b7">
+    <selectionEntry type="unit" import="true" name="Lord of Change (5th Edition)" hidden="false" id="5e1-b7b0-8dd2-1bdc-f3b7">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -866,7 +866,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="The Masque" hidden="false" id="5e1-e02c-c263-1ffe-466e">
+    <selectionEntry type="unit" import="true" name="The Masque (5th Edition)" hidden="false" id="5e1-e02c-c263-1ffe-466e">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -894,7 +894,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Epidemius" hidden="false" id="5e1-7689-80cf-9db2-eca3">
+    <selectionEntry type="unit" import="true" name="Epidemius (5th Edition)" hidden="false" id="5e1-7689-80cf-9db2-eca3">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="110" />
       </costs>
@@ -936,7 +936,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         <constraint type="max" value="1" field="selections" scope="force" shared="true" id="5e1-3784-bd8e-3f99-91e4" includeChildSelections="true" includeChildForces="true" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="The Blue Scribes" hidden="false" id="5e1-c270-6b6c-f9b2-e072">
+    <selectionEntry type="unit" import="true" name="The Blue Scribes (5th Edition)" hidden="false" id="5e1-c270-6b6c-f9b2-e072">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="130" />
       </costs>
@@ -967,7 +967,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         <constraint type="max" value="1" field="selections" scope="force" shared="true" id="5e1-f51a-6ae1-cdd9-8c25" includeChildSelections="true" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Skulltaker" hidden="false" id="5e1-82d3-c778-d921-5a80">
+    <selectionEntry type="unit" import="true" name="Skulltaker (5th Edition)" hidden="false" id="5e1-82d3-c778-d921-5a80">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -1019,7 +1019,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         <constraint type="max" value="1" field="selections" scope="force" shared="true" id="5e1-26e4-d1be-d1a4-c6b6" includeChildSelections="true" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Herald of Khorne" hidden="false" id="5e1-576d-19c4-69f5-1f82">
+    <selectionEntry type="unit" import="true" name="Herald of Khorne (5th Edition)" hidden="false" id="5e1-576d-19c4-69f5-1f82">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
@@ -1137,7 +1137,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Herald of Tzeentch" hidden="false" id="5e1-f217-dcf7-625c-d28f">
+    <selectionEntry type="unit" import="true" name="Herald of Tzeentch (5th Edition)" hidden="false" id="5e1-f217-dcf7-625c-d28f">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
@@ -1265,7 +1265,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Herald of Nurgle" hidden="false" id="5e1-128f-fc97-cff7-8720">
+    <selectionEntry type="unit" import="true" name="Herald of Nurgle (5th Edition)" hidden="false" id="5e1-128f-fc97-cff7-8720">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
@@ -1368,7 +1368,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Herald of Slaanesh" hidden="false" id="5e1-9b4d-eddb-e4a2-2ed8">
+    <selectionEntry type="unit" import="true" name="Herald of Slaanesh (5th Edition)" hidden="false" id="5e1-9b4d-eddb-e4a2-2ed8">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
@@ -1489,23 +1489,23 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Daemonic Heralds" hidden="false" id="5e1-3529-4647-3cbf-d869">
       <entryLinks>
-        <entryLink import="true" name="The Masque" hidden="false" id="5e1-b992-bbc0-2f8b-2789" type="selectionEntry" targetId="5e1-e02c-c263-1ffe-466e" />
-        <entryLink import="true" name="Epidemius" hidden="false" id="5e1-eb4d-0beb-0e67-2b07" type="selectionEntry" targetId="5e1-7689-80cf-9db2-eca3" />
-        <entryLink import="true" name="The Blue Scribes" hidden="false" id="5e1-d5c6-b514-4c4c-fc97" type="selectionEntry" targetId="5e1-c270-6b6c-f9b2-e072" />
-        <entryLink import="true" name="Skulltaker" hidden="false" id="5e1-6c9c-2513-9dac-281d" type="selectionEntry" targetId="5e1-82d3-c778-d921-5a80" />
-        <entryLink import="true" name="Herald of Khorne" hidden="false" id="5e1-1446-66bc-7bcc-cd91" type="selectionEntry" targetId="5e1-576d-19c4-69f5-1f82" />
-        <entryLink import="true" name="Herald of Tzeentch" hidden="false" id="5e1-a66e-5da8-f1a2-1d36" type="selectionEntry" targetId="5e1-f217-dcf7-625c-d28f" />
-        <entryLink import="true" name="Herald of Nurgle" hidden="false" id="5e1-c8fd-53b4-3f52-3e1d" type="selectionEntry" targetId="5e1-128f-fc97-cff7-8720" />
-        <entryLink import="true" name="Herald of Slaanesh" hidden="false" id="5e1-4ee2-4c46-6bff-6b73" type="selectionEntry" targetId="5e1-9b4d-eddb-e4a2-2ed8" />
+        <entryLink import="true" name="The Masque (5th Edition)" hidden="false" id="5e1-b992-bbc0-2f8b-2789" type="selectionEntry" targetId="5e1-e02c-c263-1ffe-466e" />
+        <entryLink import="true" name="Epidemius (5th Edition)" hidden="false" id="5e1-eb4d-0beb-0e67-2b07" type="selectionEntry" targetId="5e1-7689-80cf-9db2-eca3" />
+        <entryLink import="true" name="The Blue Scribes (5th Edition)" hidden="false" id="5e1-d5c6-b514-4c4c-fc97" type="selectionEntry" targetId="5e1-c270-6b6c-f9b2-e072" />
+        <entryLink import="true" name="Skulltaker (5th Edition)" hidden="false" id="5e1-6c9c-2513-9dac-281d" type="selectionEntry" targetId="5e1-82d3-c778-d921-5a80" />
+        <entryLink import="true" name="Herald of Khorne (5th Edition)" hidden="false" id="5e1-1446-66bc-7bcc-cd91" type="selectionEntry" targetId="5e1-576d-19c4-69f5-1f82" />
+        <entryLink import="true" name="Herald of Tzeentch (5th Edition)" hidden="false" id="5e1-a66e-5da8-f1a2-1d36" type="selectionEntry" targetId="5e1-f217-dcf7-625c-d28f" />
+        <entryLink import="true" name="Herald of Nurgle (5th Edition)" hidden="false" id="5e1-c8fd-53b4-3f52-3e1d" type="selectionEntry" targetId="5e1-128f-fc97-cff7-8720" />
+        <entryLink import="true" name="Herald of Slaanesh (5th Edition)" hidden="false" id="5e1-4ee2-4c46-6bff-6b73" type="selectionEntry" targetId="5e1-9b4d-eddb-e4a2-2ed8" />
       </entryLinks>
       <constraints>
         <constraint type="max" value="2" field="selections" scope="self" shared="true" id="5e1-bf4f-a1c9-83ee-56e9" />
         <constraint type="min" value="1" field="selections" scope="self" shared="true" id="5e1-1dbc-934b-ae00-54ec" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Fiends of Slaanesh" hidden="false" id="5e1-f152-e958-6523-fd45">
+    <selectionEntry type="unit" import="true" name="Fiends of Slaanesh (5th Edition)" hidden="false" id="5e1-f152-e958-6523-fd45">
       <selectionEntries>
-        <selectionEntry type="unit" import="true" name="Fiend" hidden="false" id="5e1-7f96-78e9-950c-a1fd">
+        <selectionEntry type="unit" import="true" name="Fiend (5th Edition)" hidden="false" id="5e1-7f96-78e9-950c-a1fd">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
           </costs>
@@ -1537,9 +1537,9 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         <entryLink import="true" name="Daemon" hidden="false" id="5e1-3f82-409f-9e90-4669" type="selectionEntryGroup" targetId="5e1-0adb-8c2e-bb6b-0b48" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Flamers of Tzeentch" hidden="false" id="5e1-9d56-9384-95f1-3ef7">
+    <selectionEntry type="unit" import="true" name="Flamers of Tzeentch (5th Edition)" hidden="false" id="5e1-9d56-9384-95f1-3ef7">
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Flamer" hidden="false" id="5e1-60fa-bfd7-58f9-6112">
+        <selectionEntry type="model" import="true" name="Flamer (5th Edition)" hidden="false" id="5e1-60fa-bfd7-58f9-6112">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
           </costs>
@@ -1572,9 +1572,9 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         <entryLink import="true" name="Daemon" hidden="false" id="5e1-5f12-15b3-5e05-47c7" type="selectionEntryGroup" targetId="5e1-0adb-8c2e-bb6b-0b48" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Bloodcrushers of Khorne" hidden="false" id="5e1-9ff3-6c78-69c9-20a8">
+    <selectionEntry type="unit" import="true" name="Bloodcrushers of Khorne (5th Edition)" hidden="false" id="5e1-9ff3-6c78-69c9-20a8">
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Bloodcrusher" hidden="false" id="5e1-a3d5-7ae6-afea-0f1b">
+        <selectionEntry type="model" import="true" name="Bloodcrusher (5th Edition)" hidden="false" id="5e1-a3d5-7ae6-afea-0f1b">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="40" />
           </costs>
@@ -1635,9 +1635,9 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Beasts of Nurgle" hidden="false" id="5e1-2c91-d8fd-ba93-e634">
+    <selectionEntry type="unit" import="true" name="Beasts of Nurgle (5th Edition)" hidden="false" id="5e1-2c91-d8fd-ba93-e634">
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Beast" hidden="false" id="5e1-246e-7be8-8a1b-69d9">
+        <selectionEntry type="model" import="true" name="Beast (5th Edition)" hidden="false" id="5e1-246e-7be8-8a1b-69d9">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
           </costs>
@@ -1676,7 +1676,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Bloodletters of Khorne" hidden="false" id="5e1-3c0e-73e3-7b32-1dea">
+    <selectionEntry type="unit" import="true" name="Bloodletters of Khorne (5th Edition)" hidden="false" id="5e1-3c0e-73e3-7b32-1dea">
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Bloodletters" hidden="false" id="5e1-b2ee-1e77-7c33-9b7e">
           <costs>
@@ -1738,7 +1738,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Daemonettes of Slaanesh" hidden="false" id="5e1-d0b7-b134-9bad-a60d">
+    <selectionEntry type="unit" import="true" name="Daemonettes of Slaanesh (5th Edition)" hidden="false" id="5e1-d0b7-b134-9bad-a60d">
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Daemonettes" hidden="false" id="5e1-b8d6-4b08-59b2-4465">
           <costs>
@@ -1798,9 +1798,9 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Plaguebearers of Nurgle" hidden="false" id="5e1-3eef-7c8c-2627-2961">
+    <selectionEntry type="unit" import="true" name="Plaguebearers of Nurgle (5th Edition)" hidden="false" id="5e1-3eef-7c8c-2627-2961">
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Plaguebearer" hidden="false" id="5e1-2200-7287-a3ee-d97a">
+        <selectionEntry type="model" import="true" name="Plaguebearer (5th Edition)" hidden="false" id="5e1-2200-7287-a3ee-d97a">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
           </costs>
@@ -1858,7 +1858,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Pink Horrors of Tzeentch" hidden="false" id="5e1-d63f-550f-14d3-8d4d">
+    <selectionEntry type="unit" import="true" name="Pink Horrors of Tzeentch (5th Edition)" hidden="false" id="5e1-d63f-550f-14d3-8d4d">
       <infoLinks>
         <infoLink name="Warpfire" id="5e1-96df-2cd8-cb76-60c4" hidden="false" type="profile" targetId="5e1-9d60-d031-d9f4-23d8" />
       </infoLinks>
@@ -1902,7 +1902,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         </selectionEntryGroup>
         <selectionEntryGroup name="Squad" id="5e1-949b-8fba-e85b-d388" hidden="false">
           <selectionEntries>
-            <selectionEntry type="model" import="true" name="Pink Horror" hidden="false" id="5e1-3866-7d3a-5eb1-1bf8" defaultAmount="5">
+            <selectionEntry type="model" import="true" name="Pink Horror (5th Edition)" hidden="false" id="5e1-3866-7d3a-5eb1-1bf8" defaultAmount="5">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="17" />
               </costs>
@@ -1910,7 +1910,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
                 <infoLink name="Pink Horror of Tzeentch" id="5e1-1c79-c27a-8a1f-2aea" hidden="false" type="profile" targetId="5e1-95d1-a9f2-e07d-e6bf" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="model" import="true" name="The Changeling" hidden="false" id="5e1-4d36-f516-96d2-009a">
+            <selectionEntry type="model" import="true" name="The Changeling (5th Edition)" hidden="false" id="5e1-4d36-f516-96d2-009a">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="22" />
               </costs>
@@ -1943,9 +1943,9 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Nurglings" hidden="false" id="5e1-4435-8c54-602e-a018">
+    <selectionEntry type="unit" import="true" name="Nurglings (5th Edition)" hidden="false" id="5e1-4435-8c54-602e-a018">
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Nurglings" hidden="false" id="5e1-81f9-4cda-0b22-4c97">
+        <selectionEntry type="model" import="true" name="Nurglings (5th Edition)" hidden="false" id="5e1-81f9-4cda-0b22-4c97">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="13" />
           </costs>
@@ -1965,7 +1965,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
         <entryLink import="true" name="Daemon" hidden="false" id="5e1-1e95-c527-88be-adb0" type="selectionEntryGroup" targetId="5e1-0adb-8c2e-bb6b-0b48" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Flesh Hounds of Khorne" hidden="false" id="5e1-051d-75cb-8720-0ac4">
+    <selectionEntry type="unit" import="true" name="Flesh Hounds of Khorne (5th Edition)" hidden="false" id="5e1-051d-75cb-8720-0ac4">
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Gift one model with Fury of Khorne" hidden="false" id="5e1-383d-0237-560a-2048">
           <costs>
@@ -1982,7 +1982,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
       <selectionEntryGroups>
         <selectionEntryGroup name="Unit" id="5e1-e7e7-090c-551b-7d28" hidden="false">
           <selectionEntries>
-            <selectionEntry type="model" import="true" name="Flesh Hound" hidden="false" id="5e1-a24d-ac4a-8575-4f3c" defaultAmount="5">
+            <selectionEntry type="model" import="true" name="Flesh Hound (5th Edition)" hidden="false" id="5e1-a24d-ac4a-8575-4f3c" defaultAmount="5">
               <infoLinks>
                 <infoLink name="Flesh Hound of Khorne" id="5e1-dc21-db08-1188-dbd1" hidden="false" type="profile" targetId="5e1-a94f-1416-7e88-73e2" />
               </infoLinks>
@@ -1990,7 +1990,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
               </costs>
             </selectionEntry>
-            <selectionEntry type="model" import="true" name="Karanak, Hound of Vengeance" hidden="false" id="5e1-98a1-0cc6-418c-8c64">
+            <selectionEntry type="model" import="true" name="Karanak, Hound of Vengeance (5th Edition)" hidden="false" id="5e1-98a1-0cc6-418c-8c64">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
               </costs>
@@ -2024,7 +2024,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
         <entryLink import="true" name="Daemon" hidden="false" id="5e1-fbbc-0cbd-caf1-7012" type="selectionEntryGroup" targetId="5e1-0adb-8c2e-bb6b-0b48" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Seekers of Slaanesh" hidden="false" id="5e1-1c6b-f649-9d1b-b82a">
+    <selectionEntry type="unit" import="true" name="Seekers of Slaanesh (5th Edition)" hidden="false" id="5e1-1c6b-f649-9d1b-b82a">
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Seekers" hidden="false" id="5e1-e1ac-3b1d-007e-2e9d">
           <costs>
@@ -2084,7 +2084,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Screamers of Tzeentch" hidden="false" id="5e1-c106-db98-302a-747b">
+    <selectionEntry type="unit" import="true" name="Screamers of Tzeentch (5th Edition)" hidden="false" id="5e1-c106-db98-302a-747b">
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Screamers" hidden="false" id="5e1-7d43-8471-b5c0-4533">
           <costs>
@@ -2124,9 +2124,9 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Furies of Chaos" hidden="false" id="5e1-eeb8-1bab-1973-8e15">
+    <selectionEntry type="unit" import="true" name="Furies of Chaos (5th Edition)" hidden="false" id="5e1-eeb8-1bab-1973-8e15">
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Fury" hidden="false" id="5e1-fd79-1c03-fd0c-665d">
+        <selectionEntry type="model" import="true" name="Fury (5th Edition)" hidden="false" id="5e1-fd79-1c03-fd0c-665d">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="16" />
           </costs>
@@ -2146,7 +2146,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
         <entryLink import="true" name="Daemon" hidden="false" id="5e1-fc6b-2eae-07dd-fb49" type="selectionEntryGroup" targetId="5e1-0adb-8c2e-bb6b-0b48" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Soul Grinder of Chaos" hidden="false" id="5e1-387c-9b21-a095-3062">
+    <selectionEntry type="unit" import="true" name="Soul Grinder of Chaos (5th Edition)" hidden="false" id="5e1-387c-9b21-a095-3062">
       <infoLinks>
         <infoLink name="Soul Grinder" id="5e1-3f34-f442-9fce-28d5" hidden="false" type="profile" targetId="5e1-025c-4591-78ec-76cd" />
         <infoLink name="Walker" id="5e1-0d42-aa7e-9761-0184" hidden="false" type="rule" targetId="fea1-2c4a-c33c-5600" />
@@ -2225,7 +2225,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Daemon Prince of Chaos" hidden="false" id="5e1-5890-0cc9-1f81-961c">
+    <selectionEntry type="unit" import="true" name="Daemon Prince of Chaos (5th Edition)" hidden="false" id="5e1-5890-0cc9-1f81-961c">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -2955,7 +2955,7 @@ A model with a Plaguebringer has Poisoned Attacks that wound on a 4+.</character
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4eL2-b7ea-a0bd-b77a-4a45" includeChildSelections="false" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Chaos Rhino" hidden="false" id="4eL2-8a57-6798-2487-260f">
+    <selectionEntry type="unit" import="true" name="Chaos Rhino (4th Edition)" hidden="false" id="4eL2-8a57-6798-2487-260f">
       <profiles>
         <profile name="Chaos Rhino" typeId="56656869636c6523232344415441232323" typeName="Vehicle" hidden="false" id="4eL2-30c8-1006-419b-0871">
           <characteristics>
@@ -3070,7 +3070,7 @@ A model with a Plaguebringer has Poisoned Attacks that wound on a 4+.</character
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Chaos Land Raider" hidden="false" id="4eL2-ab96-342d-b1a0-3a6f">
+    <selectionEntry type="unit" import="true" name="Chaos Land Raider (4th Edition)" hidden="false" id="4eL2-ab96-342d-b1a0-3a6f">
       <profiles>
         <profile name="Chaos Land Raider" typeId="56656869636c6523232344415441232323" typeName="Vehicle" hidden="false" id="4eL2-9c37-2bfe-e2c5-8c8c">
           <characteristics>
@@ -3237,7 +3237,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4eL2-4f50-1337-b329-264f" includeChildSelections="false" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Daemon Prince" hidden="false" id="4eL2-1dcc-8d0c-7819-2bd4">
+    <selectionEntry type="model" import="true" name="Daemon Prince (4th Edition)" hidden="false" id="4eL2-1dcc-8d0c-7819-2bd4">
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-4cde-ea43-47e7-fe7f" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
       </categoryLinks>
@@ -3281,7 +3281,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Chaos Lord" hidden="false" id="4eL2-aba6-9f81-6c63-decd">
+    <selectionEntry type="model" import="true" name="Chaos Lord (4th Edition)" hidden="false" id="4eL2-aba6-9f81-6c63-decd">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -3620,7 +3620,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <infoLink name="Invulnerable Save (5+)" id="4eL2-25d8-ad75-64e7-71ff" hidden="false" type="rule" targetId="4eL2-19a3-452b-90f7-2126" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Chaos Sorceror" hidden="false" id="4eL2-e037-0917-6932-52b9">
+    <selectionEntry type="model" import="true" name="Chaos Sorceror (4th Edition)" hidden="false" id="4eL2-e037-0917-6932-52b9">
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-0f34-9e0f-c9ed-92e8" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-ff73-7c57-8e54-bcb0" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -3829,7 +3829,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Chosen Chaos Space Marines" hidden="false" id="4eL2-cc35-516b-f39b-0110">
+    <selectionEntry type="unit" import="true" name="Chosen Chaos Space Marines (4th Edition)" hidden="false" id="4eL2-cc35-516b-f39b-0110">
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4eL2-b850-253f-f96c-8244" targetId="comb-4e-39ab-2bcd-49d1-cfef" primary="true" />
       </categoryLinks>
@@ -4075,7 +4075,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <entryLink import="true" name="Icon of Chaos" hidden="false" id="4eL2-7348-1e79-3531-de6e" type="selectionEntryGroup" targetId="4eL2-837c-b0d9-39a1-ff07" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Chaos Terminators" hidden="false" id="4eL2-d503-4889-a8fa-83f5">
+    <selectionEntry type="unit" import="true" name="Chaos Terminators (4th Edition)" hidden="false" id="4eL2-d503-4889-a8fa-83f5">
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4eL2-4349-02ab-f6bc-49ff" targetId="comb-4e-39ab-2bcd-49d1-cfef" primary="true" />
       </categoryLinks>
@@ -4314,7 +4314,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Possessed Chaos Space Marines" hidden="false" id="4eL2-2aba-6cd0-b56c-47ad">
+    <selectionEntry type="unit" import="true" name="Possessed Chaos Space Marines (4th Edition)" hidden="false" id="4eL2-2aba-6cd0-b56c-47ad">
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4eL2-0a23-6537-4043-770d" targetId="comb-4e-39ab-2bcd-49d1-cfef" primary="true" />
       </categoryLinks>
@@ -4422,7 +4422,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <entryLink import="true" name="Transport" hidden="false" id="4eL2-ae29-39c4-71b9-788d" type="selectionEntryGroup" targetId="4eL2-32c6-23b0-5f64-6459" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Chaos Dreadnought" hidden="false" id="4eL2-5b22-2f70-555f-1d9a">
+    <selectionEntry type="model" import="true" name="Chaos Dreadnought (4th Edition)" hidden="false" id="4eL2-5b22-2f70-555f-1d9a">
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4eL2-5b46-8842-7923-5be8" targetId="comb-4e-39ab-2bcd-49d1-cfef" primary="true" />
       </categoryLinks>
@@ -4600,7 +4600,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Chaos Space Marines" hidden="false" id="4eL2-ff02-82ad-c35b-4136">
+    <selectionEntry type="unit" import="true" name="Chaos Space Marines (4th Edition)" hidden="false" id="4eL2-ff02-82ad-c35b-4136">
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4eL2-1ed7-7069-3bac-3270" targetId="comb-4e-23e2-2a28-50f4-a3c1" primary="true" />
       </categoryLinks>
@@ -4918,7 +4918,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Plague Marines" hidden="false" id="4eL2-8f81-2aab-46db-54b3">
+    <selectionEntry type="unit" import="true" name="Plague Marines (4th Edition)" hidden="false" id="4eL2-8f81-2aab-46db-54b3">
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4eL2-7898-4416-d0b0-39db" targetId="comb-4e-23e2-2a28-50f4-a3c1" primary="true" />
       </categoryLinks>
@@ -5267,7 +5267,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <entryLink import="true" name="Transport" hidden="false" id="4eL2-0afa-be88-8827-950a" type="selectionEntryGroup" targetId="4eL2-32c6-23b0-5f64-6459" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Noise Marines" hidden="false" id="4eL2-4406-45cb-a101-8758">
+    <selectionEntry type="unit" import="true" name="Noise Marines (4th Edition)" hidden="false" id="4eL2-4406-45cb-a101-8758">
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4eL2-54f1-eb0a-e5a0-1768" targetId="comb-4e-23e2-2a28-50f4-a3c1" primary="true" />
       </categoryLinks>
@@ -5636,7 +5636,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <entryLink import="true" name="Transport" hidden="false" id="4eL2-353d-9c8f-1233-fce4" type="selectionEntryGroup" targetId="4eL2-32c6-23b0-5f64-6459" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Khorne Berzerkers" hidden="false" id="4eL2-39ed-c191-1f11-c3da">
+    <selectionEntry type="unit" import="true" name="Khorne Berzerkers (4th Edition)" hidden="false" id="4eL2-39ed-c191-1f11-c3da">
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4eL2-1147-e7d0-f845-77cf" targetId="comb-4e-23e2-2a28-50f4-a3c1" primary="true" />
       </categoryLinks>
@@ -5896,7 +5896,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <entryLink import="true" name="Transport" hidden="false" id="4eL2-661e-0fbc-b08a-1e36" type="selectionEntryGroup" targetId="4eL2-32c6-23b0-5f64-6459" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Thousand Sons" hidden="false" id="4eL2-475d-f22d-8a9a-2bc8">
+    <selectionEntry type="unit" import="true" name="Thousand Sons (4th Edition)" hidden="false" id="4eL2-475d-f22d-8a9a-2bc8">
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4eL2-3571-db5b-6a06-30a3" targetId="comb-4e-23e2-2a28-50f4-a3c1" primary="true" />
       </categoryLinks>
@@ -6034,7 +6034,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <modifier type="set" value="3" field="4.1502323234441545e+23" affects="self.entries.recursive.1fcb-2c8e-4cc2-c033.profiles.Weapon" />
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Chaos Bikers" hidden="false" id="4eL2-9a47-3a13-4c26-89d5">
+    <selectionEntry type="unit" import="true" name="Chaos Bikers (4th Edition)" hidden="false" id="4eL2-9a47-3a13-4c26-89d5">
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4eL2-eb78-300a-cb79-e1ae" targetId="comb-4e-11cf-dc94-5c14-2c2a" primary="true" />
       </categoryLinks>
@@ -6278,7 +6278,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <entryLink import="true" name="Icon of Chaos" hidden="false" id="4eL2-03ef-b41c-5d5c-5b75" type="selectionEntryGroup" targetId="4eL2-837c-b0d9-39a1-ff07" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Chaos Raptors" hidden="false" id="4eL2-0f98-287a-07a0-e2b5">
+    <selectionEntry type="unit" import="true" name="Chaos Raptors (4th Edition)" hidden="false" id="4eL2-0f98-287a-07a0-e2b5">
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4eL2-a8e1-f11b-db12-7460" targetId="comb-4e-11cf-dc94-5c14-2c2a" primary="true" />
       </categoryLinks>
@@ -6534,7 +6534,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <entryLink import="true" name="Icon of Chaos" hidden="false" id="4eL2-d594-9a35-ef15-3895" type="selectionEntryGroup" targetId="4eL2-837c-b0d9-39a1-ff07" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Chaos Spawn" hidden="false" id="4eL2-708f-b16e-59bd-d079">
+    <selectionEntry type="unit" import="true" name="Chaos Spawn (4th Edition)" hidden="false" id="4eL2-708f-b16e-59bd-d079">
       <categoryLinks>
         <categoryLink name="Additional Units" hidden="false" id="4eL2-bfc7-9cf8-6b3a-0eba" targetId="comb-4e-0589-7c29-bfa2-d566" primary="true" />
       </categoryLinks>
@@ -6590,7 +6590,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </modifiers>
       <comment>Unit</comment>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Chaos Havocs" hidden="false" id="4eL2-5cbd-8a77-880c-310f">
+    <selectionEntry type="unit" import="true" name="Chaos Havocs (4th Edition)" hidden="false" id="4eL2-5cbd-8a77-880c-310f">
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4eL2-c727-1a6d-34bd-6ce7" targetId="comb-4e-6a52-1951-5b0c-024e" primary="true" />
       </categoryLinks>
@@ -6847,7 +6847,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <entryLink import="true" name="Icon of Chaos" hidden="false" id="4eL2-e0b2-c45e-49ed-37ae" type="selectionEntryGroup" targetId="4eL2-837c-b0d9-39a1-ff07" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Obliterator Cult" hidden="false" id="4eL2-c971-d1b4-8a50-536e">
+    <selectionEntry type="unit" import="true" name="Obliterator Cult (4th Edition)" hidden="false" id="4eL2-c971-d1b4-8a50-536e">
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4eL2-ed45-8269-49d7-6a5c" targetId="comb-4e-6a52-1951-5b0c-024e" primary="true" />
       </categoryLinks>
@@ -6941,7 +6941,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <infoLink name="Deep Strike" id="4eL2-081b-8053-ec63-89c3" hidden="false" type="rule" targetId="bbf5-b1c2-49b0-f3c2" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Chaos Predator" hidden="false" id="4eL2-b532-74bb-225a-3350">
+    <selectionEntry type="unit" import="true" name="Chaos Predator (4th Edition)" hidden="false" id="4eL2-b532-74bb-225a-3350">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
@@ -7092,7 +7092,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Chaos Defiler" hidden="false" id="4eL2-5df5-cb4c-d50c-c1f4">
+    <selectionEntry type="model" import="true" name="Chaos Defiler (4th Edition)" hidden="false" id="4eL2-5df5-cb4c-d50c-c1f4">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -7201,7 +7201,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Chaos Vindicator" hidden="false" id="4eL2-c2c8-dda9-a55a-c651">
+    <selectionEntry type="unit" import="true" name="Chaos Vindicator (4th Edition)" hidden="false" id="4eL2-c2c8-dda9-a55a-c651">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="125" />
       </costs>
@@ -7314,7 +7314,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Summoned Greater Daemon" hidden="false" id="4eL2-2ed3-48f2-29fd-5bad">
+    <selectionEntry type="model" import="true" name="Summoned Greater Daemon (4th Edition)" hidden="false" id="4eL2-2ed3-48f2-29fd-5bad">
       <categoryLinks>
         <categoryLink name="Additional Units" hidden="false" id="4eL2-a47b-7344-797b-8314" targetId="comb-4e-0589-7c29-bfa2-d566" primary="true" />
       </categoryLinks>
@@ -7366,7 +7366,7 @@ If there are no suitable models on the table at the time the Greater Daemon beco
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Summoned Lesser Daemons" hidden="false" id="4eL2-a55d-9e17-0304-8bc4">
+    <selectionEntry type="unit" import="true" name="Summoned Lesser Daemons (4th Edition)" hidden="false" id="4eL2-a55d-9e17-0304-8bc4">
       <categoryLinks>
         <categoryLink name="Additional Units" hidden="false" id="4eL2-74b1-4d39-2465-a580" targetId="comb-4e-0589-7c29-bfa2-d566" primary="true" />
       </categoryLinks>
@@ -7404,7 +7404,7 @@ A unit of Summoned Lesser Daemons is deployed in the same way as a unit that arr
         <infoLink name="Invulnerable Save (5+)" id="4eL2-0182-c570-5338-8ccd" hidden="false" type="rule" targetId="4eL2-19a3-452b-90f7-2126" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Abaddon the Despoiler" hidden="false" id="4eL2-6e66-b149-382c-8aaf">
+    <selectionEntry type="model" import="true" name="Abaddon the Despoiler (4th Edition)" hidden="false" id="4eL2-6e66-b149-382c-8aaf">
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-9a51-a4d0-8fa5-353c" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-8a0a-6f12-32e3-58fa" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -7481,7 +7481,7 @@ Abaddon get and additional +D6 Attacks from his Daemon Weapon</characteristic>
         <infoLink name="Invulnerable Save (4+)" id="4eL2-bd25-b7e2-174b-afa4" hidden="false" type="rule" targetId="4eL2-75d7-0aa6-8c45-0684" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Khârn the Betrayer" hidden="false" id="4eL2-d293-70fd-35e8-8fdb">
+    <selectionEntry type="model" import="true" name="Khârn the Betrayer (4th Edition)" hidden="false" id="4eL2-d293-70fd-35e8-8fdb">
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-797a-e0c2-436d-0df8" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-7be7-51dc-f9c3-4f1b" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -7571,7 +7571,7 @@ Abaddon get and additional +D6 Attacks from his Daemon Weapon</characteristic>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="165" />
       </costs>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Ahriman" hidden="false" id="4eL2-fc7c-9699-6ea0-4282">
+    <selectionEntry type="model" import="true" name="Ahriman (4th Edition)" hidden="false" id="4eL2-fc7c-9699-6ea0-4282">
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-dd32-787f-b139-232d" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-3c02-5ee6-f91d-f470" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -7666,7 +7666,7 @@ Abaddon get and additional +D6 Attacks from his Daemon Weapon</characteristic>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Fabius Bile" hidden="false" id="4eL2-1ee9-b1d3-cb48-67a7">
+    <selectionEntry type="model" import="true" name="Fabius Bile (4th Edition)" hidden="false" id="4eL2-1ee9-b1d3-cb48-67a7">
       <constraints>
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="4eL2-bd9e-584c-b253-efe5" includeChildSelections="true" />
       </constraints>
@@ -7774,7 +7774,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Lucius the Eternal" hidden="false" id="4eL2-14be-18f5-2144-080d">
+    <selectionEntry type="model" import="true" name="Lucius the Eternal (4th Edition)" hidden="false" id="4eL2-14be-18f5-2144-080d">
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-0fc8-8516-d017-1119" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-2ce3-ae35-2598-cfcd" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -7898,7 +7898,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="4eL2-8f5a-21fd-6954-d378" includeChildSelections="true" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Typhus" hidden="false" id="4eL2-a928-042f-e47e-a8e8">
+    <selectionEntry type="model" import="true" name="Typhus (4th Edition)" hidden="false" id="4eL2-a928-042f-e47e-a8e8">
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-3a6a-004c-8eb7-5e61" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-6831-f7ff-42d3-0b42" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -7976,7 +7976,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="225" />
       </costs>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Huron Blackheart" hidden="false" id="4eL2-c1ae-a866-617c-a854">
+    <selectionEntry type="model" import="true" name="Huron Blackheart (4th Edition)" hidden="false" id="4eL2-c1ae-a866-617c-a854">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -8556,7 +8556,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
     </selectionEntryGroup>
     <selectionEntryGroup name="Transport" id="4eL2-32c6-23b0-5f64-6459" hidden="false">
       <entryLinks>
-        <entryLink import="true" name="Chaos Rhino" hidden="false" id="4eL2-b39b-a211-3f92-7a9c" type="selectionEntry" targetId="4eL2-8a57-6798-2487-260f" sortIndex="1">
+        <entryLink import="true" name="Chaos Rhino (4th Edition)" hidden="false" id="4eL2-b39b-a211-3f92-7a9c" type="selectionEntry" targetId="4eL2-8a57-6798-2487-260f" sortIndex="1">
           <modifiers>
             <modifier type="set" value="true" field="hidden">
               <conditionGroups>
@@ -8570,7 +8570,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink import="true" name="Chaos Land Raider" hidden="true" id="4eL2-3031-a078-4762-8aff" type="selectionEntry" targetId="4eL2-ab96-342d-b1a0-3a6f" sortIndex="2">
+        <entryLink import="true" name="Chaos Land Raider (4th Edition)" hidden="true" id="4eL2-3031-a078-4762-8aff" type="selectionEntry" targetId="4eL2-ab96-342d-b1a0-3a6f" sortIndex="2">
           <modifiers>
             <modifier type="set" value="false" field="hidden">
               <conditionGroups>
@@ -9669,7 +9669,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       <selectionEntryGroups>
         <selectionEntryGroup name="Daemonic Heralds" id="4e0-93bf-9a87-6fb5-43a3" hidden="false">
           <selectionEntries>
-            <selectionEntry type="unit" import="true" name="The Masque" hidden="false" id="4e0-f55a-16c0-aa03-dd57" sortIndex="1">
+            <selectionEntry type="unit" import="true" name="The Masque (4th Edition)" hidden="false" id="4e0-f55a-16c0-aa03-dd57" sortIndex="1">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="4e0-5200-861f-0db8-5858" includeChildSelections="true" />
               </constraints>
@@ -9747,7 +9747,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
                 </rule>
               </rules>
             </selectionEntry>
-            <selectionEntry type="unit" import="true" name="Epidemius" hidden="false" id="4e0-72b2-2678-89ab-a4ae" sortIndex="2">
+            <selectionEntry type="unit" import="true" name="Epidemius (4th Edition)" hidden="false" id="4e0-72b2-2678-89ab-a4ae" sortIndex="2">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="4e0-98bb-b6f4-6624-6d8a" includeChildSelections="true" />
               </constraints>
@@ -9816,7 +9816,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
                 </rule>
               </rules>
             </selectionEntry>
-            <selectionEntry type="unit" import="true" name="The Blue Scribes" hidden="false" id="4e0-6eda-6ede-5857-3b00" sortIndex="3">
+            <selectionEntry type="unit" import="true" name="The Blue Scribes (4th Edition)" hidden="false" id="4e0-6eda-6ede-5857-3b00" sortIndex="3">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="4e0-de29-9d31-0d88-cbd1" includeChildSelections="true" />
               </constraints>
@@ -9910,7 +9910,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
                 </rule>
               </rules>
             </selectionEntry>
-            <selectionEntry type="unit" import="true" name="Skulltaker" hidden="false" id="4e0-c4e0-8394-efd4-4f2d" sortIndex="4">
+            <selectionEntry type="unit" import="true" name="Skulltaker (4th Edition)" hidden="false" id="4e0-c4e0-8394-efd4-4f2d" sortIndex="4">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="4e0-5583-b200-8319-b085" includeChildSelections="true" />
               </constraints>
@@ -9992,7 +9992,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
                 </rule>
               </rules>
             </selectionEntry>
-            <selectionEntry type="unit" import="true" name="Herald of Khorne" hidden="false" id="4e0-981c-71d8-3931-a6a3" sortIndex="5">
+            <selectionEntry type="unit" import="true" name="Herald of Khorne (4th Edition)" hidden="false" id="4e0-981c-71d8-3931-a6a3" sortIndex="5">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="70" />
               </costs>
@@ -10106,7 +10106,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
                 <infoLink name="Furious Charge" id="4e0-0239-e2d1-c3e3-d578" hidden="false" type="rule" targetId="d9b8-5d21-f44f-80d3" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="unit" import="true" name="Herald of Tzeentch" hidden="false" id="4e0-5a07-2d51-1467-3b91" sortIndex="6">
+            <selectionEntry type="unit" import="true" name="Herald of Tzeentch (4th Edition)" hidden="false" id="4e0-5a07-2d51-1467-3b91" sortIndex="6">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
               </costs>
@@ -10227,7 +10227,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
                 <infoLink name="Daemon" id="4e0-b0ac-8db0-51f0-b713" hidden="false" type="rule" targetId="4e0-7a54-2765-f464-c832" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="unit" import="true" name="Herald of Nurgle" hidden="false" id="4e0-5712-48c6-810c-9e68" sortIndex="7">
+            <selectionEntry type="unit" import="true" name="Herald of Nurgle (4th Edition)" hidden="false" id="4e0-5712-48c6-810c-9e68" sortIndex="7">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
               </costs>
@@ -10329,7 +10329,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
                 <infoLink name="Slow and Purposeful" id="4e0-e2bd-c05f-a1f9-8fd7" hidden="false" type="rule" targetId="9af9-5d34-4f8d-95bc" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="unit" import="true" name="Herald of Slaanesh" hidden="false" id="4e0-31bd-677d-58c4-f776" sortIndex="8">
+            <selectionEntry type="unit" import="true" name="Herald of Slaanesh (4th Edition)" hidden="false" id="4e0-31bd-677d-58c4-f776" sortIndex="8">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
               </costs>
@@ -11092,7 +11092,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
         <categoryLink name="Troops" hidden="false" id="4e0-861f-5b47-b9a5-cfc1" targetId="comb-4e-23e2-2a28-50f4-a3c1" primary="true" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Daemonette" hidden="false" id="4e0-71e7-07a6-9099-984c">
+        <selectionEntry type="model" import="true" name="Daemonette (4th Edition)" hidden="false" id="4e0-71e7-07a6-9099-984c">
           <constraints>
             <constraint type="min" value="5" field="selections" scope="parent" shared="true" id="4e0-0bfd-ab04-807e-75c3" includeChildSelections="false" />
             <constraint type="max" value="20" field="selections" scope="parent" shared="true" id="4e0-1325-44ca-23ac-63ca" includeChildSelections="false" />
@@ -12303,7 +12303,7 @@ If the test is failed, the unit must immediately fire all of its weapons against
         <categoryLink targetId="comb-5e-525f-0a42-3f5c-5613" id="5e1-60a8-9b7a-5615-7607" primary="true" name="Configuration" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Chaos Land Raider" hidden="true" id="4eL2-f771-cd79-ebe3-15b3" type="selectionEntry" targetId="4eL2-ab96-342d-b1a0-3a6f">
+    <entryLink import="true" name="Chaos Land Raider (4th Edition)" hidden="true" id="4eL2-f771-cd79-ebe3-15b3" type="selectionEntry" targetId="4eL2-ab96-342d-b1a0-3a6f">
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4eL2-55c9-4953-4ea6-81bb" targetId="comb-4e-6a52-1951-5b0c-024e" primary="true" />
       </categoryLinks>
@@ -12333,31 +12333,31 @@ The units in the group chosen for the Daemonic Assault arrive on your first turn
   <forceEntries>
     <forceEntry id="comb-force-chaos-daemons" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-chaos-daemons-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-chaos-daemons-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-daemons-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

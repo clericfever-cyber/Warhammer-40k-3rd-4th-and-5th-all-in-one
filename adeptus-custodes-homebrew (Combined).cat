@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-adeptus-custodes-homebrew" name="Adeptus Custodes Homebrew (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry name="Custodian Wardens" id="3e0-a5cf-19cc-91df-6949" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Custodian Wardens (3rd Edition)" id="3e0-a5cf-19cc-91df-6949" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-ae96-a8fa-5c13-5cd0" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Custodian" id="3e0-972b-95d4-8a09-4dea" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
@@ -34,7 +34,7 @@
             <infoLink name="Sacred Standard" id="3e0-4937-bec4-2c92-3dd6" hidden="false" targetId="3e0-e904-d956-0ad0-9c5e" type="rule" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry name="Shield-Captain" id="3e0-f903-c30a-29ad-51b7" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Shield-Captain (3rd Edition)" id="3e0-f903-c30a-29ad-51b7" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-cf9c-0a47-f5ed-619a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3e0-89da-e92c-142e-212c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -76,7 +76,7 @@
             <constraint id="3e0-d0c2-158f-c1d4-ed56" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Custodian" id="3e0-f1e7-8101-ab2f-707a" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Custodian (3rd Edition)" id="3e0-f1e7-8101-ab2f-707a" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-ca32-0541-5764-deb0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
                 <constraint id="3e0-f4d0-2ea9-76fa-bce1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
@@ -122,7 +122,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Vertus Preators" id="3e0-c65c-9a29-df30-58e7" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Vertus Preators (3rd Edition)" id="3e0-c65c-9a29-df30-58e7" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-a8a4-3303-6a7a-799f" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Custodian" id="3e0-c6bd-d88f-a8dc-fe5a" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
@@ -149,7 +149,7 @@
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Shield-Captain" id="3e0-fa4e-4268-5573-d3b7" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Shield-Captain (3rd Edition)" id="3e0-fa4e-4268-5573-d3b7" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-7f02-5b79-dd72-1e85" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3e0-088a-0422-e941-23b3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -187,7 +187,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Custodian Guard Squad" id="3e0-2ab1-11d2-809c-4c35" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Custodian Guard Squad (3rd Edition)" id="3e0-2ab1-11d2-809c-4c35" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-7c8e-c7d1-c1ed-a6f0" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Custodian" id="3e0-c5db-2ad8-b140-1fc8" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
@@ -215,7 +215,7 @@
             <infoLink name="Sacred Standard" id="3e0-7189-b61f-a58b-cdd9" hidden="false" targetId="3e0-e904-d956-0ad0-9c5e" type="rule" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry name="Shield-Captain" id="3e0-5d06-bf03-3e72-822f" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Shield-Captain (3rd Edition)" id="3e0-5d06-bf03-3e72-822f" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-4c50-0549-9834-df47" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3e0-675e-782e-e6b2-26d0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -259,7 +259,7 @@
             <constraint id="3e0-954d-ee6a-48fd-0a39" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Custodian" id="3e0-a99a-ac68-4727-2067" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Custodian (3rd Edition)" id="3e0-a99a-ac68-4727-2067" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-9c72-8d78-b43a-1954" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
                 <constraint id="3e0-423e-455a-6050-e004" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
@@ -306,7 +306,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Allarus Custodians" id="3e0-67b7-f37e-9d14-387d" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Allarus Custodians (3rd Edition)" id="3e0-67b7-f37e-9d14-387d" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-1841-d9c6-69ec-4e05" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Custodian" id="3e0-14d2-e71a-19f0-3802" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
@@ -334,7 +334,7 @@
             <infoLink name="Sacred Standard" id="3e0-a922-80da-d46d-ab2c" hidden="false" targetId="3e0-e904-d956-0ad0-9c5e" type="rule" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry name="Shield-Captain" id="3e0-f87f-3f73-363e-2827" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Shield-Captain (3rd Edition)" id="3e0-f87f-3f73-363e-2827" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-dbde-bfbe-34b3-04ac" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3e0-2485-13fc-62fb-d40d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -379,7 +379,7 @@
             <constraint id="3e0-b483-a714-a338-7ab4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Allarus Custodian" id="3e0-8529-1501-2145-2666" collective="false" hidden="false" import="true" sortIndex="0" type="model">
+            <selectionEntry name="Allarus Custodian (3rd Edition)" id="3e0-8529-1501-2145-2666" collective="false" hidden="false" import="true" sortIndex="0" type="model">
               <constraints>
                 <constraint id="3e0-fcc4-eddb-d100-5867" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="4" />
                 <constraint id="3e0-2e60-e70f-e4ca-28cd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2" />
@@ -428,7 +428,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Land Raider" id="3e0-e029-5e3a-a561-9179" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Land Raider (3rd Edition)" id="3e0-e029-5e3a-a561-9179" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-d9fd-b209-9579-7db2" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -476,7 +476,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Captain-General" id="3e0-a34c-1965-dd0d-3106" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Captain-General (3rd Edition)" id="3e0-a34c-1965-dd0d-3106" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-e88f-92a3-bd94-5077" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Custodian" id="3e0-3aad-ee4c-d421-7b99" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
@@ -502,7 +502,7 @@
         <infoLink name="Castellan Axe" id="3e0-b82d-d7a2-7ab3-dc3e" hidden="false" targetId="3e0-b3b8-fa60-680c-71e4" type="infoGroup" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Witchseeker Squad" id="3e0-66d7-13f3-4f88-8723" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Witchseeker Squad (3rd Edition)" id="3e0-66d7-13f3-4f88-8723" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-a002-0242-2b3d-8441" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Sister of Silence" id="3e0-e149-397b-76bb-a5ef" hidden="false" primary="false" targetId="3e0-602e-26bc-ee3c-0200" />
@@ -522,7 +522,7 @@
         <infoLink name="Null Maidens" id="3e0-df13-ee65-2f7a-66b3" hidden="false" targetId="3e0-f71f-3c39-37de-231b" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Sister Superior" id="3e0-af05-708b-9e1b-d463" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Sister Superior (3rd Edition)" id="3e0-af05-708b-9e1b-d463" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-9e29-6c83-66ca-0421" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
             <constraint id="3e0-432f-aadf-68bc-2015" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -544,7 +544,7 @@
             <constraint id="3e0-c6ea-dcc4-c646-9fe9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Sister of Silence" id="3e0-93d2-3eb8-b32c-0726" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Sister of Silence (3rd Edition)" id="3e0-93d2-3eb8-b32c-0726" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-6714-f2bc-6e62-bb2b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
                 <constraint id="3e0-9e29-9e45-0c4d-fd1f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
@@ -561,7 +561,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Prosecutor Squad" id="3e0-ce2d-755a-7298-5f72" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Prosecutor Squad (3rd Edition)" id="3e0-ce2d-755a-7298-5f72" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-cc60-4930-c8d3-9898" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Sister of Silence" id="3e0-dbdd-b5bd-b7ae-a92e" hidden="false" primary="false" targetId="3e0-602e-26bc-ee3c-0200" />
@@ -573,7 +573,7 @@
         <infoLink name="Null Maidens" id="3e0-7a1d-92cc-b41d-564b" hidden="false" targetId="3e0-f71f-3c39-37de-231b" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Sister Superior" id="3e0-f5a7-5075-e916-9b05" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Sister Superior (3rd Edition)" id="3e0-f5a7-5075-e916-9b05" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-b3a6-1504-0a6a-af6e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
             <constraint id="3e0-b6d5-1634-9d62-0e7d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -595,7 +595,7 @@
             <constraint id="3e0-44ec-6c49-e1e0-fcbb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Sister of Silence" id="3e0-ec36-d3d2-c641-9db1" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Sister of Silence (3rd Edition)" id="3e0-ec36-d3d2-c641-9db1" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-23b5-4833-1f93-367b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
                 <constraint id="3e0-7d63-3fe2-0f0f-b23b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
@@ -612,7 +612,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Vigilator Squad" id="3e0-e1cc-b084-f6ca-ce94" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Vigilator Squad (3rd Edition)" id="3e0-e1cc-b084-f6ca-ce94" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-52a8-fb0e-257c-4d28" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Sister of Silence" id="3e0-943e-add1-8574-adcd" hidden="false" primary="false" targetId="3e0-602e-26bc-ee3c-0200" />
@@ -624,7 +624,7 @@
         <infoLink name="Null Maidens" id="3e0-c5e1-f79d-17df-d4be" hidden="false" targetId="3e0-f71f-3c39-37de-231b" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Sister Superior" id="3e0-262e-ec7a-58a0-db33" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Sister Superior (3rd Edition)" id="3e0-262e-ec7a-58a0-db33" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-485b-fb61-0579-74d8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
             <constraint id="3e0-7da7-8953-7f92-37ff" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -646,7 +646,7 @@
             <constraint id="3e0-2ed9-4d2f-6034-4a52" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Sister of Silence" id="3e0-b408-35ae-78a0-21ec" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Sister of Silence (3rd Edition)" id="3e0-b408-35ae-78a0-21ec" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-272c-7665-454e-4186" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
                 <constraint id="3e0-c9af-4f7c-241e-4161" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
@@ -663,7 +663,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Contemptor Dreadnought" id="3e0-6f17-80a1-3077-aa2e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Contemptor Dreadnought (3rd Edition)" id="3e0-6f17-80a1-3077-aa2e" collective="false" hidden="false" import="true" type="unit">
       <comment>Based on vehicle design rules and 7th edition stats
 
 Walker-Normal
@@ -761,7 +761,7 @@ Special Force Field = 35</comment>
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Knight-Centura" id="3e0-bba1-77ef-f423-1703" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Knight-Centura (3rd Edition)" id="3e0-bba1-77ef-f423-1703" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-6c6f-d119-8092-f506" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Sister of Silence" id="3e0-bee9-bc44-923e-a94f" hidden="false" primary="false" targetId="3e0-602e-26bc-ee3c-0200" />
@@ -819,7 +819,7 @@ Special Force Field = 35</comment>
         <rule name="Artificer Armour" id="3e0-0add-8533-e4b0-e092" hidden="false" />
       </rules>
     </selectionEntry>
-    <selectionEntry name="Shield-Captain" id="3e0-92c1-92d5-c2eb-bb4d" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Shield-Captain (3rd Edition)" id="3e0-92c1-92d5-c2eb-bb4d" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-9da7-64f9-3b6a-b5af" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Custodian" id="3e0-bbbb-fdbd-cff2-e92b" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
@@ -1882,31 +1882,31 @@ However, if the model bearing the standard is slain in close combat, then the en
   <forceEntries>
     <forceEntry id="comb-force-adeptus-custodes-homebrew" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-adeptus-custodes-homebrew-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-adeptus-custodes-homebrew-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>
