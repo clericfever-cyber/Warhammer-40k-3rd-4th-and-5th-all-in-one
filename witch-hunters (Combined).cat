@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-witch-hunters" name="Witch Hunters (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry name="Ordo Hereticus Inquisitor Lord" id="5e0-5158-ba3d-641f-d1be" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ordo Hereticus Inquisitor Lord (5th Edition)" id="5e0-5158-ba3d-641f-d1be" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
@@ -113,17 +113,17 @@
             <constraint id="5e0-6b58-6ad2-cf68-5c74" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="5e0-f188-0bea-7ccb-930d" hidden="false" import="true" targetId="5e0-5113-870e-440a-0645" type="selectionEntry">
+            <entryLink name="Chimera (5th Edition)" id="5e0-f188-0bea-7ccb-930d" hidden="false" import="true" targetId="5e0-5113-870e-440a-0645" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-93ab-1747-58f8-53c9" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Rhino" id="5e0-650f-cf33-c6a7-2622" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
+            <entryLink name="Rhino (5th Edition)" id="5e0-650f-cf33-c6a7-2622" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-13a0-b301-40ba-40a6" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Land Raider" id="5e0-7531-c94c-b8a9-7685" hidden="false" import="true" targetId="5e0-01b1-f7f0-8056-6dd3" type="selectionEntry">
+            <entryLink name="Land Raider (5th Edition)" id="5e0-7531-c94c-b8a9-7685" hidden="false" import="true" targetId="5e0-01b1-f7f0-8056-6dd3" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-6540-4a60-7029-1a04" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -513,7 +513,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Chimera" id="5e0-5113-870e-440a-0645" hidden="false" import="true" type="unit">
+    <selectionEntry name="Chimera (5th Edition)" id="5e0-5113-870e-440a-0645" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
@@ -603,7 +603,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Rhino" id="5e0-7b6e-3e68-4eb2-b8b4" hidden="false" import="true" type="unit">
+    <selectionEntry name="Rhino (5th Edition)" id="5e0-7b6e-3e68-4eb2-b8b4" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
@@ -622,7 +622,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Land Raider" id="5e0-01b1-f7f0-8056-6dd3" hidden="false" import="true" type="unit">
+    <selectionEntry name="Land Raider (5th Edition)" id="5e0-01b1-f7f0-8056-6dd3" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -643,7 +643,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Canoness" id="5e0-2a03-9bbb-62f2-4129" hidden="false" import="true" type="unit">
+    <selectionEntry name="Canoness (5th Edition)" id="5e0-2a03-9bbb-62f2-4129" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
@@ -1036,7 +1036,7 @@
             <constraint id="5e0-2de2-2fde-5513-3a91" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Celestians" id="5e0-fc6d-77ce-a058-354b" hidden="false" import="true" targetId="5e0-8d0e-a76e-fc08-3627" type="selectionEntry">
+            <entryLink name="Celestians (5th Edition)" id="5e0-fc6d-77ce-a058-354b" hidden="false" import="true" targetId="5e0-8d0e-a76e-fc08-3627" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-1783-adfb-627c-cfa4" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1072,12 +1072,12 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </entryLink>
-            <entryLink name="Celestian Sacresants" id="5e0-6f49-4894-12e3-de70" hidden="false" import="true" targetId="5e0-db93-2874-90e5-dd05" type="selectionEntry" />
+            <entryLink name="Celestian Sacresants (5th Edition)" id="5e0-6f49-4894-12e3-de70" hidden="false" import="true" targetId="5e0-db93-2874-90e5-dd05" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Celestians" id="5e0-8d0e-a76e-fc08-3627" hidden="false" import="true" type="unit">
+    <selectionEntry name="Celestians (5th Edition)" id="5e0-8d0e-a76e-fc08-3627" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-5c76-f985-8a23-3c0b" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
@@ -1100,7 +1100,7 @@
             <constraint id="5e0-9c86-9ce2-5d65-f007" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Celestian Gunner" id="5e0-fb49-0a20-59bc-4f64" hidden="false" import="true" type="model">
+            <selectionEntry name="Celestian Gunner (5th Edition)" id="5e0-fb49-0a20-59bc-4f64" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-7fab-d94d-8644-4ac5" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1179,7 +1179,7 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Celestian Superior" id="5e0-e3f5-43ac-7dcb-3ed4" hidden="false" import="true" type="model">
+            <selectionEntry name="Celestian Superior (5th Edition)" id="5e0-e3f5-43ac-7dcb-3ed4" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-83db-806a-2a75-e9fa-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-83db-806a-2a75-e9fa-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -1473,7 +1473,7 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Celestian Heavy Gunner" id="5e0-5a9c-2e2b-c937-f2f9" hidden="false" import="true" type="model">
+            <selectionEntry name="Celestian Heavy Gunner (5th Edition)" id="5e0-5a9c-2e2b-c937-f2f9" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-c588-48c0-c8ef-26bb" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1590,7 +1590,7 @@
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Celestian" id="5e0-600d-0c05-9094-8802" defaultAmount="4" hidden="false" import="true" type="model">
+            <selectionEntry name="Celestian (5th Edition)" id="5e0-600d-0c05-9094-8802" defaultAmount="4" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="13" />
               </costs>
@@ -1631,12 +1631,12 @@
             <constraint id="5e0-4255-f939-31f6-050b" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Rhino" id="5e0-421f-bb79-aff7-2e1a" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
+            <entryLink name="Rhino (5th Edition)" id="5e0-421f-bb79-aff7-2e1a" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-3a15-3cd2-c11c-11d3" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Immolator" id="5e0-eabc-67ff-728a-dcaa" hidden="false" import="true" targetId="5e0-26bb-331b-d493-3a9c" type="selectionEntry">
+            <entryLink name="Immolator (5th Edition)" id="5e0-eabc-67ff-728a-dcaa" hidden="false" import="true" targetId="5e0-26bb-331b-d493-3a9c" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-3331-446e-2db4-b101" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1645,7 +1645,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Immolator" id="5e0-26bb-331b-d493-3a9c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Immolator (5th Edition)" id="5e0-26bb-331b-d493-3a9c" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="65" />
       </costs>
@@ -1824,7 +1824,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Palatine" id="5e0-7031-bb29-1f8a-6305" hidden="false" import="true" type="unit">
+    <selectionEntry name="Palatine (5th Edition)" id="5e0-7031-bb29-1f8a-6305" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
@@ -2206,7 +2206,7 @@
             <constraint id="5e0-bd1c-0541-b60e-728d" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Celestians" id="5e0-7a10-3716-3cec-e79f" hidden="false" import="true" targetId="5e0-8d0e-a76e-fc08-3627" type="selectionEntry">
+            <entryLink name="Celestians (5th Edition)" id="5e0-7a10-3716-3cec-e79f" hidden="false" import="true" targetId="5e0-8d0e-a76e-fc08-3627" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-7932-234a-7d02-91d1" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -2242,12 +2242,12 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </entryLink>
-            <entryLink name="Celestian Sacresants" id="5e0-cff1-55c8-3e5a-694d" hidden="false" import="true" targetId="5e0-db93-2874-90e5-dd05" type="selectionEntry" />
+            <entryLink name="Celestian Sacresants (5th Edition)" id="5e0-cff1-55c8-3e5a-694d" hidden="false" import="true" targetId="5e0-db93-2874-90e5-dd05" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Priest" id="5e0-0dd2-5532-9a73-29cc" hidden="false" import="true" type="unit">
+    <selectionEntry name="Priest (5th Edition)" id="5e0-0dd2-5532-9a73-29cc" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="40" />
       </costs>
@@ -2659,7 +2659,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ordo Hereticus Inquisitor" id="5e0-ab39-d3e5-17af-0a68" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ordo Hereticus Inquisitor (5th Edition)" id="5e0-ab39-d3e5-17af-0a68" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="20" />
       </costs>
@@ -2763,17 +2763,17 @@
             <constraint id="5e0-b2d7-670f-3500-5c2a" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Chimera" id="5e0-c4b3-ec22-90a0-39e6" hidden="false" import="true" targetId="5e0-5113-870e-440a-0645" type="selectionEntry">
+            <entryLink name="Chimera (5th Edition)" id="5e0-c4b3-ec22-90a0-39e6" hidden="false" import="true" targetId="5e0-5113-870e-440a-0645" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-2c9b-7ce6-b30c-22ef" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Rhino" id="5e0-7271-b46f-e8c7-b0ea" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
+            <entryLink name="Rhino (5th Edition)" id="5e0-7271-b46f-e8c7-b0ea" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-3332-c82b-f326-6936" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Land Raider" id="5e0-1128-8ebb-b1f0-17cc" hidden="false" import="true" targetId="5e0-01b1-f7f0-8056-6dd3" type="selectionEntry">
+            <entryLink name="Land Raider (5th Edition)" id="5e0-1128-8ebb-b1f0-17cc" hidden="false" import="true" targetId="5e0-01b1-f7f0-8056-6dd3" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-2179-18a8-04b4-707b" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3163,7 +3163,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Arco-flagellants" id="5e0-ea41-6c93-5d98-4ee6" hidden="false" import="true" type="unit">
+    <selectionEntry name="Arco-flagellants (5th Edition)" id="5e0-ea41-6c93-5d98-4ee6" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Electro-flails" id="5e0-1f42-d22b-2a7d-a9cb" hidden="false" targetId="5e0-066e-9e80-3f55-5714" type="profile" />
         <infoLink name="Fearless" id="5e0-c560-e327-2404-50a5" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
@@ -3192,7 +3192,7 @@ In close combat, roll a D6 at the beginning of each Assault phase for each Arco-
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Arco-flagellant" id="5e0-391f-f790-6d33-411f" hidden="false" import="true" type="model">
+        <selectionEntry name="Arco-flagellant (5th Edition)" id="5e0-391f-f790-6d33-411f" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e0-71c3-6588-c2ff-d51a" field="selections" scope="parent" shared="true" type="min" value="3" />
             <constraint id="5e0-4b34-b481-d36b-8dda" field="selections" scope="parent" shared="true" type="max" value="6" />
@@ -3206,7 +3206,7 @@ In close combat, roll a D6 at the beginning of each Assault phase for each Arco-
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Sisters Repentia" id="5e0-1d55-7dfb-75f3-af7f" hidden="false" import="true" type="unit">
+    <selectionEntry name="Sisters Repentia (5th Edition)" id="5e0-1d55-7dfb-75f3-af7f" hidden="false" import="true" type="unit">
       <profiles>
         <profile name="Sole Repentance" id="5e0-970d-6cd2-5c0c-8175" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
           <characteristics>
@@ -3230,7 +3230,7 @@ It is the duty of the Mistress to drive her charges on towards the cleaning fire
       <selectionEntryGroups>
         <selectionEntryGroup name="Squad" id="5e0-91ac-9a32-dc2b-e7d8" hidden="false">
           <selectionEntries>
-            <selectionEntry name="Sister Repentia" id="5e0-ac44-c978-c592-a14f" hidden="false" import="true" type="model">
+            <selectionEntry name="Sister Repentia (5th Edition)" id="5e0-ac44-c978-c592-a14f" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-04c1-f9b0-ec83-9121" field="selections" scope="parent" shared="true" type="min" value="4" />
                 <constraint id="5e0-8962-46d3-0956-da95" field="selections" scope="parent" shared="true" type="max" value="19" />
@@ -3243,7 +3243,7 @@ It is the duty of the Mistress to drive her charges on towards the cleaning fire
                 <infoLink name="Eviscerator" id="5e0-535e-6c29-cad2-27a8" hidden="false" targetId="5e0-c34d-7883-b48f-6778" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Mistress" id="5e0-9a42-4299-cb1b-0ed4" hidden="false" import="true" type="model">
+            <selectionEntry name="Mistress (5th Edition)" id="5e0-9a42-4299-cb1b-0ed4" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-f382-a425-d574-1e87-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-f382-a425-d574-1e87-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -3261,7 +3261,7 @@ It is the duty of the Mistress to drive her charges on towards the cleaning fire
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Officio Assassinorum Operative" id="5e0-33a7-3ced-6d59-49bd" hidden="false" import="true" type="unit">
+    <selectionEntry name="Officio Assassinorum Operative (5th Edition)" id="5e0-33a7-3ced-6d59-49bd" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Imperial Assassin" id="5e0-cd62-332b-173d-a5ad" hidden="false" targetId="5e0-cceb-3c14-323a-9c4c" type="profile" />
         <infoLink name="Fearless" id="5e0-4899-deb8-379b-c3a6" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
@@ -3395,7 +3395,7 @@ It is the duty of the Mistress to drive her charges on towards the cleaning fire
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Death-Cult Assassins" id="5e0-33ec-b85b-8f18-43ab" hidden="false" import="true" type="unit">
+    <selectionEntry name="Death-Cult Assassins (5th Edition)" id="5e0-33ec-b85b-8f18-43ab" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Power Weapon" id="5e0-2e8c-c3ee-5c55-da69" hidden="false" targetId="31dd-6647-d267-e3c2" type="profile" />
         <infoLink name="Close-Combat Weapon" id="5e0-e598-c364-c321-f1d4" hidden="false" targetId="662b-09f1-bd5b-b334" type="profile" />
@@ -3427,7 +3427,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Battle Sisters Squad" id="5e0-0ade-4aab-01ef-b222" hidden="false" import="true" type="unit">
+    <selectionEntry name="Battle Sisters Squad (5th Edition)" id="5e0-0ade-4aab-01ef-b222" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-2bb4-4bea-bb7b-df9a" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
@@ -3438,7 +3438,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
             <constraint id="5e0-f4fa-a518-d9c2-e816" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="20" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Sister Superior" id="5e0-1860-938e-13f8-eca6" defaultAmount="1" hidden="false" import="true" type="model">
+            <selectionEntry name="Sister Superior (5th Edition)" id="5e0-1860-938e-13f8-eca6" defaultAmount="1" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-8a9a-49f9-d220-3bd6-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-8a9a-49f9-d220-3bd6-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -3733,7 +3733,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Battle Sister" id="5e0-afd9-5aaf-13de-670c" defaultAmount="9" hidden="false" import="true" type="model">
+            <selectionEntry name="Battle Sister (5th Edition)" id="5e0-afd9-5aaf-13de-670c" defaultAmount="9" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="11" />
               </costs>
@@ -3805,7 +3805,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Battle Sister Gunner" id="5e0-fca2-6af0-b141-44bb" hidden="false" import="true" type="model">
+            <selectionEntry name="Battle Sister Gunner (5th Edition)" id="5e0-fca2-6af0-b141-44bb" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-1516-c0cd-f849-5222" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -3884,7 +3884,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Battle Sister Heavy Flamer" id="5e0-5edd-f408-7424-d57f" hidden="false" import="true" type="model">
+            <selectionEntry name="Battle Sister Heavy Flamer (5th Edition)" id="5e0-5edd-f408-7424-d57f" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-0537-8290-dcf4-e6b3" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3925,7 +3925,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
         </selectionEntryGroup>
         <selectionEntryGroup name="Dedicated Transport" id="5e0-24fc-d59c-3e15-57e2" hidden="false">
           <entryLinks>
-            <entryLink name="Rhino" id="5e0-a2d0-321f-c2f2-7fb9" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
+            <entryLink name="Rhino (5th Edition)" id="5e0-a2d0-321f-c2f2-7fb9" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-0f04-47ca-e2d7-7418" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3934,7 +3934,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Inquisitorial Storm Troopers" id="5e0-2bbc-443c-c8db-6740" hidden="false" import="true" type="unit">
+    <selectionEntry name="Inquisitorial Storm Troopers (5th Edition)" id="5e0-2bbc-443c-c8db-6740" hidden="false" import="true" type="unit">
       <selectionEntryGroups>
         <selectionEntryGroup name="Squad" id="5e0-4b32-f439-d221-1bfc" hidden="false">
           <constraints>
@@ -3942,7 +3942,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
             <constraint id="5e0-249d-a288-7644-29bb" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Storm Trooper Gunner" id="5e0-8d02-c6ff-8a6b-5165" hidden="false" import="true" type="model">
+            <selectionEntry name="Storm Trooper Gunner (5th Edition)" id="5e0-8d02-c6ff-8a6b-5165" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-81f2-0ce7-3908-31d9" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -4008,7 +4008,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Veteran" id="5e0-274d-e42a-8ee1-97ed" hidden="false" import="true" type="model">
+            <selectionEntry name="Veteran (5th Edition)" id="5e0-274d-e42a-8ee1-97ed" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-bd30-dcb0-d710-0506" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4262,7 +4262,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Storm Trooper" id="5e0-fe3e-4cd9-9d5f-aa8f" defaultAmount="5" hidden="false" import="true" type="model">
+            <selectionEntry name="Storm Trooper (5th Edition)" id="5e0-fe3e-4cd9-9d5f-aa8f" defaultAmount="5" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -4279,12 +4279,12 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
             <constraint id="5e0-213e-1d94-43fe-ed33" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Rhino" id="5e0-62a5-7b1c-c92c-6715" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
+            <entryLink name="Rhino (5th Edition)" id="5e0-62a5-7b1c-c92c-6715" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-c886-62b3-e4ae-cb67" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Chimera" id="5e0-f0b1-1139-d771-bef8" hidden="false" import="true" targetId="5e0-5113-870e-440a-0645" type="selectionEntry">
+            <entryLink name="Chimera (5th Edition)" id="5e0-f0b1-1139-d771-bef8" hidden="false" import="true" targetId="5e0-5113-870e-440a-0645" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-8dd0-ec19-b7a7-678b" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4293,7 +4293,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Seraphim Squad" id="5e0-c7b4-a856-66ea-57f5" hidden="false" import="true" type="unit">
+    <selectionEntry name="Seraphim Squad (5th Edition)" id="5e0-c7b4-a856-66ea-57f5" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jump Pack" id="5e0-aa8d-7532-868f-6244" hidden="false" targetId="9fdf-bc3e-5c20-fe0c" type="profile" />
         <infoLink name="Jump Infantry" id="5e0-8660-0844-f165-af5a" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
@@ -4320,7 +4320,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
             <constraint id="5e0-dde2-30f1-6a8f-d9a3" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Seraphim" id="5e0-c6df-60e7-4370-8d9c" hidden="false" import="true" type="model">
+            <selectionEntry name="Seraphim (5th Edition)" id="5e0-c6df-60e7-4370-8d9c" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="22" />
               </costs>
@@ -4342,7 +4342,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Sister Superior" id="5e0-4e65-3cd1-5b44-bfe0" hidden="false" import="true" type="model">
+            <selectionEntry name="Sister Superior (5th Edition)" id="5e0-4e65-3cd1-5b44-bfe0" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-f8d7-9ac3-28e3-cdac-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-f8d7-9ac3-28e3-cdac-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -4614,7 +4614,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Seraphim Gunner" id="5e0-e121-515f-0fda-eab7" hidden="false" import="true" type="model">
+            <selectionEntry name="Seraphim Gunner (5th Edition)" id="5e0-e121-515f-0fda-eab7" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-9f70-4571-e966-ab21" field="selections" scope="parent" shared="true" type="max" value="4" />
               </constraints>
@@ -4674,7 +4674,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Dominion Squad" id="5e0-6670-9536-fd58-3ba5" hidden="false" import="true" type="unit">
+    <selectionEntry name="Dominion Squad (5th Edition)" id="5e0-6670-9536-fd58-3ba5" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-ecb9-f094-2858-13ec" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
@@ -4734,7 +4734,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Sister Superior" id="5e0-4b02-c4a6-22ef-8278" defaultAmount="1" hidden="false" import="true" type="model">
+            <selectionEntry name="Sister Superior (5th Edition)" id="5e0-4b02-c4a6-22ef-8278" defaultAmount="1" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-ef6f-ba77-1d29-5128-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-ef6f-ba77-1d29-5128-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -5196,12 +5196,12 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
             <constraint id="5e0-5ca4-a55b-15a3-7a69-max" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Rhino" id="5e0-f339-1398-123b-7220" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
+            <entryLink name="Rhino (5th Edition)" id="5e0-f339-1398-123b-7220" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-f236-b621-9701-7af0" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Immolator" id="5e0-d23b-7c80-25c4-3c9e" hidden="false" import="true" targetId="5e0-26bb-331b-d493-3a9c" type="selectionEntry">
+            <entryLink name="Immolator (5th Edition)" id="5e0-d23b-7c80-25c4-3c9e" hidden="false" import="true" targetId="5e0-26bb-331b-d493-3a9c" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-2e27-29cb-9d98-3a81" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5210,7 +5210,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Retributor Squad" id="5e0-37fc-3e5c-ba2e-dbca" hidden="false" import="true" type="unit">
+    <selectionEntry name="Retributor Squad (5th Edition)" id="5e0-37fc-3e5c-ba2e-dbca" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-b5d2-29bc-8c3b-4d98" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
@@ -5282,7 +5282,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Sister Superior" id="5e0-9faf-7e39-e05c-527f" defaultAmount="1" hidden="false" import="true" type="model">
+            <selectionEntry name="Sister Superior (5th Edition)" id="5e0-9faf-7e39-e05c-527f" defaultAmount="1" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-56a1-2f4b-6fdb-f473-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-56a1-2f4b-6fdb-f473-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -5653,7 +5653,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
         </selectionEntryGroup>
         <selectionEntryGroup name="If the squad numbers six models or less, it may be mounted in an Immolator" id="5e0-6383-8a7c-b819-734b" hidden="false">
           <entryLinks>
-            <entryLink name="Immolator" id="5e0-19c9-a13a-8994-5d3c" hidden="false" import="true" targetId="5e0-26bb-331b-d493-3a9c" type="selectionEntry">
+            <entryLink name="Immolator (5th Edition)" id="5e0-19c9-a13a-8994-5d3c" hidden="false" import="true" targetId="5e0-26bb-331b-d493-3a9c" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-d354-7eb6-086b-0857" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5662,7 +5662,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Exorcist" id="5e0-d757-f708-1b87-a482" hidden="false" import="true" type="unit">
+    <selectionEntry name="Exorcist (5th Edition)" id="5e0-d757-f708-1b87-a482" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -5779,7 +5779,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Penitent Engines" id="5e0-57d5-d67b-dbd9-88e6" hidden="false" import="true" type="unit">
+    <selectionEntry name="Penitent Engines (5th Edition)" id="5e0-57d5-d67b-dbd9-88e6" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Holy Rage" id="5e0-1bd8-3413-a6b1-7eb2" hidden="false" targetId="5e0-a51e-630e-c22f-999f" type="profile" />
       </infoLinks>
@@ -5803,7 +5803,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
       <selectionEntryGroups>
         <selectionEntryGroup name="Squadron" id="5e0-6bfc-2d46-06fb-2672" hidden="false">
           <selectionEntries>
-            <selectionEntry name="Penitent Engine" id="5e0-fc2f-3e60-4ea6-8778" hidden="false" import="true" type="model">
+            <selectionEntry name="Penitent Engine (5th Edition)" id="5e0-fc2f-3e60-4ea6-8778" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-0a07-04e5-62f0-f485" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-b39e-6ed3-4a9a-eaf8" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -5826,7 +5826,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Orbital Strike" id="5e0-5170-6ce8-858e-d8e3" hidden="false" import="true" type="unit">
+    <selectionEntry name="Orbital Strike (5th Edition)" id="5e0-5170-6ce8-858e-d8e3" hidden="false" import="true" type="unit">
       <profiles>
         <profile name="Plotting" id="5e0-50f2-5502-c731-3d9b" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
           <characteristics>
@@ -5898,7 +5898,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Saint Celestine" id="5e0-cfb3-ca60-13f1-76a0" hidden="false" import="true" type="unit">
+    <selectionEntry name="Saint Celestine (5th Edition)" id="5e0-cfb3-ca60-13f1-76a0" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="201" />
       </costs>
@@ -5948,7 +5948,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Zephyrim Squad" id="5e0-fc90-1f13-baba-e62d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Zephyrim Squad (5th Edition)" id="5e0-fc90-1f13-baba-e62d" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jump Pack" id="5e0-d268-0b43-6003-550a" hidden="false" targetId="9fdf-bc3e-5c20-fe0c" type="profile" />
         <infoLink name="Jump Infantry" id="5e0-de46-ca0c-4297-895c" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
@@ -5975,7 +5975,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
             <constraint id="5e0-e9a8-90a4-4f96-acab" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Zephyrim" id="5e0-ecd8-74f2-be33-32d9" defaultAmount="4" hidden="false" import="true" type="model">
+            <selectionEntry name="Zephyrim (5th Edition)" id="5e0-ecd8-74f2-be33-32d9" defaultAmount="4" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="32" />
               </costs>
@@ -5998,7 +5998,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Zephyrim Superior" id="5e0-1cf8-6131-2f56-1822" defaultAmount="1" hidden="false" import="true" type="model">
+            <selectionEntry name="Zephyrim Superior (5th Edition)" id="5e0-1cf8-6131-2f56-1822" defaultAmount="1" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-12e3-4dfd-d522-06ce" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-60e4-7257-b4c9-f245" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -6264,7 +6264,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Castigator" id="5e0-4a2d-3b02-04a1-b480" hidden="false" import="true" type="unit">
+    <selectionEntry name="Castigator (5th Edition)" id="5e0-4a2d-3b02-04a1-b480" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="85" />
       </costs>
@@ -6355,7 +6355,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Paragon Warsuits" id="5e0-7f70-8ed9-5021-01b4" hidden="false" import="true" type="unit">
+    <selectionEntry name="Paragon Warsuits (5th Edition)" id="5e0-7f70-8ed9-5021-01b4" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-1161-4e57-856d-7e02" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
@@ -6372,7 +6372,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Paragon Warsuit" id="5e0-9f32-fe12-9efd-2382" hidden="false" import="true" type="model">
+        <selectionEntry name="Paragon Warsuit (5th Edition)" id="5e0-9f32-fe12-9efd-2382" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e0-8dd1-512d-ddc2-6877" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e0-bd1d-3ff3-aad0-a648" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -6496,7 +6496,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Celestian Sacresants" id="5e0-db93-2874-90e5-dd05" hidden="false" import="true" type="unit">
+    <selectionEntry name="Celestian Sacresants (5th Edition)" id="5e0-db93-2874-90e5-dd05" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-3035-97de-d45d-7415" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
@@ -6519,7 +6519,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
             <constraint id="5e0-e49e-7d21-a44a-612e" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Celestian Superior" id="5e0-1e1f-2e10-4f66-7aa0" hidden="false" import="true" type="model">
+            <selectionEntry name="Celestian Superior (5th Edition)" id="5e0-1e1f-2e10-4f66-7aa0" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-72e7-7677-10ef-04ca" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-0fa6-1d5b-8422-ecc2" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -6864,7 +6864,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Celestian" id="5e0-dfa0-9c1b-270b-74f0" defaultAmount="4" hidden="false" import="true" type="model">
+            <selectionEntry name="Celestian (5th Edition)" id="5e0-dfa0-9c1b-270b-74f0" defaultAmount="4" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="25" />
               </costs>
@@ -6906,12 +6906,12 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
             <constraint id="5e0-b0bd-2a97-0ba3-63e6" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Rhino" id="5e0-0981-1f00-7743-6c96" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
+            <entryLink name="Rhino (5th Edition)" id="5e0-0981-1f00-7743-6c96" hidden="false" import="true" targetId="5e0-7b6e-3e68-4eb2-b8b4" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-75db-5b66-12f0-9660" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Immolator" id="5e0-1f61-8d1e-496d-fdbb" hidden="false" import="true" targetId="5e0-26bb-331b-d493-3a9c" type="selectionEntry">
+            <entryLink name="Immolator (5th Edition)" id="5e0-1f61-8d1e-496d-fdbb" hidden="false" import="true" targetId="5e0-26bb-331b-d493-3a9c" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-a6cc-b1e6-1811-e892" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -8969,31 +8969,31 @@ Faithful Independent Characters may use Acts of Faith while operating independen
   <forceEntries>
     <forceEntry id="comb-force-witch-hunters" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-witch-hunters-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-witch-hunters-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-witch-hunters-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

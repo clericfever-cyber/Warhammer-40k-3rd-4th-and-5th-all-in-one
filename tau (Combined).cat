@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-tau" name="Tau (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry name="Shas'el" id="3e0-b044-07fe-a372-df49" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Shas'el (3rd Edition)" id="3e0-b044-07fe-a372-df49" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-b131-7eb7-6547-a9e5" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-b950-f0dd-8acb-6b41" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -38,7 +38,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Shas'o" id="3e0-72b4-c34f-a2ff-9323" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Shas'o (3rd Edition)" id="3e0-72b4-c34f-a2ff-9323" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-29d4-812a-af9f-3576" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-2dd9-a9a8-8fb9-34b9" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -75,7 +75,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Ethereal" id="3e0-5c47-f243-8283-27cc" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ethereal (3rd Edition)" id="3e0-5c47-f243-8283-27cc" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-4a6a-55ea-31bf-7520" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-f49c-500d-9329-0086" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -120,7 +120,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="XV8 Crisis Battlesuit Team" id="3e0-4d93-2816-46b0-9ed3" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="XV8 Crisis Battlesuit Team (3rd Edition)" id="3e0-4d93-2816-46b0-9ed3" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-cd5c-98b9-8c94-eb1d" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Infantry" id="3e0-60a3-7d8f-befc-344a" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -168,7 +168,7 @@
             <constraint id="3e0-090d-0a20-a75e-d345" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Shas'ui" id="3e0-41e4-c9e5-8019-c3ad" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Shas'ui (3rd Edition)" id="3e0-41e4-c9e5-8019-c3ad" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="30" />
               </costs>
@@ -180,7 +180,7 @@
                 <infoLink name="Jetpack" id="3e0-1f11-0c41-a005-224f" hidden="false" targetId="3e0-489d-ec6a-0dcb-d81f" type="rule" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Shas'vre" id="3e0-adc2-5575-71c6-88f2" collapsible="true" collective="false" hidden="false" import="true" sortIndex="3" type="model">
+            <selectionEntry name="Shas'vre (3rd Edition)" id="3e0-adc2-5575-71c6-88f2" collapsible="true" collective="false" hidden="false" import="true" sortIndex="3" type="model">
               <constraints>
                 <constraint id="3e0-8c10-986e-0a9c-055d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -223,7 +223,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="XV15 Stealth Team" id="3e0-0eeb-1f5c-f1a1-ec5a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="XV15 Stealth Team (3rd Edition)" id="3e0-0eeb-1f5c-f1a1-ec5a" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-26b2-f6c1-5670-fbcd" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Infantry" id="3e0-0337-b952-55c7-3d1a" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -284,7 +284,7 @@
             <constraint id="3e0-599b-3452-f120-a299" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Shas'ui" id="3e0-6582-de5b-db4a-704b" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'ui (3rd Edition)" id="3e0-6582-de5b-db4a-704b" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="30" />
               </costs>
@@ -295,7 +295,7 @@
                 <infoLink name="Stealthsuit" id="3e0-06e7-820e-6028-ff4b" hidden="false" targetId="3e0-5519-d934-3cfb-7a6a" type="rule" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Shas'vre" id="3e0-1447-8924-2bc5-0a80" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'vre (3rd Edition)" id="3e0-1447-8924-2bc5-0a80" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-23e0-7308-e9f6-035d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -378,7 +378,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Devilfish" id="3e0-dc0c-d73d-75e7-15f0" collective="false" hidden="false" import="true" sortIndex="5" targetId="3e0-6c43-af8f-c69c-df89" type="selectionEntry">
+        <entryLink name="Devilfish (3rd Edition)" id="3e0-dc0c-d73d-75e7-15f0" collective="false" hidden="false" import="true" sortIndex="5" targetId="3e0-6c43-af8f-c69c-df89" type="selectionEntry">
           <constraints>
             <constraint id="3e0-d86c-50be-4ffd-0a97" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -500,7 +500,7 @@
             <constraint id="3e0-c5a2-ee27-a660-d9c2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="6" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Shas'la" id="3e0-14a1-4782-d9dc-8226" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'la (3rd Edition)" id="3e0-14a1-4782-d9dc-8226" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -541,7 +541,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Devilfish" id="3e0-6c43-af8f-c69c-df89" collapsible="true" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Devilfish (3rd Edition)" id="3e0-6c43-af8f-c69c-df89" collapsible="true" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Vehicle" id="3e0-39f0-adc3-0c9e-30eb" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
         <categoryLink name="Skimmers" id="3e0-cd6a-446c-c938-eb72" hidden="false" primary="false" targetId="508c-c06a-3b2d-02dd" />
@@ -574,7 +574,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Gun Drone Squadron" id="3e0-aeed-9d69-09d0-95e0" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Gun Drone Squadron (3rd Edition)" id="3e0-aeed-9d69-09d0-95e0" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-e629-1a4b-7170-ae45" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -622,7 +622,7 @@
             <constraint id="3e0-e82f-b671-2a28-8dc4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="8" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Gun Drone" id="3e0-9153-7e48-997c-92b4" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Gun Drone (3rd Edition)" id="3e0-9153-7e48-997c-92b4" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
@@ -650,7 +650,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Kroot Carnivore Squad" id="3e0-4a6e-34f4-77b7-2ab9" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Kroot Carnivore Squad (3rd Edition)" id="3e0-4a6e-34f4-77b7-2ab9" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-d273-6b10-745c-33d6" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Infantry" id="3e0-6b82-34c2-002a-2c9a" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -708,7 +708,7 @@
             <constraint id="3e0-ffd6-9d45-8f95-a71c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Kroot" id="3e0-ad17-fc49-c782-49cb" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Kroot (3rd Edition)" id="3e0-ad17-fc49-c782-49cb" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="7" />
               </costs>
@@ -729,7 +729,7 @@
                 </infoLink>
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Shaper" id="3e0-28a8-9b50-4cef-8835" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Shaper (3rd Edition)" id="3e0-28a8-9b50-4cef-8835" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-1b1a-e3ac-e485-c149" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -786,7 +786,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Pathfinder Team" id="3e0-3f57-c38b-95cd-1331" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Pathfinder Team (3rd Edition)" id="3e0-3f57-c38b-95cd-1331" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-448c-e993-e91d-421f" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -797,7 +797,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Devilfish" id="3e0-40f7-b7b1-8e19-2a15" collective="false" hidden="false" import="true" sortIndex="5" targetId="3e0-6c43-af8f-c69c-df89" type="selectionEntry">
+        <entryLink name="Devilfish (3rd Edition)" id="3e0-40f7-b7b1-8e19-2a15" collective="false" hidden="false" import="true" sortIndex="5" targetId="3e0-6c43-af8f-c69c-df89" type="selectionEntry">
           <constraints>
             <constraint id="3e0-ac5c-ac69-9ad3-b265" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3e0-c59d-2a64-9225-55f7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -936,7 +936,7 @@
             <constraint id="3e0-ec18-aadb-2df0-6eda" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Shas'la" id="3e0-11bd-bd41-f7bc-d6e0" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'la (3rd Edition)" id="3e0-11bd-bd41-f7bc-d6e0" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
@@ -990,7 +990,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Kroot Hound Pack" id="3e0-55b9-18b3-cd7a-8986" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Kroot Hound Pack (3rd Edition)" id="3e0-55b9-18b3-cd7a-8986" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-6d0b-3d16-8e3b-95b9" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -1030,7 +1030,7 @@ Once attached, the Kroot Hounds function as part of the Carnivore squad they are
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="XV88 Broadside Battlesuit Team" id="3e0-0e3b-214a-587d-f617" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="XV88 Broadside Battlesuit Team (3rd Edition)" id="3e0-0e3b-214a-587d-f617" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-2b7f-be59-06eb-8819" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1110,7 +1110,7 @@ Once attached, the Kroot Hounds function as part of the Carnivore squad they are
                 </modifier>
               </modifiers>
             </selectionEntry>
-            <selectionEntry name="Shas'ui" id="3e0-8653-db6c-acec-8751" collapsible="true" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'ui (3rd Edition)" id="3e0-8653-db6c-acec-8751" collapsible="true" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="70" />
               </costs>
@@ -1142,7 +1142,7 @@ Once attached, the Kroot Hounds function as part of the Carnivore squad they are
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Hammerhead Gunship" id="3e0-62e3-1a2d-c1ac-213a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hammerhead Gunship (3rd Edition)" id="3e0-62e3-1a2d-c1ac-213a" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-6170-1630-ddfb-4235" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1224,7 +1224,7 @@ Once attached, the Kroot Hounds function as part of the Carnivore squad they are
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Krootox" id="3e0-18de-0b66-0b31-85bd" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Krootox (3rd Edition)" id="3e0-18de-0b66-0b31-85bd" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-c687-cf74-0e7e-adce" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1251,7 +1251,7 @@ Once attached, the Krootox function as part of the Carnivore squad they are atta
       <selectionEntryGroups>
         <selectionEntryGroup name="Krootox" id="3e0-2b4c-d10c-527b-bdbe" collective="false" hidden="false" import="true">
           <selectionEntries>
-            <selectionEntry name="Krootox" id="3e0-7f47-a6e3-912d-34cb" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Krootox (3rd Edition)" id="3e0-7f47-a6e3-912d-34cb" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-3cde-1cbd-900b-aa4b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
                 <constraint id="3e0-ef72-cdc8-b677-d09b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -1268,7 +1268,7 @@ Once attached, the Krootox function as part of the Carnivore squad they are atta
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Commander Farsight" id="3e0-02dc-e73d-f9f7-357a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Commander Farsight (3rd Edition)" id="3e0-02dc-e73d-f9f7-357a" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-bdbd-9163-9951-4e37" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -1293,7 +1293,7 @@ Once attached, the Krootox function as part of the Carnivore squad they are atta
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Aun'shi" id="3e0-d3e6-c09f-29a2-3804" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Aun'shi (3rd Edition)" id="3e0-d3e6-c09f-29a2-3804" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-e5da-e4f2-5fd8-38b3" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Infantry" id="3e0-2620-1126-d3da-1d8b" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -1337,7 +1337,7 @@ Additionally, any Tau unit joined by Aun'shi gain +1 I and +1 A in close combat 
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Tiger Shark (IA)" id="3e0-3335-09bc-e144-dc02" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tiger Shark (IA) (3rd Edition)" id="3e0-3335-09bc-e144-dc02" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Super-Heavy" id="3e0-c9f1-dda5-b60c-7b8f" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
@@ -1392,7 +1392,7 @@ Additionally, any Tau unit joined by Aun'shi gain +1 I and +1 A in close combat 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Barracuda (IA)" id="3e0-fb65-7a01-3259-46bc" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Barracuda (IA) (3rd Edition)" id="3e0-fb65-7a01-3259-46bc" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-000f-3c8d-3c71-c3b3" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1446,7 +1446,7 @@ Additionally, any Tau unit joined by Aun'shi gain +1 I and +1 A in close combat 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Heavy Gun Drone Squadron (IA)" id="3e0-8113-ccd1-001e-9a96" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Heavy Gun Drone Squadron (IA) (3rd Edition)" id="3e0-8113-ccd1-001e-9a96" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1503,7 +1503,7 @@ Additionally, any Tau unit joined by Aun'shi gain +1 I and +1 A in close combat 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Sky Ray (IA)" id="3e0-3e9c-f3f1-1647-b580" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Sky Ray (IA) (3rd Edition)" id="3e0-3e9c-f3f1-1647-b580" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-5712-1275-03c5-47a5" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1545,7 +1545,7 @@ Additionally, any Tau unit joined by Aun'shi gain +1 I and +1 A in close combat 
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Piranha (Homebrew)" id="3e0-57fa-2e2e-e453-6313" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Piranha (Homebrew) (3rd Edition)" id="3e0-57fa-2e2e-e453-6313" collective="false" hidden="false" import="true" type="unit">
       <comment>Small-Fast-Skimmer-Opentopped
 Armor 11-10-10 = 5+20+10 = 35
 Fast = 10
@@ -2159,7 +2159,7 @@ StealthSuit (Shroud from Necron): +25%</comment>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Gue'vesa Team (Chapter Approved)" id="3e0-2127-779a-69aa-5d70" hidden="false" import="true" type="unit">
+    <selectionEntry name="Gue'vesa Team (Chapter Approved) (3rd Edition)" id="3e0-2127-779a-69aa-5d70" hidden="false" import="true" type="unit">
       <comment>http://uk.games-workshop.com/40kuniverse/warhammer40k/Chapter_Approved/assets/Tau_human_auxileries.pdf</comment>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-8c98-f221-ad50-cf5c" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
@@ -2203,7 +2203,7 @@ StealthSuit (Shroud from Necron): +25%</comment>
             <constraint id="3e0-6375-2672-28cb-3dae" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="6" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Gue'vesa'la" id="3e0-a295-a957-03df-8b48" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Gue'vesa'la (3rd Edition)" id="3e0-a295-a957-03df-8b48" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="6" />
               </costs>
@@ -2212,7 +2212,7 @@ StealthSuit (Shroud from Necron): +25%</comment>
                 <infoLink name="Lasgun" id="3e0-3ba5-3b92-a62e-4561" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Gue'vesa'ui" id="3e0-220f-a098-8163-24bc" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Gue'vesa'ui (3rd Edition)" id="3e0-220f-a098-8163-24bc" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-94a9-dbad-dc31-49ce" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -2264,7 +2264,7 @@ StealthSuit (Shroud from Necron): +25%</comment>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Devilfish Troop Carrier" hidden="false" id="4e1-b3b0-17af-698b-03ba">
+    <selectionEntry type="unit" import="true" name="Devilfish Troop Carrier (4th Edition)" hidden="false" id="4e1-b3b0-17af-698b-03ba">
       <profiles>
         <profile name="Devilfish Troop Carrier" typeId="56656869636c6523232344415441232323" typeName="Vehicle" hidden="false" id="4e1-8249-9a83-4f11-ba94">
           <characteristics>
@@ -2364,8 +2364,8 @@ StealthSuit (Shroud from Necron): +25%</comment>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Honour Guard" hidden="false" id="4e1-c3c7-daaf-ab8c-a834" />
-    <selectionEntry type="unit" import="true" name="XV8 'Crisis' Battlesuit Bodyguard Team" hidden="false" id="4e1-ea0a-853f-abbb-53fb">
+    <selectionEntry type="unit" import="true" name="Honour Guard (4th Edition)" hidden="false" id="4e1-c3c7-daaf-ab8c-a834" />
+    <selectionEntry type="unit" import="true" name="XV8 'Crisis' Battlesuit Bodyguard Team (4th Edition)" hidden="false" id="4e1-ea0a-853f-abbb-53fb">
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Crisis Shas'vre" hidden="false" id="4e1-a29f-2e03-adf1-2d71">
           <costs>
@@ -3229,7 +3229,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Commander (Shas'el)" id="5e2-a7b8-c9b0-a065-3d02" hidden="false" import="true" type="unit">
+    <selectionEntry name="Commander (Shas'el) (5th Edition)" id="5e2-a7b8-c9b0-a065-3d02" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
@@ -3287,7 +3287,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                         <infoLink name="Failsafe Detonator" id="5e2-b911-6a81-429c-1d00" hidden="false" targetId="5e2-8e65-c1e1-0547-4206" type="profile" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry name="Gun Drone" id="5e2-a475-b737-b006-173a" hidden="false" import="true" type="model">
+                    <selectionEntry name="Gun Drone (5th Edition)" id="5e2-a475-b737-b006-173a" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                       </costs>
@@ -3340,7 +3340,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                         <infoLink name="Multi-tracker" id="5e2-bfd9-b00f-c927-c843" hidden="false" targetId="5e2-f2d8-73a2-483f-7625" type="profile" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry name="Marker Drone" id="5e2-2eed-b417-c6b2-82c8" hidden="false" import="true" type="model">
+                    <selectionEntry name="Marker Drone (5th Edition)" id="5e2-2eed-b417-c6b2-82c8" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                       </costs>
@@ -3349,7 +3349,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                         <infoLink name="Networked Markerlight" id="5e2-e83a-405e-ca54-2bcc" hidden="false" targetId="5e2-ebf0-1674-f193-5618" type="profile" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry name="Shield Drone" id="5e2-14b0-b569-9daf-55d8" hidden="false" import="true" type="model">
+                    <selectionEntry name="Shield Drone (5th Edition)" id="5e2-14b0-b569-9daf-55d8" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                       </costs>
@@ -3628,7 +3628,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                     <infoLink name="Failsafe Detonator" id="5e2-58ad-2ff3-bb21-820a" hidden="false" targetId="5e2-8e65-c1e1-0547-4206" type="profile" />
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Gun Drone" id="5e2-e85e-6fda-524b-0b79" hidden="false" import="true" type="model">
+                <selectionEntry name="Gun Drone (5th Edition)" id="5e2-e85e-6fda-524b-0b79" hidden="false" import="true" type="model">
                   <costs>
                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                   </costs>
@@ -3681,7 +3681,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                     <infoLink name="Multi-tracker" id="5e2-d8c1-00cd-e5b9-8135" hidden="false" targetId="5e2-f2d8-73a2-483f-7625" type="profile" />
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Marker Drone" id="5e2-6eee-e1e0-0c7b-37a6" hidden="false" import="true" type="model">
+                <selectionEntry name="Marker Drone (5th Edition)" id="5e2-6eee-e1e0-0c7b-37a6" hidden="false" import="true" type="model">
                   <costs>
                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                   </costs>
@@ -3690,7 +3690,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                     <infoLink name="Networked Markerlight" id="5e2-409b-9fed-779d-00bd" hidden="false" targetId="5e2-ebf0-1674-f193-5618" type="profile" />
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Shield Drone" id="5e2-dbc3-bc65-6d7f-4404" hidden="false" import="true" type="model">
+                <selectionEntry name="Shield Drone (5th Edition)" id="5e2-dbc3-bc65-6d7f-4404" hidden="false" import="true" type="model">
                   <costs>
                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                   </costs>
@@ -3933,7 +3933,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Commander (Shas'o)" id="5e2-8541-ee65-0a50-dcfc" hidden="false" import="true" type="unit">
+    <selectionEntry name="Commander (Shas'o) (5th Edition)" id="5e2-8541-ee65-0a50-dcfc" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -3991,7 +3991,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                         <infoLink name="Failsafe Detonator" id="5e2-321f-3dbe-05f1-ce84" hidden="false" targetId="5e2-8e65-c1e1-0547-4206" type="profile" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry name="Gun Drone" id="5e2-cd78-9343-1754-3378" hidden="false" import="true" type="model">
+                    <selectionEntry name="Gun Drone (5th Edition)" id="5e2-cd78-9343-1754-3378" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                       </costs>
@@ -4044,7 +4044,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                         <infoLink name="Multi-tracker" id="5e2-f7eb-81a1-6eb2-113d" hidden="false" targetId="5e2-f2d8-73a2-483f-7625" type="profile" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry name="Marker Drone" id="5e2-8aa1-a153-2903-f99a" hidden="false" import="true" type="model">
+                    <selectionEntry name="Marker Drone (5th Edition)" id="5e2-8aa1-a153-2903-f99a" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                       </costs>
@@ -4053,7 +4053,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                         <infoLink name="Networked Markerlight" id="5e2-e930-007e-3676-a285" hidden="false" targetId="5e2-ebf0-1674-f193-5618" type="profile" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry name="Shield Drone" id="5e2-2220-1796-71e0-6d95" hidden="false" import="true" type="model">
+                    <selectionEntry name="Shield Drone (5th Edition)" id="5e2-2220-1796-71e0-6d95" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                       </costs>
@@ -4332,7 +4332,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                     <infoLink name="Failsafe Detonator" id="5e2-42be-e97d-9b21-4dc6" hidden="false" targetId="5e2-8e65-c1e1-0547-4206" type="profile" />
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Gun Drone" id="5e2-89fe-64d3-ea65-1077" hidden="false" import="true" type="model">
+                <selectionEntry name="Gun Drone (5th Edition)" id="5e2-89fe-64d3-ea65-1077" hidden="false" import="true" type="model">
                   <costs>
                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                   </costs>
@@ -4385,7 +4385,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                     <infoLink name="Multi-tracker" id="5e2-28c3-58ab-dcf7-60ee" hidden="false" targetId="5e2-f2d8-73a2-483f-7625" type="profile" />
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Marker Drone" id="5e2-0648-1a63-249c-c8c5" hidden="false" import="true" type="model">
+                <selectionEntry name="Marker Drone (5th Edition)" id="5e2-0648-1a63-249c-c8c5" hidden="false" import="true" type="model">
                   <costs>
                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                   </costs>
@@ -4394,7 +4394,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                     <infoLink name="Networked Markerlight" id="5e2-273c-cab3-7669-4023" hidden="false" targetId="5e2-ebf0-1674-f193-5618" type="profile" />
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Shield Drone" id="5e2-1b46-dba0-81c0-c2e2" hidden="false" import="true" type="model">
+                <selectionEntry name="Shield Drone (5th Edition)" id="5e2-1b46-dba0-81c0-c2e2" hidden="false" import="true" type="model">
                   <costs>
                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                   </costs>
@@ -4637,7 +4637,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ethereal" id="5e2-1985-97b1-f055-ed55" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ethereal (5th Edition)" id="5e2-1985-97b1-f055-ed55" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
@@ -4660,7 +4660,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Honour Guard" id="5e2-8364-1ea0-4ce5-20e1" hidden="false" import="true" type="unit">
+        <selectionEntry name="Honour Guard (5th Edition)" id="5e2-8364-1ea0-4ce5-20e1" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="5e2-f21d-2033-8848-20e3" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -4670,7 +4670,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 <constraint id="5e2-896e-938f-421c-6b41" field="selections" scope="self" shared="true" type="max" value="1" />
               </constraints>
               <entryLinks>
-                <entryLink name="Devilfish Troop Carrier" id="5e2-d349-a321-5e44-644a" hidden="false" import="true" targetId="5e2-3978-d4f8-0bb2-1213" type="selectionEntry">
+                <entryLink name="Devilfish Troop Carrier (5th Edition)" id="5e2-d349-a321-5e44-644a" hidden="false" import="true" targetId="5e2-3978-d4f8-0bb2-1213" type="selectionEntry">
                   <constraints>
                     <constraint id="5e2-8619-afcf-a4e2-cdbe" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
                   </constraints>
@@ -4685,7 +4685,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 <constraint id="5e2-d6c9-06f1-2ee9-1b43" field="selections" scope="self" shared="true" type="max" value="12" />
               </constraints>
               <selectionEntries>
-                <selectionEntry name="Shas'la" id="5e2-47f7-ae4b-1f9f-6be9" defaultAmount="6" hidden="false" import="true" type="model">
+                <selectionEntry name="Shas'la (5th Edition)" id="5e2-47f7-ae4b-1f9f-6be9" defaultAmount="6" hidden="false" import="true" type="model">
                   <costs>
                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="12" />
                   </costs>
@@ -4743,7 +4743,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                     </selectionEntryGroup>
                   </selectionEntryGroups>
                 </selectionEntry>
-                <selectionEntry name="Shas'ui" id="5e2-1b2e-61da-e167-0bca" defaultAmount="0" hidden="false" import="true" type="model">
+                <selectionEntry name="Shas'ui (5th Edition)" id="5e2-1b2e-61da-e167-0bca" defaultAmount="0" hidden="false" import="true" type="model">
                   <constraints>
                     <constraint id="5e2-d746-b0d2-02fe-6b92" field="selections" scope="parent" shared="true" type="max" value="1" />
                   </constraints>
@@ -4827,7 +4827,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <constraint id="5e2-4c2d-2448-b0ec-1da8-max" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                               </constraints>
                               <selectionEntries>
-                                <selectionEntry name="Gun Drone" id="5e2-b42c-08b7-11cf-83a6" defaultAmount="2" hidden="false" import="true" type="model">
+                                <selectionEntry name="Gun Drone (5th Edition)" id="5e2-b42c-08b7-11cf-83a6" defaultAmount="2" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                                   </costs>
@@ -4837,7 +4837,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                     <infoLink name="Jump Infantry" id="5e2-b8e1-2a8e-439a-00ea" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                                   </infoLinks>
                                 </selectionEntry>
-                                <selectionEntry name="Shield Drone" id="5e2-8c46-dbec-ec12-ff66" hidden="false" import="true" type="model">
+                                <selectionEntry name="Shield Drone (5th Edition)" id="5e2-8c46-dbec-ec12-ff66" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                                   </costs>
@@ -4857,7 +4857,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                     </profile>
                                   </profiles>
                                 </selectionEntry>
-                                <selectionEntry name="Marker Drone" id="5e2-2daa-92d3-ddfa-ead0" hidden="false" import="true" type="model">
+                                <selectionEntry name="Marker Drone (5th Edition)" id="5e2-2daa-92d3-ddfa-ead0" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                                   </costs>
@@ -5002,7 +5002,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 <infoLink name="Target Lock" id="5e2-1cbd-21d7-84b3-d276" hidden="false" targetId="5e2-acc9-9396-2894-6426" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Marker Drone" id="5e2-6130-f69f-2f60-a965" hidden="false" import="true" type="model">
+            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-6130-f69f-2f60-a965" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-c586-b9b5-d1bc-f1d2" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5014,7 +5014,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 <infoLink name="Networked Markerlight" id="5e2-c355-c709-1078-0beb" hidden="false" targetId="5e2-ebf0-1674-f193-5618" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Gun Drone" id="5e2-5968-fb47-3966-1c47" hidden="false" import="true" type="model">
+            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-5968-fb47-3966-1c47" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-c5dd-1415-3c3a-e663" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5027,7 +5027,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 <infoLink name="Jump Infantry" id="5e2-3582-b704-2090-1acd" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Shield Drone" id="5e2-7c71-2956-9304-0f25" hidden="false" import="true" type="model">
+            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-7c71-2956-9304-0f25" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-59c1-df38-d444-2e07" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5054,14 +5054,14 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Fire Warrior Team" id="5e2-ef64-74d7-7582-a180" hidden="false" import="true" type="unit">
+    <selectionEntry name="Fire Warrior Team (5th Edition)" id="5e2-ef64-74d7-7582-a180" hidden="false" import="true" type="unit">
       <selectionEntries>
         <selectionEntry name="Dedicated Transport" id="5e2-55f3-5673-9471-25b8" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="5e2-8094-3ca3-c176-229c" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Devilfish Troop Carrier" id="5e2-74a0-94d0-aa38-547e" hidden="false" import="true" targetId="5e2-3978-d4f8-0bb2-1213" type="selectionEntry">
+            <entryLink name="Devilfish Troop Carrier (5th Edition)" id="5e2-74a0-94d0-aa38-547e" hidden="false" import="true" targetId="5e2-3978-d4f8-0bb2-1213" type="selectionEntry">
               <constraints>
                 <constraint id="5e2-49a6-4935-f8a1-ebcd" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5076,7 +5076,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
             <constraint id="5e2-f18e-8116-b88f-e865" field="selections" scope="parent" shared="true" type="max" value="12" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Shas'la" id="5e2-2981-8a65-1208-6c59" defaultAmount="6" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'la (5th Edition)" id="5e2-2981-8a65-1208-6c59" defaultAmount="6" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -5134,7 +5134,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Shas'ui" id="5e2-0bbb-f6b6-4d7d-5ecb" defaultAmount="0" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'ui (5th Edition)" id="5e2-0bbb-f6b6-4d7d-5ecb" defaultAmount="0" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-4d09-6e00-ba3b-5ac5" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5240,7 +5240,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                             <constraint id="5e2-127a-c688-cbd4-4ca1-max" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                           </constraints>
                           <selectionEntries>
-                            <selectionEntry name="Gun Drone" id="5e2-8088-fd73-3999-28b8" defaultAmount="1" hidden="false" import="true" type="model">
+                            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-8088-fd73-3999-28b8" defaultAmount="1" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                               </costs>
@@ -5250,7 +5250,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <infoLink name="Jump Infantry" id="5e2-f2b0-8804-3713-a352" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                               </infoLinks>
                             </selectionEntry>
-                            <selectionEntry name="Shield Drone" id="5e2-22c1-67c0-df28-7b61" hidden="false" import="true" type="model">
+                            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-22c1-67c0-df28-7b61" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                               </costs>
@@ -5270,7 +5270,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 </profile>
                               </profiles>
                             </selectionEntry>
-                            <selectionEntry name="Marker Drone" id="5e2-5990-d5d2-9d39-e3c0" hidden="false" import="true" type="model">
+                            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-5990-d5d2-9d39-e3c0" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                               </costs>
@@ -5315,7 +5315,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Devilfish Troop Carrier" id="5e2-3978-d4f8-0bb2-1213" hidden="false" import="true" type="unit">
+    <selectionEntry name="Devilfish Troop Carrier (5th Edition)" id="5e2-3978-d4f8-0bb2-1213" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -5344,7 +5344,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
             <constraint id="5e2-f21d-cd28-4afd-e479-max" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Gun Drones" id="5e2-b5e9-b13c-a92b-ed80" hidden="false" import="true" type="model">
+            <selectionEntry name="Gun Drones (5th Edition)" id="5e2-b5e9-b13c-a92b-ed80" hidden="false" import="true" type="model">
               <infoLinks>
                 <infoLink name="Gun Drone" id="5e2-4f76-8eec-8021-250b" hidden="false" targetId="5e2-3969-d555-f692-a0d0" type="profile" />
                 <infoLink name="Twin-linked Pulse Carbine" id="5e2-5225-c8b1-2aa2-eabb" hidden="false" targetId="5e2-38bc-4e53-be82-6233" type="profile" />
@@ -5365,7 +5365,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="XV8 Crisis Battlesuit Team" id="5e2-f7c6-2d68-72fb-5064" hidden="false" import="true" type="unit">
+    <selectionEntry name="XV8 Crisis Battlesuit Team (5th Edition)" id="5e2-f7c6-2d68-72fb-5064" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Acute Senses" id="5e2-df26-2a68-819b-6355" hidden="false" targetId="253f-bb05-f8fd-fffd" type="profile" />
         <infoLink name="Deep Strike" id="5e2-e0ec-b2a0-ffeb-13e0" hidden="false" targetId="a4d9-aab7-6c66-e4da" type="profile" />
@@ -5378,7 +5378,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
             <constraint id="5e2-1264-1a15-4300-7c74" field="selections" scope="self" shared="true" type="min" value="1" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Shas'ui" id="5e2-2ab7-f51e-f2f9-65e5" defaultAmount="1" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'ui (5th Edition)" id="5e2-2ab7-f51e-f2f9-65e5" defaultAmount="1" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="25" />
               </costs>
@@ -5584,7 +5584,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <constraint id="5e2-eb9a-f4c9-7f5f-6cc8" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                               </constraints>
                               <selectionEntries>
-                                <selectionEntry name="Gun Drone" id="5e2-a740-edda-dde3-2dfe" defaultAmount="1" hidden="false" import="true" type="model">
+                                <selectionEntry name="Gun Drone (5th Edition)" id="5e2-a740-edda-dde3-2dfe" defaultAmount="1" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                                   </costs>
@@ -5594,7 +5594,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                     <infoLink name="Jump Infantry" id="5e2-1159-657f-06e6-15c5" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                                   </infoLinks>
                                 </selectionEntry>
-                                <selectionEntry name="Shield Drone" id="5e2-1a48-9a1d-0f13-2da6" hidden="false" import="true" type="model">
+                                <selectionEntry name="Shield Drone (5th Edition)" id="5e2-1a48-9a1d-0f13-2da6" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                                   </costs>
@@ -5614,7 +5614,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                     </profile>
                                   </profiles>
                                 </selectionEntry>
-                                <selectionEntry name="Marker Drone" id="5e2-f6a6-2c31-dcb9-00da" hidden="false" import="true" type="model">
+                                <selectionEntry name="Marker Drone (5th Edition)" id="5e2-f6a6-2c31-dcb9-00da" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                                   </costs>
@@ -5844,7 +5844,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <constraint id="5e2-195d-3529-2209-e602" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                               </constraints>
                               <selectionEntries>
-                                <selectionEntry name="Gun Drone" id="5e2-6c18-adc4-ecb7-9b00" defaultAmount="1" hidden="false" import="true" type="model">
+                                <selectionEntry name="Gun Drone (5th Edition)" id="5e2-6c18-adc4-ecb7-9b00" defaultAmount="1" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                                   </costs>
@@ -5854,7 +5854,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                     <infoLink name="Jump Infantry" id="5e2-3416-32e9-4c07-cdda" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                                   </infoLinks>
                                 </selectionEntry>
-                                <selectionEntry name="Shield Drone" id="5e2-d9fc-1b2a-a176-1a1f" hidden="false" import="true" type="model">
+                                <selectionEntry name="Shield Drone (5th Edition)" id="5e2-d9fc-1b2a-a176-1a1f" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                                   </costs>
@@ -5874,7 +5874,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                     </profile>
                                   </profiles>
                                 </selectionEntry>
-                                <selectionEntry name="Marker Drone" id="5e2-6d26-4c40-0eed-e6e5" hidden="false" import="true" type="model">
+                                <selectionEntry name="Marker Drone (5th Edition)" id="5e2-6d26-4c40-0eed-e6e5" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                                   </costs>
@@ -5951,7 +5951,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                             <constraint id="5e2-c866-ad70-ebf4-2c7c" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                           </constraints>
                           <selectionEntries>
-                            <selectionEntry name="Gun Drone" id="5e2-e2ed-0fcd-c833-df9e" defaultAmount="1" hidden="false" import="true" type="model">
+                            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-e2ed-0fcd-c833-df9e" defaultAmount="1" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                               </costs>
@@ -5961,7 +5961,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <infoLink name="Jump Infantry" id="5e2-ac9b-1c74-c8e8-fb07" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                               </infoLinks>
                             </selectionEntry>
-                            <selectionEntry name="Shield Drone" id="5e2-0abc-e0cd-770a-afbf" hidden="false" import="true" type="model">
+                            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-0abc-e0cd-770a-afbf" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                               </costs>
@@ -5981,7 +5981,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 </profile>
                               </profiles>
                             </selectionEntry>
-                            <selectionEntry name="Marker Drone" id="5e2-060a-3cb6-7c4d-93f9" hidden="false" import="true" type="model">
+                            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-060a-3cb6-7c4d-93f9" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                               </costs>
@@ -5998,7 +5998,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Shas'vre" id="5e2-8363-19ce-14fd-592a" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'vre (5th Edition)" id="5e2-8363-19ce-14fd-592a" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-ad1a-3acb-3116-180b" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -6256,7 +6256,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <constraint id="5e2-0084-5543-8ad5-7038" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                               </constraints>
                               <selectionEntries>
-                                <selectionEntry name="Gun Drone" id="5e2-16db-0b73-78db-4529" defaultAmount="1" hidden="false" import="true" type="model">
+                                <selectionEntry name="Gun Drone (5th Edition)" id="5e2-16db-0b73-78db-4529" defaultAmount="1" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                                   </costs>
@@ -6266,7 +6266,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                     <infoLink name="Jump Infantry" id="5e2-4196-7a4c-37c4-41d8" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                                   </infoLinks>
                                 </selectionEntry>
-                                <selectionEntry name="Shield Drone" id="5e2-7485-b163-9c0f-664a" hidden="false" import="true" type="model">
+                                <selectionEntry name="Shield Drone (5th Edition)" id="5e2-7485-b163-9c0f-664a" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                                   </costs>
@@ -6286,7 +6286,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                     </profile>
                                   </profiles>
                                 </selectionEntry>
-                                <selectionEntry name="Marker Drone" id="5e2-7161-7fcc-6f6c-6e1f" hidden="false" import="true" type="model">
+                                <selectionEntry name="Marker Drone (5th Edition)" id="5e2-7161-7fcc-6f6c-6e1f" hidden="false" import="true" type="model">
                                   <costs>
                                     <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                                   </costs>
@@ -6411,7 +6411,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                             <constraint id="5e2-76a0-e5d0-67f5-e4b8" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                           </constraints>
                           <selectionEntries>
-                            <selectionEntry name="Gun Drone" id="5e2-4a41-ab7e-514e-d998" defaultAmount="1" hidden="false" import="true" type="model">
+                            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-4a41-ab7e-514e-d998" defaultAmount="1" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                               </costs>
@@ -6421,7 +6421,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <infoLink name="Jump Infantry" id="5e2-6144-024d-6bed-5b21" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                               </infoLinks>
                             </selectionEntry>
-                            <selectionEntry name="Shield Drone" id="5e2-e350-1af3-7413-7bd8" hidden="false" import="true" type="model">
+                            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-e350-1af3-7413-7bd8" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                               </costs>
@@ -6441,7 +6441,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 </profile>
                               </profiles>
                             </selectionEntry>
-                            <selectionEntry name="Marker Drone" id="5e2-c6ba-e115-dbc8-8bbe" hidden="false" import="true" type="model">
+                            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-c6ba-e115-dbc8-8bbe" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                               </costs>
@@ -6462,7 +6462,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Stealth Team" id="5e2-b375-99c1-f932-029a" hidden="false" import="true" type="unit">
+    <selectionEntry name="Stealth Team (5th Edition)" id="5e2-b375-99c1-f932-029a" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e2-828a-3435-6043-6fa5" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Jump Pack" id="5e2-9d51-3779-d203-6c58" hidden="false" targetId="9fdf-bc3e-5c20-fe0c" type="profile" />
@@ -6479,7 +6479,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
             <constraint id="5e2-da30-b163-5742-471e" field="selections" scope="self" shared="true" type="max" value="6" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Shas'vre" id="5e2-f6d1-1dce-8e8b-b9e3" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'vre (5th Edition)" id="5e2-f6d1-1dce-8e8b-b9e3" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-d77d-54ca-d8fd-0110" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -6592,7 +6592,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                             <constraint id="5e2-7ad7-49f7-1cb2-5142" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                           </constraints>
                           <selectionEntries>
-                            <selectionEntry name="Gun Drone" id="5e2-1e48-2278-e123-60fe" defaultAmount="1" hidden="false" import="true" type="model">
+                            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-1e48-2278-e123-60fe" defaultAmount="1" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                               </costs>
@@ -6602,7 +6602,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <infoLink name="Jump Infantry" id="5e2-c331-d261-c856-2d54" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                               </infoLinks>
                             </selectionEntry>
-                            <selectionEntry name="Shield Drone" id="5e2-19d5-62b9-31ff-6b95" hidden="false" import="true" type="model">
+                            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-19d5-62b9-31ff-6b95" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                               </costs>
@@ -6622,7 +6622,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 </profile>
                               </profiles>
                             </selectionEntry>
-                            <selectionEntry name="Marker Drone" id="5e2-7eed-5ac0-f5b3-95e6" hidden="false" import="true" type="model">
+                            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-7eed-5ac0-f5b3-95e6" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                               </costs>
@@ -6734,7 +6734,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Shas'ui" id="5e2-38d4-44ad-ef65-9253" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'ui (5th Edition)" id="5e2-38d4-44ad-ef65-9253" defaultAmount="3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
               </costs>
@@ -6939,7 +6939,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                             <constraint id="5e2-fd19-d6f0-6c66-2bbd" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                           </constraints>
                           <selectionEntries>
-                            <selectionEntry name="Gun Drone" id="5e2-0ddb-e3b1-a94d-f677" defaultAmount="1" hidden="false" import="true" type="model">
+                            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-0ddb-e3b1-a94d-f677" defaultAmount="1" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                               </costs>
@@ -6949,7 +6949,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <infoLink name="Jump Infantry" id="5e2-3d11-2ffd-f16f-2a91" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                               </infoLinks>
                             </selectionEntry>
-                            <selectionEntry name="Shield Drone" id="5e2-51c9-5901-6ef8-730c" hidden="false" import="true" type="model">
+                            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-51c9-5901-6ef8-730c" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                               </costs>
@@ -6969,7 +6969,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 </profile>
                               </profiles>
                             </selectionEntry>
-                            <selectionEntry name="Marker Drone" id="5e2-08db-4791-b431-011f" hidden="false" import="true" type="model">
+                            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-08db-4791-b431-011f" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                               </costs>
@@ -6990,7 +6990,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Kroot Carnivore Squad" id="5e2-d2bd-5811-8c85-6079" hidden="false" import="true" type="unit">
+    <selectionEntry name="Kroot Carnivore Squad (5th Edition)" id="5e2-d2bd-5811-8c85-6079" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Fieldcraft" id="5e2-f658-02e6-e99e-5555" hidden="false" targetId="5e2-1754-0c8b-286a-5a5e" type="profile" />
       </infoLinks>
@@ -7008,7 +7008,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
             <constraint id="5e2-bfc9-4d92-3749-220e" field="selections" scope="self" shared="true" type="min" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Kroot" id="5e2-d8de-9a62-10a5-e081" collective="false" defaultAmount="10" hidden="false" import="true" type="model">
+            <selectionEntry name="Kroot (5th Edition)" id="5e2-d8de-9a62-10a5-e081" collective="false" defaultAmount="10" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-f8c9-32ff-95f6-e41a" field="selections" scope="parent" shared="true" type="min" value="9" />
                 <constraint id="5e2-eee8-368b-e652-bb76" field="selections" scope="parent" shared="true" type="max" value="20" />
@@ -7021,7 +7021,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 <infoLink name="Kroot Rifle" id="5e2-fdc4-6ac0-03f9-5fec" hidden="false" targetId="5e2-0b20-adf3-1c14-da78" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Kroot Hounds" id="5e2-a121-71ef-9ba7-34fb" collective="false" defaultAmount="0" hidden="false" import="true" type="model">
+            <selectionEntry name="Kroot Hounds (5th Edition)" id="5e2-a121-71ef-9ba7-34fb" collective="false" defaultAmount="0" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-47cb-47c1-a3dc-3a8b" field="selections" scope="parent" shared="true" type="max" value="12" />
               </constraints>
@@ -7032,7 +7032,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 <infoLink name="Kroot Hound" id="5e2-f0a7-4a1b-92bb-b239" hidden="false" targetId="5e2-42ac-848b-a767-1766" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Krootox Riders" id="5e2-6889-d3ad-2917-aa9f" collective="false" defaultAmount="0" hidden="false" import="true" type="model">
+            <selectionEntry name="Krootox Riders (5th Edition)" id="5e2-6889-d3ad-2917-aa9f" collective="false" defaultAmount="0" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-82b7-7bf1-b7c3-97be" field="selections" scope="parent" shared="true" type="max" value="3" />
               </constraints>
@@ -7044,7 +7044,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 <infoLink name="Kroot Gun" id="5e2-7fa2-455f-ae91-eae3" hidden="false" targetId="5e2-1e3b-5b14-d27d-60d7" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Shaper" id="5e2-aff9-90c2-61e5-cd6d" collective="false" defaultAmount="0" hidden="false" import="true" type="model">
+            <selectionEntry name="Shaper (5th Edition)" id="5e2-aff9-90c2-61e5-cd6d" collective="false" defaultAmount="0" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-a26b-7976-08d7-cdbf" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -7116,12 +7116,12 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Gun Drone Squadron" id="5e2-21a4-c405-58c9-86d3" hidden="false" import="true" type="unit">
+    <selectionEntry name="Gun Drone Squadron (5th Edition)" id="5e2-21a4-c405-58c9-86d3" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Deep Strike" id="5e2-c843-9d41-9bbd-7908" hidden="false" targetId="a4d9-aab7-6c66-e4da" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Gun Drone" id="5e2-0487-bff5-2137-6c31" hidden="false" import="true" type="model">
+        <selectionEntry name="Gun Drone (5th Edition)" id="5e2-0487-bff5-2137-6c31" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e2-a9a9-5297-87f3-e850" field="selections" scope="parent" shared="true" type="min" value="4" />
             <constraint id="5e2-48eb-454e-cf43-db54" field="selections" scope="parent" shared="true" type="max" value="8" />
@@ -7138,9 +7138,9 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Pathfinder Team" id="5e2-767c-47d6-8c42-e4a9" hidden="false" import="true" type="unit">
+    <selectionEntry name="Pathfinder Team (5th Edition)" id="5e2-767c-47d6-8c42-e4a9" hidden="false" import="true" type="unit">
       <entryLinks>
-        <entryLink name="Devilfish Troop Carrier" id="5e2-571b-cca8-9991-62e7" hidden="false" import="true" targetId="5e2-3978-d4f8-0bb2-1213" type="selectionEntry">
+        <entryLink name="Devilfish Troop Carrier (5th Edition)" id="5e2-571b-cca8-9991-62e7" hidden="false" import="true" targetId="5e2-3978-d4f8-0bb2-1213" type="selectionEntry">
           <constraints>
             <constraint id="5e2-3cbe-eaf4-1566-6e8a-min" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e2-3cbe-eaf4-1566-6e8a-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -7195,7 +7195,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Shas'ui" id="5e2-91e2-571e-3bc5-f386" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'ui (5th Edition)" id="5e2-91e2-571e-3bc5-f386" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-a541-05ae-4f76-d256" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -7286,7 +7286,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                             <constraint id="5e2-63b9-0ea8-f649-c6df-max" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                           </constraints>
                           <selectionEntries>
-                            <selectionEntry name="Gun Drone" id="5e2-7180-1e0a-62e1-79ca" defaultAmount="1" hidden="false" import="true" type="model">
+                            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-7180-1e0a-62e1-79ca" defaultAmount="1" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                               </costs>
@@ -7296,7 +7296,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <infoLink name="Jump Infantry" id="5e2-cf5b-339d-9684-fc6c" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                               </infoLinks>
                             </selectionEntry>
-                            <selectionEntry name="Shield Drone" id="5e2-b2a8-83aa-d643-24cc" hidden="false" import="true" type="model">
+                            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-b2a8-83aa-d643-24cc" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                               </costs>
@@ -7316,7 +7316,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 </profile>
                               </profiles>
                             </selectionEntry>
-                            <selectionEntry name="Marker Drone" id="5e2-01d5-eb64-c9cd-a829" hidden="false" import="true" type="model">
+                            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-01d5-eb64-c9cd-a829" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                               </costs>
@@ -7333,7 +7333,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Shas'la" id="5e2-50c3-beb4-4f4f-0b5f" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'la (5th Edition)" id="5e2-50c3-beb4-4f4f-0b5f" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
@@ -7365,7 +7365,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Piranha Light Skimmer Team" id="5e2-99bf-3b42-5ecc-37d1" hidden="false" import="true" type="unit">
+    <selectionEntry name="Piranha Light Skimmer Team (5th Edition)" id="5e2-99bf-3b42-5ecc-37d1" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="5e2-6a97-6d93-fd2b-bd5e" field="selections" scope="self" shared="true" type="min" value="1" />
         <constraint id="5e2-14f1-d468-84c4-5744" field="selections" scope="self" shared="true" type="max" value="5" />
@@ -7376,7 +7376,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         <infoLink name="Fast" id="5e2-ef01-ba3b-a5de-1557" hidden="false" targetId="4d59-8511-a8e5-1f62" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Piranha" id="5e2-58be-c48d-c68d-562f" defaultAmount="1" hidden="false" import="true" type="model">
+        <selectionEntry name="Piranha (5th Edition)" id="5e2-58be-c48d-c68d-562f" defaultAmount="1" hidden="false" import="true" type="model">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="60" />
           </costs>
@@ -7384,7 +7384,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
             <infoLink name="Piranha Light Skimmer" id="5e2-66c3-16cb-2bda-46a8" hidden="false" targetId="5e2-7f95-7466-3966-df47" type="profile" />
           </infoLinks>
           <selectionEntries>
-            <selectionEntry name="Gun Drone" id="5e2-517c-c6d3-7140-ef0c" defaultAmount="2" hidden="false" import="true" type="model">
+            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-517c-c6d3-7140-ef0c" defaultAmount="2" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-af7c-4c96-7df2-50c5-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="2" />
                 <constraint id="5e2-af7c-4c96-7df2-50c5-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2" />
@@ -7521,7 +7521,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Gun Drone" id="5e2-96a3-15dd-b58e-fd63" hidden="false" import="true" type="model">
+    <selectionEntry name="Gun Drone (5th Edition)" id="5e2-96a3-15dd-b58e-fd63" hidden="false" import="true" type="model">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
       </costs>
@@ -7532,7 +7532,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         <infoLink name="Jump Pack" id="5e2-bf2a-1d7a-544e-6ee7" hidden="false" targetId="9fdf-bc3e-5c20-fe0c" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Vespid Stingwings" id="5e2-d42f-d1f2-6dee-1082" hidden="false" import="true" type="unit">
+    <selectionEntry name="Vespid Stingwings (5th Edition)" id="5e2-d42f-d1f2-6dee-1082" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e2-cf70-6af5-18f7-b081" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Fleet" id="5e2-3f4a-f751-3290-c94f" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
@@ -7547,7 +7547,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       <selectionEntryGroups>
         <selectionEntryGroup name="Squad" id="5e2-d8d9-a5c1-7d31-2f29" hidden="false">
           <selectionEntries>
-            <selectionEntry name="Stingwing" id="5e2-1790-3407-4cea-283c" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Stingwing (5th Edition)" id="5e2-1790-3407-4cea-283c" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-3d9f-2359-309f-a6eb" field="selections" scope="parent" shared="true" type="min" value="3" />
                 <constraint id="5e2-6b14-11c9-3a53-ff55" field="selections" scope="parent" shared="true" type="max" value="10" />
@@ -7560,7 +7560,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 <infoLink name="Vespid Neutron Blaster" id="5e2-45d6-a67e-403b-4322" hidden="false" targetId="5e2-03fd-4934-f77f-dd2f" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Strain Leader" id="5e2-52e5-a76f-8419-8941" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Strain Leader (5th Edition)" id="5e2-52e5-a76f-8419-8941" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-721f-0018-10ac-63d2-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e2-721f-0018-10ac-63d2-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -7577,7 +7577,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="XV88 Broadside Battlesuit Team" id="5e2-b1f3-6fd3-a351-cc37" hidden="false" import="true" type="unit">
+    <selectionEntry name="XV88 Broadside Battlesuit Team (5th Edition)" id="5e2-b1f3-6fd3-a351-cc37" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Acute Senses" id="5e2-7ae4-032d-546f-a5ed" hidden="false" targetId="253f-bb05-f8fd-fffd" type="profile" />
       </infoLinks>
@@ -7588,7 +7588,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
             <constraint id="5e2-58ec-3159-b869-cb2d" field="selections" scope="self" shared="true" type="max" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Shas'ui" id="5e2-fcfd-9d42-51b2-11d2" collective="false" defaultAmount="1" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'ui (5th Edition)" id="5e2-fcfd-9d42-51b2-11d2" collective="false" defaultAmount="1" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-e580-c4f4-47b9-4a32" field="selections" scope="parent" shared="true" type="max" value="3" />
               </constraints>
@@ -7713,7 +7713,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                             <constraint id="5e2-64cd-d488-a3b4-48ec" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                           </constraints>
                           <selectionEntries>
-                            <selectionEntry name="Gun Drone" id="5e2-200e-f407-f43b-37fd" defaultAmount="1" hidden="false" import="true" type="model">
+                            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-200e-f407-f43b-37fd" defaultAmount="1" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                               </costs>
@@ -7723,7 +7723,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <infoLink name="Jump Infantry" id="5e2-7f49-0a1d-3097-8bcf" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                               </infoLinks>
                             </selectionEntry>
-                            <selectionEntry name="Shield Drone" id="5e2-650e-3aa2-558e-0a7e" hidden="false" import="true" type="model">
+                            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-650e-3aa2-558e-0a7e" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                               </costs>
@@ -7743,7 +7743,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 </profile>
                               </profiles>
                             </selectionEntry>
-                            <selectionEntry name="Marker Drone" id="5e2-e812-f021-51d3-5e5a" hidden="false" import="true" type="model">
+                            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-e812-f021-51d3-5e5a" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                               </costs>
@@ -7760,7 +7760,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Shas'vre" id="5e2-af94-fe2d-4681-afef" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Shas'vre (5th Edition)" id="5e2-af94-fe2d-4681-afef" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-5aa9-4783-8ed2-a4e1" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -7862,7 +7862,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                             <constraint id="5e2-4f54-3c72-0b77-62be" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                           </constraints>
                           <selectionEntries>
-                            <selectionEntry name="Gun Drone" id="5e2-d6bc-8f73-f57f-e5d8" defaultAmount="1" hidden="false" import="true" type="model">
+                            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-d6bc-8f73-f57f-e5d8" defaultAmount="1" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                               </costs>
@@ -7872,7 +7872,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <infoLink name="Jump Infantry" id="5e2-029a-944c-5cce-b28e" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                               </infoLinks>
                             </selectionEntry>
-                            <selectionEntry name="Shield Drone" id="5e2-d629-00fb-0806-97b5" hidden="false" import="true" type="model">
+                            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-d629-00fb-0806-97b5" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                               </costs>
@@ -7892,7 +7892,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 </profile>
                               </profiles>
                             </selectionEntry>
-                            <selectionEntry name="Marker Drone" id="5e2-0dfc-658a-81ba-88b2" hidden="false" import="true" type="model">
+                            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-0dfc-658a-81ba-88b2" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                               </costs>
@@ -7993,7 +7993,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                             <constraint id="5e2-fe71-c929-873d-cb21" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                           </constraints>
                           <selectionEntries>
-                            <selectionEntry name="Gun Drone" id="5e2-88ae-6937-3ad1-d8f0" defaultAmount="1" hidden="false" import="true" type="model">
+                            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-88ae-6937-3ad1-d8f0" defaultAmount="1" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                               </costs>
@@ -8003,7 +8003,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <infoLink name="Jump Infantry" id="5e2-cc76-9143-e929-a4e8" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                               </infoLinks>
                             </selectionEntry>
-                            <selectionEntry name="Shield Drone" id="5e2-c828-644e-47c3-493a" hidden="false" import="true" type="model">
+                            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-c828-644e-47c3-493a" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                               </costs>
@@ -8023,7 +8023,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 </profile>
                               </profiles>
                             </selectionEntry>
-                            <selectionEntry name="Marker Drone" id="5e2-d244-52c5-7741-5bca" hidden="false" import="true" type="model">
+                            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-d244-52c5-7741-5bca" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                               </costs>
@@ -8143,7 +8143,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                             <constraint id="5e2-9354-cb00-6a2d-a89a" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                           </constraints>
                           <selectionEntries>
-                            <selectionEntry name="Gun Drone" id="5e2-a905-b3bf-eb7f-28f1" defaultAmount="1" hidden="false" import="true" type="model">
+                            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-a905-b3bf-eb7f-28f1" defaultAmount="1" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                               </costs>
@@ -8153,7 +8153,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <infoLink name="Jump Infantry" id="5e2-17a9-2ea4-e591-3a6f" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                               </infoLinks>
                             </selectionEntry>
-                            <selectionEntry name="Shield Drone" id="5e2-1a02-0657-9c24-e4b4" hidden="false" import="true" type="model">
+                            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-1a02-0657-9c24-e4b4" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                               </costs>
@@ -8173,7 +8173,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 </profile>
                               </profiles>
                             </selectionEntry>
-                            <selectionEntry name="Marker Drone" id="5e2-8221-098f-b2c4-0ea7" hidden="false" import="true" type="model">
+                            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-8221-098f-b2c4-0ea7" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                               </costs>
@@ -8274,7 +8274,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                             <constraint id="5e2-6a92-2894-09cb-e538" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="2" />
                           </constraints>
                           <selectionEntries>
-                            <selectionEntry name="Gun Drone" id="5e2-b68b-4a83-a40e-7546" defaultAmount="1" hidden="false" import="true" type="model">
+                            <selectionEntry name="Gun Drone (5th Edition)" id="5e2-b68b-4a83-a40e-7546" defaultAmount="1" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                               </costs>
@@ -8284,7 +8284,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 <infoLink name="Jump Infantry" id="5e2-d3b0-b08d-4610-d2be" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
                               </infoLinks>
                             </selectionEntry>
-                            <selectionEntry name="Shield Drone" id="5e2-5015-738b-6760-2cfb" hidden="false" import="true" type="model">
+                            <selectionEntry name="Shield Drone (5th Edition)" id="5e2-5015-738b-6760-2cfb" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                               </costs>
@@ -8304,7 +8304,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                                 </profile>
                               </profiles>
                             </selectionEntry>
-                            <selectionEntry name="Marker Drone" id="5e2-957b-0daa-0b40-30a0" hidden="false" import="true" type="model">
+                            <selectionEntry name="Marker Drone (5th Edition)" id="5e2-957b-0daa-0b40-30a0" hidden="false" import="true" type="model">
                               <costs>
                                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                               </costs>
@@ -8325,11 +8325,11 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Sniper Drone Teams" id="5e2-0395-9a14-610f-3ba1" hidden="false" import="true" type="unit">
+    <selectionEntry name="Sniper Drone Teams (5th Edition)" id="5e2-0395-9a14-610f-3ba1" hidden="false" import="true" type="unit">
       <selectionEntryGroups>
         <selectionEntryGroup name="Up to three teams can be taken as a single Heavy Support Choice" id="5e2-0391-f14f-eda2-e472" hidden="false">
           <selectionEntries>
-            <selectionEntry name="Sniper Team" id="5e2-fb04-f4c5-9d5b-4f4b" collective="true" hidden="false" import="true" type="unit">
+            <selectionEntry name="Sniper Team (5th Edition)" id="5e2-fb04-f4c5-9d5b-4f4b" collective="true" hidden="false" import="true" type="unit">
               <constraints>
                 <constraint id="5e2-8867-ce3c-5866-7194" field="selections" scope="parent" shared="true" type="max" value="3" />
                 <constraint id="5e2-4cda-debb-adac-3024" field="selections" scope="parent" shared="true" type="min" value="1" />
@@ -8361,10 +8361,10 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                     <constraint id="5e2-e039-79ef-6c03-07ef-max" field="selections" scope="self" shared="true" type="max" value="2" />
                   </constraints>
                   <entryLinks>
-                    <entryLink name="Gun Drone" id="5e2-cd6d-69bf-087d-86aa" hidden="false" import="true" targetId="5e2-96a3-15dd-b58e-fd63" type="selectionEntry" />
+                    <entryLink name="Gun Drone (5th Edition)" id="5e2-cd6d-69bf-087d-86aa" hidden="false" import="true" targetId="5e2-96a3-15dd-b58e-fd63" type="selectionEntry" />
                   </entryLinks>
                   <selectionEntries>
-                    <selectionEntry name="Marker Drone" id="5e2-6664-81ea-18b5-0ca9" hidden="false" import="true" type="model">
+                    <selectionEntry name="Marker Drone (5th Edition)" id="5e2-6664-81ea-18b5-0ca9" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                       </costs>
@@ -8373,7 +8373,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                         <infoLink name="Networked Markerlight" id="5e2-fdf9-47a7-7ced-94ad" hidden="false" targetId="5e2-ebf0-1674-f193-5618" type="profile" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry name="Shield Drone" id="5e2-8bbd-1d5d-6ec5-7f25" hidden="false" import="true" type="model">
+                    <selectionEntry name="Shield Drone (5th Edition)" id="5e2-8bbd-1d5d-6ec5-7f25" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                       </costs>
@@ -8401,7 +8401,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Hammerhead Gunship" id="5e2-21e1-8599-9e5e-5189" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hammerhead Gunship (5th Edition)" id="5e2-21e1-8599-9e5e-5189" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -8584,7 +8584,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Skyray Missile Gunship" id="5e2-be2c-d2c2-7510-55d4" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Skyray Missile Gunship (5th Edition)" id="5e2-be2c-d2c2-7510-55d4" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="125" />
       </costs>
@@ -8628,7 +8628,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="20" />
               </costs>
               <entryLinks>
-                <entryLink name="Gun Drone" id="5e2-3ca1-d5c8-f599-4130" hidden="false" import="true" targetId="5e2-96a3-15dd-b58e-fd63" type="selectionEntry">
+                <entryLink name="Gun Drone (5th Edition)" id="5e2-3ca1-d5c8-f599-4130" hidden="false" import="true" targetId="5e2-96a3-15dd-b58e-fd63" type="selectionEntry">
                   <constraints>
                     <constraint id="5e2-63f5-6634-f3c5-a39e-min" field="selections" scope="parent" shared="true" type="min" value="2" />
                     <constraint id="5e2-63f5-6634-f3c5-a39e-max" field="selections" scope="parent" shared="true" type="max" value="2" />
@@ -8735,7 +8735,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Aun'Va and Honour Guard" id="5e2-84fc-0a0c-b091-e728" hidden="false" import="true" type="unit">
+    <selectionEntry name="Aun'Va and Honour Guard (5th Edition)" id="5e2-84fc-0a0c-b091-e728" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="205" />
       </costs>
@@ -8895,7 +8895,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                         <infoLink name="Failsafe Detonator" id="5e2-aa94-16db-0306-7a52" hidden="false" targetId="5e2-8e65-c1e1-0547-4206" type="profile" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry name="Gun Drone" id="5e2-8de5-db62-f6a2-fb05" hidden="false" import="true" type="model">
+                    <selectionEntry name="Gun Drone (5th Edition)" id="5e2-8de5-db62-f6a2-fb05" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
                       </costs>
@@ -8948,7 +8948,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                         <infoLink name="Multi-tracker" id="5e2-cbc2-8b10-36ba-418c" hidden="false" targetId="5e2-f2d8-73a2-483f-7625" type="profile" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry name="Marker Drone" id="5e2-7d52-081c-0bb1-3407" hidden="false" import="true" type="model">
+                    <selectionEntry name="Marker Drone (5th Edition)" id="5e2-7d52-081c-0bb1-3407" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
                       </costs>
@@ -8957,7 +8957,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
                         <infoLink name="Networked Markerlight" id="5e2-8255-705a-209d-d9d3" hidden="false" targetId="5e2-ebf0-1674-f193-5618" type="profile" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry name="Shield Drone" id="5e2-ce40-7d1a-a064-d2c2" hidden="false" import="true" type="model">
+                    <selectionEntry name="Shield Drone (5th Edition)" id="5e2-ce40-7d1a-a064-d2c2" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
                       </costs>
@@ -9202,7 +9202,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="O'Shaserra - Commander Shadowsun" id="5e2-1048-8fbd-2e6b-49da" hidden="false" import="true" type="unit">
+    <selectionEntry name="O'Shaserra - Commander Shadowsun (5th Edition)" id="5e2-1048-8fbd-2e6b-49da" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -9238,7 +9238,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Shield Drone" id="5e2-3a28-c5cb-9e89-91f4" hidden="false" import="true" type="model">
+        <selectionEntry name="Shield Drone (5th Edition)" id="5e2-3a28-c5cb-9e89-91f4" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e2-0474-1eb5-1caf-70f6-min" field="selections" scope="parent" shared="true" type="min" value="2" />
             <constraint id="5e2-0474-1eb5-1caf-70f6-max" field="selections" scope="parent" shared="true" type="max" value="2" />
@@ -9688,7 +9688,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
     </selectionEntryGroup>
     <selectionEntryGroup name="Crisis Battlesuit Bodyguard Team" id="3e0-0a71-e2d2-9661-1972" collapsible="true" collective="false" hidden="false" import="true">
       <selectionEntries>
-        <selectionEntry name="Shas'vre" id="3e0-bb66-5614-26e2-0e90" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Shas'vre (3rd Edition)" id="3e0-bb66-5614-26e2-0e90" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3e0-02a8-29a7-4871-e34b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="2" />
           </constraints>
@@ -11014,7 +11014,7 @@ The team is moved as normal, but the character stays where he is and the enemy m
     </selectionEntryGroup>
     <selectionEntryGroup name="Battlesuit Wargear" id="5e2-ac98-4b5c-e85b-71e9" hidden="false">
       <entryLinks>
-        <entryLink name="Gun Drone" id="5e2-0c85-1b3c-10f5-d6a0" hidden="false" targetId="5e2-96a3-15dd-b58e-fd63" type="selectionEntry" />
+        <entryLink name="Gun Drone (5th Edition)" id="5e2-0c85-1b3c-10f5-d6a0" hidden="false" targetId="5e2-96a3-15dd-b58e-fd63" type="selectionEntry" />
       </entryLinks>
       <selectionEntries>
         <selectionEntry name="Bonding Knife" id="5e2-cb77-a881-f581-b6bc" hidden="false" import="true" type="upgrade">
@@ -11090,7 +11090,7 @@ The team is moved as normal, but the character stays where he is and the enemy m
             <infoLink name="Multi-tracker" id="5e2-0c05-4e40-b315-9bb1" hidden="false" targetId="5e2-f2d8-73a2-483f-7625" type="profile" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry name="Marker Drone" id="5e2-536a-f1b2-ee51-e408" hidden="false" import="true" type="model">
+        <selectionEntry name="Marker Drone (5th Edition)" id="5e2-536a-f1b2-ee51-e408" hidden="false" import="true" type="model">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
           </costs>
@@ -11099,7 +11099,7 @@ The team is moved as normal, but the character stays where he is and the enemy m
             <infoLink name="Networked Markerlight" id="5e2-4b18-e1f0-7e7b-c5b7" hidden="false" targetId="5e2-ebf0-1674-f193-5618" type="profile" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry name="Shield Drone" id="5e2-d7de-f2b5-b1c6-e653" hidden="false" import="true" type="model">
+        <selectionEntry name="Shield Drone (5th Edition)" id="5e2-d7de-f2b5-b1c6-e653" hidden="false" import="true" type="model">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
           </costs>
@@ -11187,7 +11187,7 @@ The team is moved as normal, but the character stays where he is and the enemy m
             <infoLink name="Target Lock" id="5e2-a2a2-0f15-a7f4-216a" hidden="false" targetId="5e2-acc9-9396-2894-6426" type="profile" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry name="Marker Drone" id="5e2-c91e-7eb4-302d-cb11" hidden="false" import="true" type="model">
+        <selectionEntry name="Marker Drone (5th Edition)" id="5e2-c91e-7eb4-302d-cb11" hidden="false" import="true" type="model">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
           </costs>
@@ -11196,7 +11196,7 @@ The team is moved as normal, but the character stays where he is and the enemy m
             <infoLink name="Networked Markerlight" id="5e2-d208-131f-7710-20b4" hidden="false" targetId="5e2-ebf0-1674-f193-5618" type="profile" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry name="Gun Drone" id="5e2-d5d3-5aaa-95f3-2093" hidden="false" import="true" type="model">
+        <selectionEntry name="Gun Drone (5th Edition)" id="5e2-d5d3-5aaa-95f3-2093" hidden="false" import="true" type="model">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
           </costs>
@@ -11206,7 +11206,7 @@ The team is moved as normal, but the character stays where he is and the enemy m
             <infoLink name="Jump Infantry" id="5e2-7816-2c7d-201d-4139" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry name="Shield Drone" id="5e2-fa0c-4c9b-186c-cd9f" hidden="false" import="true" type="model">
+        <selectionEntry name="Shield Drone (5th Edition)" id="5e2-fa0c-4c9b-186c-cd9f" hidden="false" import="true" type="model">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
           </costs>
@@ -12605,9 +12605,9 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         <entryLink import="true" name="Infantry Armoury" hidden="false" id="4e1-6c14-272e-63e3-8865" type="selectionEntryGroup" targetId="4e1-062e-01f5-2570-d3ae" sortIndex="2" />
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="unit" import="true" name="Honour Guard" hidden="false" id="4e1-7dfa-0d5c-4a7d-82c4">
+        <selectionEntry type="unit" import="true" name="Honour Guard (4th Edition)" hidden="false" id="4e1-7dfa-0d5c-4a7d-82c4">
           <entryLinks>
-            <entryLink import="true" name="Devilfish Troop Carrier" hidden="false" id="4e1-0bdc-2669-3f53-d54e" type="selectionEntry" targetId="4e1-b3b0-17af-698b-03ba" sortIndex="4" />
+            <entryLink import="true" name="Devilfish Troop Carrier (4th Edition)" hidden="false" id="4e1-0bdc-2669-3f53-d54e" type="selectionEntry" targetId="4e1-b3b0-17af-698b-03ba" sortIndex="4" />
             <entryLink import="true" name="Photon Grenades" hidden="false" id="4e1-92c0-cb07-b5ee-cef8" type="selectionEntry" targetId="4e1-ed79-628b-9188-f3d8" sortIndex="2">
               <modifiers>
                 <modifier type="increment" value="1" field="4deb-313d-6685-f48b">
@@ -12657,7 +12657,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         <categoryLink name="Character" hidden="false" id="4e1-cd3d-17ee-743c-9cc8" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="XV8 'Crisis' Battlesuit Bodyguard Team" hidden="false" id="4e1-59ab-e58d-837c-a2d9" type="selectionEntry" targetId="4e1-ea0a-853f-abbb-53fb" sortIndex="9">
+        <entryLink import="true" name="XV8 'Crisis' Battlesuit Bodyguard Team (4th Edition)" hidden="false" id="4e1-59ab-e58d-837c-a2d9" type="selectionEntry" targetId="4e1-ea0a-853f-abbb-53fb" sortIndex="9">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4e1-010d-a425-e270-5949" includeChildSelections="false" />
           </constraints>
@@ -12978,7 +12978,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Devilfish Troop Carrier" hidden="false" id="4e1-0569-8d3b-8c7e-3997" type="selectionEntry" targetId="4e1-b3b0-17af-698b-03ba">
+        <entryLink import="true" name="Devilfish Troop Carrier (4th Edition)" hidden="false" id="4e1-0569-8d3b-8c7e-3997" type="selectionEntry" targetId="4e1-b3b0-17af-698b-03ba">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4e1-f2c4-8fd9-5929-459a" includeChildSelections="false" automatic="true" />
           </constraints>
@@ -13358,7 +13358,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         <categoryLink name="Heavy Support" hidden="false" id="4e1-b62f-cb35-3bb3-4831" targetId="comb-4e-6a52-1951-5b0c-024e" primary="true" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="unit" import="true" name="Sniper Drone Team" hidden="false" id="4e1-e6f4-7b61-aa95-5b7e" subType="unit-group">
+        <selectionEntry type="unit" import="true" name="Sniper Drone Team (4th Edition)" hidden="false" id="4e1-e6f4-7b61-aa95-5b7e" subType="unit-group">
           <selectionEntries>
             <selectionEntry type="model" import="true" name="Sniper Drone" hidden="false" id="4e1-485a-0f74-a8e6-27f3" sortIndex="2">
               <profiles>
@@ -14083,7 +14083,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </modifier>
       </modifiers>
       <entryLinks>
-        <entryLink import="true" name="XV8 'Crisis' Battlesuit Bodyguard Team" hidden="false" id="4e1-a902-2ae7-7ed9-04e4" type="selectionEntry" targetId="4e1-ea0a-853f-abbb-53fb" sortIndex="6" />
+        <entryLink import="true" name="XV8 'Crisis' Battlesuit Bodyguard Team (4th Edition)" hidden="false" id="4e1-a902-2ae7-7ed9-04e4" type="selectionEntry" targetId="4e1-ea0a-853f-abbb-53fb" sortIndex="6" />
         <entryLink import="true" name="Plasma Rifle" hidden="false" id="4e1-0e37-24bc-1142-01f7" type="selectionEntry" targetId="4e1-016e-11e7-08f3-84bd" sortIndex="2">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4e1-ac2b-874a-9dad-8a90-min" includeChildSelections="false" />
@@ -14274,7 +14274,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </categoryLinks>
       <entryLinks>
         <entryLink import="true" name="Fire Warrior" hidden="false" id="4e1-aeea-b1c2-7f30-0ada" type="selectionEntry" targetId="4e1-2b78-488b-b6e4-fe60" sortIndex="1" />
-        <entryLink import="true" name="Devilfish Troop Carrier" hidden="false" id="4e1-ec2a-f3d9-a2d2-9248" type="selectionEntry" targetId="4e1-b3b0-17af-698b-03ba" sortIndex="4" />
+        <entryLink import="true" name="Devilfish Troop Carrier (4th Edition)" hidden="false" id="4e1-ec2a-f3d9-a2d2-9248" type="selectionEntry" targetId="4e1-b3b0-17af-698b-03ba" sortIndex="4" />
         <entryLink import="true" name="Photon Grenades" hidden="false" id="4e1-da0c-e8de-0e63-bd5f" type="selectionEntry" targetId="4e1-ed79-628b-9188-f3d8" sortIndex="2">
           <modifiers>
             <modifier type="increment" value="1" field="4deb-313d-6685-f48b">
@@ -14589,31 +14589,31 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
   <forceEntries>
     <forceEntry id="comb-force-tau" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-tau-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-tau-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

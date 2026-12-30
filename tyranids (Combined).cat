@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-tyranids" name="Tyranids (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry name="Hive Tyrant" id="3e0-23fb-5a5c-921c-6ebc" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hive Tyrant (3rd Edition - 2001)" id="3e0-23fb-5a5c-921c-6ebc" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-c72d-622d-b344-b304" hidden="false" primary="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -209,7 +209,7 @@
             <constraint id="3e0-cb14-37d3-9b08-c776" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Tyrant Guard Brood" id="3e0-2562-7eb8-16f1-dbd1" collective="false" hidden="false" import="true" targetId="3e0-b6f8-a570-2d0d-bc4b" type="selectionEntry" />
+            <entryLink name="Tyrant Guard Brood (3rd Edition - 2001)" id="3e0-2562-7eb8-16f1-dbd1" collective="false" hidden="false" import="true" targetId="3e0-b6f8-a570-2d0d-bc4b" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="Mutants (Self Validate)" id="3e0-bd77-5a3a-fbbf-57ba" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="true" sortIndex="5">
@@ -250,7 +250,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Tyrant Guard Brood" id="3e0-b6f8-a570-2d0d-bc4b" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tyrant Guard Brood (3rd Edition - 2001)" id="3e0-b6f8-a570-2d0d-bc4b" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -266,7 +266,7 @@
             <constraint id="3e0-6fda-4f98-eead-3599" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Tyrant Guard" id="3e0-f2a2-5078-c43e-8bf0" collective="false" defaultAmount="1,1" hidden="false" import="true" type="model">
+            <selectionEntry name="Tyrant Guard (3rd Edition - 2001)" id="3e0-f2a2-5078-c43e-8bf0" collective="false" defaultAmount="1,1" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
               </costs>
@@ -358,7 +358,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Lictors" id="3e0-dce0-4e85-7b46-b0a5" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lictors (3rd Edition - 2001)" id="3e0-dce0-4e85-7b46-b0a5" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -397,7 +397,7 @@
             </modifier>
           </modifiers>
           <selectionEntries>
-            <selectionEntry name="Lictor" id="3e0-c000-b229-d7e0-43e8" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Lictor (3rd Edition - 2001)" id="3e0-c000-b229-d7e0-43e8" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="80" />
               </costs>
@@ -445,7 +445,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Warrior Brood" id="3e0-2183-b5ee-51a1-f263" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Warrior Brood (3rd Edition - 2001)" id="3e0-2183-b5ee-51a1-f263" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -460,7 +460,7 @@
             <constraint id="3e0-d557-d486-4b62-0cf5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Warrior" id="3e0-acc7-1950-f1cd-1974" collapsible="true" collective="false" defaultAmount="1,1,1" hidden="false" import="true" type="model">
+            <selectionEntry name="Warrior (3rd Edition - 2001)" id="3e0-acc7-1950-f1cd-1974" collapsible="true" collective="false" defaultAmount="1,1,1" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="22" />
               </costs>
@@ -677,7 +677,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Genestealer Brood" id="3e0-23ce-e2e4-99d6-0d7e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Genestealer Brood (3rd Edition - 2001)" id="3e0-23ce-e2e4-99d6-0d7e" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -693,7 +693,7 @@
             <constraint id="3e0-7d2d-6361-7cf6-194c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="6" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Genestealer" id="3e0-4690-8002-554e-c550" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Genestealer (3rd Edition - 2001)" id="3e0-4690-8002-554e-c550" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="16" />
               </costs>
@@ -841,7 +841,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Termagant Brood" id="3e0-f92d-d366-4ca0-5f4a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Termagant Brood (3rd Edition - 2001)" id="3e0-f92d-d366-4ca0-5f4a" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -857,7 +857,7 @@
             <constraint id="3e0-3941-2729-7579-b85a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="8" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Termagant" id="3e0-8877-737a-1e83-be83" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Termagant (3rd Edition - 2001)" id="3e0-8877-737a-1e83-be83" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="7" />
               </costs>
@@ -906,7 +906,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Hormagaunt Brood" id="3e0-f4a8-7f8b-6899-61ff" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hormagaunt Brood (3rd Edition - 2001)" id="3e0-f4a8-7f8b-6899-61ff" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -928,7 +928,7 @@
             <constraint id="3e0-e5ca-a1ce-c9fd-89c4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="8" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Hormagaunt" id="3e0-b4e7-86fb-fb1a-6911" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Hormagaunt (3rd Edition - 2001)" id="3e0-b4e7-86fb-fb1a-6911" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -976,7 +976,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ripper Swarm" id="3e0-6d78-faad-79fd-b133" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ripper Swarm (3rd Edition - 2001)" id="3e0-6d78-faad-79fd-b133" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1002,7 +1002,7 @@
             <constraint id="3e0-7b1a-f4f6-04e4-3ab0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Ripper Swarm" id="3e0-c216-469e-c778-886b" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Ripper Swarm (3rd Edition - 2001)" id="3e0-c216-469e-c778-886b" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -1050,7 +1050,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ravener" id="3e0-da56-1de7-9711-7572" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ravener (3rd Edition - 2001)" id="3e0-da56-1de7-9711-7572" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1064,7 +1064,7 @@
             <constraint id="3e0-f30a-409f-991f-030b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Ravener" id="3e0-c5f5-0502-0bed-0cd9" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Ravener (3rd Edition - 2001)" id="3e0-c5f5-0502-0bed-0cd9" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="35" />
               </costs>
@@ -1177,7 +1177,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Gargoyle Brood" id="3e0-43f9-9623-b772-57e0" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Gargoyle Brood (3rd Edition - 2001)" id="3e0-43f9-9623-b772-57e0" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1202,7 +1202,7 @@
             <constraint id="3e0-df3f-7976-b8be-0906" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="8" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Gargoyle" id="3e0-dbc7-71f6-050c-2a0d" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Gargoyle (3rd Edition - 2001)" id="3e0-dbc7-71f6-050c-2a0d" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -1251,7 +1251,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Carnifex" id="3e0-bbfd-59b7-4ca8-e5fa" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Carnifex (3rd Edition - 2001)" id="3e0-bbfd-59b7-4ca8-e5fa" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -1405,12 +1405,12 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Zoanthropes" id="3e0-7869-3878-3862-1dfe" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Zoanthropes (3rd Edition - 2001)" id="3e0-7869-3878-3862-1dfe" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <selectionEntries>
-        <selectionEntry name="Zoanthrope" id="3e0-7089-8c4c-9b6a-14f4" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Zoanthrope (3rd Edition - 2001)" id="3e0-7089-8c4c-9b6a-14f4" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3e0-4f6c-74f4-18af-3933" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
             <constraint id="3e0-45c8-7921-f941-3554" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -1516,12 +1516,12 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Biovores" id="3e0-e799-65c1-7b1b-6a1e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Biovores (3rd Edition - 2001)" id="3e0-e799-65c1-7b1b-6a1e" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <selectionEntries>
-        <selectionEntry name="Biovore" id="3e0-cef4-64d2-cf55-2780" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Biovore (3rd Edition - 2001)" id="3e0-cef4-64d2-cf55-2780" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3e0-0bce-523e-e7a7-3492" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
             <constraint id="3e0-fb30-4498-9318-7a95" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -1649,7 +1649,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Old One Eye" id="3e0-d417-00ea-ef6e-f6fd" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Old One Eye (3rd Edition - 2001)" id="3e0-d417-00ea-ef6e-f6fd" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3e0-2e4b-7e4c-0850-70aa" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -1678,7 +1678,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Scythed Hierodule (IA)" id="3e0-f24a-bf46-43c5-9ee8" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Scythed Hierodule (IA) (3rd Edition - 2001)" id="3e0-f24a-bf46-43c5-9ee8" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="445" />
       </costs>
@@ -1719,7 +1719,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Barbed Hierodule (IA)" id="3e0-057b-ca57-e847-8a0b" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Barbed Hierodule (IA) (3rd Edition - 2001)" id="3e0-057b-ca57-e847-8a0b" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="540" />
       </costs>
@@ -1763,7 +1763,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Harridan (IA)" id="3e0-6ae9-7f32-f095-e5d6" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Harridan (IA) (3rd Edition - 2001)" id="3e0-6ae9-7f32-f095-e5d6" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="636" />
       </costs>
@@ -1819,7 +1819,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Gargoyle Brood" id="3e0-811a-796d-13e5-c764" collective="false" hidden="false" import="true" type="unit">
+        <selectionEntry name="Gargoyle Brood (3rd Edition - 2001)" id="3e0-811a-796d-13e5-c764" collective="false" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="3e0-73e5-b16b-6779-f5d8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1860,7 +1860,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Mutable Gaunt Brood" id="3e0-9c27-a7dd-097f-d8e5" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mutable Gaunt Brood (3rd Edition - 2001)" id="3e0-9c27-a7dd-097f-d8e5" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2338,7 +2338,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Mutable Ripper Swarm Brood" id="3e0-028f-e350-5be7-102c" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mutable Ripper Swarm Brood (3rd Edition - 2001)" id="3e0-028f-e350-5be7-102c" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2364,7 +2364,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
             <constraint id="3e0-5fce-39aa-789e-c5b1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Ripper Swarm" id="3e0-c570-61e0-7a5f-052c" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Ripper Swarm (3rd Edition - 2001)" id="3e0-c570-61e0-7a5f-052c" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -2622,7 +2622,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Mutable Hive Tyrant" id="3e0-dcd8-3fc8-73e4-8b73" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mutable Hive Tyrant (3rd Edition - 2001)" id="3e0-dcd8-3fc8-73e4-8b73" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="74" />
       </costs>
@@ -2966,7 +2966,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
             <constraint id="3e0-2895-54fe-5857-6fef" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Tyrant Guard Brood" id="3e0-0f10-654c-5317-f73d" collective="false" hidden="false" import="true" targetId="3e0-b6f8-a570-2d0d-bc4b" type="selectionEntry" />
+            <entryLink name="Tyrant Guard Brood (3rd Edition - 2001)" id="3e0-0f10-654c-5317-f73d" collective="false" hidden="false" import="true" targetId="3e0-b6f8-a570-2d0d-bc4b" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="Mutants (Self Validate)" id="3e0-c592-7226-e497-3584" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="true" sortIndex="4">
@@ -3028,7 +3028,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Mutable Warrior Brood" id="3e0-dcfb-1ac8-a2e3-d4a4" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mutable Warrior Brood (3rd Edition - 2001)" id="3e0-dcfb-1ac8-a2e3-d4a4" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3043,7 +3043,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
             <constraint id="3e0-e93b-76cc-fc9c-29d6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Warrior" id="3e0-e649-3bbd-bab1-72bf" collapsible="true" collective="false" defaultAmount="1,1,1" hidden="false" import="true" type="model">
+            <selectionEntry name="Warrior (3rd Edition - 2001)" id="3e0-e649-3bbd-bab1-72bf" collapsible="true" collective="false" defaultAmount="1,1,1" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="14" />
               </costs>
@@ -3548,7 +3548,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Mutable Carnifex" id="3e0-b942-c0dd-8ce7-a0a9" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mutable Carnifex (3rd Edition - 2001)" id="3e0-b942-c0dd-8ce7-a0a9" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
@@ -4817,7 +4817,7 @@ A Scythe tail gets D3 attacks at half the creature's Strength (rounding down).</
         <infoLink name="Scything Talons" id="5e2-6af4-df4f-bf27-f03a" hidden="false" targetId="5e2-a4de-9410-14a4-babd" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Hive Tyrant" id="5e3-b7df-e825-5bd8-ed62" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hive Tyrant (5th Edition)" id="5e3-b7df-e825-5bd8-ed62" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -4829,7 +4829,7 @@ A Scythe tail gets D3 attacks at half the creature's Strength (rounding down).</
         <infoLink name="Psyker" id="5e3-a463-4537-05cc-4958" hidden="false" targetId="d241-1e73-a625-ec7d" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Tyrant Guard Brood" id="5e3-aade-b354-1882-2dc2" hidden="false" import="true" type="unit">
+        <selectionEntry name="Tyrant Guard Brood (5th Edition)" id="5e3-aade-b354-1882-2dc2" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="5e3-21fe-7a20-7797-ee2d" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -4849,7 +4849,7 @@ A Scythe tail gets D3 attacks at half the creature's Strength (rounding down).</
             </profile>
           </profiles>
           <selectionEntries>
-            <selectionEntry name="Tyrant Guard" id="5e3-e9d4-2381-c58a-88fd" hidden="false" import="true" type="model">
+            <selectionEntry name="Tyrant Guard (5th Edition)" id="5e3-e9d4-2381-c58a-88fd" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e3-2b17-f4c0-6f13-082d" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e3-7de1-5ef7-19e6-1f0e" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -5200,7 +5200,7 @@ A Scythe tail gets D3 attacks at half the creature's Strength (rounding down).</
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="The Swarmlord" id="5e3-9e34-863a-97d2-500e" hidden="false" import="true" type="unit">
+    <selectionEntry name="The Swarmlord (5th Edition)" id="5e3-9e34-863a-97d2-500e" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="280" />
       </costs>
@@ -5238,7 +5238,7 @@ A Scythe tail gets D3 attacks at half the creature's Strength (rounding down).</
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Tyrant Guard Brood" id="5e3-e5f3-87b3-5185-8b98" hidden="false" import="true" type="unit">
+        <selectionEntry name="Tyrant Guard Brood (5th Edition)" id="5e3-e5f3-87b3-5185-8b98" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="5e3-2f75-afe7-f693-b2e1" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -5258,7 +5258,7 @@ A Scythe tail gets D3 attacks at half the creature's Strength (rounding down).</
             </profile>
           </profiles>
           <selectionEntries>
-            <selectionEntry name="Tyrant Guard" id="5e3-3465-61ea-7b5c-559f" hidden="false" import="true" type="model">
+            <selectionEntry name="Tyrant Guard (5th Edition)" id="5e3-3465-61ea-7b5c-559f" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e3-71ae-1507-d5b2-0d9e" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e3-58ab-5115-ed2b-951c" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -5306,7 +5306,7 @@ A Scythe tail gets D3 attacks at half the creature's Strength (rounding down).</
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Tervigon" id="5e3-0f36-b514-b951-ac09" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tervigon (5th Edition)" id="5e3-0f36-b514-b951-ac09" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -5490,7 +5490,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Tyranid Prime" id="5e3-6a43-eb42-9048-43cb" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tyranid Prime (5th Edition)" id="5e3-6a43-eb42-9048-43cb" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -5658,7 +5658,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="The Parasite of Mortrex" id="5e3-4124-cde7-60b0-84d5" hidden="false" import="true" type="unit">
+    <selectionEntry name="The Parasite of Mortrex (5th Edition)" id="5e3-4124-cde7-60b0-84d5" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -5690,7 +5690,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Ripper Swarm" id="5e3-9c15-3232-d1cd-0280" hidden="false" import="true" type="unit">
+        <selectionEntry name="Ripper Swarm (5th Edition)" id="5e3-9c15-3232-d1cd-0280" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="5e3-c491-32ec-5305-ff36-min" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-c491-32ec-5305-ff36-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -5712,12 +5712,12 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Hive Guard Brood" id="5e3-3cf9-a8f8-8d26-0ad5" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hive Guard Brood (5th Edition)" id="5e3-3cf9-a8f8-8d26-0ad5" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Instinctive Behaviour - Lurk" id="5e3-9cdf-79c2-5311-c006" hidden="false" targetId="5e3-b0d0-ba0f-5b54-513e" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Hive Guard" id="5e3-01be-53f8-6d46-1b6d" hidden="false" import="true" type="model">
+        <selectionEntry name="Hive Guard (5th Edition)" id="5e3-01be-53f8-6d46-1b6d" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-b8be-5f0d-1725-211c" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-8102-0ff8-b2d0-0442" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -5733,7 +5733,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Lictor Brood" id="5e3-69da-685f-c2f7-4be7" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lictor Brood (5th Edition)" id="5e3-69da-685f-c2f7-4be7" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Pheromone Trail" id="5e3-d7ee-a42d-90f7-daf4" hidden="false" targetId="5e3-269d-06e3-8000-220c" type="profile" />
         <infoLink name="Chameleonic Skin" id="5e3-b3db-3708-aa11-b090" hidden="false" targetId="5e3-59fd-1cf3-9413-7912" type="profile" />
@@ -5747,7 +5747,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
         <infoLink name="Stealth" id="5e3-94e4-4bcb-5402-45d9" hidden="false" targetId="8dc7-2ec3-1248-9d84" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Lictor" id="5e3-35ff-55c4-5bb0-223d" hidden="false" import="true" type="model">
+        <selectionEntry name="Lictor (5th Edition)" id="5e3-35ff-55c4-5bb0-223d" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-a733-334a-46a8-ab56" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-7f6e-471d-559f-f767" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -5761,7 +5761,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Deathleaper" id="5e3-1b9e-06be-9a2f-f69e" hidden="false" import="true" type="unit">
+    <selectionEntry name="Deathleaper (5th Edition)" id="5e3-1b9e-06be-9a2f-f69e" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -5807,9 +5807,9 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Venomthrope Brood" id="5e3-145d-c581-4dda-a684" hidden="false" import="true" type="unit">
+    <selectionEntry name="Venomthrope Brood (5th Edition)" id="5e3-145d-c581-4dda-a684" hidden="false" import="true" type="unit">
       <entryLinks>
-        <entryLink name="Mycetic Spore" id="5e3-240d-af9c-6ec1-1feb" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
+        <entryLink name="Mycetic Spore (5th Edition)" id="5e3-240d-af9c-6ec1-1feb" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
           <constraints>
             <constraint id="5e3-3bf0-d155-1dda-6871" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -5832,7 +5832,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Venomthrope" id="5e3-94a6-238e-adef-57ee" hidden="false" import="true" type="model">
+        <selectionEntry name="Venomthrope (5th Edition)" id="5e3-94a6-238e-adef-57ee" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-636d-dee2-d572-7fdb" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-ee6f-620d-9dc6-1cbd" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -5846,7 +5846,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Mycetic Spore" id="5e3-c059-7987-8ef4-3a9c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mycetic Spore (5th Edition)" id="5e3-c059-7987-8ef4-3a9c" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="40" />
       </costs>
@@ -5929,9 +5929,9 @@ A Mycetic Spore can carry a single unit of up to 20 infantry models or a single 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Zoanthrope Brood" id="5e3-6adf-75d3-9773-652c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Zoanthrope Brood (5th Edition)" id="5e3-6adf-75d3-9773-652c" hidden="false" import="true" type="unit">
       <entryLinks>
-        <entryLink name="Mycetic Spore" id="5e3-74fc-1536-e31d-81ab" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
+        <entryLink name="Mycetic Spore (5th Edition)" id="5e3-74fc-1536-e31d-81ab" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
           <constraints>
             <constraint id="5e3-b10e-6fa4-e996-be29" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -5944,7 +5944,7 @@ A Mycetic Spore can carry a single unit of up to 20 infantry models or a single 
         <infoLink name="Shadow in the Warp" id="5e3-dcb0-a2f9-4d2d-6f3b" hidden="false" targetId="5e3-90e3-72fc-385a-b619" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Zoanthrope" id="5e3-a5cc-7500-e529-c2ca" hidden="false" import="true" type="model">
+        <selectionEntry name="Zoanthrope (5th Edition)" id="5e3-a5cc-7500-e529-c2ca" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-78d3-8f6c-886e-46f9" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-1d76-8943-da17-897d" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -5961,12 +5961,12 @@ A Mycetic Spore can carry a single unit of up to 20 infantry models or a single 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="The Doom of Malan'tai" id="5e3-be4b-26de-f016-d121" hidden="false" import="true" type="unit">
+    <selectionEntry name="The Doom of Malan'tai (5th Edition)" id="5e3-be4b-26de-f016-d121" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
       <entryLinks>
-        <entryLink name="Mycetic Spore" id="5e3-905a-3740-e041-526c" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
+        <entryLink name="Mycetic Spore (5th Edition)" id="5e3-905a-3740-e041-526c" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
           <constraints>
             <constraint id="5e3-e65f-cf4b-2393-c3c2" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -6011,9 +6011,9 @@ After this power has been used, but before any additional Wounds are gained due 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Pyrovore Brood" id="5e3-82a3-852f-7b1e-b597" hidden="false" import="true" type="unit">
+    <selectionEntry name="Pyrovore Brood (5th Edition)" id="5e3-82a3-852f-7b1e-b597" hidden="false" import="true" type="unit">
       <entryLinks>
-        <entryLink name="Mycetic Spore" id="5e3-87cb-1e0f-1ce5-9749" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
+        <entryLink name="Mycetic Spore (5th Edition)" id="5e3-87cb-1e0f-1ce5-9749" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
           <constraints>
             <constraint id="5e3-33e4-0e28-6111-3a94" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -6034,7 +6034,7 @@ After this power has been used, but before any additional Wounds are gained due 
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Pyrovore" id="5e3-6d13-b58e-0149-4c24" hidden="false" import="true" type="model">
+        <selectionEntry name="Pyrovore (5th Edition)" id="5e3-6d13-b58e-0149-4c24" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-e221-51d0-5769-02cc" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-069f-9672-77de-9db2" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -6048,7 +6048,7 @@ After this power has been used, but before any additional Wounds are gained due 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Ymgarl Genestealer Brood" id="5e3-e617-087f-8fcf-0ec3" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ymgarl Genestealer Brood (5th Edition)" id="5e3-e617-087f-8fcf-0ec3" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Brood Telepathy" id="5e3-9721-a010-1964-976f" hidden="false" targetId="5e3-4d6c-98fb-0e8b-b1a1" type="profile" />
         <infoLink name="Rending Claws" id="5e3-a483-39f8-0173-81d3" hidden="false" targetId="5e3-b14f-e98f-bb94-e63f" type="profile" />
@@ -6077,7 +6077,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Ymgarl Genestealer" id="5e3-3f7a-e329-6cf4-5c87" hidden="false" import="true" type="model">
+        <selectionEntry name="Ymgarl Genestealer (5th Edition)" id="5e3-3f7a-e329-6cf4-5c87" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-6920-f582-d303-c809" field="selections" scope="parent" shared="true" type="min" value="5" />
             <constraint id="5e3-8cfa-01dc-1910-9931" field="selections" scope="parent" shared="true" type="max" value="10" />
@@ -6091,9 +6091,9 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Tyranid Warrior Brood" id="5e3-a5b4-8db3-10f6-d26f" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tyranid Warrior Brood (5th Edition)" id="5e3-a5b4-8db3-10f6-d26f" hidden="false" import="true" type="unit">
       <entryLinks>
-        <entryLink name="Mycetic Spore" id="5e3-8557-4258-e8c6-8029" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
+        <entryLink name="Mycetic Spore (5th Edition)" id="5e3-8557-4258-e8c6-8029" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
           <constraints>
             <constraint id="5e3-820f-abfb-ccc2-ac0a" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -6110,7 +6110,7 @@ Protective Carapace: +1 to Toughness</characteristic>
             <constraint id="5e3-6d38-dba2-607e-8cd0" field="selections" scope="self" shared="true" type="max" value="9" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Tyranid Warrior" id="5e3-1ece-5ef0-4057-e424" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Tyranid Warrior (5th Edition)" id="5e3-1ece-5ef0-4057-e424" defaultAmount="3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
               </costs>
@@ -6249,7 +6249,7 @@ Protective Carapace: +1 to Toughness</characteristic>
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Tyranid Warrior Gunner" id="5e3-0387-649d-6433-3283" hidden="false" import="true" type="model">
+            <selectionEntry name="Tyranid Warrior Gunner (5th Edition)" id="5e3-0387-649d-6433-3283" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e3-97e9-a044-c856-52dd" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -6374,9 +6374,9 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Genestealer Brood" id="5e3-8033-7f5c-2617-d04c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Genestealer Brood (5th Edition)" id="5e3-8033-7f5c-2617-d04c" hidden="false" import="true" type="unit">
       <entryLinks>
-        <entryLink name="Mycetic Spore" id="5e3-4a94-9b25-3862-efed" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
+        <entryLink name="Mycetic Spore (5th Edition)" id="5e3-4a94-9b25-3862-efed" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
           <constraints>
             <constraint id="5e3-8a7c-553e-4455-a7bd" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -6396,7 +6396,7 @@ Protective Carapace: +1 to Toughness</characteristic>
             <constraint id="5e3-cb21-0f84-001a-7a25" field="selections" scope="self" shared="true" type="max" value="20" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Genestealer" id="5e3-0dc9-4216-acfc-1cff" hidden="false" import="true" type="model">
+            <selectionEntry name="Genestealer (5th Edition)" id="5e3-0dc9-4216-acfc-1cff" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="14" />
               </costs>
@@ -6443,7 +6443,7 @@ Protective Carapace: +1 to Toughness</characteristic>
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Broodlord" id="5e3-439f-071b-21e1-d3de" hidden="false" import="true" type="model">
+            <selectionEntry name="Broodlord (5th Edition)" id="5e3-439f-071b-21e1-d3de" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e3-be3f-c576-8058-b216" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -6500,14 +6500,14 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Termagant Brood" id="5e3-4fed-36d0-39a8-e477" hidden="false" import="true" type="unit">
+    <selectionEntry name="Termagant Brood (5th Edition)" id="5e3-4fed-36d0-39a8-e477" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Claws and Teeth" id="5e3-04f2-e39c-98e5-114a" hidden="false" targetId="5e3-7c9d-9e0a-cc00-defb" type="profile" />
         <infoLink name="Move Through Cover" id="5e3-2a0a-2591-1a6d-1bca" hidden="false" targetId="25f7-501a-6b03-6c3b" type="profile" />
         <infoLink name="Instinctive Behaviour - Lurk" id="5e3-d197-a7da-7a3b-f763" hidden="false" targetId="5e3-b0d0-ba0f-5b54-513e" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Termagant" id="5e3-3d92-e7ed-f2ea-b68c" hidden="false" import="true" type="model">
+        <selectionEntry name="Termagant (5th Edition)" id="5e3-3d92-e7ed-f2ea-b68c" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-154b-e15f-dd82-d207" field="selections" scope="parent" shared="true" type="min" value="10" />
             <constraint id="5e3-8af1-40bf-7f21-ce0d" field="selections" scope="parent" shared="true" type="max" value="30" />
@@ -6600,7 +6600,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       <selectionEntryGroups>
         <selectionEntryGroup name="For Every Termagant Brood included in your army, you can include one Tervigon as a Troop choice." id="5e3-9689-b1fd-626a-c2e3" hidden="false">
           <entryLinks>
-            <entryLink name="Tervigon" id="5e3-4df7-1bff-2145-f3a6" hidden="false" import="true" targetId="5e3-0f36-b514-b951-ac09" type="selectionEntry">
+            <entryLink name="Tervigon (5th Edition)" id="5e3-4df7-1bff-2145-f3a6" hidden="false" import="true" targetId="5e3-0f36-b514-b951-ac09" type="selectionEntry">
               <categoryLinks>
                 <categoryLink name="Troops" id="5e3-fd93-6fed-d697-67cd" primary="true" targetId="comb-5e-default-category" />
               </categoryLinks>
@@ -6612,7 +6612,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntryGroup>
         <selectionEntryGroup name="If the brood consists of 20 models or less, you may take" id="5e3-600f-904b-3579-3d76" hidden="false">
           <entryLinks>
-            <entryLink name="Mycetic Spore" id="5e3-f759-850e-4509-71cd" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
+            <entryLink name="Mycetic Spore (5th Edition)" id="5e3-f759-850e-4509-71cd" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
               <constraints>
                 <constraint id="5e3-3926-d0d0-6bc0-4de4" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -6636,7 +6636,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Hormagaunt Brood" id="5e3-c1ea-33fd-b106-ab15" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hormagaunt Brood (5th Edition)" id="5e3-c1ea-33fd-b106-ab15" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Scything Talons" id="5e3-4d76-77ec-4079-cc2c" hidden="false" targetId="5e3-4142-8bec-e73c-f7b7" type="profile" />
         <infoLink name="Instinctive Behaviour - Feed" id="5e3-a6bf-8032-8016-285e" hidden="false" targetId="5e3-033b-00cf-e0e1-c66c" type="profile" />
@@ -6651,7 +6651,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Hormagaunt" id="5e3-116e-512c-87e6-d7dd" hidden="false" import="true" type="model">
+        <selectionEntry name="Hormagaunt (5th Edition)" id="5e3-116e-512c-87e6-d7dd" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-ef60-2031-c005-0bf9" field="selections" scope="parent" shared="true" type="min" value="10" />
             <constraint id="5e3-0eaf-2d2a-b354-28fe" field="selections" scope="parent" shared="true" type="max" value="30" />
@@ -6695,7 +6695,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       <selectionEntryGroups>
         <selectionEntryGroup name="If the brood consists of 20 models or less you may take" id="5e3-2fbd-a64e-16f5-f034" hidden="false">
           <entryLinks>
-            <entryLink name="Mycetic Spore" id="5e3-d849-0dca-9b96-8723" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
+            <entryLink name="Mycetic Spore (5th Edition)" id="5e3-d849-0dca-9b96-8723" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
               <constraints>
                 <constraint id="5e3-7a8a-025c-e505-46cc" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -6704,7 +6704,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ripper Swarm Brood" id="5e3-9a92-7c07-f170-c3a9" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ripper Swarm Brood (5th Edition)" id="5e3-9a92-7c07-f170-c3a9" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Swarm" id="5e3-e14e-0f54-18f2-ec3a" hidden="false" targetId="d74e-1928-0d91-b80a" type="rule" />
         <infoLink name="Claws and Teeth" id="5e3-31c6-8797-0cf7-ca8a" hidden="false" targetId="5e3-7c9d-9e0a-cc00-defb" type="profile" />
@@ -6787,7 +6787,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Tyranid Shrikes" id="5e3-0189-36bf-3860-ac9c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tyranid Shrikes (5th Edition)" id="5e3-0189-36bf-3860-ac9c" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e3-f92b-40a2-e1e5-64ab" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Wings" id="5e3-288a-c65e-397e-3206" hidden="false" targetId="5e3-4b5c-7fa6-cbb6-81a9" type="profile" />
@@ -6801,7 +6801,7 @@ Protective Carapace: +1 to Toughness</characteristic>
             <constraint id="5e3-f75d-477d-fc48-9374" field="selections" scope="self" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Shrike" id="5e3-41ee-d775-3071-477b" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Shrike (5th Edition)" id="5e3-41ee-d775-3071-477b" defaultAmount="3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
               </costs>
@@ -7031,7 +7031,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ravener Brood" id="5e3-9590-5821-44fe-6866" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ravener Brood (5th Edition)" id="5e3-9590-5821-44fe-6866" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Acute Senses" id="5e3-9a16-dfbc-3b4f-66a8" hidden="false" targetId="253f-bb05-f8fd-fffd" type="profile" />
         <infoLink name="Deep Strike" id="5e3-06e8-ce23-7ca0-9fbe" hidden="false" targetId="a4d9-aab7-6c66-e4da" type="profile" />
@@ -7123,7 +7123,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Sky-slasher Swarm Brood" id="5e3-8f63-c6fc-d36b-9e6a" hidden="false" import="true" type="unit">
+    <selectionEntry name="Sky-slasher Swarm Brood (5th Edition)" id="5e3-8f63-c6fc-d36b-9e6a" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Swarm" id="5e3-037c-adbb-49ba-ae38" hidden="false" targetId="d74e-1928-0d91-b80a" type="rule" />
         <infoLink name="Claws and Teeth" id="5e3-6125-59fa-68f2-4db5" hidden="false" targetId="5e3-7c9d-9e0a-cc00-defb" type="profile" />
@@ -7140,7 +7140,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Sky-slasher Swarm" id="5e3-ad7e-2dc5-d2b2-5a0b" hidden="false" import="true" type="model">
+        <selectionEntry name="Sky-slasher Swarm (5th Edition)" id="5e3-ad7e-2dc5-d2b2-5a0b" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-1398-0d48-8e76-d913" field="selections" scope="parent" shared="true" type="min" value="3" />
             <constraint id="5e3-0c4a-8e4e-dcbe-bd8e" field="selections" scope="parent" shared="true" type="min" value="9" />
@@ -7193,7 +7193,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Gargoyle Brood" id="5e3-a3fe-0404-a74f-efdc" hidden="false" import="true" type="unit">
+    <selectionEntry name="Gargoyle Brood (5th Edition)" id="5e3-a3fe-0404-a74f-efdc" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e3-1595-658b-ece9-c14f" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Claws and Teeth" id="5e3-5175-3166-afb0-f8e5" hidden="false" targetId="5e3-7c9d-9e0a-cc00-defb" type="profile" />
@@ -7209,7 +7209,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Gargoyle" id="5e3-1320-4408-c845-cb29" hidden="false" import="true" type="model">
+        <selectionEntry name="Gargoyle (5th Edition)" id="5e3-1320-4408-c845-cb29" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-1a05-f5ed-2d0b-bb6e" field="selections" scope="parent" shared="true" type="min" value="10" />
             <constraint id="5e3-4ef6-ace1-0d14-8e68" field="selections" scope="parent" shared="true" type="max" value="30" />
@@ -7251,7 +7251,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Harpy" id="5e3-640e-1695-a3e4-8fa6" hidden="false" import="true" type="unit">
+    <selectionEntry name="Harpy (5th Edition)" id="5e3-640e-1695-a3e4-8fa6" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -7366,7 +7366,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Spore Mine Cluster" id="5e3-3a5f-ff5d-a0c5-1456" hidden="false" import="true" type="unit">
+    <selectionEntry name="Spore Mine Cluster (5th Edition)" id="5e3-3a5f-ff5d-a0c5-1456" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Living Bomb" id="5e3-79c3-81bf-e2bc-7162" hidden="false" targetId="5e3-d421-bc38-3f2d-7fee" type="profile" />
       </infoLinks>
@@ -7378,7 +7378,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Spore Mines" id="5e3-29d5-9093-fad9-3aa7" hidden="false" import="true" type="model">
+        <selectionEntry name="Spore Mines (5th Edition)" id="5e3-29d5-9093-fad9-3aa7" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-9cc0-ce85-b2cf-42c7" field="selections" scope="parent" shared="true" type="min" value="3" />
             <constraint id="5e3-22cd-699c-e04f-fb45" field="selections" scope="parent" shared="true" type="max" value="6" />
@@ -7392,7 +7392,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Carnifex Brood" id="5e3-72b2-b527-e277-7cfc" hidden="false" import="true" type="unit">
+    <selectionEntry name="Carnifex Brood (5th Edition)" id="5e3-72b2-b527-e277-7cfc" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Living Battering Ram" id="5e3-020b-3817-6785-c7e8" hidden="false" targetId="5e3-1cf6-a779-a032-78d5" type="profile" />
         <infoLink name="Monstrous Creature" id="5e3-62e9-cfe9-cb01-4777" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
@@ -7400,7 +7400,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         <infoLink name="Fearless" id="5e3-b528-0614-d4d6-72c7" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Carnifex" id="5e3-7589-0b93-e6ea-3000" hidden="false" import="true" type="model">
+        <selectionEntry name="Carnifex (5th Edition)" id="5e3-7589-0b93-e6ea-3000" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-fc02-8eec-ef11-bfb4" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-2632-6320-158e-767c" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -7548,7 +7548,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       <selectionEntryGroups>
         <selectionEntryGroup name="If the brood consists of a single Carnifex it may take a Mycetic Spore" id="5e3-5818-9129-2184-fd83" hidden="false">
           <entryLinks>
-            <entryLink name="Mycetic Spore" id="5e3-6ab5-1aaa-1be4-a99f" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
+            <entryLink name="Mycetic Spore (5th Edition)" id="5e3-6ab5-1aaa-1be4-a99f" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
               <constraints>
                 <constraint id="5e3-9236-27bf-b65f-4e43" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -7557,7 +7557,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Old One Eye" id="5e3-6f8a-5d1d-1440-5c0f" hidden="false" import="true" type="unit">
+    <selectionEntry name="Old One Eye (5th Edition)" id="5e3-6f8a-5d1d-1440-5c0f" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="260" />
       </costs>
@@ -7588,7 +7588,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Biovore Brood" id="5e3-ba3e-4974-c2a3-5590" hidden="false" import="true" type="unit">
+    <selectionEntry name="Biovore Brood (5th Edition)" id="5e3-ba3e-4974-c2a3-5590" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Claws and Teeth" id="5e3-27e1-b171-8a02-e0f0" hidden="false" targetId="5e3-7c9d-9e0a-cc00-defb" type="profile" />
         <infoLink name="Spore Mine Launcher" id="5e3-5c5f-855a-0b7d-6362" hidden="false" targetId="5e3-4950-2dbf-7422-e7c5" type="profile" />
@@ -7597,7 +7597,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         <infoLink name="Spore Mine" id="5e3-230b-390d-b983-40cc" hidden="false" targetId="5e3-f0bf-63c7-ed8d-4464" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Biovore" id="5e3-5d21-e7c3-103c-a0ee" hidden="false" import="true" type="model">
+        <selectionEntry name="Biovore (5th Edition)" id="5e3-5d21-e7c3-103c-a0ee" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-d079-5c07-b2db-08fc" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-a50f-79dc-5ef3-488e" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -7611,7 +7611,7 @@ Protective Carapace: +1 to Toughness</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Trygon" id="5e3-998f-bf31-8ab5-b716" hidden="false" import="true" type="unit">
+    <selectionEntry name="Trygon (5th Edition)" id="5e3-998f-bf31-8ab5-b716" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Monstrous Creature" id="5e3-cc09-ecb0-89a1-9e27" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
         <infoLink name="Bio-electric Pulse" id="5e3-0ffd-d40a-0483-44df" hidden="false" targetId="5e3-504c-d63e-269f-1d4a" type="profile" />
@@ -7638,7 +7638,7 @@ After the Trygon has emerged, mark the position under the creature's base with a
             <constraint id="5e3-4e53-72a8-4d51-66d1-max" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Trygon" id="5e3-bf1c-a237-4f26-84b1" hidden="false" import="true" type="model">
+            <selectionEntry name="Trygon (5th Edition)" id="5e3-bf1c-a237-4f26-84b1" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e3-5283-b2b7-08fb-f285" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -7650,7 +7650,7 @@ After the Trygon has emerged, mark the position under the creature's base with a
                 <infoLink name="Instinctive Behaviour - Feed" id="5e3-22e6-20c0-b724-e2a4" hidden="false" targetId="5e3-033b-00cf-e0e1-c66c" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Trygon Prime" id="5e3-dca3-c410-acdf-da93" hidden="false" import="true" type="model">
+            <selectionEntry name="Trygon Prime (5th Edition)" id="5e3-dca3-c410-acdf-da93" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e3-165b-5494-89fa-4a06" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -7705,7 +7705,7 @@ After the Trygon has emerged, mark the position under the creature's base with a
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Mawloc" id="5e3-482d-fbbb-5430-df9d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mawloc (5th Edition)" id="5e3-482d-fbbb-5430-df9d" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -7773,7 +7773,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Tyrannofex" id="5e3-47b8-e3a1-9068-de42" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tyrannofex (5th Edition)" id="5e3-47b8-e3a1-9068-de42" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -7918,7 +7918,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Norn Emmisary" id="5e3-4e5a-e0a5-11b7-6098" hidden="false" import="true" type="unit">
+    <selectionEntry name="Norn Emmisary (5th Edition)" id="5e3-4e5a-e0a5-11b7-6098" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="210" />
       </costs>
@@ -7996,7 +7996,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Norn Assimilator" id="5e3-e028-0196-a332-1a08" hidden="false" import="true" type="unit">
+    <selectionEntry name="Norn Assimilator (5th Edition)" id="5e3-e028-0196-a332-1a08" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -8018,7 +8018,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Barbgaunt Brood" id="5e3-35ce-75e3-12a8-f579" hidden="false" import="true" type="unit">
+    <selectionEntry name="Barbgaunt Brood (5th Edition)" id="5e3-35ce-75e3-12a8-f579" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Homebrew" id="5e3-dada-857e-f375-90bb" primary="false" targetId="df0c-6e22-d859-7f22" />
       </categoryLinks>
@@ -8101,13 +8101,13 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Exocrine Brood" id="5e3-2cce-e1b5-d622-af70" hidden="false" import="true" type="unit">
+    <selectionEntry name="Exocrine Brood (5th Edition)" id="5e3-2cce-e1b5-d622-af70" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Instinctive Behaviour - Lurk" id="5e3-c3ef-524e-7c6a-8b3a" hidden="false" targetId="5e3-b0d0-ba0f-5b54-513e" type="profile" />
         <infoLink name="Monstrous Creature" id="5e3-908a-4ce4-15f9-b1eb" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Exocrine" id="5e3-42e7-4f51-cf8b-25f1" hidden="false" import="true" type="model">
+        <selectionEntry name="Exocrine (5th Edition)" id="5e3-42e7-4f51-cf8b-25f1" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-b05a-d373-0f30-90ba" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-a259-7354-080b-5dcf" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -8123,7 +8123,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Haruspex Brood" id="5e3-6fa3-901c-ff96-9d70" hidden="false" import="true" type="unit">
+    <selectionEntry name="Haruspex Brood (5th Edition)" id="5e3-6fa3-901c-ff96-9d70" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Monstrous Creature" id="5e3-6560-bbfb-ee14-c817" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
         <infoLink name="Instinctive Behaviour - Feed" id="5e3-7e5f-a4dc-b650-8794" hidden="false" targetId="5e3-033b-00cf-e0e1-c66c" type="profile" />
@@ -8136,7 +8136,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Haruspex" id="5e3-334b-997d-eb76-495e" hidden="false" import="true" type="model">
+        <selectionEntry name="Haruspex (5th Edition)" id="5e3-334b-997d-eb76-495e" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-b475-2529-dd66-0834" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-067c-7864-c67f-8aeb" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -8151,14 +8151,14 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Maleceptor Brood" id="5e3-c402-878a-7ff1-ce46" hidden="false" import="true" type="unit">
+    <selectionEntry name="Maleceptor Brood (5th Edition)" id="5e3-c402-878a-7ff1-ce46" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Synapse Creature" id="5e3-b467-21d2-ea7a-d787" hidden="false" targetId="5e3-c532-63f6-20dd-0d6f" type="profile" />
         <infoLink name="Shadow in the Warp" id="5e3-1c9c-d654-76ea-b4ff" hidden="false" targetId="5e3-90e3-72fc-385a-b619" type="profile" />
         <infoLink name="Monstrous Creature" id="5e3-2596-30d0-6c1a-e211" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Maleceptor" id="5e3-5f63-9869-c62d-b8c0" hidden="false" import="true" type="model">
+        <selectionEntry name="Maleceptor (5th Edition)" id="5e3-5f63-9869-c62d-b8c0" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-94f2-e2e2-4fa2-219c" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-5f9d-3dc2-c02b-93bd" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -8174,7 +8174,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Neurogaunt Brood" id="5e3-c944-e22d-1fd0-37ef" hidden="false" import="true" type="unit">
+    <selectionEntry name="Neurogaunt Brood (5th Edition)" id="5e3-c944-e22d-1fd0-37ef" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Move Through Cover" id="5e3-f72f-b2e1-02ee-0615" hidden="false" targetId="25f7-501a-6b03-6c3b" type="profile" />
       </infoLinks>
@@ -8256,7 +8256,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Neurolictor Brood" id="5e3-4a3c-e287-30dc-755b" hidden="false" import="true" type="unit">
+    <selectionEntry name="Neurolictor Brood (5th Edition)" id="5e3-4a3c-e287-30dc-755b" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Chameleonic Skin" id="5e3-d161-3a09-40d7-fec8" hidden="false" targetId="5e3-59fd-1cf3-9413-7912" type="profile" />
         <infoLink name="Rending Claws" id="5e3-a868-8843-a497-c054" hidden="false" targetId="5e3-b14f-e98f-bb94-e63f" type="profile" />
@@ -8276,7 +8276,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Neurolictor" id="5e3-1676-4563-ce8a-aec4" hidden="false" import="true" type="model">
+        <selectionEntry name="Neurolictor (5th Edition)" id="5e3-1676-4563-ce8a-aec4" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e3-cd45-5dfd-9c1c-110f" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e3-8785-2fb4-f4e2-0521" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -8290,7 +8290,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Neurotyrant" id="5e3-5cca-d39e-cecd-f232" hidden="false" import="true" type="unit">
+    <selectionEntry name="Neurotyrant (5th Edition)" id="5e3-5cca-d39e-cecd-f232" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -8318,7 +8318,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Tyrant Guard Brood" id="5e3-6184-1df1-aa82-5820" hidden="false" import="true" type="unit">
+        <selectionEntry name="Tyrant Guard Brood (5th Edition)" id="5e3-6184-1df1-aa82-5820" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="5e3-94d0-c615-95bf-42b8" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -8338,7 +8338,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
             </profile>
           </profiles>
           <selectionEntries>
-            <selectionEntry name="Tyrant Guard" id="5e3-0ce5-da73-9882-c865" hidden="false" import="true" type="model">
+            <selectionEntry name="Tyrant Guard (5th Edition)" id="5e3-0ce5-da73-9882-c865" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e3-05f6-5796-48fd-ffc5" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e3-fecf-897d-a77f-6aed" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -8534,7 +8534,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Psychophage Brood" id="5e3-9ba9-0692-ac2c-bb78" hidden="false" import="true" type="unit">
+    <selectionEntry name="Psychophage Brood (5th Edition)" id="5e3-9ba9-0692-ac2c-bb78" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Monstrous Creature" id="5e3-46a5-6963-e7a7-72a6" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
         <infoLink name="Feel No Pain" id="5e3-e72d-5944-5ddc-2a27" hidden="false" targetId="d22d-ca74-1014-8212" type="profile" />
@@ -8586,7 +8586,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Toxicrene Brood" id="5e3-3874-46da-2f62-2da3" hidden="false" import="true" type="unit">
+    <selectionEntry name="Toxicrene Brood (5th Edition)" id="5e3-3874-46da-2f62-2da3" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Monstrous Creature" id="5e3-e255-c7fb-4de1-412c" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
         <infoLink name="Instinctive Behaviour - Feed" id="5e3-870c-8558-6a7c-006c" hidden="false" targetId="5e3-033b-00cf-e0e1-c66c" type="profile" />
@@ -10515,7 +10515,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Tyrant Guard Retinue" id="4e1-9608-95b3-c2c9-be1c" hidden="false" import="true" type="unit">
+        <selectionEntry name="Tyrant Guard Retinue (4th Edition)" id="4e1-9608-95b3-c2c9-be1c" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="4e1-23b8-5614-1fda-f003" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -10907,7 +10907,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Genestealer Retinue" id="4e1-4e71-dd1a-5ea3-f5aa" hidden="false" import="true" type="unit">
+        <selectionEntry name="Genestealer Retinue (4th Edition)" id="4e1-4e71-dd1a-5ea3-f5aa" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="4e1-00dc-42f6-4a50-f6ef-min" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1" />
             <constraint id="4e1-00dc-42f6-4a50-f6ef-max" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
@@ -13044,7 +13044,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Tyrant Guard Retinue" id="5e2-f7e4-b127-dfb8-90be" defaultAmount="0" hidden="false" import="true" type="unit">
+        <selectionEntry name="Tyrant Guard Retinue (3rd Edition - 3rd Ed codex)" id="5e2-f7e4-b127-dfb8-90be" defaultAmount="0" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="5e2-c210-bcc0-1c22-a4a0" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -17012,7 +17012,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
     </entryLink>
     <entryLink name="Custom Content (5th Edition)" id="5e3-0dac-8535-ce50-f5a9" hidden="false" import="true" targetId="f04b-cec3-c568-abd9" type="selectionEntry" />
-    <entryLink id="3eL4-5a3e-ebf6-ba08-dc86" name="Hive Tyrant" hidden="true" collective="false" import="true" targetId="3e0-23fb-5a5c-921c-6ebc" type="selectionEntry">
+    <entryLink id="3eL4-5a3e-ebf6-ba08-dc86" name="Hive Tyrant (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-23fb-5a5c-921c-6ebc" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="3eL4-9b77-f196-88b0-54b4" value="0">
           <conditions>
@@ -17031,7 +17031,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-b8b5-e96a-16dc-3061" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-a446-2375-210c-7a78" name="Warrior Brood" hidden="true" collective="false" import="true" targetId="3e0-2183-b5ee-51a1-f263" type="selectionEntry">
+    <entryLink id="3eL4-a446-2375-210c-7a78" name="Warrior Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-2183-b5ee-51a1-f263" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-d7d4-36ac-5cbe-0e5f" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17040,7 +17040,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-c1f9-1a52-8910-79a1" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-6063-9d53-813d-f029" name="Warrior Brood" hidden="true" collective="false" import="true" targetId="3e0-2183-b5ee-51a1-f263" type="selectionEntry">
+    <entryLink id="3eL4-6063-9d53-813d-f029" name="Warrior Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-2183-b5ee-51a1-f263" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-b67e-d8c3-395b-e524" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17049,7 +17049,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-87b2-7706-eb22-4a08" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-affb-2b8b-a2b0-4b72" name="Lictors" hidden="true" collective="false" import="true" targetId="3e0-dce0-4e85-7b46-b0a5" type="selectionEntry">
+    <entryLink id="3eL4-affb-2b8b-a2b0-4b72" name="Lictors (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-dce0-4e85-7b46-b0a5" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-9515-e499-aff7-fea2" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17058,7 +17058,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-4a49-4fb5-32a0-7f81" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-6d3f-6c8b-f07a-2082" name="Hormagant Brood" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
+    <entryLink id="3eL4-6d3f-6c8b-f07a-2082" name="Hormagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-cbd3-03b0-9555-3a05" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17067,7 +17067,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-4d8d-6f1b-67d7-1553" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-8ea3-248d-9666-7986" name="Termagant Brood" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
+    <entryLink id="3eL4-8ea3-248d-9666-7986" name="Termagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-517e-6649-9a5b-d93a" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17076,7 +17076,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-9f7c-1b3f-f7c8-8f08" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-735c-05e2-bdd6-e3ed" name="Genestealer Brood" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
+    <entryLink id="3eL4-735c-05e2-bdd6-e3ed" name="Genestealer Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-6669-22af-b1c6-be90" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17085,7 +17085,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-8bd9-2960-b070-6fea" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-7639-82fd-2d39-366e" name="Gargoyle Brood" hidden="true" collective="false" import="true" targetId="3e0-43f9-9623-b772-57e0" type="selectionEntry">
+    <entryLink id="3eL4-7639-82fd-2d39-366e" name="Gargoyle Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-43f9-9623-b772-57e0" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-9c9e-cb7e-2fd4-f4d8" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17094,7 +17094,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-e938-d942-cb05-6190" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-9e18-2590-e96f-8b64" name="Ravener" hidden="true" collective="false" import="true" targetId="3e0-da56-1de7-9711-7572" type="selectionEntry">
+    <entryLink id="3eL4-9e18-2590-e96f-8b64" name="Ravener (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-da56-1de7-9711-7572" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL4-f06b-5ba4-89dd-9235" type="max" />
       </constraints>
@@ -17106,7 +17106,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-a5ee-43fe-9e95-216d" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-06de-09e7-7f7a-58f2" name="Zoanthropes" hidden="true" collective="false" import="true" targetId="3e0-7869-3878-3862-1dfe" type="selectionEntry">
+    <entryLink id="3eL4-06de-09e7-7f7a-58f2" name="Zoanthropes (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-7869-3878-3862-1dfe" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL4-1b53-e1d4-7151-8164" type="max" />
       </constraints>
@@ -17118,7 +17118,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-1598-dc6a-6fd4-c9c0" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-ff52-e802-b300-a736" name="Carnifex" hidden="true" collective="false" import="true" targetId="3e0-bbfd-59b7-4ca8-e5fa" type="selectionEntry">
+    <entryLink id="3eL4-ff52-e802-b300-a736" name="Carnifex (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-bbfd-59b7-4ca8-e5fa" type="selectionEntry">
       <modifiers>
         <modifier type="decrement" field="3eL4-6b6d-2d66-b8d6-d7fb" value="1">
           <repeats>
@@ -17137,7 +17137,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-d260-ece5-6596-164d" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-4734-1bc5-5a58-55e7" name="Mutable Carnifex" hidden="true" collective="false" import="true" targetId="3e0-b942-c0dd-8ce7-a0a9" type="selectionEntry">
+    <entryLink id="3eL4-4734-1bc5-5a58-55e7" name="Mutable Carnifex (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-b942-c0dd-8ce7-a0a9" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditions>
@@ -17161,7 +17161,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-09f9-1004-a794-012c" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-1e68-0d05-4638-7221" name="Mutable Hive Tyrant" hidden="true" collective="false" import="true" targetId="3e0-dcd8-3fc8-73e4-8b73" type="selectionEntry">
+    <entryLink id="3eL4-1e68-0d05-4638-7221" name="Mutable Hive Tyrant (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-dcd8-3fc8-73e4-8b73" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditions>
@@ -17185,7 +17185,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-6fdf-2dfb-088a-74ba" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-57d9-3f22-1899-b9c4" name="Mutable Warrior Brood" hidden="true" collective="false" import="true" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink id="3eL4-57d9-3f22-1899-b9c4" name="Mutable Warrior Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditions>
@@ -17202,7 +17202,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
       <comment>HQ</comment>
     </entryLink>
-    <entryLink id="3eL4-871b-4275-fb1f-aa09" name="Mutable Guant Brood" hidden="true" collective="false" import="true" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
+    <entryLink id="3eL4-871b-4275-fb1f-aa09" name="Mutable Guant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditions>
@@ -17220,7 +17220,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       <comment>Troops</comment>
     </entryLink>
     <entryLink id="3eL4-4b46-b607-d593-5ff8" name="Custom Hive Fleet" hidden="true" collective="false" import="true" targetId="3e0-af8c-3313-5a1c-fa4e" type="selectionEntry" />
-    <entryLink id="3eL4-4f27-4f76-728a-6251" name="Genestealer Brood" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
+    <entryLink id="3eL4-4f27-4f76-728a-6251" name="Genestealer Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-b951-92ff-2f53-e8d3" name="Ferocious" hidden="false" targetId="3e0-b131-2f3f-d5c2-700b" type="rule" />
         <infoLink id="3eL4-2006-ce0b-c673-c76f" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17230,7 +17230,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-b3d8-55aa-05c3-f986" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-e538-6068-45a4-a68a" name="Genestealer Brood" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
+    <entryLink id="3eL4-e538-6068-45a4-a68a" name="Genestealer Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-90f9-74ec-140a-9c23" name="Without Number!" hidden="false" targetId="3e0-c933-82a4-d069-b937" type="rule" />
         <infoLink id="3eL4-3b2d-34d1-7f56-6ae5" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17240,7 +17240,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-9f40-45d4-a764-e350" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-4cf2-4250-c8ff-cda4" name="Termagant Brood" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
+    <entryLink id="3eL4-4cf2-4250-c8ff-cda4" name="Termagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-11c0-8512-474b-e21b" name="Ferocious" hidden="false" targetId="3e0-b131-2f3f-d5c2-700b" type="rule" />
         <infoLink id="3eL4-0449-ab3e-b8c2-bb59" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17250,7 +17250,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-e9e7-ebcb-b84d-d72b" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-80b8-28a5-8eda-d343" name="Termagant Brood" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
+    <entryLink id="3eL4-80b8-28a5-8eda-d343" name="Termagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-f1b2-b545-73cc-24ff" name="Without Number!" hidden="false" targetId="3e0-c933-82a4-d069-b937" type="rule" />
         <infoLink id="3eL4-e3f4-6a60-58be-9d0e" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17260,7 +17260,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-9abc-cf45-0970-29f4" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-2c7d-0f35-8b1b-c7e3" name="Hormagant Brood" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
+    <entryLink id="3eL4-2c7d-0f35-8b1b-c7e3" name="Hormagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-fea0-ab71-afe3-a170" name="Ferocious" hidden="false" targetId="3e0-b131-2f3f-d5c2-700b" type="rule" />
         <infoLink id="3eL4-9593-f4b5-0fda-6a54" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17270,7 +17270,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-8a3e-1982-4f70-e7cb" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-73fd-9627-90d6-d351" name="Hormagant Brood" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
+    <entryLink id="3eL4-73fd-9627-90d6-d351" name="Hormagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-4bc8-d548-9565-e5e6" name="Without Number!" hidden="false" targetId="3e0-c933-82a4-d069-b937" type="rule" />
         <infoLink id="3eL4-0fb9-e903-0d98-32d2" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17280,7 +17280,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-c01d-197a-448c-7902" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Mutable Guant Brood" hidden="true" id="3eL4-8ac6-a02d-15ee-d7e0" collective="false" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
+    <entryLink import="true" name="Mutable Guant Brood (3rd Edition - lib)" hidden="true" id="3eL4-8ac6-a02d-15ee-d7e0" collective="false" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="false" field="hidden">
           <conditions>
@@ -17297,7 +17297,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
       <comment>Fast Attack</comment>
     </entryLink>
-    <entryLink import="true" name="Mutable Guant Brood" hidden="true" id="3eL4-8871-fba0-e927-54cd" collective="false" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
+    <entryLink import="true" name="Mutable Guant Brood (3rd Edition - lib)" hidden="true" id="3eL4-8871-fba0-e927-54cd" collective="false" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="false" field="hidden">
           <conditions>
@@ -17314,7 +17314,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
       <comment>Heavy Support</comment>
     </entryLink>
-    <entryLink import="true" name="Mutable Warrior Brood" hidden="true" id="3eL4-d520-98ff-785d-921b" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink import="true" name="Mutable Warrior Brood (3rd Edition - lib)" hidden="true" id="3eL4-d520-98ff-785d-921b" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="false" field="hidden">
           <conditions>
@@ -17331,7 +17331,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
       <comment>Elite</comment>
     </entryLink>
-    <entryLink import="true" name="Mutable Warrior Brood" hidden="true" id="3eL4-030b-de44-1f4e-4755" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink import="true" name="Mutable Warrior Brood (3rd Edition - lib)" hidden="true" id="3eL4-030b-de44-1f4e-4755" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="false" field="hidden">
           <conditions>
@@ -17348,7 +17348,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
       <comment>Fast Attack</comment>
     </entryLink>
-    <entryLink import="true" name="Mutable Warrior Brood" hidden="true" id="3eL4-443a-f096-d9f4-dc02" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink import="true" name="Mutable Warrior Brood (3rd Edition - lib)" hidden="true" id="3eL4-443a-f096-d9f4-dc02" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="false" field="hidden">
           <conditions>
@@ -17377,31 +17377,31 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
   <forceEntries>
     <forceEntry id="comb-force-tyranids" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-tyranids-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranids-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranids-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

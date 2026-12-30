@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-squats-unofficial-2000" name="Squats Unofficial 2000 (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry id="3e0-74cf-ab79-c089-09f4" name="Great Warlord" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-74cf-ab79-c089-09f4" name="Great Warlord (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>cualquier escuadra</comment>
       <infoLinks>
         <infoLink id="3e0-9084-36dd-7f08-973b" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
@@ -11,7 +11,7 @@
         <infoLink id="3e0-9b5e-fe9f-7e9d-191b" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile" />
       </infoLinks>
       <entryLinks>
-        <entryLink id="3e0-7a01-9ed4-d43a-552c" name="Bodyguard" hidden="false" collective="false" import="true" targetId="3e0-ad80-d254-6c96-f332" type="selectionEntry" sortIndex="2">
+        <entryLink id="3e0-7a01-9ed4-d43a-552c" name="Bodyguard (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-ad80-d254-6c96-f332" type="selectionEntry" sortIndex="2">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-1d6f-84c6-b35d-766d" type="max" />
           </constraints>
@@ -22,7 +22,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-acf3-d3c7-ef01-0c66" name="Warlord" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-acf3-d3c7-ef01-0c66" name="Warlord (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-e32b-aac2-85d7-793f" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
         <infoLink id="3e0-dbf4-eeab-4241-6cca" name="Warlord" hidden="false" targetId="3e0-04ef-fa76-900b-ef97" type="profile" />
@@ -31,7 +31,7 @@
         <infoLink id="3e0-24c8-f35f-81e9-c5b0" name="Krak Grenades" hidden="false" targetId="9c1b-bf93-059b-27f5" type="profile" />
       </infoLinks>
       <entryLinks>
-        <entryLink id="3e0-6fbb-82f3-c0ff-2d21" name="Bodyguard" hidden="false" collective="false" import="true" targetId="3e0-ad80-d254-6c96-f332" type="selectionEntry" sortIndex="2">
+        <entryLink id="3e0-6fbb-82f3-c0ff-2d21" name="Bodyguard (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-ad80-d254-6c96-f332" type="selectionEntry" sortIndex="2">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-af2e-34b4-e5fd-668d" type="max" />
           </constraints>
@@ -42,7 +42,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-ad80-d254-6c96-f332" name="Bodyguard" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-ad80-d254-6c96-f332" name="Bodyguard (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-4929-e08e-90b3-00d1" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
       </infoLinks>
@@ -71,7 +71,7 @@
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-ef17-8dad-6de9-0642" name="Guardians" hidden="false" collective="false" import="true" sortIndex="2">
           <selectionEntries>
-            <selectionEntry id="3e0-38dc-7dd5-8c5d-705c" name="Guardian of the Forge" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-38dc-7dd5-8c5d-705c" name="Guardian of the Forge (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-4381-6b9a-c8e1-e4c1" type="max" />
                 <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-b325-1901-6c76-f670" type="min" />
@@ -176,7 +176,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-3aba-97ee-9f04-1e25" name="Ancestor" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-3aba-97ee-9f04-1e25" name="Ancestor (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="increment" field="4deb-313d-6685-f48b" value="15">
           <conditions>
@@ -206,27 +206,27 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-53be-4eb0-db8d-6c5e" type="max" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-94e5-752c-542d-e085" name="Berserkers" hidden="false" collective="false" import="true" targetId="3e0-81df-80f6-24d3-43a6" type="selectionEntry">
+            <entryLink id="3e0-94e5-752c-542d-e085" name="Berserkers (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-81df-80f6-24d3-43a6" type="selectionEntry">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-e590-b01d-cbe4-7f26" type="max" />
               </constraints>
             </entryLink>
-            <entryLink id="3e0-0c91-d57e-e48c-60f3" name="Bikers" hidden="false" collective="false" import="true" targetId="3e0-a350-ec8f-4b7c-761c" type="selectionEntry">
+            <entryLink id="3e0-0c91-d57e-e48c-60f3" name="Bikers (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-a350-ec8f-4b7c-761c" type="selectionEntry">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-9517-44b0-a75e-daf1" type="max" />
               </constraints>
             </entryLink>
-            <entryLink id="3e0-459c-9ef3-8e09-f86f" name="Guardians of the Forge" hidden="false" collective="false" import="true" targetId="3e0-bc14-a661-d905-7c24" type="selectionEntry">
+            <entryLink id="3e0-459c-9ef3-8e09-f86f" name="Guardians of the Forge (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-bc14-a661-d905-7c24" type="selectionEntry">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-c07a-0fb1-9821-2a59" type="max" />
               </constraints>
             </entryLink>
-            <entryLink id="3e0-57b6-459d-4d9c-41f4" name="Thunderers" hidden="false" collective="false" import="true" targetId="3e0-36c5-a1a0-d21a-9583" type="selectionEntry">
+            <entryLink id="3e0-57b6-459d-4d9c-41f4" name="Thunderers (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-36c5-a1a0-d21a-9583" type="selectionEntry">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-09e9-75f2-a2a4-08b4" type="max" />
               </constraints>
             </entryLink>
-            <entryLink id="3e0-600b-483c-8c1e-2689" name="Warriors" hidden="false" collective="false" import="true" targetId="3e0-4349-c2d0-1862-8f80" type="selectionEntry">
+            <entryLink id="3e0-600b-483c-8c1e-2689" name="Warriors (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-4349-c2d0-1862-8f80" type="selectionEntry">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-fc16-e327-3a39-ee72" type="max" />
               </constraints>
@@ -241,7 +241,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-bc14-a661-d905-7c24" name="Guardians of the Forge" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-bc14-a661-d905-7c24" name="Guardians of the Forge (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-96c0-fdf6-2730-aaf8" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
       </infoLinks>
@@ -291,7 +291,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-81df-80f6-24d3-43a6" name="Berserkers" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-81df-80f6-24d3-43a6" name="Berserkers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-4f81-bd51-1d43-6152" name="Thirst For Combat" hidden="false">
           <description>5+ Invulnerable Save against shooting. In close combat the unit has no armour save.</description>
@@ -303,7 +303,7 @@
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-e809-3b5d-0f4f-6c13" name="Berserkers" hidden="false" collective="false" import="true" defaultSelectionEntryId="3e0-29a7-fbff-6508-fb3b">
           <selectionEntries>
-            <selectionEntry id="3e0-29a7-fbff-6508-fb3b" name="Berserker" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-29a7-fbff-6508-fb3b" name="Berserker (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-7e58-62e3-6f27-46ff" type="max" />
                 <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-46f7-5df5-8e84-74a2" type="min" />
@@ -324,7 +324,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-4349-c2d0-1862-8f80" name="Warriors" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-4349-c2d0-1862-8f80" name="Warriors (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-5f90-9811-e4f3-7618" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
       </infoLinks>
@@ -446,7 +446,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="3e0-f3c1-5b3c-7779-3386" name="Chimera" hidden="false" collective="false" import="true" targetId="3e0-8024-c58f-88ef-8e6a" type="selectionEntry" sortIndex="4">
+        <entryLink id="3e0-f3c1-5b3c-7779-3386" name="Chimera (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-8024-c58f-88ef-8e6a" type="selectionEntry" sortIndex="4">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-40f0-c9a8-1983-442a" type="max" />
           </constraints>
@@ -456,7 +456,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-8024-c58f-88ef-8e6a" name="Chimera" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-8024-c58f-88ef-8e6a" name="Chimera (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-d20b-3178-5da8-4a88" name="Chimera" hidden="false" targetId="3e0-8b0a-7cc0-6320-ff9f" type="profile" />
         <infoLink id="3e0-d975-84a2-6d86-da59" name="Multi-laser" hidden="false" targetId="63ed-7ae2-0dce-e02e" type="profile" />
@@ -469,7 +469,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="95" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-a350-ec8f-4b7c-761c" name="Bikers" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-a350-ec8f-4b7c-761c" name="Bikers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-df4f-363a-e987-f016" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
         <infoLink id="3e0-e4b3-087d-cff9-340e" name="Bikes" hidden="false" targetId="6bd6-e738-e144-6db9" type="rule" />
@@ -500,7 +500,7 @@
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-3606-b6d9-858e-13f1" name="Bikers" hidden="false" collective="false" import="true" defaultSelectionEntryId="3e0-971d-3556-76a3-9c28" sortIndex="1">
           <selectionEntries>
-            <selectionEntry id="3e0-971d-3556-76a3-9c28" name="Biker" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-971d-3556-76a3-9c28" name="Biker (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-80fc-6485-35bf-005c" type="max" />
                 <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-6ca6-650b-2ca4-1e2c" type="min" />
@@ -557,7 +557,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-efcb-dc04-d1e3-8bbd" name="Hellhound" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-efcb-dc04-d1e3-8bbd" name="Hellhound (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-22dc-a24f-e4dd-ed0a" name="Hellhound" hidden="false" targetId="3e0-d0fb-3c2a-2bc3-0b47" type="profile" />
         <infoLink id="3e0-8aa5-5445-d599-5ad8" name="Inferno Cannon" hidden="false" targetId="6a00-06f9-5972-4b79" type="profile" />
@@ -569,7 +569,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-36c5-a1a0-d21a-9583" name="Thunderers" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-36c5-a1a0-d21a-9583" name="Thunderers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-cdee-bb64-428f-370b" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
       </infoLinks>
@@ -610,7 +610,7 @@
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-81f3-8259-fd0e-e827" name="Thunderers" hidden="false" collective="false" import="true" defaultSelectionEntryId="3e0-881b-b55b-b077-3943" sortIndex="1">
           <selectionEntries>
-            <selectionEntry id="3e0-881b-b55b-b077-3943" name="Thunderer" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-881b-b55b-b077-3943" name="Thunderer (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-34dd-5be7-6b11-84d7" type="max" />
                 <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f970-c347-fb35-e94c" type="min" />
@@ -700,7 +700,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="3e0-83c0-a226-dacc-689d" name="Chimera" hidden="false" collective="false" import="true" targetId="3e0-8024-c58f-88ef-8e6a" type="selectionEntry" sortIndex="4">
+        <entryLink id="3e0-83c0-a226-dacc-689d" name="Chimera (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-8024-c58f-88ef-8e6a" type="selectionEntry" sortIndex="4">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-7d69-ca8d-dd36-3033" type="max" />
           </constraints>
@@ -710,7 +710,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-47b1-fa16-b419-acdd" name="Basilisk" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-47b1-fa16-b419-acdd" name="Basilisk (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-e7eb-2cf8-d523-8a27" name="Basilisk" hidden="false" targetId="3e0-d47b-ebe4-d6ce-2495" type="profile" />
         <infoLink id="3e0-fed9-4d9d-5776-efb5" name="Earthshaker" hidden="false" targetId="0d02-965c-b2d8-eab5" type="profile" />
@@ -725,7 +725,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-81a5-592d-acb4-9ed7" name="Griffon" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-81a5-592d-acb4-9ed7" name="Griffon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-a542-a9c5-661b-78ce" name="Griffon" hidden="false" targetId="3e0-df4c-8406-2108-01fc" type="profile" />
         <infoLink id="3e0-59e1-b785-5959-9fbc" name="Griffon Mortar" hidden="false" targetId="ebcc-b45a-6232-fc77" type="profile" />
@@ -1544,31 +1544,31 @@ However, if the model bearing the standard is slain in close combat, then the en
   <forceEntries>
     <forceEntry id="comb-force-squats-unofficial-2000" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-squats-unofficial-2000-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-squats-unofficial-2000-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-squats-unofficial-2000-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

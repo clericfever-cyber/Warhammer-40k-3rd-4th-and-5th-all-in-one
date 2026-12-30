@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-tyranid-seeding-swarm-chapter-approved-2003" name="Tyranid Seeding Swarm Chapter Approved 2003 (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry name="Hive Tyrant" id="3eL1-23fb-5a5c-921c-6ebc" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hive Tyrant (3rd Edition)" id="3eL1-23fb-5a5c-921c-6ebc" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-c72d-622d-b344-b304" hidden="false" primary="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -209,7 +209,7 @@
             <constraint id="3eL1-cb14-37d3-9b08-c776" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Tyrant Guard Brood" id="3eL1-2562-7eb8-16f1-dbd1" collective="false" hidden="false" import="true" targetId="3eL1-b6f8-a570-2d0d-bc4b" type="selectionEntry" />
+            <entryLink name="Tyrant Guard Brood (3rd Edition)" id="3eL1-2562-7eb8-16f1-dbd1" collective="false" hidden="false" import="true" targetId="3eL1-b6f8-a570-2d0d-bc4b" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="Mutants (Self Validate)" id="3eL1-bd77-5a3a-fbbf-57ba" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="true" sortIndex="5">
@@ -250,7 +250,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Tyrant Guard Brood" id="3eL1-b6f8-a570-2d0d-bc4b" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tyrant Guard Brood (3rd Edition)" id="3eL1-b6f8-a570-2d0d-bc4b" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -266,7 +266,7 @@
             <constraint id="3eL1-6fda-4f98-eead-3599" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Tyrant Guard" id="3eL1-f2a2-5078-c43e-8bf0" collective="false" defaultAmount="1,1" hidden="false" import="true" type="model">
+            <selectionEntry name="Tyrant Guard (3rd Edition)" id="3eL1-f2a2-5078-c43e-8bf0" collective="false" defaultAmount="1,1" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
               </costs>
@@ -358,7 +358,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Lictors" id="3eL1-dce0-4e85-7b46-b0a5" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lictors (3rd Edition)" id="3eL1-dce0-4e85-7b46-b0a5" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -397,7 +397,7 @@
             </modifier>
           </modifiers>
           <selectionEntries>
-            <selectionEntry name="Lictor" id="3eL1-c000-b229-d7e0-43e8" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Lictor (3rd Edition)" id="3eL1-c000-b229-d7e0-43e8" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="80" />
               </costs>
@@ -445,7 +445,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Warrior Brood" id="3eL1-2183-b5ee-51a1-f263" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Warrior Brood (3rd Edition)" id="3eL1-2183-b5ee-51a1-f263" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -460,7 +460,7 @@
             <constraint id="3eL1-d557-d486-4b62-0cf5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Warrior" id="3eL1-acc7-1950-f1cd-1974" collapsible="true" collective="false" defaultAmount="1,1,1" hidden="false" import="true" type="model">
+            <selectionEntry name="Warrior (3rd Edition)" id="3eL1-acc7-1950-f1cd-1974" collapsible="true" collective="false" defaultAmount="1,1,1" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="22" />
               </costs>
@@ -677,7 +677,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Genestealer Brood" id="3eL1-23ce-e2e4-99d6-0d7e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Genestealer Brood (3rd Edition)" id="3eL1-23ce-e2e4-99d6-0d7e" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -693,7 +693,7 @@
             <constraint id="3eL1-7d2d-6361-7cf6-194c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="6" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Genestealer" id="3eL1-4690-8002-554e-c550" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Genestealer (3rd Edition)" id="3eL1-4690-8002-554e-c550" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="16" />
               </costs>
@@ -841,7 +841,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Termagant Brood" id="3eL1-f92d-d366-4ca0-5f4a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Termagant Brood (3rd Edition)" id="3eL1-f92d-d366-4ca0-5f4a" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -857,7 +857,7 @@
             <constraint id="3eL1-3941-2729-7579-b85a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="8" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Termagant" id="3eL1-8877-737a-1e83-be83" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Termagant (3rd Edition)" id="3eL1-8877-737a-1e83-be83" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="7" />
               </costs>
@@ -906,7 +906,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Hormagaunt Brood" id="3eL1-f4a8-7f8b-6899-61ff" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hormagaunt Brood (3rd Edition)" id="3eL1-f4a8-7f8b-6899-61ff" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -928,7 +928,7 @@
             <constraint id="3eL1-e5ca-a1ce-c9fd-89c4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="8" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Hormagaunt" id="3eL1-b4e7-86fb-fb1a-6911" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Hormagaunt (3rd Edition)" id="3eL1-b4e7-86fb-fb1a-6911" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -976,7 +976,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ripper Swarm" id="3eL1-6d78-faad-79fd-b133" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ripper Swarm (3rd Edition)" id="3eL1-6d78-faad-79fd-b133" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1002,7 +1002,7 @@
             <constraint id="3eL1-7b1a-f4f6-04e4-3ab0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Ripper Swarm" id="3eL1-c216-469e-c778-886b" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Ripper Swarm (3rd Edition)" id="3eL1-c216-469e-c778-886b" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -1050,7 +1050,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ravener" id="3eL1-da56-1de7-9711-7572" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ravener (3rd Edition)" id="3eL1-da56-1de7-9711-7572" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1064,7 +1064,7 @@
             <constraint id="3eL1-f30a-409f-991f-030b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Ravener" id="3eL1-c5f5-0502-0bed-0cd9" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Ravener (3rd Edition)" id="3eL1-c5f5-0502-0bed-0cd9" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="35" />
               </costs>
@@ -1177,7 +1177,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Gargoyle Brood" id="3eL1-43f9-9623-b772-57e0" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Gargoyle Brood (3rd Edition)" id="3eL1-43f9-9623-b772-57e0" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1202,7 +1202,7 @@
             <constraint id="3eL1-df3f-7976-b8be-0906" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="8" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Gargoyle" id="3eL1-dbc7-71f6-050c-2a0d" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Gargoyle (3rd Edition)" id="3eL1-dbc7-71f6-050c-2a0d" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -1251,7 +1251,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Carnifex" id="3eL1-bbfd-59b7-4ca8-e5fa" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Carnifex (3rd Edition)" id="3eL1-bbfd-59b7-4ca8-e5fa" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -1405,12 +1405,12 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Zoanthropes" id="3eL1-7869-3878-3862-1dfe" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Zoanthropes (3rd Edition)" id="3eL1-7869-3878-3862-1dfe" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <selectionEntries>
-        <selectionEntry name="Zoanthrope" id="3eL1-7089-8c4c-9b6a-14f4" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Zoanthrope (3rd Edition)" id="3eL1-7089-8c4c-9b6a-14f4" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3eL1-4f6c-74f4-18af-3933" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
             <constraint id="3eL1-45c8-7921-f941-3554" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -1516,12 +1516,12 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Biovores" id="3eL1-e799-65c1-7b1b-6a1e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Biovores (3rd Edition)" id="3eL1-e799-65c1-7b1b-6a1e" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <selectionEntries>
-        <selectionEntry name="Biovore" id="3eL1-cef4-64d2-cf55-2780" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Biovore (3rd Edition)" id="3eL1-cef4-64d2-cf55-2780" collapsible="true" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3eL1-0bce-523e-e7a7-3492" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
             <constraint id="3eL1-fb30-4498-9318-7a95" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -1649,7 +1649,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Old One Eye" id="3eL1-d417-00ea-ef6e-f6fd" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Old One Eye (3rd Edition)" id="3eL1-d417-00ea-ef6e-f6fd" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-2e4b-7e4c-0850-70aa" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -1678,7 +1678,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Scythed Hierodule (IA)" id="3eL1-f24a-bf46-43c5-9ee8" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Scythed Hierodule (IA) (3rd Edition)" id="3eL1-f24a-bf46-43c5-9ee8" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="445" />
       </costs>
@@ -1719,7 +1719,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Barbed Hierodule (IA)" id="3eL1-057b-ca57-e847-8a0b" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Barbed Hierodule (IA) (3rd Edition)" id="3eL1-057b-ca57-e847-8a0b" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="540" />
       </costs>
@@ -1763,7 +1763,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Harridan (IA)" id="3eL1-6ae9-7f32-f095-e5d6" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Harridan (IA) (3rd Edition)" id="3eL1-6ae9-7f32-f095-e5d6" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="636" />
       </costs>
@@ -1819,7 +1819,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Gargoyle Brood" id="3eL1-811a-796d-13e5-c764" collective="false" hidden="false" import="true" type="unit">
+        <selectionEntry name="Gargoyle Brood (3rd Edition)" id="3eL1-811a-796d-13e5-c764" collective="false" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="3eL1-73e5-b16b-6779-f5d8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1860,7 +1860,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Mutable Gaunt Brood" id="3eL1-9c27-a7dd-097f-d8e5" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mutable Gaunt Brood (3rd Edition)" id="3eL1-9c27-a7dd-097f-d8e5" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2338,7 +2338,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Mutable Ripper Swarm Brood" id="3eL1-028f-e350-5be7-102c" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mutable Ripper Swarm Brood (3rd Edition)" id="3eL1-028f-e350-5be7-102c" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2364,7 +2364,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
             <constraint id="3eL1-5fce-39aa-789e-c5b1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Ripper Swarm" id="3eL1-c570-61e0-7a5f-052c" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Ripper Swarm (3rd Edition)" id="3eL1-c570-61e0-7a5f-052c" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -2622,7 +2622,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Mutable Hive Tyrant" id="3eL1-dcd8-3fc8-73e4-8b73" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mutable Hive Tyrant (3rd Edition)" id="3eL1-dcd8-3fc8-73e4-8b73" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="74" />
       </costs>
@@ -2966,7 +2966,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
             <constraint id="3eL1-2895-54fe-5857-6fef" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Tyrant Guard Brood" id="3eL1-0f10-654c-5317-f73d" collective="false" hidden="false" import="true" targetId="3eL1-b6f8-a570-2d0d-bc4b" type="selectionEntry" />
+            <entryLink name="Tyrant Guard Brood (3rd Edition)" id="3eL1-0f10-654c-5317-f73d" collective="false" hidden="false" import="true" targetId="3eL1-b6f8-a570-2d0d-bc4b" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="Mutants (Self Validate)" id="3eL1-c592-7226-e497-3584" collapsible="true" collective="false" defaultSelectionEntryId="none" hidden="false" import="true" sortIndex="4">
@@ -3028,7 +3028,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Mutable Warrior Brood" id="3eL1-dcfb-1ac8-a2e3-d4a4" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mutable Warrior Brood (3rd Edition)" id="3eL1-dcfb-1ac8-a2e3-d4a4" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3043,7 +3043,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
             <constraint id="3eL1-e93b-76cc-fc9c-29d6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Warrior" id="3eL1-e649-3bbd-bab1-72bf" collapsible="true" collective="false" defaultAmount="1,1,1" hidden="false" import="true" type="model">
+            <selectionEntry name="Warrior (3rd Edition)" id="3eL1-e649-3bbd-bab1-72bf" collapsible="true" collective="false" defaultAmount="1,1,1" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="14" />
               </costs>
@@ -3548,7 +3548,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Mutable Carnifex" id="3eL1-b942-c0dd-8ce7-a0a9" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mutable Carnifex (3rd Edition)" id="3eL1-b942-c0dd-8ce7-a0a9" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
@@ -4600,12 +4600,12 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
       </categoryLinks>
       <comment>Heavy Support</comment>
     </entryLink>
-    <entryLink name="Hive Tyrant" id="3eL1-e2aa-5030-5aff-84ae" collective="false" hidden="true" import="true" targetId="3eL1-23fb-5a5c-921c-6ebc" type="selectionEntry">
+    <entryLink name="Hive Tyrant (3rd Edition)" id="3eL1-e2aa-5030-5aff-84ae" collective="false" hidden="true" import="true" targetId="3eL1-23fb-5a5c-921c-6ebc" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-59f3-dbf4-e246-629f" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Tyrant Guard Brood" id="3eL1-a537-4de8-5390-38e2" collective="false" hidden="true" import="true" targetId="3eL1-b6f8-a570-2d0d-bc4b" type="selectionEntry">
+    <entryLink name="Tyrant Guard Brood (3rd Edition)" id="3eL1-a537-4de8-5390-38e2" collective="false" hidden="true" import="true" targetId="3eL1-b6f8-a570-2d0d-bc4b" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-c118-9a76-b35a-ec46" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -4625,7 +4625,7 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Lictors" id="3eL1-9c6b-9e68-9911-0e2e" collective="false" hidden="true" import="true" targetId="3eL1-dce0-4e85-7b46-b0a5" type="selectionEntry">
+    <entryLink name="Lictors (3rd Edition)" id="3eL1-9c6b-9e68-9911-0e2e" collective="false" hidden="true" import="true" targetId="3eL1-dce0-4e85-7b46-b0a5" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-cba1-e956-e5d4-45d1" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -4633,52 +4633,52 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         <constraint id="3eL1-6a31-487f-0b40-2f82" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
     </entryLink>
-    <entryLink name="Warrior Brood" id="3eL1-b269-7409-c9a1-6c6e" collective="false" hidden="true" import="true" targetId="3eL1-2183-b5ee-51a1-f263" type="selectionEntry">
+    <entryLink name="Warrior Brood (3rd Edition)" id="3eL1-b269-7409-c9a1-6c6e" collective="false" hidden="true" import="true" targetId="3eL1-2183-b5ee-51a1-f263" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-875a-cc37-f2de-84d5" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Warrior Brood" id="3eL1-fa30-73a2-13e3-cac7" collective="false" hidden="true" import="true" targetId="3eL1-2183-b5ee-51a1-f263" type="selectionEntry">
+    <entryLink name="Warrior Brood (3rd Edition)" id="3eL1-fa30-73a2-13e3-cac7" collective="false" hidden="true" import="true" targetId="3eL1-2183-b5ee-51a1-f263" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-eeea-c197-e7e0-7cb4" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Genestealer Brood" id="3eL1-23c3-048e-273d-0291" collective="false" hidden="true" import="true" targetId="3eL1-23ce-e2e4-99d6-0d7e" type="selectionEntry">
+    <entryLink name="Genestealer Brood (3rd Edition)" id="3eL1-23c3-048e-273d-0291" collective="false" hidden="true" import="true" targetId="3eL1-23ce-e2e4-99d6-0d7e" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-5b0a-68d6-9c02-22a4" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Termagant Brood" id="3eL1-69b8-0053-24f0-4854" collective="false" hidden="true" import="true" targetId="3eL1-f92d-d366-4ca0-5f4a" type="selectionEntry">
+    <entryLink name="Termagant Brood (3rd Edition)" id="3eL1-69b8-0053-24f0-4854" collective="false" hidden="true" import="true" targetId="3eL1-f92d-d366-4ca0-5f4a" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-1ce7-7478-ad1b-4f2f" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Ripper Swarm" id="3eL1-146b-f542-4f8a-a594" collective="false" hidden="true" import="true" targetId="3eL1-6d78-faad-79fd-b133" type="selectionEntry">
+    <entryLink name="Ripper Swarm (3rd Edition)" id="3eL1-146b-f542-4f8a-a594" collective="false" hidden="true" import="true" targetId="3eL1-6d78-faad-79fd-b133" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-2e53-f539-99fa-8000" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Hormagaunt Brood" id="3eL1-289e-e713-1b55-c95d" collective="false" hidden="true" import="true" targetId="3eL1-f4a8-7f8b-6899-61ff" type="selectionEntry">
+    <entryLink name="Hormagaunt Brood (3rd Edition)" id="3eL1-289e-e713-1b55-c95d" collective="false" hidden="true" import="true" targetId="3eL1-f4a8-7f8b-6899-61ff" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-7a47-b491-6733-608d" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Ravener" id="3eL1-65e7-a6b1-0ef6-bfe8" collective="false" hidden="true" import="true" targetId="3eL1-da56-1de7-9711-7572" type="selectionEntry">
+    <entryLink name="Ravener (3rd Edition)" id="3eL1-65e7-a6b1-0ef6-bfe8" collective="false" hidden="true" import="true" targetId="3eL1-da56-1de7-9711-7572" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-4817-c585-3cc7-42a5" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Gargoyle Brood" id="3eL1-bc9a-f7f7-b001-6c06" collective="false" hidden="true" import="true" targetId="3eL1-43f9-9623-b772-57e0" type="selectionEntry">
+    <entryLink name="Gargoyle Brood (3rd Edition)" id="3eL1-bc9a-f7f7-b001-6c06" collective="false" hidden="true" import="true" targetId="3eL1-43f9-9623-b772-57e0" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-24b5-e5c8-62b9-bde0" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Carnifex" id="3eL1-5155-5ed3-3e6c-fa1a" collective="false" hidden="true" import="true" targetId="3eL1-bbfd-59b7-4ca8-e5fa" type="selectionEntry">
+    <entryLink name="Carnifex (3rd Edition)" id="3eL1-5155-5ed3-3e6c-fa1a" collective="false" hidden="true" import="true" targetId="3eL1-bbfd-59b7-4ca8-e5fa" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-b6a4-3ad6-b9c0-2230" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Zoanthropes" id="3eL1-9981-ebba-b6d5-42fe" collective="false" hidden="true" import="true" targetId="3eL1-7869-3878-3862-1dfe" type="selectionEntry">
+    <entryLink name="Zoanthropes (3rd Edition)" id="3eL1-9981-ebba-b6d5-42fe" collective="false" hidden="true" import="true" targetId="3eL1-7869-3878-3862-1dfe" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-5401-efd8-0385-c805" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -4686,7 +4686,7 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         <constraint id="3eL1-9f2e-8e25-2d53-6dc3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
     </entryLink>
-    <entryLink name="Biovores" id="3eL1-20c5-b595-68bd-b999" collective="false" hidden="true" import="true" targetId="3eL1-e799-65c1-7b1b-6a1e" type="selectionEntry">
+    <entryLink name="Biovores (3rd Edition)" id="3eL1-20c5-b595-68bd-b999" collective="false" hidden="true" import="true" targetId="3eL1-e799-65c1-7b1b-6a1e" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-ca13-00a0-cbee-beeb" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -4699,27 +4699,27 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         <categoryLink name="Fast Attack" id="3eL1-3bf5-9aba-e398-2f9a" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Old One Eye" id="3eL1-3242-9bd5-ad4a-2c70" collective="false" hidden="true" import="true" targetId="3eL1-d417-00ea-ef6e-f6fd" type="selectionEntry">
+    <entryLink name="Old One Eye (3rd Edition)" id="3eL1-3242-9bd5-ad4a-2c70" collective="false" hidden="true" import="true" targetId="3eL1-d417-00ea-ef6e-f6fd" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-d089-cdc6-95fc-2dce" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Scythed Hierodule (IA)" id="3eL1-d5d0-184c-60e8-53b7" collective="false" hidden="true" import="true" targetId="3eL1-f24a-bf46-43c5-9ee8" type="selectionEntry">
+    <entryLink name="Scythed Hierodule (IA) (3rd Edition)" id="3eL1-d5d0-184c-60e8-53b7" collective="false" hidden="true" import="true" targetId="3eL1-f24a-bf46-43c5-9ee8" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-a57c-ee21-f61c-2b19" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Barbed Hierodule (IA)" id="3eL1-15ca-47e0-fd7f-410f" collective="false" hidden="true" import="true" targetId="3eL1-057b-ca57-e847-8a0b" type="selectionEntry">
+    <entryLink name="Barbed Hierodule (IA) (3rd Edition)" id="3eL1-15ca-47e0-fd7f-410f" collective="false" hidden="true" import="true" targetId="3eL1-057b-ca57-e847-8a0b" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-f2ce-b69a-2a94-1b48" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Harridan (IA)" id="3eL1-4903-576d-70d3-1b97" collective="false" hidden="true" import="true" targetId="3eL1-6ae9-7f32-f095-e5d6" type="selectionEntry">
+    <entryLink name="Harridan (IA) (3rd Edition)" id="3eL1-4903-576d-70d3-1b97" collective="false" hidden="true" import="true" targetId="3eL1-6ae9-7f32-f095-e5d6" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-18b5-6118-33c0-451e" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Mutable Gaunt Brood" id="3eL1-fe36-e036-aa63-7383" collective="false" hidden="true" import="true" targetId="3eL1-9c27-a7dd-097f-d8e5" type="selectionEntry">
+    <entryLink name="Mutable Gaunt Brood (3rd Edition)" id="3eL1-fe36-e036-aa63-7383" collective="false" hidden="true" import="true" targetId="3eL1-9c27-a7dd-097f-d8e5" type="selectionEntry">
       <comment>Troops</comment>
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-ac1e-90d2-90bf-2650" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
@@ -4732,7 +4732,7 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Mutable Ripper Swarm Brood" id="3eL1-17a7-cd85-5961-ab57" collective="false" hidden="true" import="true" targetId="3eL1-028f-e350-5be7-102c" type="selectionEntry">
+    <entryLink name="Mutable Ripper Swarm Brood (3rd Edition)" id="3eL1-17a7-cd85-5961-ab57" collective="false" hidden="true" import="true" targetId="3eL1-028f-e350-5be7-102c" type="selectionEntry">
       <comment>Troops</comment>
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-0d5e-5ad3-f65b-c60d" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
@@ -4745,7 +4745,7 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Mutable Hive Tyrant" id="3eL1-2cb2-1766-b1f7-c0a5" collective="false" hidden="true" import="true" targetId="3eL1-dcd8-3fc8-73e4-8b73" type="selectionEntry">
+    <entryLink name="Mutable Hive Tyrant (3rd Edition)" id="3eL1-2cb2-1766-b1f7-c0a5" collective="false" hidden="true" import="true" targetId="3eL1-dcd8-3fc8-73e4-8b73" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-5072-a2cd-002b-b018" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -4757,7 +4757,7 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Mutable Warrior Brood" id="3eL1-6432-27f8-c6ba-8334" collective="false" hidden="true" import="true" targetId="3eL1-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink name="Mutable Warrior Brood (3rd Edition)" id="3eL1-6432-27f8-c6ba-8334" collective="false" hidden="true" import="true" targetId="3eL1-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <comment>HQ</comment>
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-0241-ec4b-9ef6-f2b0" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -4770,7 +4770,7 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Mutable Carnifex" id="3eL1-20b5-ff96-7c9e-ec9f" collective="false" hidden="true" import="true" targetId="3eL1-b942-c0dd-8ce7-a0a9" type="selectionEntry">
+    <entryLink name="Mutable Carnifex (3rd Edition)" id="3eL1-20b5-ff96-7c9e-ec9f" collective="false" hidden="true" import="true" targetId="3eL1-b942-c0dd-8ce7-a0a9" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-4bcd-7567-82f6-9217" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -4783,7 +4783,7 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
       </modifiers>
     </entryLink>
     <entryLink name="Custom Hive Fleet" id="3eL1-e365-be5b-c9d2-fc5c" collective="false" hidden="true" import="true" targetId="3eL1-af8c-3313-5a1c-fa4e" type="selectionEntry" />
-    <entryLink name="Mutable Gaunt Brood" id="3eL1-7ba6-b8f1-cb6e-d60c" collective="false" hidden="true" import="true" targetId="3eL1-9c27-a7dd-097f-d8e5" type="selectionEntry">
+    <entryLink name="Mutable Gaunt Brood (3rd Edition)" id="3eL1-7ba6-b8f1-cb6e-d60c" collective="false" hidden="true" import="true" targetId="3eL1-9c27-a7dd-097f-d8e5" type="selectionEntry">
       <comment>Fast Attack</comment>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-3d11-23e2-edcb-4e2e" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
@@ -4796,7 +4796,7 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Mutable Ripper Swarm Brood" id="3eL1-54b4-78c8-f675-6e85" collective="false" hidden="true" import="true" targetId="3eL1-028f-e350-5be7-102c" type="selectionEntry">
+    <entryLink name="Mutable Ripper Swarm Brood (3rd Edition)" id="3eL1-54b4-78c8-f675-6e85" collective="false" hidden="true" import="true" targetId="3eL1-028f-e350-5be7-102c" type="selectionEntry">
       <comment>Fast Attack</comment>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-26ea-1069-605a-3746" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
@@ -4809,7 +4809,7 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Mutable Warrior Brood" id="3eL1-a3d2-6d0f-05e7-2dec" collective="false" hidden="true" import="true" targetId="3eL1-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink name="Mutable Warrior Brood (3rd Edition)" id="3eL1-a3d2-6d0f-05e7-2dec" collective="false" hidden="true" import="true" targetId="3eL1-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <comment>Elites</comment>
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-136c-8db0-8060-7ef2" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
@@ -4822,7 +4822,7 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Mutable Warrior Brood" id="3eL1-0fc0-a96a-c6bc-a7c7" collective="false" hidden="true" import="true" targetId="3eL1-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink name="Mutable Warrior Brood (3rd Edition)" id="3eL1-0fc0-a96a-c6bc-a7c7" collective="false" hidden="true" import="true" targetId="3eL1-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <comment>Fast Attack</comment>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-f15a-b7da-2af0-768e" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
@@ -4835,7 +4835,7 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Mutable Warrior Brood" id="3eL1-1796-994f-a2c7-e602" collective="false" hidden="true" import="true" targetId="3eL1-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink name="Mutable Warrior Brood (3rd Edition)" id="3eL1-1796-994f-a2c7-e602" collective="false" hidden="true" import="true" targetId="3eL1-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <comment>Heavy Support</comment>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-4b2a-7a75-65d0-94e3" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
@@ -4860,31 +4860,31 @@ For all other scenarios, if the Deep Strike option exists it can only be used by
   <forceEntries>
     <forceEntry id="comb-force-tyranid-seeding-swarm-chapter-approved-2003" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-tyranid-seeding-swarm-chapter-approved-2003-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tyranid-seeding-swarm-chapter-approved-2003-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

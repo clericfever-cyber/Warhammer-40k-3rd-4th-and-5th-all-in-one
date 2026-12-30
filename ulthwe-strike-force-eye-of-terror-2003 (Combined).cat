@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-ulthwe-strike-force-eye-of-terror-2003" name="Ulthwe Strike Force Eye Of Terror 2003 (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry id="3e0-5ff3-bb96-1e09-ce01" name="Spear of Khaine" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-5ff3-bb96-1e09-ce01" name="Spear of Khaine (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <selectionEntries>
-        <selectionEntry id="3e0-891f-5cd2-05a4-1399" name="Avatar of the Bloody-Handed God" hidden="false" collective="false" import="true" type="unit">
+        <selectionEntry id="3e0-891f-5cd2-05a4-1399" name="Avatar of the Bloody-Handed God (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-8561-c047-f70c-fa30" type="min" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-0888-d2a5-fd76-b67b" type="max" />
@@ -38,7 +38,7 @@
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-71e2-21ee-b49c-383a" type="max" />
           </constraints>
           <entryLinks>
-            <entryLink import="true" name="Warlock" hidden="false" id="3e0-5bb2-1098-2504-719d" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" defaultAmount="" />
+            <entryLink import="true" name="Warlock (3rd Edition)" hidden="false" id="3e0-5bb2-1098-2504-719d" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" defaultAmount="" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -46,7 +46,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-85dc-316a-2bbd-3278" name="Black Guardian Defender Squad" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-85dc-316a-2bbd-3278" name="Black Guardian Defender Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-2144-0222-ab7a-5eea" name="Black Guardian Defender" hidden="false" targetId="3e0-813b-7f25-46c5-1d7b" type="profile" />
         <infoLink id="3e0-f670-4aea-5ece-3299" name="Fleet of Foot" hidden="false" targetId="3eL1-7a77-8498-1878-5086" type="rule" />
@@ -158,14 +158,14 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink import="true" name="Warlock" hidden="false" id="3e0-1709-d919-6202-1767" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" sortIndex="1" defaultAmount="">
+        <entryLink import="true" name="Warlock (3rd Edition)" hidden="false" id="3e0-1709-d919-6202-1767" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" sortIndex="1" defaultAmount="">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e0-2807-b754-755b-237d" />
           </constraints>
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry id="3e0-e0e9-ddc7-503c-3848" name="Black Guardian Storm Squad" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-e0e9-ddc7-503c-3848" name="Black Guardian Storm Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-74cd-ed2e-87b5-3b44" name="Black Guardian Storm" hidden="false" targetId="3e0-d233-b35c-9442-470f" type="profile" />
         <infoLink id="3e0-ea47-bb69-0685-b2a6" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile" />
@@ -264,14 +264,14 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink import="true" name="Warlock" hidden="false" id="3e0-31f1-b881-dc27-b85d" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" defaultAmount="" sortIndex="1">
+        <entryLink import="true" name="Warlock (3rd Edition)" hidden="false" id="3e0-31f1-b881-dc27-b85d" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" defaultAmount="" sortIndex="1">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e0-9747-8901-265c-4769" />
           </constraints>
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry id="3e0-b48a-8c94-93a1-bcd5" name="Black Guardian Jetbike Squadron" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-b48a-8c94-93a1-bcd5" name="Black Guardian Jetbike Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-7f5e-8ce8-9720-4490" name="Black Guardian Jetbike" hidden="false" targetId="3e0-0723-768b-390c-3fde" type="profile" />
         <infoLink id="3e0-9534-b0c7-10ed-6284" name="Jetbikes" hidden="false" targetId="4556-3c66-6ed4-87a0" type="rule" />
@@ -340,19 +340,19 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink import="true" name="Warlock" hidden="false" id="3e0-5a59-a84f-4861-bf20" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" defaultAmount="" sortIndex="1">
+        <entryLink import="true" name="Warlock (3rd Edition)" hidden="false" id="3e0-5a59-a84f-4861-bf20" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" defaultAmount="" sortIndex="1">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e0-33e6-5ac8-5cb5-70b4" />
           </constraints>
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry id="3e0-c350-2915-9fc5-8c51" name="Black Guardian Vyper Squadron" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-c350-2915-9fc5-8c51" name="Black Guardian Vyper Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="3e0-e2f3-01f6-dda3-ce45" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-76fa-85a6-3885-3f55" name="Vyper" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3e0-76fa-85a6-3885-3f55" name="Vyper (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-8961-ef7e-e799-71e3" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-a01a-e0dd-8892-849b" type="min" />
@@ -443,7 +443,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-c75a-cb49-2996-e289" name="Black Guardian War Walker Squadron" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-c75a-cb49-2996-e289" name="Black Guardian War Walker Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-3ccd-b109-b0e4-fd9e" name="Eldar Energy Field" hidden="false" targetId="3eL1-7c2f-b369-5f7f-da26" type="rule" />
       </infoLinks>
@@ -451,7 +451,7 @@
         <categoryLink id="3e0-6b28-61e9-19c4-5711" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-f010-03d1-0dd0-9e8c" name="War Walker" hidden="false" collective="false" import="true" type="model" collapsible="true">
+        <selectionEntry id="3e0-f010-03d1-0dd0-9e8c" name="War Walker (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-2341-ebb5-86ce-a09c" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-19ab-e9d8-7df4-f8d2" type="min" />
@@ -569,7 +569,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-7e59-360f-3e5d-6c24" name="Black Guardian Support Weapon Battery" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-7e59-360f-3e5d-6c24" name="Black Guardian Support Weapon Battery (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-486c-dbb3-d877-d06d" name="Black Guardian Defender" hidden="false" targetId="3e0-813b-7f25-46c5-1d7b" type="profile" />
         <infoLink id="3e0-6cfb-1bbb-6994-ea60" name="Weapons Platform" hidden="false" targetId="3eL1-33f8-141c-6263-dfc6" type="rule" />
@@ -618,7 +618,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-041c-b39c-d089-0898" name="Seer Council" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-041c-b39c-d089-0898" name="Seer Council (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="decrement" field="4deb-313d-6685-f48b" value="80" />
         <modifier type="decrement" field="4deb-313d-6685-f48b" value="33" />
@@ -630,7 +630,7 @@
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-cee2-77ca-3480-979a" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-398f-9c27-6ae5-0b1b" name="Farseer" hidden="false" collective="false" import="true" type="model" collapsible="true">
+            <selectionEntry id="3e0-398f-9c27-6ae5-0b1b" name="Farseer (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
               <infoLinks>
                 <infoLink id="3e0-038d-f530-864e-aa6d" name="Farseer" hidden="false" targetId="3eL1-8834-311b-2c86-d397" type="profile" />
                 <infoLink id="3e0-c2d3-df54-9df7-a160" name="Rune Armour" hidden="false" targetId="3eL1-96ee-79a8-217a-28a7" type="rule" />
@@ -675,7 +675,7 @@
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f62b-b4f4-d759-95f9" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink import="true" name="Warlock" hidden="false" id="3e0-2298-5839-1ef5-e3d1" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" sortIndex="1">
+            <entryLink import="true" name="Warlock (3rd Edition)" hidden="false" id="3e0-2298-5839-1ef5-e3d1" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" sortIndex="1">
               <infoLinks>
                 <infoLink name="Rune Armour" id="3e0-2781-3745-3caa-f4f3" hidden="false" targetId="3eL1-96ee-79a8-217a-28a7" type="rule" />
               </infoLinks>
@@ -732,7 +732,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
     </selectionEntry>
-    <selectionEntry name="Avatar of the Bloody-Handed God" id="3eL1-a4ef-a5f7-1009-a021" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Avatar of the Bloody-Handed God (3rd Edition)" id="3eL1-a4ef-a5f7-1009-a021" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-9250-0161-fd1e-6909" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="1" />
       </constraints>
@@ -755,7 +755,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Farseer" id="3eL1-cc6c-88bb-a192-34d4" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Farseer (3rd Edition)" id="3eL1-cc6c-88bb-a192-34d4" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Seer Council" id="3eL1-3c24-71a2-ddf5-aff3" primary="false" targetId="3eL1-2169-8d5b-499e-5bc6" />
       </categoryLinks>
@@ -908,7 +908,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Warp Spiders" id="3eL1-b4c8-4720-f8da-ea8f" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Warp Spiders (3rd Edition)" id="3eL1-b4c8-4720-f8da-ea8f" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -917,7 +917,7 @@
         <infoLink name="Warp Jump Generators" id="3eL1-2f3b-9b89-ecfb-d168" hidden="false" targetId="3eL1-0943-8bb7-8cc4-65f6" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Warp Spider" id="3eL1-c587-5f3e-4fa0-de75" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Warp Spider (3rd Edition)" id="3eL1-c587-5f3e-4fa0-de75" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3eL1-5506-565a-ae1a-d134" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="10" />
             <constraint id="3eL1-28af-3b1c-89e8-5a82" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
@@ -1001,7 +1001,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Striking Scorpions" id="3eL1-73e4-d8c2-e526-c837" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Striking Scorpions (3rd Edition)" id="3eL1-73e4-d8c2-e526-c837" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1018,7 +1018,7 @@
         <infoLink name="Mandiblaster" id="3eL1-ffc7-a86c-5378-2668" hidden="false" targetId="3eL1-9e7b-1795-0925-caca" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Scorpion" id="3eL1-dd8d-87de-2293-adbe" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Scorpion (3rd Edition)" id="3eL1-dd8d-87de-2293-adbe" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3eL1-e5b6-fd9f-80c9-1e85" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="10" />
             <constraint id="3eL1-bbab-015c-4b11-8309" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
@@ -1112,7 +1112,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Howling Banshees" id="3eL1-31ab-d862-386d-b35c" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Howling Banshees (3rd Edition)" id="3eL1-31ab-d862-386d-b35c" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1130,7 +1130,7 @@
         <infoLink name="Fleet of Foot" id="3eL1-38e4-c52c-9615-33cf" hidden="false" targetId="3eL1-7a77-8498-1878-5086" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Banshees" id="3eL1-d88d-6c9f-57ac-7401" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Banshees (3rd Edition)" id="3eL1-d88d-6c9f-57ac-7401" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3eL1-c586-de90-5540-27ba" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="10" />
             <constraint id="3eL1-655e-51e4-bc84-09c0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
@@ -1204,7 +1204,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Fire Dragons" id="3eL1-3185-c1b2-d3e6-ab7e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Fire Dragons (3rd Edition)" id="3eL1-3185-c1b2-d3e6-ab7e" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1221,7 +1221,7 @@
         <infoLink name="Fleet of Foot" id="3eL1-5b43-9d3f-1380-274d" hidden="false" targetId="3eL1-7a77-8498-1878-5086" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Fire Dragon" id="3eL1-0291-38ed-4c68-5dc8" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Fire Dragon (3rd Edition)" id="3eL1-0291-38ed-4c68-5dc8" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3eL1-802a-c39c-781f-0cd1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="10" />
             <constraint id="3eL1-f675-4672-f5e6-e715" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
@@ -1306,7 +1306,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Wraithguard" id="3eL1-28b2-329c-ceb4-2957" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Wraithguard (3rd Edition)" id="3eL1-28b2-329c-ceb4-2957" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1323,7 +1323,7 @@
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Iyanna Arienal, Spiritseer of Iyandan" id="3eL1-cf16-775c-054d-e03c" collective="false" hidden="false" import="true" sortIndex="1" targetId="3eL1-89c0-c22f-a947-63e0" type="selectionEntry">
+        <entryLink name="Iyanna Arienal, Spiritseer of Iyandan (3rd Edition)" id="3eL1-cf16-775c-054d-e03c" collective="false" hidden="false" import="true" sortIndex="1" targetId="3eL1-89c0-c22f-a947-63e0" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-2c53-5189-c1a3-9dc6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3eL1-f7d6-dfe5-2e67-4132" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="1" />
@@ -1343,7 +1343,7 @@
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Warlock" id="3eL1-933e-8dac-8c66-132c" hidden="false" import="true" sortIndex="1" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
+        <entryLink name="Warlock (3rd Edition)" id="3eL1-933e-8dac-8c66-132c" hidden="false" import="true" sortIndex="1" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-d9ad-1274-09fc-9401" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1367,7 +1367,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Rangers" id="3eL1-9217-1abc-0930-901a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Rangers (3rd Edition)" id="3eL1-9217-1abc-0930-901a" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1392,7 +1392,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Guardian Storm Squad" id="3eL1-165b-56e9-5ba9-0a7e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Guardian Storm Squad (3rd Edition)" id="3eL1-165b-56e9-5ba9-0a7e" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1409,7 +1409,7 @@
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Warlock" id="3eL1-e680-2de9-4028-1d95" hidden="false" import="true" sortIndex="1" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
+        <entryLink name="Warlock (3rd Edition)" id="3eL1-e680-2de9-4028-1d95" hidden="false" import="true" sortIndex="1" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-f885-bf83-c284-02b5" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1513,7 +1513,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Dire Avengers" id="3eL1-6027-1393-de68-29de" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Dire Avengers (3rd Edition)" id="3eL1-6027-1393-de68-29de" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1529,7 +1529,7 @@
         <infoLink name="Fleet of Foot" id="3eL1-1489-c800-7eb6-b8c4" hidden="false" targetId="3eL1-7a77-8498-1878-5086" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Dire Avenger" id="3eL1-1202-3c4d-81c1-5a52" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Dire Avenger (3rd Edition)" id="3eL1-1202-3c4d-81c1-5a52" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3eL1-872f-a74f-83c0-f49e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="10" />
             <constraint id="3eL1-69e7-2322-919a-c5b9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
@@ -1605,7 +1605,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Guardian Defender Squad" id="3eL1-3331-9e91-18c4-3976" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Guardian Defender Squad (3rd Edition)" id="3eL1-3331-9e91-18c4-3976" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1627,7 +1627,7 @@
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Warlock" id="3eL1-ffd0-6e3c-75b6-0da4" hidden="false" import="true" sortIndex="1" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
+        <entryLink name="Warlock (3rd Edition)" id="3eL1-ffd0-6e3c-75b6-0da4" hidden="false" import="true" sortIndex="1" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-6b8a-dfc4-d97a-04d2" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1718,7 +1718,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Guardian Jetbike Squadron" id="3eL1-9a65-700b-d909-e56a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Guardian Jetbike Squadron (3rd Edition)" id="3eL1-9a65-700b-d909-e56a" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Jetbike Guardians" id="3eL1-90d7-602c-1c71-2838" primary="false" targetId="3eL1-51f4-6f47-39de-5197" />
       </categoryLinks>
@@ -1726,12 +1726,12 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Nuadha 'Fireheart', Wild Rider of Saim Hann" id="3eL1-28ec-aaf5-cd5b-6294" collective="false" hidden="false" import="true" sortIndex="3" targetId="3eL1-a194-de6c-6011-05e1" type="selectionEntry">
+        <entryLink name="Nuadha 'Fireheart', Wild Rider of Saim Hann (3rd Edition)" id="3eL1-28ec-aaf5-cd5b-6294" collective="false" hidden="false" import="true" sortIndex="3" targetId="3eL1-a194-de6c-6011-05e1" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-dd18-e0ca-d2ea-b150" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
         </entryLink>
-        <entryLink name="Warlock" id="3eL1-df3f-74fd-1284-fdbc" hidden="false" import="true" sortIndex="1" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
+        <entryLink name="Warlock (3rd Edition)" id="3eL1-df3f-74fd-1284-fdbc" hidden="false" import="true" sortIndex="1" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-6a72-4b43-a29c-10c1" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1798,7 +1798,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Shining Spears" id="3eL1-ac77-965d-6973-5c3a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Shining Spears (3rd Edition)" id="3eL1-ac77-965d-6973-5c3a" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1883,7 +1883,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Vyper Squadron" id="3eL1-7dbe-8d04-8340-79dc" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Vyper Squadron (3rd Edition)" id="3eL1-7dbe-8d04-8340-79dc" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1992,7 +1992,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Swooping Hawks" id="3eL1-0770-49ae-3aa2-2303" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Swooping Hawks (3rd Edition)" id="3eL1-0770-49ae-3aa2-2303" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2085,7 +2085,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Falcon" id="3eL1-f054-8d9e-24b2-66ed" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Falcon (3rd Edition)" id="3eL1-f054-8d9e-24b2-66ed" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
@@ -2179,7 +2179,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Fire Prism" id="3eL1-23de-7753-fcb1-a747" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Fire Prism (3rd Edition)" id="3eL1-23de-7753-fcb1-a747" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -2224,7 +2224,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Wraithlord" id="3eL1-8f01-0d76-2aa6-7fea" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Wraithlord (3rd Edition)" id="3eL1-8f01-0d76-2aa6-7fea" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -2287,7 +2287,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="War Walker Squadron" id="3eL1-c8fd-b632-f353-4c46" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="War Walker Squadron (3rd Edition)" id="3eL1-c8fd-b632-f353-4c46" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2409,12 +2409,12 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Support Weapon Battery" id="3eL1-bd5c-e29b-e6c4-9757" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Support Weapon Battery (3rd Edition)" id="3eL1-bd5c-e29b-e6c4-9757" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Warlock" id="3eL1-2efd-df2d-525a-6fde" hidden="false" import="true" sortIndex="2" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
+        <entryLink name="Warlock (3rd Edition)" id="3eL1-2efd-df2d-525a-6fde" hidden="false" import="true" sortIndex="2" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-f3a7-4c78-4c5f-00b7" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -2462,7 +2462,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Dark Reapers" id="3eL1-5fe4-0c62-cde4-77c4" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Dark Reapers (3rd Edition)" id="3eL1-5fe4-0c62-cde4-77c4" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2477,7 +2477,7 @@
         <infoLink name="Reaper Launcher" id="3eL1-5a25-83e6-b2f8-6642" hidden="false" targetId="bed6-4f6f-cf45-0fbb" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Dark Reaper" id="3eL1-ccb4-a091-431b-9ccf" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Dark Reaper (3rd Edition)" id="3eL1-ccb4-a091-431b-9ccf" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3eL1-3fb6-e37a-b65f-7844" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
             <constraint id="3eL1-5da7-ff2b-bb9c-f7b3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
@@ -2552,7 +2552,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Eldrad Ulthran, Farseer of Ulthwe" id="3eL1-e80d-5a31-a1ec-f90d" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Eldrad Ulthran, Farseer of Ulthwe (3rd Edition)" id="3eL1-e80d-5a31-a1ec-f90d" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-a4ce-8a2f-473c-3dca" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2584,7 +2584,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Iyanna Arienal, Spiritseer of Iyandan" id="3eL1-89c0-c22f-a947-63e0" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Iyanna Arienal, Spiritseer of Iyandan (3rd Edition)" id="3eL1-89c0-c22f-a947-63e0" collective="false" hidden="false" import="true" type="model">
       <constraints>
         <constraint id="3eL1-64ee-53d0-979b-88be" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="1" />
       </constraints>
@@ -2605,7 +2605,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Nuadha 'Fireheart', Wild Rider of Saim Hann" id="3eL1-a194-de6c-6011-05e1" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Nuadha 'Fireheart', Wild Rider of Saim Hann (3rd Edition)" id="3eL1-a194-de6c-6011-05e1" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-dc32-67e8-b9f5-9290" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="1" />
       </constraints>
@@ -2634,7 +2634,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Maugan Ra" id="3eL1-120a-242e-a90d-4bfe" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Maugan Ra (3rd Edition)" id="3eL1-120a-242e-a90d-4bfe" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-0ec4-5cbe-ef6f-9174" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2681,7 +2681,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Karandras" id="3eL1-ffca-c633-331c-db01" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Karandras (3rd Edition)" id="3eL1-ffca-c633-331c-db01" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-ba00-13f4-50f1-fa46" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2705,7 +2705,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Baharroth" id="3eL1-e142-9643-5d4f-f943" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Baharroth (3rd Edition)" id="3eL1-e142-9643-5d4f-f943" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-8a3b-466b-7447-04ea" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2730,7 +2730,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Fuegan" id="3eL1-70c8-3226-8d38-ef01" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Fuegan (3rd Edition)" id="3eL1-70c8-3226-8d38-ef01" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-ca4f-7132-7a86-97af" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2764,7 +2764,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Asurmen" id="3eL1-7f19-b30b-de19-562f" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Asurmen (3rd Edition)" id="3eL1-7f19-b30b-de19-562f" collective="false" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="3eL1-d1a3-fd7c-784a-3785" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2792,7 +2792,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Night Spinner (IA)" id="3eL1-a3c7-1513-ecb5-1cb2" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Night Spinner (IA) (3rd Edition)" id="3eL1-a3c7-1513-ecb5-1cb2" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 Page 13</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
@@ -2824,7 +2824,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Scorpion (IA)" id="3eL1-d431-bb95-c1e1-fe66" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Scorpion (IA) (3rd Edition)" id="3eL1-d431-bb95-c1e1-fe66" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 Page 15</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="650" />
@@ -2855,7 +2855,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Cobra (IA)" id="3eL1-8b22-5a58-01b5-dab3" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Cobra (IA) (3rd Edition)" id="3eL1-8b22-5a58-01b5-dab3" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 Page 17</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="575" />
@@ -2881,7 +2881,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Nightwing (IA)" id="3eL1-4071-07cc-a2b7-d555" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Nightwing (IA) (3rd Edition)" id="3eL1-4071-07cc-a2b7-d555" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 Page 18</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="287" />
@@ -2910,7 +2910,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Vampire Raider (IA)" id="3eL1-15be-6f70-5785-eec5" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Vampire Raider (IA) (3rd Edition)" id="3eL1-15be-6f70-5785-eec5" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 Page 21</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="580" />
@@ -2986,7 +2986,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Vampire Hunter (IA)" id="3eL1-3e81-6444-edc0-185d" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Vampire Hunter (IA) (3rd Edition)" id="3eL1-3e81-6444-edc0-185d" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 Page 21</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="730" />
@@ -3043,7 +3043,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Phoenix (IA)" id="3eL1-66f2-0ddd-90f0-daf5" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Phoenix (IA) (3rd Edition)" id="3eL1-66f2-0ddd-90f0-daf5" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="353" />
       </costs>
@@ -3087,7 +3087,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Void Dragon Phoenix (IA)" id="3eL1-cb1a-bfbb-b7a1-4d76" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Void Dragon Phoenix (IA) (3rd Edition)" id="3eL1-cb1a-bfbb-b7a1-4d76" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="360" />
       </costs>
@@ -3134,7 +3134,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Warlock" id="3eL1-ec2f-166f-1795-507b" collapsible="true" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Warlock (3rd Edition)" id="3eL1-ec2f-166f-1795-507b" collapsible="true" collective="false" hidden="false" import="true" type="model">
       <constraints>
         <constraint id="3eL1-0f94-6042-0450-0c3e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="0" />
       </constraints>
@@ -3282,7 +3282,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry id="3eL2-4f2c-5736-d463-fac0" name="Seer Council" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL2-4f2c-5736-d463-fac0" name="Seer Council (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="decrement" field="4deb-313d-6685-f48b" value="80" />
         <modifier type="decrement" field="4deb-313d-6685-f48b" value="33" />
@@ -3294,7 +3294,7 @@
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL2-ac14-a008-2975-7b8f" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL2-30ce-89a4-d095-add3" name="Farseer" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL2-30ce-89a4-d095-add3" name="Farseer (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL2-0351-9566-1790-1802" name="Farseer" hidden="false" targetId="3eL1-8834-311b-2c86-d397" type="profile" />
                 <infoLink id="3eL2-4220-dfc7-ecd2-121d" name="Rune Armour" hidden="false" targetId="3eL1-96ee-79a8-217a-28a7" type="rule" />
@@ -3319,7 +3319,7 @@
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL2-b1fd-3877-77cb-0eb9" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink import="true" name="Warlock" hidden="false" id="3eL2-7909-1c84-3827-142d" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b">
+            <entryLink import="true" name="Warlock (3rd Edition)" hidden="false" id="3eL2-7909-1c84-3827-142d" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b">
               <infoLinks>
                 <infoLink name="Rune Armour" id="3eL2-da53-e890-98dc-1b3e" hidden="false" targetId="3eL1-96ee-79a8-217a-28a7" type="rule" />
               </infoLinks>
@@ -3341,7 +3341,7 @@
         <categoryLink targetId="3eL1-2169-8d5b-499e-5bc6" id="3eL2-6baa-640b-34bc-055e" primary="false" name="Seer Council" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry id="3eL2-148d-380e-0852-ca5e" name="Black Guardian Defender Squad" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL2-148d-380e-0852-ca5e" name="Black Guardian Defender Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL2-0a5b-726e-0e25-d999" name="Black Guardian Defender" hidden="false" targetId="3eL2-f1be-2ec6-3f44-48b2" type="profile" />
         <infoLink id="3eL2-fc33-a194-e4f2-3069" name="Shuriken Catapult" hidden="false" targetId="1e3d-a3bb-ef48-bc12" type="profile" />
@@ -3470,7 +3470,7 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL2-eca2-f698-6333-db06" type="max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Warlock" hidden="false" id="3eL2-cf8e-4599-f1a1-debe" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" sortIndex="1">
+        <entryLink import="true" name="Warlock (3rd Edition)" hidden="false" id="3eL2-cf8e-4599-f1a1-debe" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" sortIndex="1">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3eL2-c368-a82b-c39e-5586" />
           </constraints>
@@ -3480,7 +3480,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL2-b521-78f6-7a23-b6ef" name="Black Guardian Storm Squad" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL2-b521-78f6-7a23-b6ef" name="Black Guardian Storm Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL2-779c-3403-2e7d-f396" name="Black Guardian Storm" hidden="false" targetId="3eL2-05a4-f47d-329f-15a6" type="profile" />
         <infoLink id="3eL2-97d3-a7b1-e205-ceff" name="Shuriken Pistol" hidden="false" targetId="1213-0a13-18ca-92f6" type="profile" />
@@ -3591,7 +3591,7 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL2-717a-29e6-3209-cbdd" type="max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Warlock" hidden="false" id="3eL2-205c-ab76-4ffa-b559" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" sortIndex="1">
+        <entryLink import="true" name="Warlock (3rd Edition)" hidden="false" id="3eL2-205c-ab76-4ffa-b559" type="selectionEntry" targetId="3eL1-ec2f-166f-1795-507b" sortIndex="1">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3eL2-a139-de41-4ca7-d2b4" />
           </constraints>
@@ -3800,7 +3800,7 @@
         <constraint id="3eL1-3a0c-59e3-910e-01b0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
       </constraints>
       <entryLinks>
-        <entryLink name="Warlock" id="3eL1-7fe0-a13f-fc35-63e2" defaultAmount="0" hidden="false" import="true" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
+        <entryLink name="Warlock (3rd Edition)" id="3eL1-7fe0-a13f-fc35-63e2" defaultAmount="0" hidden="false" import="true" targetId="3eL1-ec2f-166f-1795-507b" type="selectionEntry">
           <infoLinks>
             <infoLink name="Spiritseer" id="3eL1-e1f0-c3f2-d3c1-6c28" hidden="false" targetId="3eL1-580e-736c-c766-e957" type="profile">
               <modifiers>
@@ -5192,32 +5192,32 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink targetId="comb-3e-a8a7-7a4b-5f7e-2138" id="3e0-ed26-89f3-8e1f-451b" primary="true" name="HQ" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Asurmen" id="3eL1-7e16-88e2-6207-9eb6" collective="false" hidden="true" import="true" targetId="3eL1-7f19-b30b-de19-562f" type="selectionEntry">
+    <entryLink name="Asurmen (3rd Edition)" id="3eL1-7e16-88e2-6207-9eb6" collective="false" hidden="true" import="true" targetId="3eL1-7f19-b30b-de19-562f" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-16f7-25a7-a0fb-64f4" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Avatar of the Bloody-Handed God" id="3eL1-e79f-57c8-3c7d-496d" collective="false" hidden="true" import="true" targetId="3eL1-a4ef-a5f7-1009-a021" type="selectionEntry">
+    <entryLink name="Avatar of the Bloody-Handed God (3rd Edition)" id="3eL1-e79f-57c8-3c7d-496d" collective="false" hidden="true" import="true" targetId="3eL1-a4ef-a5f7-1009-a021" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-edaf-27de-5921-446f" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Baharroth" id="3eL1-f764-1427-5958-5170" collective="false" hidden="true" import="true" targetId="3eL1-e142-9643-5d4f-f943" type="selectionEntry">
+    <entryLink name="Baharroth (3rd Edition)" id="3eL1-f764-1427-5958-5170" collective="false" hidden="true" import="true" targetId="3eL1-e142-9643-5d4f-f943" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-730f-eecd-c67d-f99c" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Dark Reapers" id="3eL1-5580-4f4a-eac5-d83d" collective="false" hidden="true" import="true" targetId="3eL1-5fe4-0c62-cde4-77c4" type="selectionEntry">
+    <entryLink name="Dark Reapers (3rd Edition)" id="3eL1-5580-4f4a-eac5-d83d" collective="false" hidden="true" import="true" targetId="3eL1-5fe4-0c62-cde4-77c4" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-5cc9-cb06-d903-d10a" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Dire Avengers" id="3eL1-091a-6624-bc05-bd5b" collective="false" hidden="true" import="true" targetId="3eL1-6027-1393-de68-29de" type="selectionEntry">
+    <entryLink name="Dire Avengers (3rd Edition)" id="3eL1-091a-6624-bc05-bd5b" collective="false" hidden="true" import="true" targetId="3eL1-6027-1393-de68-29de" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-3e6e-e0b1-6ab5-1afe" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Eldrad Ulthran, Farseer of Ulthwe" id="3eL1-57a2-81a1-bfa4-c6f0" collective="false" hidden="true" import="true" targetId="3eL1-e80d-5a31-a1ec-f90d" type="selectionEntry">
+    <entryLink name="Eldrad Ulthran, Farseer of Ulthwe (3rd Edition)" id="3eL1-57a2-81a1-bfa4-c6f0" collective="false" hidden="true" import="true" targetId="3eL1-e80d-5a31-a1ec-f90d" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-3dc0-c18b-c912-6c72" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -5239,47 +5239,47 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Falcon" id="3eL1-6c84-bbcb-8ee1-673f" collective="false" hidden="true" import="true" targetId="3eL1-f054-8d9e-24b2-66ed" type="selectionEntry">
+    <entryLink name="Falcon (3rd Edition)" id="3eL1-6c84-bbcb-8ee1-673f" collective="false" hidden="true" import="true" targetId="3eL1-f054-8d9e-24b2-66ed" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-91ea-6ff9-b669-5c13" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Farseer" id="3eL1-9261-4403-f1e0-1c92" collective="false" hidden="true" import="true" targetId="3eL1-cc6c-88bb-a192-34d4" type="selectionEntry">
+    <entryLink name="Farseer (3rd Edition)" id="3eL1-9261-4403-f1e0-1c92" collective="false" hidden="true" import="true" targetId="3eL1-cc6c-88bb-a192-34d4" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-3870-c4fe-c456-b764" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Fire Dragons" id="3eL1-a6d5-4342-b3a0-db15" collective="false" hidden="true" import="true" targetId="3eL1-3185-c1b2-d3e6-ab7e" type="selectionEntry">
+    <entryLink name="Fire Dragons (3rd Edition)" id="3eL1-a6d5-4342-b3a0-db15" collective="false" hidden="true" import="true" targetId="3eL1-3185-c1b2-d3e6-ab7e" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-d99e-190d-3daa-9aa4" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Fire Prism" id="3eL1-0319-52f4-e696-7c0b" collective="false" hidden="true" import="true" targetId="3eL1-23de-7753-fcb1-a747" type="selectionEntry">
+    <entryLink name="Fire Prism (3rd Edition)" id="3eL1-0319-52f4-e696-7c0b" collective="false" hidden="true" import="true" targetId="3eL1-23de-7753-fcb1-a747" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-5fe5-85db-1bb2-49aa" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Fuegan" id="3eL1-b561-a420-e816-2bcb" collective="false" hidden="true" import="true" targetId="3eL1-70c8-3226-8d38-ef01" type="selectionEntry">
+    <entryLink name="Fuegan (3rd Edition)" id="3eL1-b561-a420-e816-2bcb" collective="false" hidden="true" import="true" targetId="3eL1-70c8-3226-8d38-ef01" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-180c-8073-2260-57b2" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Guardian Defender Squad" id="3eL1-ac6d-2b6a-46f5-dbfe" collective="false" hidden="true" import="true" targetId="3eL1-3331-9e91-18c4-3976" type="selectionEntry">
+    <entryLink name="Guardian Defender Squad (3rd Edition)" id="3eL1-ac6d-2b6a-46f5-dbfe" collective="false" hidden="true" import="true" targetId="3eL1-3331-9e91-18c4-3976" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-5a6a-f5b6-6d41-97fb" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Guardian Jetbike Squadron" id="3eL1-66dc-df07-ae20-fa5d" collective="false" hidden="true" import="true" targetId="3eL1-9a65-700b-d909-e56a" type="selectionEntry">
+    <entryLink name="Guardian Jetbike Squadron (3rd Edition)" id="3eL1-66dc-df07-ae20-fa5d" collective="false" hidden="true" import="true" targetId="3eL1-9a65-700b-d909-e56a" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-a4b4-5c99-a07e-0e94" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Guardian Storm Squad" id="3eL1-0e9e-0893-e371-f994" collective="false" hidden="true" import="true" targetId="3eL1-165b-56e9-5ba9-0a7e" type="selectionEntry">
+    <entryLink name="Guardian Storm Squad (3rd Edition)" id="3eL1-0e9e-0893-e371-f994" collective="false" hidden="true" import="true" targetId="3eL1-165b-56e9-5ba9-0a7e" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-291e-7931-d0b4-62a9" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Howling Banshees" id="3eL1-549f-fbe3-2f42-8278" collective="false" hidden="true" import="true" targetId="3eL1-31ab-d862-386d-b35c" type="selectionEntry">
+    <entryLink name="Howling Banshees (3rd Edition)" id="3eL1-549f-fbe3-2f42-8278" collective="false" hidden="true" import="true" targetId="3eL1-31ab-d862-386d-b35c" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-f821-b606-b96d-47ab" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -5289,17 +5289,17 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink name="HQ" id="3eL1-6f8e-ee9c-67b7-b39f" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Karandras" id="3eL1-723b-3e2a-fc3b-2de6" collective="false" hidden="true" import="true" targetId="3eL1-ffca-c633-331c-db01" type="selectionEntry">
+    <entryLink name="Karandras (3rd Edition)" id="3eL1-723b-3e2a-fc3b-2de6" collective="false" hidden="true" import="true" targetId="3eL1-ffca-c633-331c-db01" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-b876-72ec-6c03-2c7b" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Maugan Ra" id="3eL1-0904-35cc-db2a-505a" collective="false" hidden="true" import="true" targetId="3eL1-120a-242e-a90d-4bfe" type="selectionEntry">
+    <entryLink name="Maugan Ra (3rd Edition)" id="3eL1-0904-35cc-db2a-505a" collective="false" hidden="true" import="true" targetId="3eL1-120a-242e-a90d-4bfe" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-1f99-9faf-7f42-c768" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Nuadha 'Fireheart', Wild Rider of Saim Hann" id="3eL1-0510-3df2-e3ba-1f2a" collective="false" hidden="true" import="true" targetId="3eL1-a194-de6c-6011-05e1" type="selectionEntry">
+    <entryLink name="Nuadha 'Fireheart', Wild Rider of Saim Hann (3rd Edition)" id="3eL1-0510-3df2-e3ba-1f2a" collective="false" hidden="true" import="true" targetId="3eL1-a194-de6c-6011-05e1" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-5d6f-0972-0529-90ec" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -5316,109 +5316,109 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Rangers" id="3eL1-ac03-cdfe-9c12-4163" collective="false" hidden="true" import="true" targetId="3eL1-9217-1abc-0930-901a" type="selectionEntry">
+    <entryLink name="Rangers (3rd Edition)" id="3eL1-ac03-cdfe-9c12-4163" collective="false" hidden="true" import="true" targetId="3eL1-9217-1abc-0930-901a" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-e5e9-2240-eac5-88bf" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Shining Spears" id="3eL1-a12f-6369-780b-e3ba" collective="false" hidden="true" import="true" targetId="3eL1-ac77-965d-6973-5c3a" type="selectionEntry">
+    <entryLink name="Shining Spears (3rd Edition)" id="3eL1-a12f-6369-780b-e3ba" collective="false" hidden="true" import="true" targetId="3eL1-ac77-965d-6973-5c3a" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-dcdf-a49e-23c9-b611" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Striking Scorpions" id="3eL1-a0eb-50f1-54e5-2ab5" collective="false" hidden="true" import="true" targetId="3eL1-73e4-d8c2-e526-c837" type="selectionEntry">
+    <entryLink name="Striking Scorpions (3rd Edition)" id="3eL1-a0eb-50f1-54e5-2ab5" collective="false" hidden="true" import="true" targetId="3eL1-73e4-d8c2-e526-c837" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-dbda-2522-8d8b-20c4" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Support Weapon Battery" id="3eL1-8aa5-f410-ad13-4aeb" collective="false" hidden="true" import="true" targetId="3eL1-bd5c-e29b-e6c4-9757" type="selectionEntry">
+    <entryLink name="Support Weapon Battery (3rd Edition)" id="3eL1-8aa5-f410-ad13-4aeb" collective="false" hidden="true" import="true" targetId="3eL1-bd5c-e29b-e6c4-9757" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-d594-6a03-939b-719c" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Swooping Hawks" id="3eL1-f8cf-f01e-1d66-22f6" collective="false" hidden="true" import="true" targetId="3eL1-0770-49ae-3aa2-2303" type="selectionEntry">
+    <entryLink name="Swooping Hawks (3rd Edition)" id="3eL1-f8cf-f01e-1d66-22f6" collective="false" hidden="true" import="true" targetId="3eL1-0770-49ae-3aa2-2303" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-037d-599a-189a-da9d" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Vyper Squadron" id="3eL1-0439-048a-65c6-dcfa" collective="false" hidden="true" import="true" targetId="3eL1-7dbe-8d04-8340-79dc" type="selectionEntry">
+    <entryLink name="Vyper Squadron (3rd Edition)" id="3eL1-0439-048a-65c6-dcfa" collective="false" hidden="true" import="true" targetId="3eL1-7dbe-8d04-8340-79dc" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-789f-b740-afa4-635c" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="War Walker Squadron" id="3eL1-d36d-46d5-9c81-ddbc" collective="false" hidden="true" import="true" targetId="3eL1-c8fd-b632-f353-4c46" type="selectionEntry">
+    <entryLink name="War Walker Squadron (3rd Edition)" id="3eL1-d36d-46d5-9c81-ddbc" collective="false" hidden="true" import="true" targetId="3eL1-c8fd-b632-f353-4c46" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-07eb-ca15-62b4-10ea" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Warp Spiders" id="3eL1-9ecf-3713-1df5-ed7e" collective="false" hidden="true" import="true" targetId="3eL1-b4c8-4720-f8da-ea8f" type="selectionEntry">
+    <entryLink name="Warp Spiders (3rd Edition)" id="3eL1-9ecf-3713-1df5-ed7e" collective="false" hidden="true" import="true" targetId="3eL1-b4c8-4720-f8da-ea8f" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-fe8b-e511-9039-82f9" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Wraithguard" id="3eL1-cb49-873e-c96b-92a0" collective="false" hidden="true" import="true" targetId="3eL1-28b2-329c-ceb4-2957" type="selectionEntry">
+    <entryLink name="Wraithguard (3rd Edition)" id="3eL1-cb49-873e-c96b-92a0" collective="false" hidden="true" import="true" targetId="3eL1-28b2-329c-ceb4-2957" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-d2c8-9c38-d544-332a" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Wraithlord" id="3eL1-f43c-5012-a983-6496" collective="false" hidden="true" import="true" targetId="3eL1-8f01-0d76-2aa6-7fea" type="selectionEntry">
+    <entryLink name="Wraithlord (3rd Edition)" id="3eL1-f43c-5012-a983-6496" collective="false" hidden="true" import="true" targetId="3eL1-8f01-0d76-2aa6-7fea" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-272f-bd47-8120-fa2a" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Night Spinner (IA)" id="3eL1-e72a-4d71-dbc1-8f46" collective="false" hidden="true" import="true" targetId="3eL1-a3c7-1513-ecb5-1cb2" type="selectionEntry">
+    <entryLink name="Night Spinner (IA) (3rd Edition)" id="3eL1-e72a-4d71-dbc1-8f46" collective="false" hidden="true" import="true" targetId="3eL1-a3c7-1513-ecb5-1cb2" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-967f-1786-4a9c-d0ee" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Cobra (IA)" id="3eL1-67e5-79dc-b9fc-83e7" collective="false" hidden="true" import="true" targetId="3eL1-8b22-5a58-01b5-dab3" type="selectionEntry">
+    <entryLink name="Cobra (IA) (3rd Edition)" id="3eL1-67e5-79dc-b9fc-83e7" collective="false" hidden="true" import="true" targetId="3eL1-8b22-5a58-01b5-dab3" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Super-Heavy" id="3eL1-f35e-ae89-a196-f9dd" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Nightwing (IA)" id="3eL1-e679-533d-7333-3f00" collective="false" hidden="true" import="true" targetId="3eL1-4071-07cc-a2b7-d555" type="selectionEntry">
+    <entryLink name="Nightwing (IA) (3rd Edition)" id="3eL1-e679-533d-7333-3f00" collective="false" hidden="true" import="true" targetId="3eL1-4071-07cc-a2b7-d555" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-df52-ecdd-6209-4f06" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Scorpion (IA)" id="3eL1-05c5-8c67-c102-8bb7" collective="false" hidden="true" import="true" targetId="3eL1-d431-bb95-c1e1-fe66" type="selectionEntry">
+    <entryLink name="Scorpion (IA) (3rd Edition)" id="3eL1-05c5-8c67-c102-8bb7" collective="false" hidden="true" import="true" targetId="3eL1-d431-bb95-c1e1-fe66" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Super-Heavy" id="3eL1-d7a2-011a-1769-92d4" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Vampire Raider (IA)" id="3eL1-452c-049f-d267-fe25" collective="false" hidden="true" import="true" targetId="3eL1-15be-6f70-5785-eec5" type="selectionEntry">
+    <entryLink name="Vampire Raider (IA) (3rd Edition)" id="3eL1-452c-049f-d267-fe25" collective="false" hidden="true" import="true" targetId="3eL1-15be-6f70-5785-eec5" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Super-Heavy" id="3eL1-e0e6-b791-c437-6b28" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Vampire Hunter (IA)" id="3eL1-494d-76a0-633c-0b70" collective="false" hidden="true" import="true" targetId="3eL1-3e81-6444-edc0-185d" type="selectionEntry">
+    <entryLink name="Vampire Hunter (IA) (3rd Edition)" id="3eL1-494d-76a0-633c-0b70" collective="false" hidden="true" import="true" targetId="3eL1-3e81-6444-edc0-185d" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Super-Heavy" id="3eL1-b757-89eb-2b05-209a" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Phoenix (IA)" id="3eL1-16e2-78d3-4aea-df6c" collective="false" hidden="true" import="true" targetId="3eL1-66f2-0ddd-90f0-daf5" type="selectionEntry">
+    <entryLink name="Phoenix (IA) (3rd Edition)" id="3eL1-16e2-78d3-4aea-df6c" collective="false" hidden="true" import="true" targetId="3eL1-66f2-0ddd-90f0-daf5" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-d072-a0f7-2819-5bb3" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Void Dragon Phoenix (IA)" id="3eL1-108e-11ad-fd5f-3fea" collective="false" hidden="true" import="true" targetId="3eL1-cb1a-bfbb-b7a1-4d76" type="selectionEntry">
+    <entryLink name="Void Dragon Phoenix (IA) (3rd Edition)" id="3eL1-108e-11ad-fd5f-3fea" collective="false" hidden="true" import="true" targetId="3eL1-cb1a-bfbb-b7a1-4d76" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-70cd-b924-4485-7417" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-f143-00bd-40b5-6154" name="Avatar of the Bloody-Handed God" hidden="true" collective="false" import="true" targetId="3eL1-a4ef-a5f7-1009-a021" type="selectionEntry">
+    <entryLink id="3eL2-f143-00bd-40b5-6154" name="Avatar of the Bloody-Handed God (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-a4ef-a5f7-1009-a021" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-1073-c904-e0a4-d914" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-8c39-ad2f-4d4e-2057" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-6df6-6003-1dcc-27d4" name="Cobra (IA)" hidden="true" collective="false" import="true" targetId="3eL1-8b22-5a58-01b5-dab3" type="selectionEntry">
+    <entryLink id="3eL2-6df6-6003-1dcc-27d4" name="Cobra (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-8b22-5a58-01b5-dab3" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-dbf9-9139-11d1-7c43" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-1146-b150-03b8-5aff" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-cd47-d93d-7819-8e05" name="Dark Reapers" hidden="true" collective="false" import="true" targetId="3eL1-5fe4-0c62-cde4-77c4" type="selectionEntry">
+    <entryLink id="3eL2-cd47-d93d-7819-8e05" name="Dark Reapers (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-5fe4-0c62-cde4-77c4" type="selectionEntry">
       <modifiers>
         <modifier type="increment" field="3eL2-89c8-b9be-54fa-9a3f" value="1">
           <repeats>
@@ -5448,7 +5448,7 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-2d95-fcf0-229c-1e9f" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-35fa-37bc-9c18-053a" name="Dire Avengers" hidden="true" collective="false" import="true" targetId="3eL1-6027-1393-de68-29de" type="selectionEntry">
+    <entryLink id="3eL2-35fa-37bc-9c18-053a" name="Dire Avengers (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-6027-1393-de68-29de" type="selectionEntry">
       <modifiers>
         <modifier type="increment" field="3eL2-e544-c244-f36b-cb89" value="1">
           <repeats>
@@ -5478,19 +5478,19 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-a386-3784-d459-b524" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-fa25-38e1-c22e-0e2a" name="Eldrad Ulthran, Farseer of Ulthwe" hidden="true" collective="false" import="true" targetId="3eL1-e80d-5a31-a1ec-f90d" type="selectionEntry">
+    <entryLink id="3eL2-fa25-38e1-c22e-0e2a" name="Eldrad Ulthran, Farseer of Ulthwe (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-e80d-5a31-a1ec-f90d" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-819a-e6e2-cb0d-574f" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-0d3d-5bc8-f3aa-7f60" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-b4c9-7268-f9f4-ce0f" name="Falcon" hidden="true" collective="false" import="true" targetId="3eL1-f054-8d9e-24b2-66ed" type="selectionEntry">
+    <entryLink id="3eL2-b4c9-7268-f9f4-ce0f" name="Falcon (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-f054-8d9e-24b2-66ed" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-2f9b-64ab-264f-e72b" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-4195-58ea-76ed-ec13" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-f57b-7c03-a1fd-aea1" name="Fire Dragons" hidden="true" collective="false" import="true" targetId="3eL1-3185-c1b2-d3e6-ab7e" type="selectionEntry">
+    <entryLink id="3eL2-f57b-7c03-a1fd-aea1" name="Fire Dragons (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-3185-c1b2-d3e6-ab7e" type="selectionEntry">
       <modifiers>
         <modifier type="increment" field="3eL2-0ddd-0885-a954-92ca" value="1">
           <repeats>
@@ -5520,13 +5520,13 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-3354-77ec-99a7-8e3f" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-b3ee-3bcb-0269-d185" name="Fire Prism" hidden="true" collective="false" import="true" targetId="3eL1-23de-7753-fcb1-a747" type="selectionEntry">
+    <entryLink id="3eL2-b3ee-3bcb-0269-d185" name="Fire Prism (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-23de-7753-fcb1-a747" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-59e6-86f8-6547-19a9" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-f2bd-3e02-12f1-d878" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-b75a-4ca6-3305-6fec" name="Guardian Defender Squad" hidden="true" collective="false" import="true" targetId="3eL1-3331-9e91-18c4-3976" type="selectionEntry">
+    <entryLink id="3eL2-b75a-4ca6-3305-6fec" name="Guardian Defender Squad (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-3331-9e91-18c4-3976" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="3eL2-6589-a73b-6c16-eef0" value="99">
           <conditionGroups>
@@ -5591,13 +5591,13 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-a9ac-bfeb-d845-5d52" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-6de0-943c-aeec-51e6" name="Guardian Jetbike Squadron" hidden="true" collective="false" import="true" targetId="3eL1-9a65-700b-d909-e56a" type="selectionEntry">
+    <entryLink id="3eL2-6de0-943c-aeec-51e6" name="Guardian Jetbike Squadron (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-9a65-700b-d909-e56a" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-03cb-0473-d216-ffd7" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-a352-7a91-fa7a-9a8a" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-d912-38b9-f43f-8cf8" name="Guardian Storm Squad" hidden="true" collective="false" import="true" targetId="3eL1-165b-56e9-5ba9-0a7e" type="selectionEntry">
+    <entryLink id="3eL2-d912-38b9-f43f-8cf8" name="Guardian Storm Squad (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-165b-56e9-5ba9-0a7e" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="3eL2-79e7-866d-9c0c-d1db" value="99">
           <conditionGroups>
@@ -5662,7 +5662,7 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-c430-b38d-0497-75cc" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-2249-aaf1-f4fb-ed0d" name="Howling Banshees" hidden="true" collective="false" import="true" targetId="3eL1-31ab-d862-386d-b35c" type="selectionEntry">
+    <entryLink id="3eL2-2249-aaf1-f4fb-ed0d" name="Howling Banshees (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-31ab-d862-386d-b35c" type="selectionEntry">
       <modifiers>
         <modifier type="increment" field="3eL2-1f4c-fb0e-b50f-3f08" value="1">
           <repeats>
@@ -5692,37 +5692,37 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-b0ab-0f8d-e3a8-a985" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-4b83-b63b-3a61-854d" name="Night Spinner (IA)" hidden="true" collective="false" import="true" targetId="3eL1-a3c7-1513-ecb5-1cb2" type="selectionEntry">
+    <entryLink id="3eL2-4b83-b63b-3a61-854d" name="Night Spinner (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-a3c7-1513-ecb5-1cb2" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-e52e-4538-398f-18a4" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-a454-9bc0-b818-7246" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-5930-6d95-603d-fbef" name="Nightwing (IA)" hidden="true" collective="false" import="true" targetId="3eL1-4071-07cc-a2b7-d555" type="selectionEntry">
+    <entryLink id="3eL2-5930-6d95-603d-fbef" name="Nightwing (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-4071-07cc-a2b7-d555" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-74e9-a42c-3ab4-d3dc" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-dc8f-59cb-0a14-d4c4" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-871c-26b8-5ab3-fac4" name="Phoenix (IA)" hidden="true" collective="false" import="true" targetId="3eL1-66f2-0ddd-90f0-daf5" type="selectionEntry">
+    <entryLink id="3eL2-871c-26b8-5ab3-fac4" name="Phoenix (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-66f2-0ddd-90f0-daf5" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-979f-ebbb-52ab-aa0a" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-df36-4636-d2db-b943" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-6a4f-c850-41f5-a307" name="Rangers" hidden="true" collective="false" import="true" targetId="3eL1-9217-1abc-0930-901a" type="selectionEntry">
+    <entryLink id="3eL2-6a4f-c850-41f5-a307" name="Rangers (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-9217-1abc-0930-901a" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-4453-37a7-ed47-efbc" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
         <categoryLink id="3eL2-182a-d876-18f5-6c7b" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-5417-d1a1-aac8-ad3f" name="Scorpion (IA)" hidden="true" collective="false" import="true" targetId="3eL1-d431-bb95-c1e1-fe66" type="selectionEntry">
+    <entryLink id="3eL2-5417-d1a1-aac8-ad3f" name="Scorpion (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-d431-bb95-c1e1-fe66" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-1f36-0c14-3fdf-c126" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-4527-2aa3-da3e-b924" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-0250-de42-9216-3411" name="Shining Spears" hidden="true" collective="false" import="true" targetId="3eL1-ac77-965d-6973-5c3a" type="selectionEntry">
+    <entryLink id="3eL2-0250-de42-9216-3411" name="Shining Spears (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-ac77-965d-6973-5c3a" type="selectionEntry">
       <modifiers>
         <modifier type="increment" field="3eL2-f28f-1a84-4577-c4a2" value="1">
           <repeats>
@@ -5752,7 +5752,7 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-5973-4062-372b-2027" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-925c-2272-4b70-4ef0" name="Striking Scorpions" hidden="true" collective="false" import="true" targetId="3eL1-73e4-d8c2-e526-c837" type="selectionEntry">
+    <entryLink id="3eL2-925c-2272-4b70-4ef0" name="Striking Scorpions (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-73e4-d8c2-e526-c837" type="selectionEntry">
       <modifiers>
         <modifier type="increment" field="3eL2-da42-c8e3-b787-b0bb" value="1">
           <repeats>
@@ -5782,13 +5782,13 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-12ae-5d84-5f62-10d7" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-4f6d-a856-ab7a-b1f2" name="Support Weapon Battery" hidden="true" collective="false" import="true" targetId="3eL1-bd5c-e29b-e6c4-9757" type="selectionEntry">
+    <entryLink id="3eL2-4f6d-a856-ab7a-b1f2" name="Support Weapon Battery (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-bd5c-e29b-e6c4-9757" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-35c5-7657-be3c-19d4" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-f516-1087-3884-54d6" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-26a8-c878-2e9c-2404" name="Swooping Hawks" hidden="true" collective="false" import="true" targetId="3eL1-0770-49ae-3aa2-2303" type="selectionEntry">
+    <entryLink id="3eL2-26a8-c878-2e9c-2404" name="Swooping Hawks (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-0770-49ae-3aa2-2303" type="selectionEntry">
       <modifiers>
         <modifier type="increment" field="3eL2-f0cb-0404-4c42-af32" value="1">
           <repeats>
@@ -5818,37 +5818,37 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-1bcb-0439-b780-bd7a" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-13c0-064a-81b4-e6fa" name="Vampire Hunter (IA)" hidden="true" collective="false" import="true" targetId="3eL1-3e81-6444-edc0-185d" type="selectionEntry">
+    <entryLink id="3eL2-13c0-064a-81b4-e6fa" name="Vampire Hunter (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-3e81-6444-edc0-185d" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-83e1-6c69-346a-7df0" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-6671-ac4b-baa6-4eb4" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-5ad7-4cf1-275f-db5a" name="Vampire Raider (IA)" hidden="true" collective="false" import="true" targetId="3eL1-15be-6f70-5785-eec5" type="selectionEntry">
+    <entryLink id="3eL2-5ad7-4cf1-275f-db5a" name="Vampire Raider (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-15be-6f70-5785-eec5" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-bad1-745e-12e9-970d" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-9d94-7260-7348-1962" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-fa0d-e626-64df-4e1a" name="Void Dragon Phoenix (IA)" hidden="true" collective="false" import="true" targetId="3eL1-cb1a-bfbb-b7a1-4d76" type="selectionEntry">
+    <entryLink id="3eL2-fa0d-e626-64df-4e1a" name="Void Dragon Phoenix (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-cb1a-bfbb-b7a1-4d76" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-d588-6cdd-0400-209e" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-951e-70fe-3343-eff2" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-140f-48d2-e6f7-ade6" name="Vyper Squadron" hidden="true" collective="false" import="true" targetId="3eL1-7dbe-8d04-8340-79dc" type="selectionEntry">
+    <entryLink id="3eL2-140f-48d2-e6f7-ade6" name="Vyper Squadron (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-7dbe-8d04-8340-79dc" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-ecde-2b9b-1e6c-aa6d" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-579d-5e44-7e8c-29a6" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-f449-bf9c-a0f8-95a7" name="War Walker Squadron" hidden="true" collective="false" import="true" targetId="3eL1-c8fd-b632-f353-4c46" type="selectionEntry">
+    <entryLink id="3eL2-f449-bf9c-a0f8-95a7" name="War Walker Squadron (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-c8fd-b632-f353-4c46" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-77cc-bf0f-13f5-1ac9" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-5759-21ab-40e2-afab" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-2ac7-55ac-de2d-90f7" name="Warp Spiders" hidden="true" collective="false" import="true" targetId="3eL1-b4c8-4720-f8da-ea8f" type="selectionEntry">
+    <entryLink id="3eL2-2ac7-55ac-de2d-90f7" name="Warp Spiders (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-b4c8-4720-f8da-ea8f" type="selectionEntry">
       <modifiers>
         <modifier type="increment" field="3eL2-2147-8135-d43c-e396" value="1">
           <repeats>
@@ -5878,19 +5878,19 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-ed1d-585d-4399-8eb1" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-a20b-617a-22e4-c733" name="Wraithguard" hidden="true" collective="false" import="true" targetId="3eL1-28b2-329c-ceb4-2957" type="selectionEntry">
+    <entryLink id="3eL2-a20b-617a-22e4-c733" name="Wraithguard (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-28b2-329c-ceb4-2957" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-9a27-2538-0617-6921" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-4229-d0a4-5e8b-5be2" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-59e0-1ea1-8ded-c17f" name="Wraithlord" hidden="true" collective="false" import="true" targetId="3eL1-8f01-0d76-2aa6-7fea" type="selectionEntry">
+    <entryLink id="3eL2-59e0-1ea1-8ded-c17f" name="Wraithlord (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-8f01-0d76-2aa6-7fea" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-3afe-f77e-ca78-2258" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
         <categoryLink id="3eL2-83e6-a939-718c-facc" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-e135-eba6-61fb-365d" name="Black Guardian Defender Squad" hidden="true" collective="false" import="true" targetId="3eL2-148d-380e-0852-ca5e" type="selectionEntry">
+    <entryLink id="3eL2-e135-eba6-61fb-365d" name="Black Guardian Defender Squad (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL2-148d-380e-0852-ca5e" type="selectionEntry">
       <modifiers>
         <modifier type="decrement" field="3eL2-bab9-ea87-848f-27df" value="1">
           <repeats>
@@ -5906,7 +5906,7 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-94c7-8a0f-e510-9692" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-5418-fa52-0afb-ca28" name="Black Guardian Storm Squad" hidden="true" collective="false" import="true" targetId="3eL2-b521-78f6-7a23-b6ef" type="selectionEntry">
+    <entryLink id="3eL2-5418-fa52-0afb-ca28" name="Black Guardian Storm Squad (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL2-b521-78f6-7a23-b6ef" type="selectionEntry">
       <modifiers>
         <modifier type="decrement" field="3eL2-b490-1236-2b87-f96f" value="1">
           <repeats>
@@ -5922,23 +5922,23 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-e30e-49cb-2f24-ab75" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-71af-ab51-0265-844e" name="Seer Council" hidden="true" collective="false" import="true" targetId="3eL2-4f2c-5736-d463-fac0" type="selectionEntry">
+    <entryLink id="3eL2-71af-ab51-0265-844e" name="Seer Council (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL2-4f2c-5736-d463-fac0" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-cfe1-16af-f378-1c3d" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
         <categoryLink id="3eL2-c09a-df83-b24c-c28a" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-c1c1-ed1e-9541-9b95" name="Asurmen" hidden="true" collective="false" import="true" targetId="3eL1-7f19-b30b-de19-562f" type="selectionEntry">
+    <entryLink id="3eL2-c1c1-ed1e-9541-9b95" name="Asurmen (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-7f19-b30b-de19-562f" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-fbd5-a327-39c7-b93b" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-0b03-9ea3-1e82-c678" name="Baharroth" hidden="true" collective="false" import="true" targetId="3eL1-e142-9643-5d4f-f943" type="selectionEntry">
+    <entryLink id="3eL2-0b03-9ea3-1e82-c678" name="Baharroth (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-e142-9643-5d4f-f943" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-d8a3-9e11-0b0c-c77f" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-73e3-a9b1-60d5-0771" name="Fuegan" hidden="true" collective="false" import="true" targetId="3eL1-70c8-3226-8d38-ef01" type="selectionEntry">
+    <entryLink id="3eL2-73e3-a9b1-60d5-0771" name="Fuegan (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-70c8-3226-8d38-ef01" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-3bfd-1784-5621-7a10" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
       </categoryLinks>
@@ -5948,12 +5948,12 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="3eL2-62ab-465c-6cbb-6e40" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-946d-02e2-959b-c347" name="Karandras" hidden="true" collective="false" import="true" targetId="3eL1-ffca-c633-331c-db01" type="selectionEntry">
+    <entryLink id="3eL2-946d-02e2-959b-c347" name="Karandras (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-ffca-c633-331c-db01" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-0687-715a-19d4-59de" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL2-37e3-3f63-e0fd-4e75" name="Maugan Ra" hidden="true" collective="false" import="true" targetId="3eL1-120a-242e-a90d-4bfe" type="selectionEntry">
+    <entryLink id="3eL2-37e3-3f63-e0fd-4e75" name="Maugan Ra (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-120a-242e-a90d-4bfe" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-6181-b613-0871-de4b" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
       </categoryLinks>
@@ -5975,31 +5975,31 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
   <forceEntries>
     <forceEntry id="comb-force-ulthwe-strike-force-eye-of-terror-2003" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-ulthwe-strike-force-eye-of-terror-2003-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-ulthwe-strike-force-eye-of-terror-2003-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

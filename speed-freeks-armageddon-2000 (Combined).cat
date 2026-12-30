@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-speed-freeks-armageddon-2000" name="Speed Freeks Armageddon 2000 (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry id="3e0-993d-afd7-8b53-ceb7" name="Nobz Warbike Mob" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-993d-afd7-8b53-ceb7" name="Nobz Warbike Mob (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-1229-8c46-ed33-1afe" name="Nobz" hidden="false" collective="false" import="true" defaultSelectionEntryId="3e0-b9c0-101c-769c-3146">
           <constraints>
@@ -37,7 +37,7 @@
         <categoryLink targetId="86cf-31f2-e698-7a81" id="3e0-b5fb-726a-afbd-2508" primary="false" name="Bikes" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry id="3e0-b298-a315-4869-8a32" name="Warbike Outriders" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-b298-a315-4869-8a32" name="Warbike Outriders (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-00e5-2338-fcdb-4773" name="Scouts" hidden="false" />
       </rules>
@@ -118,7 +118,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-c450-59de-9043-8a76" name="Fighta-Bommerz Raid" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-c450-59de-9043-8a76" name="Fighta-Bommerz Raid (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-2081-8a25-4788-d37c" name="Preliminary Barrage" hidden="false" />
         <rule id="3e0-a1b9-83f6-a7f3-b422" name="Friendly Fire" hidden="false" />
@@ -127,7 +127,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="30" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-b351-4559-0ff0-ba80" name="Deth Kopta Squadron" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-b351-4559-0ff0-ba80" name="Deth Kopta Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-3167-985c-4e96-75d8" name="Deth Koptas" hidden="false" collective="false" import="true" defaultSelectionEntryId="3e0-1aaa-6a66-4428-7daa">
           <constraints>
@@ -135,7 +135,7 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-8e63-746e-b8e9-7613" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-1aaa-6a66-4428-7daa" name="Boyz" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+            <selectionEntry id="3e0-1aaa-6a66-4428-7daa" name="Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
               <infoLinks>
                 <infoLink id="3e0-46b9-61fb-1d1b-9228" name="Deth Kopta Boyz" hidden="false" targetId="3e0-d61f-c19e-34cc-f013" type="profile" />
                 <infoLink id="3e0-d396-f05d-5dd7-86e8" name="Hard to Hit" hidden="false" targetId="3eL1-d2e0-6a69-f681-96f4" type="rule" />
@@ -154,7 +154,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="35" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3e0-5a13-40f7-9c45-cc4c" name="Mek" hidden="false" collective="false" import="true" type="model" sortIndex="2" collapsible="true">
+            <selectionEntry id="3e0-5a13-40f7-9c45-cc4c" name="Mek (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="2" collapsible="true">
               <infoLinks>
                 <infoLink id="3e0-df45-cb3b-8db6-71d6" name="Deth Kopta Mek" hidden="false" targetId="3e0-de2f-c14b-978b-dec2" type="profile" />
                 <infoLink id="3e0-3221-6deb-424e-11a4" name="Hard to Hit" hidden="false" targetId="3eL1-d2e0-6a69-f681-96f4" type="rule" />
@@ -188,7 +188,7 @@
     </selectionEntry>
     <selectionEntry id="3e0-a384-97a7-8aa4-0464" name="Guntrukks" hidden="false" collective="false" import="true" type="upgrade">
       <selectionEntries>
-        <selectionEntry id="3e0-1742-d7ad-1f01-81f1" name="Guntrukk" hidden="false" collective="false" import="true" type="unit">
+        <selectionEntry id="3e0-1742-d7ad-1f01-81f1" name="Guntrukk (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f45c-27ce-61ae-6c3c" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-5bf1-7af8-a540-ab0c" type="min" />
@@ -267,9 +267,9 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Kult of Speed Warboss" hidden="false" id="3e0-ac1b-a16b-f0ee-77f4">
+    <selectionEntry type="unit" import="true" name="Kult of Speed Warboss (3rd Edition)" hidden="false" id="3e0-ac1b-a16b-f0ee-77f4">
       <selectionEntries>
-        <selectionEntry type="model" import="true" name="Warboss" hidden="false" id="3e0-0d26-f94a-7a4b-a042" sortIndex="1" collapsible="true">
+        <selectionEntry type="model" import="true" name="Warboss (3rd Edition)" hidden="false" id="3e0-0d26-f94a-7a4b-a042" sortIndex="1" collapsible="true">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3e0-10d8-b2ae-4d27-1f5b-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e0-10d8-b2ae-4d27-1f5b-max" />
@@ -302,14 +302,14 @@
         <categoryLink targetId="86cf-31f2-e698-7a81" id="3e0-204d-fbcf-3f69-ca46" primary="false" name="Bikes" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Nobz Warbike Mob" hidden="false" id="3e0-3666-38e4-9108-4ef4" type="selectionEntry" targetId="3e0-993d-afd7-8b53-ceb7" sortIndex="2" collapsible="true">
+        <entryLink import="true" name="Nobz Warbike Mob (3rd Edition)" hidden="false" id="3e0-3666-38e4-9108-4ef4" type="selectionEntry" targetId="3e0-993d-afd7-8b53-ceb7" sortIndex="2" collapsible="true">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e0-85e6-fc37-2d62-8723" />
           </constraints>
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry id="3eL1-b32d-5cad-2d37-2401" name="Warboss" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-b32d-5cad-2d37-2401" name="Warboss (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-d0d8-472e-4c7d-c038" type="max">
           <comment>Per Q&amp;A Chapter Approved 2001</comment>
@@ -339,7 +339,7 @@
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-552e-9106-e888-2b5b" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3eL1-41c2-2469-15e1-6582" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
+            <entryLink id="3eL1-41c2-2469-15e1-6582" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -348,7 +348,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="3eL1-7e02-785e-1242-966d" name="Battlewagon" hidden="false" collective="false" import="true" targetId="3eL1-edb7-4d2e-35fd-21b2" type="selectionEntry" sortIndex="2" collapsible="true">
+            <entryLink id="3eL1-7e02-785e-1242-966d" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-edb7-4d2e-35fd-21b2" type="selectionEntry" sortIndex="2" collapsible="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -368,7 +368,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-54fe-3f68-d142-362b" name="Wartrukk" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-54fe-3f68-d142-362b" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-8ade-9993-a948-f58d" name="Wartrukk" hidden="false" targetId="3eL1-c816-cc0c-cf26-0627" type="profile" />
         <infoLink id="3eL1-419c-2f69-25ac-b7d5" name="Fast" hidden="false" targetId="b35d-993f-e267-1ec0" type="rule" />
@@ -450,7 +450,7 @@
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-4c39-eca6-380f-b60e" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3eL1-fd61-c1ec-6862-68ee" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
+            <entryLink id="3eL1-fd61-c1ec-6862-68ee" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -459,7 +459,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="3eL1-bfb6-3363-bff7-f7e1" name="Battlewagon" hidden="false" collective="false" import="true" targetId="3eL1-edb7-4d2e-35fd-21b2" type="selectionEntry" collapsible="true" sortIndex="2">
+            <entryLink id="3eL1-bfb6-3363-bff7-f7e1" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-edb7-4d2e-35fd-21b2" type="selectionEntry" collapsible="true" sortIndex="2">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -507,7 +507,7 @@
             </selectionEntry>
           </selectionEntries>
           <entryLinks>
-            <entryLink id="3eL1-0767-64c9-05c9-4c8c" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="2" collapsible="true">
+            <entryLink id="3eL1-0767-64c9-05c9-4c8c" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="2" collapsible="true">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-b612-b9b8-9fb0-e350" type="max" />
               </constraints>
@@ -525,7 +525,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-89ad-7891-8c63-1cbd" name="Stormboyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-89ad-7891-8c63-1cbd" name="Stormboyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-3738-3217-6d5b-4d0f" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
         <infoLink id="3eL1-f2ee-8f4d-1441-dca7" name="Jump Packs" hidden="false" targetId="2563-092a-a5bc-992f" type="rule" />
@@ -607,7 +607,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-94c0-0e84-8e2c-99fb" name="Kommandos" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-94c0-0e84-8e2c-99fb" name="Kommandos (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-c50a-ab8f-32be-4d26" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-8c3f-edd1-c395-8a8b" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -777,7 +777,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-c4f1-e2d7-cc90-9cfb" name="'Ard Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-c4f1-e2d7-cc90-9cfb" name="'Ard Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-5ef2-5985-a712-1ae4" name="'Eavy Armor" hidden="false" targetId="3eL1-e312-e1c4-31fb-733d" type="rule" />
         <infoLink id="3eL1-54d7-adc5-c07b-8a19" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
@@ -859,7 +859,7 @@
             <constraint field="selections" scope="parent" value="20" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-bf96-089f-fcd9-601b" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL1-676a-768d-d701-47d2" name="'Ard Boy w/ Shoota" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+            <selectionEntry id="3eL1-676a-768d-d701-47d2" name="'Ard Boy w/ Shoota (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
               <infoLinks>
                 <infoLink id="3eL1-c0a7-f01d-3457-7a4d" name="'Ard Boyz" hidden="false" targetId="3eL1-c462-62fd-a9a0-36b2" type="profile" />
                 <infoLink id="3eL1-77c4-4479-cff9-2dfc" name="Shoota" hidden="false" targetId="894f-1760-04e4-77c4" type="profile" />
@@ -868,7 +868,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3eL1-f540-97d8-d8e0-ea28" name="'Ard Boy w/ Slugga and Choppa" hidden="false" collective="false" import="true" type="model" sortIndex="2">
+            <selectionEntry id="3eL1-f540-97d8-d8e0-ea28" name="'Ard Boy w/ Slugga and Choppa (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="2">
               <infoLinks>
                 <infoLink id="3eL1-20c1-edeb-668c-9654" name="Choppa" hidden="false" targetId="3d19-a53f-85b3-6cf3" type="profile" />
                 <infoLink id="3eL1-299d-c414-dd92-dcbf" name="Slugga" hidden="false" targetId="1aaa-4805-c346-107e" type="profile" />
@@ -917,7 +917,7 @@
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-b476-e56f-92dd-b546" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3eL1-c75a-6dcd-ca49-4b05" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
+            <entryLink id="3eL1-c75a-6dcd-ca49-4b05" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -926,7 +926,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="3eL1-cab4-80d8-f605-5703" name="Battlewagon" hidden="false" collective="false" import="true" targetId="3eL1-edb7-4d2e-35fd-21b2" type="selectionEntry" sortIndex="2" collapsible="true" />
+            <entryLink id="3eL1-cab4-80d8-f605-5703" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-edb7-4d2e-35fd-21b2" type="selectionEntry" sortIndex="2" collapsible="true" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -934,7 +934,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-4f6d-3a61-ad00-60a4" name="Skarboyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-4f6d-3a61-ad00-60a4" name="Skarboyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-1b11-96b5-d87c-31a1" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-3c45-ba04-b83a-b338" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -1015,7 +1015,7 @@
             <constraint field="selections" scope="parent" value="20" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-223d-931b-1544-59c6" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL1-55b6-f591-8930-51db" name="Skarboy w/ Shoota" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+            <selectionEntry id="3eL1-55b6-f591-8930-51db" name="Skarboy w/ Shoota (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
               <infoLinks>
                 <infoLink id="3eL1-14bd-827c-96b3-93d4" name="Skarboyz" hidden="false" targetId="3eL1-0dca-d410-85db-8f66" type="profile" />
                 <infoLink id="3eL1-ae39-0c25-0f27-0ca0" name="Shoota" hidden="false" targetId="894f-1760-04e4-77c4" type="profile" />
@@ -1024,7 +1024,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="11" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3eL1-8dce-d230-8988-bcfd" name="Skarboy w/ Slugga and Choppa" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+            <selectionEntry id="3eL1-8dce-d230-8988-bcfd" name="Skarboy w/ Slugga and Choppa (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
               <infoLinks>
                 <infoLink id="3eL1-b869-3458-01d8-ce9c" name="Choppa" hidden="false" targetId="3d19-a53f-85b3-6cf3" type="profile" />
                 <infoLink id="3eL1-d716-8a65-d20f-2651" name="Slugga" hidden="false" targetId="1aaa-4805-c346-107e" type="profile" />
@@ -1069,7 +1069,7 @@
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-8e18-6b91-d2ad-1505" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3eL1-3f87-b20d-866f-2312" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
+            <entryLink id="3eL1-3f87-b20d-866f-2312" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -1078,7 +1078,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="3eL1-bca2-df47-bce9-42dd" name="Battlewagon" hidden="false" collective="false" import="true" targetId="3eL1-edb7-4d2e-35fd-21b2" type="selectionEntry" collapsible="true" sortIndex="2" />
+            <entryLink id="3eL1-bca2-df47-bce9-42dd" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-edb7-4d2e-35fd-21b2" type="selectionEntry" collapsible="true" sortIndex="2" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -1086,7 +1086,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-24cc-91ab-7f7a-8653" name="Flash Gitz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-24cc-91ab-7f7a-8653" name="Flash Gitz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-b462-7d2c-d758-b826" type="max" />
       </constraints>
@@ -1215,7 +1215,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-285b-4446-6152-f35f" name="Slugga Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-285b-4446-6152-f35f" name="Slugga Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-7fab-ddd2-61fd-fa8a" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-c68f-78db-13b4-e99c" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -1290,7 +1290,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-89ec-0742-328f-2510" name="Shoota Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-89ec-0742-328f-2510" name="Shoota Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-3647-a72a-4d6f-badb" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-1e1d-473e-fc13-7797" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -1363,7 +1363,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-8af2-a75e-84d4-f4f9" name="Stikk Bommas" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-8af2-a75e-84d4-f4f9" name="Stikk Bommas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-f225-f53e-a738-38c3" type="max" />
       </constraints>
@@ -1457,7 +1457,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-541f-ccfc-684a-de6f" name="Burna Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-541f-ccfc-684a-de6f" name="Burna Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-0616-78e6-1af5-923c" type="max" />
       </constraints>
@@ -1550,7 +1550,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="3eL1-4309-cce5-ba9f-5e50" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
+        <entryLink id="3eL1-4309-cce5-ba9f-5e50" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
           <modifiers>
             <modifier type="set" field="3eL1-fcae-6862-1432-a7ed" value="1">
               <conditions>
@@ -1573,7 +1573,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-094b-2b8c-7290-bc19" name="Tankbustas" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-094b-2b8c-7290-bc19" name="Tankbustas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-d2ec-4f2b-0974-467b" type="max" />
       </constraints>
@@ -1606,7 +1606,7 @@
             <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-b9a6-5d88-c700-f62f" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL1-f89c-c9c2-bae0-f169" name="Tankbusta" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+            <selectionEntry id="3eL1-f89c-c9c2-bae0-f169" name="Tankbusta (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
               <infoLinks>
                 <infoLink id="3eL1-6b8b-f7bd-641f-dff6" name="Tankbusta Bombz" hidden="false" targetId="3eL1-d652-3dc5-266e-637c" type="profile" />
                 <infoLink id="3eL1-0aaf-3772-bd05-74be" name="Slugga" hidden="false" targetId="1aaa-4805-c346-107e" type="profile" />
@@ -1639,7 +1639,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="3eL1-7153-aa9d-9001-d79a" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
+        <entryLink id="3eL1-7153-aa9d-9001-d79a" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
           <modifiers>
             <modifier type="set" field="3eL1-7f36-32ef-51d2-e30a" value="1">
               <conditions>
@@ -1712,7 +1712,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-ac36-01bb-d582-7960" name="Trukk Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-ac36-01bb-d582-7960" name="Trukk Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-2e3b-5c64-3f93-e68f" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-8a2d-b736-7e8f-6e44" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -1802,7 +1802,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="3eL1-0946-594a-5820-14fc" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
+        <entryLink id="3eL1-0946-594a-5820-14fc" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-2d48-0a14-ebb4-f8b2" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-28e6-e667-8954-8f82" type="min" />
@@ -1816,7 +1816,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-fa6d-a3e1-88db-a566" name="Warbuggies" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-fa6d-a3e1-88db-a566" name="Warbuggies (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <selectionEntries>
         <selectionEntry id="3eL1-cf13-cf74-9e81-1d38" name="Warbuggy" hidden="false" collective="false" import="true" type="upgrade" collapsible="true">
           <constraints>
@@ -1890,7 +1890,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-7fe1-5292-1d58-9196" name="Warbike Mobz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-7fe1-5292-1d58-9196" name="Warbike Mobz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-6f67-17a1-7708-bfd3" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
         <infoLink id="3eL1-a28d-7c59-7669-69b9" name="Bikes" hidden="false" targetId="6bd6-e738-e144-6db9" type="rule" />
@@ -2054,7 +2054,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-8b9b-622e-a912-7e44" name="Lootas" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-8b9b-622e-a912-7e44" name="Lootas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-992a-3c99-6609-db81" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-3ac1-3631-0fd0-1739" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -2558,7 +2558,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-f2f9-3e63-0705-0d93" name="Ork Deadnought" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-f2f9-3e63-0705-0d93" name="Ork Deadnought (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-d0f9-a5dc-7221-17b2" name="Ork Dreadnought" hidden="false" targetId="3eL1-4e62-97d5-655f-66b9" type="profile">
           <modifiers>
@@ -2912,7 +2912,7 @@
         <entryLink import="true" name="Ork Vehicle Upgrades" hidden="false" id="3eL1-a30d-778a-31e0-845d" type="selectionEntryGroup" targetId="3eL1-7ab0-3a69-56f8-540b" sortIndex="3" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry id="3eL1-b73d-0887-9593-4929" name="Killer Kan" hidden="false" collective="false" import="true" type="model">
+    <selectionEntry id="3eL1-b73d-0887-9593-4929" name="Killer Kan (3rd Edition)" hidden="false" collective="false" import="true" type="model">
       <infoLinks>
         <infoLink id="3eL1-7f2a-8c8c-81d7-e98b" name="Killer Kan" hidden="false" targetId="3eL1-dfff-5faf-008a-4dd9" type="profile" />
         <infoLink id="3eL1-beb4-1f26-e038-b5e7" name="Dreadnought Close Combat Weapons" hidden="false" targetId="c7f7-e5ab-17a7-1cf9" type="profile" />
@@ -2954,9 +2954,9 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-e34b-7a81-e4da-b497" name="Killer Kanz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-e34b-7a81-e4da-b497" name="Killer Kanz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <entryLinks>
-        <entryLink id="3eL1-b3ba-7891-5462-375f" name="Killer Kan" hidden="false" collective="false" import="true" targetId="3eL1-b73d-0887-9593-4929" type="selectionEntry" collapsible="true">
+        <entryLink id="3eL1-b3ba-7891-5462-375f" name="Killer Kan (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-b73d-0887-9593-4929" type="selectionEntry" collapsible="true">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-6c2b-f5ba-356c-5db9" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-d048-607d-3401-2434" type="min" />
@@ -2967,7 +2967,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-1259-8620-82df-85e9" name="Looted Razorback" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3eL1-1259-8620-82df-85e9" name="Looted Razorback (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3eL1-96c4-e1fa-a588-3edc" name="Looted Razorback" hidden="false" targetId="3eL1-6904-607f-2348-5b53" type="profile" />
       </infoLinks>
@@ -3037,7 +3037,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-9894-434b-9e2b-f998" name="Looted Rhino" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3eL1-9894-434b-9e2b-f998" name="Looted Rhino (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3eL1-7c9f-200e-4f14-c1ff" name="Looted Rhino" hidden="false" targetId="3eL1-b7a6-8c10-1ba5-70ee" type="profile" />
         <infoLink id="3eL1-3ab5-a31e-902a-8914" name="Storm Bolter" hidden="false" targetId="4c6c-9de1-00a8-8016" type="profile" />
@@ -3053,7 +3053,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-feca-fa37-9022-4782" name="Looted Land Raider" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3eL1-feca-fa37-9022-4782" name="Looted Land Raider (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3eL1-fd3d-e804-f84a-c244" name="Looted Land Raider" hidden="false" targetId="3eL1-3ea9-8740-f07a-87b2" type="profile" />
       </infoLinks>
@@ -3121,7 +3121,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-ca31-cf66-31ef-1193" name="Looted Predator Destructor" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3eL1-ca31-cf66-31ef-1193" name="Looted Predator Destructor (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3eL1-e035-ca02-a01b-ffe7" name="Looted Predator" hidden="false" targetId="3eL1-bb96-525a-c3da-ed15" type="profile" />
       </infoLinks>
@@ -3181,7 +3181,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-d0cb-c260-cf2d-e3db" name="Looted Predator Annihilator" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3eL1-d0cb-c260-cf2d-e3db" name="Looted Predator Annihilator (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3eL1-0d39-0d73-34ee-e090" name="Looted Predator" hidden="false" targetId="3eL1-bb96-525a-c3da-ed15" type="profile" />
       </infoLinks>
@@ -3241,7 +3241,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-3549-12b7-2a39-dfc1" name="Looted Chimera" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3eL1-3549-12b7-2a39-dfc1" name="Looted Chimera (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3eL1-e8df-13ec-83bc-aa6d" name="Looted Chimera" hidden="false" targetId="3eL1-b847-a6cd-6dfc-e999" type="profile" />
         <infoLink id="3eL1-42c6-ca4f-5507-9b05" name="Storm Bolter" hidden="false" targetId="4c6c-9de1-00a8-8016" type="profile" />
@@ -3314,7 +3314,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-6fbb-1cfd-ca27-133e" name="Looted Hellhound" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3eL1-6fbb-1cfd-ca27-133e" name="Looted Hellhound (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3eL1-3db6-409a-51be-13b2" name="Looted Hellhound" hidden="false" targetId="3eL1-e50d-e201-6902-6cee" type="profile" />
         <infoLink id="3eL1-64dd-7f26-5f47-29e9" name="Inferno Cannon" hidden="false" targetId="6a00-06f9-5972-4b79" type="profile" />
@@ -3327,7 +3327,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-4e34-a249-ecf3-fa3f" name="Looted Leman Russ Battle Tank" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3eL1-4e34-a249-ecf3-fa3f" name="Looted Leman Russ Battle Tank (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3eL1-baf1-4719-f235-3b8f" name="Battle Cannon" hidden="false" targetId="3a2e-94e4-b9a3-bb11" type="profile" />
         <infoLink id="3eL1-b383-4e9c-d5dc-be87" name="Looted Leman Russ Battle Tank" hidden="false" targetId="3eL1-88f8-8410-8638-6623" type="profile" />
@@ -3388,7 +3388,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-0314-e9e3-9106-3e46" name="Looted Leman Russ Demolisher" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3eL1-0314-e9e3-9106-3e46" name="Looted Leman Russ Demolisher (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3eL1-5775-5a2d-b1c0-c16f" name="Looted Leman Russ Demolisher" hidden="false" targetId="3eL1-5d1b-43a5-a92c-67dc" type="profile" />
         <infoLink id="3eL1-2836-2730-362d-f563" name="Demolisher" hidden="false" targetId="720f-5c52-b5ff-ee75" type="profile" />
@@ -3465,7 +3465,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-f7e4-fcb1-7a5a-3d14" name="Looted Basilisk" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3eL1-f7e4-fcb1-7a5a-3d14" name="Looted Basilisk (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3eL1-2b1f-97a9-d476-cdf0" name="Looted Basilisk" hidden="false" targetId="3eL1-af1a-2e82-6c41-8e6e" type="profile" />
         <infoLink id="3eL1-bf82-c234-7b0d-b5e6" name="Open-Topped" hidden="false" targetId="4795-fd7c-2846-78ba" type="rule" />
@@ -3494,7 +3494,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-b563-0f4e-01c7-07a0" name="Looted Vehicle" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-b563-0f4e-01c7-07a0" name="Looted Vehicle (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-f94b-d062-d548-c5a1" type="max" />
       </constraints>
@@ -3524,16 +3524,16 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-74b6-85d0-6bdb-31b4" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3eL1-7c13-70e1-7749-ad5c" name="Looted Basilisk" hidden="false" collective="false" import="true" targetId="3eL1-f7e4-fcb1-7a5a-3d14" type="selectionEntry" />
-            <entryLink id="3eL1-4613-6007-18ce-3ce4" name="Looted Chimera" hidden="false" collective="false" import="true" targetId="3eL1-3549-12b7-2a39-dfc1" type="selectionEntry" />
-            <entryLink id="3eL1-aba2-cb70-8ccd-06f3" name="Looted Hellhound" hidden="false" collective="false" import="true" targetId="3eL1-6fbb-1cfd-ca27-133e" type="selectionEntry" />
-            <entryLink id="3eL1-39dc-7afa-12b2-c302" name="Looted Land Raider" hidden="false" collective="false" import="true" targetId="3eL1-feca-fa37-9022-4782" type="selectionEntry" />
-            <entryLink id="3eL1-edea-0b6d-9c3d-18e9" name="Looted Leman Russ Battle Tank" hidden="false" collective="false" import="true" targetId="3eL1-4e34-a249-ecf3-fa3f" type="selectionEntry" />
-            <entryLink id="3eL1-b3ce-066a-8a01-1df6" name="Looted Leman Russ Demolisher" hidden="false" collective="false" import="true" targetId="3eL1-0314-e9e3-9106-3e46" type="selectionEntry" />
-            <entryLink id="3eL1-74d1-d41c-79d2-0c1f" name="Looted Predator Annihilator" hidden="false" collective="false" import="true" targetId="3eL1-d0cb-c260-cf2d-e3db" type="selectionEntry" />
-            <entryLink id="3eL1-b0e4-be66-8bcc-321e" name="Looted Predator Destructor" hidden="false" collective="false" import="true" targetId="3eL1-ca31-cf66-31ef-1193" type="selectionEntry" />
-            <entryLink id="3eL1-5fc8-74c9-447e-bbea" name="Looted Razorback" hidden="false" collective="false" import="true" targetId="3eL1-1259-8620-82df-85e9" type="selectionEntry" />
-            <entryLink id="3eL1-e888-93df-a18e-9fea" name="Looted Rhino" hidden="false" collective="false" import="true" targetId="3eL1-9894-434b-9e2b-f998" type="selectionEntry" />
+            <entryLink id="3eL1-7c13-70e1-7749-ad5c" name="Looted Basilisk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-f7e4-fcb1-7a5a-3d14" type="selectionEntry" />
+            <entryLink id="3eL1-4613-6007-18ce-3ce4" name="Looted Chimera (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-3549-12b7-2a39-dfc1" type="selectionEntry" />
+            <entryLink id="3eL1-aba2-cb70-8ccd-06f3" name="Looted Hellhound (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-6fbb-1cfd-ca27-133e" type="selectionEntry" />
+            <entryLink id="3eL1-39dc-7afa-12b2-c302" name="Looted Land Raider (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-feca-fa37-9022-4782" type="selectionEntry" />
+            <entryLink id="3eL1-edea-0b6d-9c3d-18e9" name="Looted Leman Russ Battle Tank (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-4e34-a249-ecf3-fa3f" type="selectionEntry" />
+            <entryLink id="3eL1-b3ce-066a-8a01-1df6" name="Looted Leman Russ Demolisher (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-0314-e9e3-9106-3e46" type="selectionEntry" />
+            <entryLink id="3eL1-74d1-d41c-79d2-0c1f" name="Looted Predator Annihilator (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-d0cb-c260-cf2d-e3db" type="selectionEntry" />
+            <entryLink id="3eL1-b0e4-be66-8bcc-321e" name="Looted Predator Destructor (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-ca31-cf66-31ef-1193" type="selectionEntry" />
+            <entryLink id="3eL1-5fc8-74c9-447e-bbea" name="Looted Razorback (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-1259-8620-82df-85e9" type="selectionEntry" />
+            <entryLink id="3eL1-e888-93df-a18e-9fea" name="Looted Rhino (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-9894-434b-9e2b-f998" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -3541,7 +3541,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-edb7-4d2e-35fd-21b2" name="Battlewagon" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-edb7-4d2e-35fd-21b2" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL1-e0b4-eb1b-4bc4-c008" name="Battlewagon" hidden="false" targetId="3eL1-ac4a-a177-0659-3450" type="profile" />
         <infoLink id="3eL1-fc2f-d4ae-3a83-d45e" name="Open-Topped" hidden="false" targetId="4795-fd7c-2846-78ba" type="rule" />
@@ -3664,7 +3664,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-63f3-37b6-de94-f5f6" name="Warlord Ghazghkull Mag Uruk Thraka" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-63f3-37b6-de94-f5f6" name="Warlord Ghazghkull Mag Uruk Thraka (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3eL1-2e1b-ac13-ab83-4b7e" name="Powr of the WAAAGH!" hidden="false">
           <description>Once, during a battle, Ghazghkull can unleash the power of the waaagh!. This can be summoned at any time including during an opponent's turn. For the remainder of that player's turn and all of the following player's turn Ghazghkull gains a 2+ Invulnerable save. In addition, for the duration of the Waaagh! all Orks pass their Leadership tests and Morale checks automatically and recover from pinning immediately. Orks fighting in close combat double their Initiative just as if they had charged and passed a mob size check this turn.</description>
@@ -3795,7 +3795,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="226" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-a9e0-22b3-d3be-c67a" name="Warlord Nazdreg Ug Urdgrub" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-a9e0-22b3-d3be-c67a" name="Warlord Nazdreg Ug Urdgrub (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3eL1-1431-6826-fe5e-7f4f" name="Kunnin' Plans" hidden="false">
           <description>One Elites or Troops mob in Nazdreg's army can use either the Infiltrators or Deep Strike rules. If the option to Deep Strike is chosen, this may be used regardless of whether the scenario normally uses these rules. The mob chosen must be on foot and may not number more than twenty models.</description>
@@ -3895,7 +3895,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="186" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-4805-3831-715e-f40a" name="Boss Zagstruk and Da Vulcha Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-4805-3831-715e-f40a" name="Boss Zagstruk and Da Vulcha Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-663d-fc2b-56a1-3b5e" type="max" />
       </constraints>
@@ -3903,7 +3903,7 @@
         <infoLink id="3eL1-3ca8-f090-86fa-37d4" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry id="3eL1-c49c-7b71-0660-5a32" name="Boss Zagstruk" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+        <selectionEntry id="3eL1-c49c-7b71-0660-5a32" name="Boss Zagstruk (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-689e-4106-f9b9-bf55" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-37ec-8dd1-3cd6-7eba" type="min" />
@@ -3950,7 +3950,7 @@
             <cost name="pts" typeId="4deb-313d-6685-f48b" value="55" />
           </costs>
         </selectionEntry>
-        <selectionEntry id="3eL1-c5c5-e217-5ed6-065a" name="Da Vulcha Boyz" hidden="false" collective="false" import="true" type="unit" sortIndex="2">
+        <selectionEntry id="3eL1-c5c5-e217-5ed6-065a" name="Da Vulcha Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit" sortIndex="2">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-3922-c653-a46c-c93f" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-9304-f57e-5a92-8c8c" type="min" />
@@ -4040,7 +4040,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-66b8-0644-f61f-4b12" name="Mad Dok Grotsnik" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-66b8-0644-f61f-4b12" name="Mad Dok Grotsnik (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3eL1-c792-e5b8-3503-cc66" name="Mad!" hidden="false">
           <description>Nutso, two slices short of a loaf, not playing with a full deck of Grot teeth - you get the picture! Because of this Grotsnik is completely immune to the effects of moral and pinning. During the Ork turn Grotsnik will always move straight towards the nearest enemy and assault if he is within range.</description>
@@ -4137,7 +4137,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="96" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-c174-d709-9cb9-c386" name="Boss Snikrot and Da Redskull Kommandos" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-c174-d709-9cb9-c386" name="Boss Snikrot and Da Redskull Kommandos (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="3eL1-3a8f-c40b-6120-7b0c" type="max" />
       </constraints>
@@ -4146,7 +4146,7 @@
         <infoLink id="3eL1-abd4-3f7a-23ea-077f" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry id="3eL1-8829-0d9a-ed04-c645" name="Boss Snikrot" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+        <selectionEntry id="3eL1-8829-0d9a-ed04-c645" name="Boss Snikrot (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-4800-08a7-ba93-ec5c" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-9fe2-162e-5db2-32f4" type="min" />
@@ -4172,7 +4172,7 @@
             <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
           </costs>
         </selectionEntry>
-        <selectionEntry id="3eL1-05fc-48b0-591e-34a1" name="Da Redskull Kommandos" hidden="false" collective="false" import="true" type="unit" sortIndex="2">
+        <selectionEntry id="3eL1-05fc-48b0-591e-34a1" name="Da Redskull Kommandos (3rd Edition)" hidden="false" collective="false" import="true" type="unit" sortIndex="2">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-837c-d806-ce98-5711" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-fd01-55fa-1cfe-6a2c" type="min" />
@@ -4329,7 +4329,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-f69e-6bea-3be8-6f17" name="Wazzdakka Gutzmek" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-f69e-6bea-3be8-6f17" name="Wazzdakka Gutzmek (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3eL1-235b-5972-e99e-fb46" name="Warbiker" hidden="false">
           <description>Wazzdakka is mounted on a warbike and follows all the normal rules for warbikes. He can fire the autocannons during the first round of combat if he charges just like warkikers firing their big shoots, however he may not fire the kustom blasta in close combat.</description>
@@ -4410,7 +4410,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="20" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-6371-229b-5720-03f6" name="Gunwagon (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-6371-229b-5720-03f6" name="Gunwagon (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4520,7 +4520,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-e2e8-e321-6af7-930b" name="Battle Fortress (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-e2e8-e321-6af7-930b" name="Battle Fortress (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4672,7 +4672,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="325" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-4d7b-5a0c-e271-a9b9" name="Grot Bomb Launcha (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-4d7b-5a0c-e271-a9b9" name="Grot Bomb Launcha (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4709,7 +4709,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-2488-6a18-2432-f920" name="Bommer (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-2488-6a18-2432-f920" name="Bommer (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4789,7 +4789,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="208" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-c5cb-7e0f-0338-db0d" name="Fighta-Bommer (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-c5cb-7e0f-0338-db0d" name="Fighta-Bommer (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4897,7 +4897,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-f012-dffc-9e6f-00f4" name="Gargantuan Squiggoth (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-f012-dffc-9e6f-00f4" name="Gargantuan Squiggoth (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -5165,7 +5165,7 @@ Speed: Fast = 20pts</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-d35c-4cd0-4d45-dd39" name="Attack Fighta (Homebrew)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-d35c-4cd0-4d45-dd39" name="Attack Fighta (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Normal Flyer
 Armor 10-10-10 = 0-20-10=30
 Flyer = 40
@@ -5236,7 +5236,7 @@ Flyer = 40
         <categoryLink targetId="comb-3e-aacb-8a81-62c0-3db8" id="3eL1-fd71-7a00-cb0b-9e61" primary="true" name="Heavy Support" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry id="3eL1-d74d-e6b5-8f89-cd59" name="Stompa (Homebrew)" hidden="false" collective="false" import="true" type="model">
+    <selectionEntry id="3eL1-d74d-e6b5-8f89-cd59" name="Stompa (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="model">
       <comment>Walker - War Machine - Lumbering
 Armour 13-13-12 = 20 + 60 + 30 = 110
 Lumbering: 20pts
@@ -5355,7 +5355,7 @@ Supa Gatler = 35 * 150% = 85pt</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="1015" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-36cb-7dec-78c6-c34a" name="Gorkanaut (Homebrew)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-36cb-7dec-78c6-c34a" name="Gorkanaut (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Super Heavy Walker
 Armour 13-13-12: 20+60+30 = 110
 Lumbering = 20
@@ -5427,7 +5427,7 @@ Gatling Mega-Big Shoota: 15+300% = 60</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="460" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-7783-a4ed-6c10-41e5" name="Morkanaut (Homebrew)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL1-7783-a4ed-6c10-41e5" name="Morkanaut (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Super Heavy Walker
 Armour 13-13-12: 20+60+30 = 110
 Lumbering = 20
@@ -5505,7 +5505,7 @@ Kustom Mega Cannon: 20+150%+100%=70
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="475" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL1-4fb4-db5f-551f-a05d" name="Big Squiggoth (IA)" hidden="false" collective="false" import="true" type="unit" publicationId="f5c8-02b4-8873-cb63" page="13">
+    <selectionEntry id="3eL1-4fb4-db5f-551f-a05d" name="Big Squiggoth (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit" publicationId="f5c8-02b4-8873-cb63" page="13">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -7929,13 +7929,13 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <infoLink name="Speed Freek Special Rules" id="3e0-cd2c-e415-d526-5b67" hidden="false" targetId="3e0-c39b-645a-703a-fccb" type="infoGroup" />
       </infoLinks>
     </entryLink>
-    <entryLink id="3eL1-f8fa-6b86-2ccb-d211" name="Kommandos" hidden="true" collective="false" import="true" targetId="3eL1-94c0-0e84-8e2c-99fb" type="selectionEntry">
+    <entryLink id="3eL1-f8fa-6b86-2ccb-d211" name="Kommandos (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-94c0-0e84-8e2c-99fb" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-3e9f-d395-2806-e8bf" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
         <categoryLink id="3eL1-d8ee-f6ed-1cb8-1f0e" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-ac60-2e3e-3a2b-3ae2" name="Warboss" hidden="true" collective="false" import="true" targetId="3eL1-b32d-5cad-2d37-2401" type="selectionEntry">
+    <entryLink id="3eL1-ac60-2e3e-3a2b-3ae2" name="Warboss (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-b32d-5cad-2d37-2401" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-edf1-2873-cf9e-ee47" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
         <categoryLink id="3eL1-3a9b-419c-f9a2-e8f6" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
@@ -7956,55 +7956,55 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="3eL1-87bb-743f-53be-5b67" name="Independent Character" hidden="false" targetId="comb-3e-3c96-248b-affd-e504" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-7ecc-adda-cd12-4f78" name="Stormboyz" hidden="true" collective="false" import="true" targetId="3eL1-89ad-7891-8c63-1cbd" type="selectionEntry">
+    <entryLink id="3eL1-7ecc-adda-cd12-4f78" name="Stormboyz (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-89ad-7891-8c63-1cbd" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-49de-547a-8ac6-1ff1" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
         <categoryLink id="3eL1-757a-e33b-eadc-3b39" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-d027-cea2-dbda-4814" name="'Ard Boyz" hidden="true" collective="false" import="true" targetId="3eL1-c4f1-e2d7-cc90-9cfb" type="selectionEntry">
+    <entryLink id="3eL1-d027-cea2-dbda-4814" name="'Ard Boyz (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-c4f1-e2d7-cc90-9cfb" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-0342-0ce6-8097-4639" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
         <categoryLink id="3eL1-ea52-d048-e963-1d24" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-dc34-5536-3588-a651" name="Skarboyz" hidden="true" collective="false" import="true" targetId="3eL1-4f6d-3a61-ad00-60a4" type="selectionEntry">
+    <entryLink id="3eL1-dc34-5536-3588-a651" name="Skarboyz (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-4f6d-3a61-ad00-60a4" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-30d0-8db5-9ae5-20de" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
         <categoryLink id="3eL1-e3b9-1469-2d7a-54d7" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-9b66-429b-4c85-a77f" name="Flash Gitz" hidden="true" collective="false" import="true" targetId="3eL1-24cc-91ab-7f7a-8653" type="selectionEntry">
+    <entryLink id="3eL1-9b66-429b-4c85-a77f" name="Flash Gitz (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-24cc-91ab-7f7a-8653" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-b26c-2204-a78b-1991" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
         <categoryLink id="3eL1-e02a-fa25-b519-c149" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-61aa-2e2c-4ea0-f306" name="Slugga Boyz" hidden="true" collective="false" import="true" targetId="3eL1-285b-4446-6152-f35f" type="selectionEntry">
+    <entryLink id="3eL1-61aa-2e2c-4ea0-f306" name="Slugga Boyz (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-285b-4446-6152-f35f" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-97fa-1556-c813-8879" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
         <categoryLink id="3eL1-299a-5170-63a6-15e5" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-e6b9-deea-123e-1b3e" name="Shoota Boyz" hidden="true" collective="false" import="true" targetId="3eL1-89ec-0742-328f-2510" type="selectionEntry">
+    <entryLink id="3eL1-e6b9-deea-123e-1b3e" name="Shoota Boyz (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-89ec-0742-328f-2510" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-3645-fcf0-6c20-8a50" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
         <categoryLink id="3eL1-4a81-fbdc-1b47-374d" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-092b-b1ab-3e31-cd5c" name="Stikk Bommas" hidden="true" collective="false" import="true" targetId="3eL1-8af2-a75e-84d4-f4f9" type="selectionEntry">
+    <entryLink id="3eL1-092b-b1ab-3e31-cd5c" name="Stikk Bommas (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-8af2-a75e-84d4-f4f9" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-9b63-90d9-c682-b80a" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
         <categoryLink id="3eL1-46f7-42e6-7794-9c4e" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-3362-e649-e563-ab6d" name="Burna Boyz" hidden="true" collective="false" import="true" targetId="3eL1-541f-ccfc-684a-de6f" type="selectionEntry">
+    <entryLink id="3eL1-3362-e649-e563-ab6d" name="Burna Boyz (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-541f-ccfc-684a-de6f" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-632d-2cf0-e934-765c" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
         <categoryLink id="3eL1-acbe-2dcb-2e90-4d07" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-35f3-b6b0-4552-7101" name="Tankbustas" hidden="true" collective="false" import="true" targetId="3eL1-094b-2b8c-7290-bc19" type="selectionEntry">
+    <entryLink id="3eL1-35f3-b6b0-4552-7101" name="Tankbustas (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-094b-2b8c-7290-bc19" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-a2bd-cd23-948e-f9d4" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
         <categoryLink id="3eL1-2a68-29bd-6a7a-b22c" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
@@ -8016,19 +8016,19 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="3eL1-afd7-13e3-04f4-173b" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-bc5e-9b14-822e-f3b8" name="Trukk Boyz" hidden="true" collective="false" import="true" targetId="3eL1-ac36-01bb-d582-7960" type="selectionEntry">
+    <entryLink id="3eL1-bc5e-9b14-822e-f3b8" name="Trukk Boyz (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-ac36-01bb-d582-7960" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-cb51-6790-7b23-9ba6" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
         <categoryLink id="3eL1-db32-4ece-72ed-bd5d" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-1f27-df55-692a-e44f" name="Warbuggies" hidden="true" collective="false" import="true" targetId="3eL1-fa6d-a3e1-88db-a566" type="selectionEntry">
+    <entryLink id="3eL1-1f27-df55-692a-e44f" name="Warbuggies (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-fa6d-a3e1-88db-a566" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-2024-edd6-2af3-5b89" name="Vehicle" hidden="false" targetId="ca5d-3c3b-217c-c72d" primary="false" />
         <categoryLink id="3eL1-3e20-5851-5b19-46d6" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-7fcc-a80d-fa17-e3cd" name="Warbike Mobz" hidden="true" collective="false" import="true" targetId="3eL1-7fe1-5292-1d58-9196" type="selectionEntry">
+    <entryLink id="3eL1-7fcc-a80d-fa17-e3cd" name="Warbike Mobz (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-7fe1-5292-1d58-9196" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-2807-fcc6-54d8-e8d4" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
         <categoryLink id="3eL1-fb25-4031-9c8c-bdeb" name="Bikes" hidden="false" targetId="86cf-31f2-e698-7a81" primary="false" />
@@ -8039,22 +8039,22 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="3eL1-d923-7311-c1aa-b412" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-4b0e-3708-02a4-62c2" name="Lootas" hidden="true" collective="false" import="true" targetId="3eL1-8b9b-622e-a912-7e44" type="selectionEntry">
+    <entryLink id="3eL1-4b0e-3708-02a4-62c2" name="Lootas (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-8b9b-622e-a912-7e44" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-7cd1-9025-79fe-c84f" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-422d-0452-9135-7299" name="Ork Deadnought" hidden="true" collective="false" import="true" targetId="3eL1-f2f9-3e63-0705-0d93" type="selectionEntry">
+    <entryLink id="3eL1-422d-0452-9135-7299" name="Ork Deadnought (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-f2f9-3e63-0705-0d93" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-a2af-1674-fd29-1bb0" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-aa03-364f-2e64-8e4c" name="Killer Kanz" hidden="true" collective="false" import="true" targetId="3eL1-e34b-7a81-e4da-b497" type="selectionEntry">
+    <entryLink id="3eL1-aa03-364f-2e64-8e4c" name="Killer Kanz (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-e34b-7a81-e4da-b497" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-c21c-ce12-1438-7ade" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-b9e1-836e-9180-ef82" name="Battlewagon" hidden="true" collective="false" import="true" targetId="3eL1-edb7-4d2e-35fd-21b2" type="selectionEntry">
+    <entryLink id="3eL1-b9e1-836e-9180-ef82" name="Battlewagon (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-edb7-4d2e-35fd-21b2" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-74e3-0129-4d46-e7d6" type="max" />
       </constraints>
@@ -8062,12 +8062,12 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="3eL1-49fd-e397-995a-134e" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-9283-47d9-1c92-4be9" name="Looted Vehicle" hidden="true" collective="false" import="true" targetId="3eL1-b563-0f4e-01c7-07a0" type="selectionEntry">
+    <entryLink id="3eL1-9283-47d9-1c92-4be9" name="Looted Vehicle (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-b563-0f4e-01c7-07a0" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-71f9-006a-ea44-6b39" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-96ff-c445-3223-d487" name="Wazzdakka Gutzmek" hidden="true" collective="false" import="true" targetId="3eL1-f69e-6bea-3be8-6f17" type="selectionEntry">
+    <entryLink id="3eL1-96ff-c445-3223-d487" name="Wazzdakka Gutzmek (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-f69e-6bea-3be8-6f17" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-ff21-a8cd-12cc-9c6d" type="max" />
       </constraints>
@@ -8076,7 +8076,7 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="3eL1-77c2-c06b-c19d-a77d" name="Bikes" hidden="false" targetId="86cf-31f2-e698-7a81" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-12d1-33d1-b020-d410" name="Boss Snikrot and Da Redskull Kommandos" hidden="true" collective="false" import="true" targetId="3eL1-c174-d709-9cb9-c386" type="selectionEntry">
+    <entryLink id="3eL1-12d1-33d1-b020-d410" name="Boss Snikrot and Da Redskull Kommandos (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-c174-d709-9cb9-c386" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-ae96-874a-45c7-2b69" type="max" />
       </constraints>
@@ -8085,7 +8085,7 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="3eL1-442f-f917-01d2-8c2a" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-89aa-b2fc-2a89-5e17" name="Mad Dok Grotsnik" hidden="true" collective="false" import="true" targetId="3eL1-66b8-0644-f61f-4b12" type="selectionEntry">
+    <entryLink id="3eL1-89aa-b2fc-2a89-5e17" name="Mad Dok Grotsnik (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-66b8-0644-f61f-4b12" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-f68d-cc07-ae81-0a56" type="max" />
       </constraints>
@@ -8095,7 +8095,7 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="3eL1-877b-16c4-54f4-0bdf" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-13df-00f7-f9d2-8854" name="Boss Zagstruk and Da Vulcha Boyz" hidden="true" collective="false" import="true" targetId="3eL1-4805-3831-715e-f40a" type="selectionEntry">
+    <entryLink id="3eL1-13df-00f7-f9d2-8854" name="Boss Zagstruk and Da Vulcha Boyz (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-4805-3831-715e-f40a" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-b990-de44-14a5-b5dc" type="max" />
       </constraints>
@@ -8104,7 +8104,7 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="3eL1-8815-baab-c971-a17c" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-a4ef-80eb-a9cf-6d15" name="Warlord Nazdreg Ug Urdgrub" hidden="true" collective="false" import="true" targetId="3eL1-a9e0-22b3-d3be-c67a" type="selectionEntry">
+    <entryLink id="3eL1-a4ef-80eb-a9cf-6d15" name="Warlord Nazdreg Ug Urdgrub (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-a9e0-22b3-d3be-c67a" type="selectionEntry">
       <modifiers>
         <modifier type="add" value="2000+ points required to include Nazdreg" field="error">
           <conditions>
@@ -8121,7 +8121,7 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="3eL1-21f4-f2c9-f512-cb3b" name="Independent Character" hidden="false" targetId="comb-3e-3c96-248b-affd-e504" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-d23c-63a0-968f-6bd6" name="Warlord Ghazghkull Mag Uruk Thraka" hidden="true" collective="false" import="true" targetId="3eL1-63f3-37b6-de94-f5f6" type="selectionEntry">
+    <entryLink id="3eL1-d23c-63a0-968f-6bd6" name="Warlord Ghazghkull Mag Uruk Thraka (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-63f3-37b6-de94-f5f6" type="selectionEntry">
       <modifiers>
         <modifier type="add" field="error" value="2000+ points required to include Ghazghkull">
           <conditions>
@@ -8138,34 +8138,34 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="3eL1-1456-a2db-837b-0d66" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL1-d0cc-1e96-5837-118c" name="Bommer (IA)" hidden="true" collective="false" import="true" targetId="3eL1-2488-6a18-2432-f920" type="selectionEntry" />
-    <entryLink id="3eL1-5723-c583-63c9-c710" name="Fighta-Bommer (IA)" hidden="true" collective="false" import="true" targetId="3eL1-c5cb-7e0f-0338-db0d" type="selectionEntry" />
-    <entryLink id="3eL1-ae57-fc88-0452-3208" name="Battle Fortress (IA)" hidden="true" collective="false" import="true" targetId="3eL1-e2e8-e321-6af7-930b" type="selectionEntry" />
-    <entryLink id="3eL1-db64-fdcc-3609-9d60" name="Grot Bomb Launcha (IA)" hidden="true" collective="false" import="true" targetId="3eL1-4d7b-5a0c-e271-a9b9" type="selectionEntry" />
-    <entryLink id="3eL1-3f1b-9ff9-5a3b-74c0" name="Gunwagon (IA)" hidden="true" collective="false" import="true" targetId="3eL1-6371-229b-5720-03f6" type="selectionEntry" />
-    <entryLink id="3eL1-3adc-ab04-1b78-18b4" name="Gargantuan Squiggoth (IA)" hidden="true" collective="false" import="true" targetId="3eL1-f012-dffc-9e6f-00f4" type="selectionEntry">
+    <entryLink id="3eL1-d0cc-1e96-5837-118c" name="Bommer (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-2488-6a18-2432-f920" type="selectionEntry" />
+    <entryLink id="3eL1-5723-c583-63c9-c710" name="Fighta-Bommer (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-c5cb-7e0f-0338-db0d" type="selectionEntry" />
+    <entryLink id="3eL1-ae57-fc88-0452-3208" name="Battle Fortress (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-e2e8-e321-6af7-930b" type="selectionEntry" />
+    <entryLink id="3eL1-db64-fdcc-3609-9d60" name="Grot Bomb Launcha (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-4d7b-5a0c-e271-a9b9" type="selectionEntry" />
+    <entryLink id="3eL1-3f1b-9ff9-5a3b-74c0" name="Gunwagon (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-6371-229b-5720-03f6" type="selectionEntry" />
+    <entryLink id="3eL1-3adc-ab04-1b78-18b4" name="Gargantuan Squiggoth (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-f012-dffc-9e6f-00f4" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL1-d768-80a0-f297-09a5" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
     <entryLink id="3eL1-d766-c132-e6f9-6dfd" name="Flakk Trukk (Homebrew)" hidden="true" collective="false" import="true" targetId="3eL1-c01a-f670-c009-1fb4" type="selectionEntry" />
-    <entryLink id="3eL1-3bf6-1168-8f9f-49da" name="Stompa (Homebrew)" hidden="true" collective="false" import="true" targetId="3eL1-d74d-e6b5-8f89-cd59" type="selectionEntry" />
-    <entryLink import="true" name="Attack Fighta (Homebrew)" hidden="true" id="3eL1-58b4-c5df-981c-e922" type="selectionEntry" targetId="3eL1-d35c-4cd0-4d45-dd39">
+    <entryLink id="3eL1-3bf6-1168-8f9f-49da" name="Stompa (Homebrew) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-d74d-e6b5-8f89-cd59" type="selectionEntry" />
+    <entryLink import="true" name="Attack Fighta (Homebrew) (3rd Edition)" hidden="true" id="3eL1-58b4-c5df-981c-e922" type="selectionEntry" targetId="3eL1-d35c-4cd0-4d45-dd39">
       <categoryLinks>
         <categoryLink targetId="comb-3e-34e2-d53c-28ab-44cf" id="3eL1-1f00-962a-795b-b0ed" primary="true" name="Fast Attack" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Gorkanaut (Homebrew)" hidden="true" id="3eL1-427d-8895-1670-f46a" type="selectionEntry" targetId="3eL1-36cb-7dec-78c6-c34a">
+    <entryLink import="true" name="Gorkanaut (Homebrew) (3rd Edition)" hidden="true" id="3eL1-427d-8895-1670-f46a" type="selectionEntry" targetId="3eL1-36cb-7dec-78c6-c34a">
       <categoryLinks>
         <categoryLink targetId="6b90-dc9c-1a49-3fdc" id="3eL1-6931-01f5-700b-a229" primary="true" name="Super-Heavy" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Morkanaut (Homebrew)" hidden="true" id="3eL1-f9c1-11cf-60a9-80a2" type="selectionEntry" targetId="3eL1-7783-a4ed-6c10-41e5">
+    <entryLink import="true" name="Morkanaut (Homebrew) (3rd Edition)" hidden="true" id="3eL1-f9c1-11cf-60a9-80a2" type="selectionEntry" targetId="3eL1-7783-a4ed-6c10-41e5">
       <categoryLinks>
         <categoryLink targetId="6b90-dc9c-1a49-3fdc" id="3eL1-eb3f-b549-59d4-86d4" primary="true" name="Super-Heavy" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Big Squiggoth (IA)" hidden="true" id="3eL1-e6d7-16d9-3664-d40b" type="selectionEntry" targetId="3eL1-4fb4-db5f-551f-a05d">
+    <entryLink import="true" name="Big Squiggoth (IA) (3rd Edition)" hidden="true" id="3eL1-e6d7-16d9-3664-d40b" type="selectionEntry" targetId="3eL1-4fb4-db5f-551f-a05d">
       <categoryLinks>
         <categoryLink targetId="comb-3e-aacb-8a81-62c0-3db8" id="3eL1-5d1d-3536-e8a4-c91a" primary="true" name="Heavy Support" />
       </categoryLinks>
@@ -8188,31 +8188,31 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
   <forceEntries>
     <forceEntry id="comb-force-speed-freeks-armageddon-2000" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-speed-freeks-armageddon-2000-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

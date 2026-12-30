@@ -10317,7 +10317,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
   </sharedSelectionEntryGroups>
   <sharedInfoGroups />
   <forceEntries>
-    <forceEntry name="1-Standard Missions (3rd Edition)" id="comb-3e-7da2-40c9-890c-3239" hidden="false">
+    <forceEntry name="1-Standard Missions (3rd Edition)" id="comb-3e-7da2-40c9-890c-3239" hidden="true">
       <comment>Imperial Guard (2003)</comment>
       <categoryLinks>
         <categoryLink name="Configuration" id="comb-3e-7da2-40c9-890c-3239-1a2a-02ea-1b93-ecd6" hidden="false" targetId="comb-3e-18d4-c759-8e80-4eb6" />
@@ -10425,7 +10425,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="2-Apoc Missions (3rd Edition)" id="comb-3e-949f-fced-04a6-c467" hidden="false">
+    <forceEntry name="2-Apoc Missions (3rd Edition)" id="comb-3e-949f-fced-04a6-c467" hidden="true">
       <comment>Imperial Guard (2003)</comment>
       <categoryLinks>
         <categoryLink name="Configuration" id="comb-3e-949f-fced-04a6-c467-fb38-d64b-4ae8-d9d5" hidden="false" targetId="comb-3e-18d4-c759-8e80-4eb6" />
@@ -10532,7 +10532,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <categoryLink name="Super-Heavy" id="comb-3e-949f-fced-04a6-c467-6396-e5a7-b57a-66e4" hidden="false" primary="false" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="9-Unrestricted (3rd Edition)" id="comb-3e-8b56-2596-2bfa-9f1b" hidden="false">
+    <forceEntry name="9-Unrestricted (3rd Edition)" id="comb-3e-8b56-2596-2bfa-9f1b" hidden="true">
       <comment>Imperial Guard (2003)</comment>
       <categoryLinks>
         <categoryLink name="Configuration" id="comb-3e-8b56-2596-2bfa-9f1b-4583-68c5-9308-3228" hidden="false" targetId="comb-3e-18d4-c759-8e80-4eb6" />
@@ -10547,7 +10547,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <categoryLink name="Super-Heavy" id="comb-3e-8b56-2596-2bfa-9f1b-6dfb-7f6b-7c09-7e91" hidden="false" primary="false" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="3A-Battle Attacker (3rd Edition)" id="comb-3e-3f32-74fc-e29a-38e3" hidden="false">
+    <forceEntry name="3A-Battle Attacker (3rd Edition)" id="comb-3e-3f32-74fc-e29a-38e3" hidden="true">
       <comment>Imperial Guard (2003)</comment>
       <categoryLinks>
         <categoryLink name="Configuration" id="comb-3e-3f32-74fc-e29a-38e3-228a-9358-5f06-9611" hidden="false" targetId="comb-3e-18d4-c759-8e80-4eb6" />
@@ -10654,7 +10654,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="3D-Battle Defender (3rd Edition)" id="comb-3e-5d5f-cfa8-2970-4a50" hidden="false">
+    <forceEntry name="3D-Battle Defender (3rd Edition)" id="comb-3e-5d5f-cfa8-2970-4a50" hidden="true">
       <comment>Imperial Guard (2003)</comment>
       <categoryLinks>
         <categoryLink name="Configuration" id="comb-3e-5d5f-cfa8-2970-4a50-6145-9e4b-400e-1541" hidden="false" targetId="comb-3e-18d4-c759-8e80-4eb6" />
@@ -10760,7 +10760,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="4A-Raid Attacker (3rd Edition)" id="comb-3e-f0b5-294d-9445-a1b7" hidden="false">
+    <forceEntry name="4A-Raid Attacker (3rd Edition)" id="comb-3e-f0b5-294d-9445-a1b7" hidden="true">
       <comment>Imperial Guard (2003)</comment>
       <categoryLinks>
         <categoryLink name="Configuration" id="comb-3e-f0b5-294d-9445-a1b7-ccc9-c481-2515-c357" hidden="false" targetId="comb-3e-18d4-c759-8e80-4eb6" />
@@ -10856,7 +10856,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="4D-Raid Defender (3rd Edition)" id="comb-3e-b1dd-a74a-0fe1-35b8" hidden="false">
+    <forceEntry name="4D-Raid Defender (3rd Edition)" id="comb-3e-b1dd-a74a-0fe1-35b8" hidden="true">
       <comment>Imperial Guard (2003)</comment>
       <categoryLinks>
         <categoryLink name="Configuration" id="comb-3e-b1dd-a74a-0fe1-35b8-1112-0727-fabb-c990" hidden="false" targetId="comb-3e-18d4-c759-8e80-4eb6" />
@@ -10952,7 +10952,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="5A-Breakthrough Attacker (3rd Edition)" id="comb-3e-172d-d416-c92b-3694" hidden="false">
+    <forceEntry name="5A-Breakthrough Attacker (3rd Edition)" id="comb-3e-172d-d416-c92b-3694" hidden="true">
       <comment>Imperial Guard (2003)</comment>
       <categoryLinks>
         <categoryLink name="Configuration" id="comb-3e-172d-d416-c92b-3694-6eba-31f2-87bd-6a00" hidden="false" targetId="comb-3e-18d4-c759-8e80-4eb6" />
@@ -11054,7 +11054,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="5D-Breakthrough Defender (3rd Edition)" id="comb-3e-90e9-2e2f-1754-4917" hidden="false">
+    <forceEntry name="5D-Breakthrough Defender (3rd Edition)" id="comb-3e-90e9-2e2f-1754-4917" hidden="true">
       <comment>Imperial Guard (2003)</comment>
       <categoryLinks>
         <categoryLink name="Configuration" id="comb-3e-90e9-2e2f-1754-4917-8abb-a7a6-4df1-10d6" hidden="false" targetId="comb-3e-18d4-c759-8e80-4eb6" />
@@ -11150,7 +11150,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Standard Mission (4th Edition)" id="comb-4e-916a-7942-cedc-170c" hidden="false" sortIndex="1">
+    <forceEntry name="Standard Mission (4th Edition)" id="comb-4e-916a-7942-cedc-170c" hidden="true" sortIndex="1">
       <categoryLinks>
         <categoryLink name="Force Customization" id="comb-4e-916a-7942-cedc-170c-2536-580a-6798-ea9f" hidden="false" targetId="comb-4e-7466-cf81-3a11-64ab" />
         <categoryLink name="HQ" id="comb-4e-916a-7942-cedc-170c-7d81-9036-eb2e-ffe7" hidden="false" targetId="comb-4e-0d45-9523-cfd8-4efd">
@@ -11256,7 +11256,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <constraint id="comb-4e-2832-d19a-d1f8-0cf5-09ce-d3c4-346c-604e" field="4deb-313d-6685-f48b" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="400" />
       </constraints>
     </forceEntry>
-    <forceEntry name="Battle Mission - Attacker (4th Edition)" id="comb-4e-9cb1-1b49-9de4-2daa" hidden="false" sortIndex="2">
+    <forceEntry name="Battle Mission - Attacker (4th Edition)" id="comb-4e-9cb1-1b49-9de4-2daa" hidden="true" sortIndex="2">
       <categoryLinks>
         <categoryLink name="Force Customization" id="comb-4e-9cb1-1b49-9de4-2daa-e3a7-48b1-68ce-a031" hidden="false" targetId="comb-4e-7466-cf81-3a11-64ab" />
         <categoryLink name="HQ" id="comb-4e-9cb1-1b49-9de4-2daa-2801-71d6-0e0c-3a96" hidden="false" targetId="comb-4e-0d45-9523-cfd8-4efd">
@@ -11343,7 +11343,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Raid Mission - Defender (4th Edition)" id="comb-4e-4001-8a94-23a3-d72c" hidden="false" sortIndex="5">
+    <forceEntry name="Raid Mission - Defender (4th Edition)" id="comb-4e-4001-8a94-23a3-d72c" hidden="true" sortIndex="5">
       <categoryLinks>
         <categoryLink name="Force Customization" id="comb-4e-4001-8a94-23a3-d72c-235f-eb2d-560b-0309" hidden="false" targetId="comb-4e-7466-cf81-3a11-64ab" />
         <categoryLink name="HQ" id="comb-4e-4001-8a94-23a3-d72c-a213-1915-1e86-cbdc" hidden="false" targetId="comb-4e-0d45-9523-cfd8-4efd">
@@ -11410,7 +11410,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Battle Mission - Defender (4th Edition)" id="comb-4e-8559-6eda-091c-c37a" hidden="false" sortIndex="3">
+    <forceEntry name="Battle Mission - Defender (4th Edition)" id="comb-4e-8559-6eda-091c-c37a" hidden="true" sortIndex="3">
       <categoryLinks>
         <categoryLink name="Force Customization" id="comb-4e-8559-6eda-091c-c37a-3b5f-e91f-a234-f229" hidden="false" targetId="comb-4e-7466-cf81-3a11-64ab" />
         <categoryLink name="HQ" id="comb-4e-8559-6eda-091c-c37a-8f5e-10c1-0a84-60c4" hidden="false" targetId="comb-4e-0d45-9523-cfd8-4efd">
@@ -11496,7 +11496,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Raid Mission - Attacker (4th Edition)" id="comb-4e-3475-8b1d-88af-e539" hidden="false" sortIndex="4">
+    <forceEntry name="Raid Mission - Attacker (4th Edition)" id="comb-4e-3475-8b1d-88af-e539" hidden="true" sortIndex="4">
       <categoryLinks>
         <categoryLink name="Force Customization" id="comb-4e-3475-8b1d-88af-e539-3567-dd51-3e0e-73f1" hidden="false" targetId="comb-4e-7466-cf81-3a11-64ab" />
         <categoryLink name="HQ" id="comb-4e-3475-8b1d-88af-e539-f548-d695-01a0-f79a" hidden="false" targetId="comb-4e-0d45-9523-cfd8-4efd">
@@ -11576,7 +11576,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Breakthrough Mission - Defender (4th Edition)" id="comb-4e-3678-eca4-4b81-3a61" hidden="false" sortIndex="7">
+    <forceEntry name="Breakthrough Mission - Defender (4th Edition)" id="comb-4e-3678-eca4-4b81-3a61" hidden="true" sortIndex="7">
       <categoryLinks>
         <categoryLink name="Force Customization" id="comb-4e-3678-eca4-4b81-3a61-abd6-ad76-87ff-f4f4" hidden="false" targetId="comb-4e-7466-cf81-3a11-64ab" />
         <categoryLink name="HQ" id="comb-4e-3678-eca4-4b81-3a61-6b9f-3833-71da-cf27" hidden="false" targetId="comb-4e-0d45-9523-cfd8-4efd">
@@ -11655,7 +11655,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Breakthrough Mission - Attacker (4th Edition)" id="comb-4e-f61c-13ef-c795-4c65" hidden="false" sortIndex="6">
+    <forceEntry name="Breakthrough Mission - Attacker (4th Edition)" id="comb-4e-f61c-13ef-c795-4c65" hidden="true" sortIndex="6">
       <categoryLinks>
         <categoryLink name="Force Customization" id="comb-4e-f61c-13ef-c795-4c65-7d1d-7b92-70c0-a442" hidden="false" targetId="comb-4e-7466-cf81-3a11-64ab" />
         <categoryLink name="HQ" id="comb-4e-f61c-13ef-c795-4c65-4919-7b2a-4a08-c456" hidden="false" targetId="comb-4e-0d45-9523-cfd8-4efd">
@@ -11742,7 +11742,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         </categoryLink>
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Free Build (4th Edition)" id="comb-4e-a10c-7154-23a7-a010" hidden="false" sortIndex="8">
+    <forceEntry name="Free Build (4th Edition)" id="comb-4e-a10c-7154-23a7-a010" hidden="true" sortIndex="8">
       <categoryLinks>
         <categoryLink name="Force Customization" id="comb-4e-a10c-7154-23a7-a010-a275-e95d-8e82-d4e3" hidden="false" targetId="comb-4e-7466-cf81-3a11-64ab" />
         <categoryLink name="HQ" id="comb-4e-a10c-7154-23a7-a010-ad3a-4848-cb4f-28de" hidden="false" targetId="comb-4e-0d45-9523-cfd8-4efd" />
@@ -11753,7 +11753,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <categoryLink name="Heavy Support" id="comb-4e-a10c-7154-23a7-a010-0f30-754e-9f53-cef4" hidden="false" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Default Force (5th Edition)" id="comb-5e-default-force" hidden="false">
+    <forceEntry name="Default Force (5th Edition)" id="comb-5e-default-force" hidden="true">
       <categoryLinks>
         <categoryLink name="HQ" id="comb-5e-default-force-79cd-b337-09f1-8e8b" hidden="false" targetId="comb-5e-ac8d-efba-1884-d3ad">
           <constraints>
@@ -11787,7 +11787,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <categoryLink name="Configuration" id="comb-5e-default-force-2548-116e-8a73-8ce4" hidden="false" targetId="comb-5e-525f-0a42-3f5c-5613" />
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Planet Strike Attacker (5th Edition)" id="comb-5e-f80b-1237-c7e6-8925" hidden="false">
+    <forceEntry name="Planet Strike Attacker (5th Edition)" id="comb-5e-f80b-1237-c7e6-8925" hidden="true">
       <categoryLinks>
         <categoryLink name="HQ" id="comb-5e-f80b-1237-c7e6-8925-3f09-79c7-ac0c-b681" hidden="false" targetId="comb-5e-ac8d-efba-1884-d3ad">
           <constraints>
@@ -11820,7 +11820,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <categoryLink name="Configuration" id="comb-5e-f80b-1237-c7e6-8925-a131-8915-cd18-c789" hidden="false" targetId="comb-5e-525f-0a42-3f5c-5613" />
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Planet Strike Defender (5th Edition)" id="comb-5e-d643-f6a1-75ab-ad34" hidden="false">
+    <forceEntry name="Planet Strike Defender (5th Edition)" id="comb-5e-d643-f6a1-75ab-ad34" hidden="true">
       <categoryLinks>
         <categoryLink name="HQ" id="comb-5e-d643-f6a1-75ab-ad34-d998-9217-6976-2bc9" hidden="false" targetId="comb-5e-ac8d-efba-1884-d3ad">
           <constraints>
@@ -11854,7 +11854,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <categoryLink name="Configuration" id="comb-5e-d643-f6a1-75ab-ad34-2fed-19f9-e10f-a693" hidden="false" targetId="comb-5e-525f-0a42-3f5c-5613" />
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Kill Team (5th Edition)" id="comb-5e-146f-bca9-0e4a-b6c1" hidden="false">
+    <forceEntry name="Kill Team (5th Edition)" id="comb-5e-146f-bca9-0e4a-b6c1" hidden="true">
       <categoryLinks>
         <categoryLink name="Troops" id="comb-5e-146f-bca9-0e4a-b6c1-d00b-0b67-ad18-e8b1" hidden="false" targetId="comb-5e-default-category">
           <constraints>
@@ -11876,7 +11876,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <categoryLink name="Configuration" id="comb-5e-146f-bca9-0e4a-b6c1-f47d-025a-312a-76e3" hidden="false" targetId="comb-5e-525f-0a42-3f5c-5613" />
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Cities of Death Attacker (5th Edition)" id="comb-5e-939c-d574-17c5-1699" hidden="false">
+    <forceEntry name="Cities of Death Attacker (5th Edition)" id="comb-5e-939c-d574-17c5-1699" hidden="true">
       <categoryLinks>
         <categoryLink name="HQ" id="comb-5e-939c-d574-17c5-1699-9a64-db82-4233-63a8" hidden="false" targetId="comb-5e-ac8d-efba-1884-d3ad">
           <constraints>
@@ -11906,7 +11906,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <categoryLink name="Configuration" id="comb-5e-939c-d574-17c5-1699-63fd-fa9e-b276-2cd7" hidden="false" targetId="comb-5e-525f-0a42-3f5c-5613" />
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Cities of Death Defender (5th Edition)" id="comb-5e-f8cb-db9c-1ea8-2e6c" hidden="false">
+    <forceEntry name="Cities of Death Defender (5th Edition)" id="comb-5e-f8cb-db9c-1ea8-2e6c" hidden="true">
       <categoryLinks>
         <categoryLink name="HQ" id="comb-5e-f8cb-db9c-1ea8-2e6c-cb9a-7c77-0f21-8fd3" hidden="false" targetId="comb-5e-ac8d-efba-1884-d3ad">
           <constraints>
@@ -11935,7 +11935,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <categoryLink name="Configuration" id="comb-5e-f8cb-db9c-1ea8-2e6c-b6b4-0137-20db-fa65" hidden="false" targetId="comb-5e-525f-0a42-3f5c-5613" />
       </categoryLinks>
     </forceEntry>
-    <forceEntry name="Apocalypse Force (5th Edition)" id="comb-5e-94f3-b37b-35c0-f66d" hidden="false">
+    <forceEntry name="Apocalypse Force (5th Edition)" id="comb-5e-94f3-b37b-35c0-f66d" hidden="true">
       <categoryLinks>
         <categoryLink name="HQ" id="comb-5e-94f3-b37b-35c0-f66d-d39d-a753-14a9-ea28" hidden="false" targetId="comb-5e-ac8d-efba-1884-d3ad" />
         <categoryLink name="Troops" id="comb-5e-94f3-b37b-35c0-f66d-564c-eaf6-f5b4-cc2e" hidden="false" targetId="comb-5e-default-category" />
