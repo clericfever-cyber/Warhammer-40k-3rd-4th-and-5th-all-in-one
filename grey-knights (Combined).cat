@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-grey-knights" name="Grey Knights (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry name="Lord Kaldor Draigo" id="5e0-38f5-e50a-73ad-ae46" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lord Kaldor Draigo (5th Edition)" id="5e0-38f5-e50a-73ad-ae46" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="275" />
       </costs>
@@ -36,12 +36,12 @@ Any Daemon or Psyker that suffers one or more unsaved wounds from Nemesis Force 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Grand Master Mordrak" id="5e0-bb32-834d-e7ff-eb87" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grand Master Mordrak (5th Edition)" id="5e0-bb32-834d-e7ff-eb87" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
       <entryLinks>
-        <entryLink name="Ghost Knights" id="5e0-aab6-a05c-092b-e4c7" hidden="false" import="true" targetId="5e0-c886-16f0-41ac-c459" type="selectionEntry">
+        <entryLink name="Ghost Knights (5th Edition)" id="5e0-aab6-a05c-092b-e4c7" hidden="false" import="true" targetId="5e0-c886-16f0-41ac-c459" type="selectionEntry">
           <constraints>
             <constraint id="5e0-59bf-0f2a-0445-c0c1" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -90,7 +90,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Ghost Knights" id="5e0-c886-16f0-41ac-c459" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ghost Knights (5th Edition)" id="5e0-c886-16f0-41ac-c459" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Terminator Armour" id="5e0-31a9-d197-249f-deb8" hidden="false" targetId="a5fa-5ad7-54d4-fd1a" type="profile" />
         <infoLink name="Frag Grenades" id="5e0-2df8-4606-224f-5751" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
@@ -109,7 +109,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
             <constraint id="5e0-3283-14aa-08b4-1879" field="selections" scope="self" shared="true" type="min" value="1" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Ghost Knight" id="5e0-5105-119a-35c5-a809" defaultAmount="1" hidden="false" import="true" type="model">
+            <selectionEntry name="Ghost Knight (5th Edition)" id="5e0-5105-119a-35c5-a809" defaultAmount="1" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="40" />
               </costs>
@@ -163,7 +163,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Ghost Knight Banner Bearer" id="5e0-ad09-91f0-41c8-1569" defaultAmount="1" hidden="false" import="true" type="model">
+            <selectionEntry name="Ghost Knight Banner Bearer (5th Edition)" id="5e0-ad09-91f0-41c8-1569" defaultAmount="1" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-df42-9d7d-dd5b-22f6" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -225,7 +225,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Brother-Captain Stern" id="5e0-5ad3-61f5-383c-82b3" hidden="false" import="true" type="unit">
+    <selectionEntry name="Brother-Captain Stern (5th Edition)" id="5e0-5ad3-61f5-383c-82b3" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -263,7 +263,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Castellan Crowe" id="5e0-e1a2-7fe3-f84b-f06d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Castellan Crowe (5th Edition)" id="5e0-e1a2-7fe3-f84b-f06d" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -298,7 +298,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Grey Knight Grand Master" id="5e0-6a9c-d1e1-3fd9-a39e" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knight Grand Master (5th Edition)" id="5e0-6a9c-d1e1-3fd9-a39e" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -579,7 +579,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Grey Knight Brother-Captain" id="5e0-ac15-2114-5f18-5acb" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knight Brother-Captain (5th Edition)" id="5e0-ac15-2114-5f18-5acb" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -839,7 +839,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Brother Champion" id="5e0-c19e-2f88-7e80-a904" hidden="false" import="true" type="unit">
+    <selectionEntry name="Brother Champion (5th Edition)" id="5e0-c19e-2f88-7e80-a904" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Brother Champion" id="5e0-6980-cf21-4335-38df" hidden="false" targetId="5e0-a329-7b60-8850-62e9" type="profile" />
         <infoLink name="Storm Bolter" id="5e0-0e39-122d-5e54-4454" hidden="false" targetId="a37b-6942-f8fb-4aee" type="profile" />
@@ -904,7 +904,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Librarian" id="5e0-95a8-fe00-e8e2-bc3b" hidden="false" import="true" type="unit">
+    <selectionEntry name="Librarian (5th Edition)" id="5e0-95a8-fe00-e8e2-bc3b" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -1191,7 +1191,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Inquisitor Coteaz" id="5e0-a36c-e932-f7a7-d51e" hidden="false" import="true" type="unit">
+    <selectionEntry name="Inquisitor Coteaz (5th Edition)" id="5e0-a36c-e932-f7a7-d51e" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -1239,7 +1239,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Inquisitor Karamazov" id="5e0-c799-6985-b404-9720" hidden="false" import="true" type="unit">
+    <selectionEntry name="Inquisitor Karamazov (5th Edition)" id="5e0-c799-6985-b404-9720" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -1276,7 +1276,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Inquisitor Valeria" id="5e0-b392-9cfc-34ca-8a2f" hidden="false" import="true" type="unit">
+    <selectionEntry name="Inquisitor Valeria (5th Edition)" id="5e0-b392-9cfc-34ca-8a2f" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -1313,12 +1313,12 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Ordo Malleus Inquisitor" id="5e0-3e88-524b-e3b2-9067" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ordo Malleus Inquisitor (5th Edition)" id="5e0-3e88-524b-e3b2-9067" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
       <entryLinks>
-        <entryLink name="Inquisitorial Henchmen Warband" id="5e0-bac1-83b8-7308-88e4" hidden="false" import="true" targetId="5e0-bea2-0489-74dc-3d9e" type="selectionEntry">
+        <entryLink name="Inquisitorial Henchmen Warband (5th Edition)" id="5e0-bac1-83b8-7308-88e4" hidden="false" import="true" targetId="5e0-bea2-0489-74dc-3d9e" type="selectionEntry">
           <constraints>
             <constraint id="5e0-4c04-0920-16d7-e715" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1534,12 +1534,12 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ordo Malleus Inquisitor in Terminator Armour" id="5e0-d500-51ce-7e73-8949" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ordo Malleus Inquisitor in Terminator Armour (5th Edition)" id="5e0-d500-51ce-7e73-8949" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="65" />
       </costs>
       <entryLinks>
-        <entryLink name="Inquisitorial Henchmen Warband" id="5e0-f678-5063-ce13-f190" hidden="false" import="true" targetId="5e0-bea2-0489-74dc-3d9e" type="selectionEntry">
+        <entryLink name="Inquisitorial Henchmen Warband (5th Edition)" id="5e0-f678-5063-ce13-f190" hidden="false" import="true" targetId="5e0-bea2-0489-74dc-3d9e" type="selectionEntry">
           <constraints>
             <constraint id="5e0-0ea8-22b6-789c-7969" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1662,12 +1662,12 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ordo Hereticus Inquisitor" id="5e0-50d8-f45d-bcb1-b0d4" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ordo Hereticus Inquisitor (5th Edition)" id="5e0-50d8-f45d-bcb1-b0d4" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
       <entryLinks>
-        <entryLink name="Inquisitorial Henchmen Warband" id="5e0-dc69-3938-6b3d-c5c2" hidden="false" import="true" targetId="5e0-bea2-0489-74dc-3d9e" type="selectionEntry">
+        <entryLink name="Inquisitorial Henchmen Warband (5th Edition)" id="5e0-dc69-3938-6b3d-c5c2" hidden="false" import="true" targetId="5e0-bea2-0489-74dc-3d9e" type="selectionEntry">
           <constraints>
             <constraint id="5e0-a8a5-9f1a-3277-b58a" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1869,12 +1869,12 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ordo Xenos Inquisitor" id="5e0-c27e-2f8d-3ed2-0592" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ordo Xenos Inquisitor (5th Edition)" id="5e0-c27e-2f8d-3ed2-0592" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
       <entryLinks>
-        <entryLink name="Inquisitorial Henchmen Warband" id="5e0-e0dc-01c5-662b-e5fe" hidden="false" import="true" targetId="5e0-bea2-0489-74dc-3d9e" type="selectionEntry">
+        <entryLink name="Inquisitorial Henchmen Warband (5th Edition)" id="5e0-e0dc-01c5-662b-e5fe" hidden="false" import="true" targetId="5e0-bea2-0489-74dc-3d9e" type="selectionEntry">
           <constraints>
             <constraint id="5e0-c175-755b-910d-de75" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -2094,7 +2094,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Techmarine" id="5e0-13fa-ba93-e315-4c77" hidden="false" import="true" type="unit">
+    <selectionEntry name="Techmarine (5th Edition)" id="5e0-13fa-ba93-e315-4c77" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -2343,7 +2343,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Purifier Squad" id="5e0-22e5-fe42-46ba-dc7a" hidden="false" import="true" type="unit">
+    <selectionEntry name="Purifier Squad (5th Edition)" id="5e0-22e5-fe42-46ba-dc7a" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Frag Grenades" id="5e0-fb47-aff1-6ca5-42b3" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
         <infoLink name="Krak Grenades" id="5e0-9097-35a6-82ca-1d0a" hidden="false" targetId="0a12-b99c-7d80-2ab6" type="profile" />
@@ -2376,7 +2376,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
             <constraint id="5e0-289d-836b-8aa8-556a" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Purifier" id="5e0-69de-7468-489d-875c" defaultAmount="4" hidden="false" import="true" type="model">
+            <selectionEntry name="Purifier (5th Edition)" id="5e0-69de-7468-489d-875c" defaultAmount="4" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="24" />
               </costs>
@@ -2436,7 +2436,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Knight of the Flame" id="5e0-737f-5427-b44a-521e" defaultAmount="1" hidden="false" import="true" type="model">
+            <selectionEntry name="Knight of the Flame (5th Edition)" id="5e0-737f-5427-b44a-521e" defaultAmount="1" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-684a-f737-7d41-f4db-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-684a-f737-7d41-f4db-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -2527,7 +2527,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Purifier Gunner" id="5e0-85ee-d3fa-b280-208d" hidden="false" import="true" type="model">
+            <selectionEntry name="Purifier Gunner (5th Edition)" id="5e0-85ee-d3fa-b280-208d" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-be81-a29c-79c3-a6d5" field="selections" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -2572,7 +2572,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Purifier Combatant" id="5e0-6cb9-a094-91bb-97f9" hidden="false" import="true" type="model">
+            <selectionEntry name="Purifier Combatant (5th Edition)" id="5e0-6cb9-a094-91bb-97f9" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-695f-c6f8-8bb2-694c" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -2592,12 +2592,12 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
             <constraint id="5e0-f19a-3c14-6f23-2ea6" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Rhino" id="5e0-45cc-b886-5334-6784" hidden="false" import="true" targetId="5e0-45ef-235f-f7fd-0277" type="selectionEntry">
+            <entryLink name="Rhino (5th Edition)" id="5e0-45cc-b886-5334-6784" hidden="false" import="true" targetId="5e0-45ef-235f-f7fd-0277" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-01a5-ad2b-9ab7-a459" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Razorback" id="5e0-1114-dc02-5b95-8d66" hidden="false" import="true" targetId="5e0-3b41-dd5b-2895-c947" type="selectionEntry">
+            <entryLink name="Razorback (5th Edition)" id="5e0-1114-dc02-5b95-8d66" hidden="false" import="true" targetId="5e0-3b41-dd5b-2895-c947" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-f2be-debe-84a3-0ff6" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -2606,7 +2606,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Rhino" id="5e0-45ef-235f-f7fd-0277" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Rhino (5th Edition)" id="5e0-45ef-235f-f7fd-0277" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="5e0-b29d-a54a-ce70-a87d" hidden="false" primary="true" targetId="comb-5e-168b-a772-94f7-83f5" />
       </categoryLinks>
@@ -2738,7 +2738,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Razorback" id="5e0-3b41-dd5b-2895-c947" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Razorback (5th Edition)" id="5e0-3b41-dd5b-2895-c947" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="5e0-ce4d-5f61-9516-d317" hidden="false" primary="true" targetId="comb-5e-168b-a772-94f7-83f5" />
       </categoryLinks>
@@ -2936,7 +2936,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Inquisitorial Chimera" id="5e0-dd0f-1766-5da5-9f2d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Inquisitorial Chimera (5th Edition)" id="5e0-dd0f-1766-5da5-9f2d" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="5e0-a7aa-23bd-1973-ef6b" hidden="false" primary="false" targetId="comb-5e-168b-a772-94f7-83f5" />
       </categoryLinks>
@@ -3116,7 +3116,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Venerable Dreadnought" id="5e0-dc28-b8c5-5b90-da9e" hidden="false" import="true" type="unit">
+    <selectionEntry name="Venerable Dreadnought (5th Edition)" id="5e0-dc28-b8c5-5b90-da9e" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -3367,7 +3367,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Paladin Squad" id="5e0-e502-aae7-44f1-7263" hidden="false" import="true" type="unit">
+    <selectionEntry name="Paladin Squad (5th Edition)" id="5e0-e502-aae7-44f1-7263" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Frag Grenades" id="5e0-3c34-ecd4-9d3e-bc41" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
         <infoLink name="Krak Grenades" id="5e0-5310-7f85-e2cb-e81d" hidden="false" targetId="0a12-b99c-7d80-2ab6" type="profile" />
@@ -3401,7 +3401,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
             <constraint id="5e0-9e33-8800-f049-2aa1" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Paladin" id="5e0-e37e-bdcc-425d-38bc" defaultAmount="1" hidden="false" import="true" type="model">
+            <selectionEntry name="Paladin (5th Edition)" id="5e0-e37e-bdcc-425d-38bc" defaultAmount="1" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="55" />
               </costs>
@@ -3478,7 +3478,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Apothecary" id="5e0-72a3-edd3-76a1-8101" hidden="false" import="true" type="model">
+            <selectionEntry name="Apothecary (5th Edition)" id="5e0-72a3-edd3-76a1-8101" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-e1ce-97e3-e336-d490" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3571,7 +3571,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Paladin Gunner" id="5e0-c3c5-bf93-42ed-ef9b" hidden="false" import="true" type="model">
+            <selectionEntry name="Paladin Gunner (5th Edition)" id="5e0-c3c5-bf93-42ed-ef9b" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-43d9-5f0c-9e55-9f0c" field="selections" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -3682,7 +3682,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Paladin Banner Bearer" id="5e0-604c-a1b5-15fa-1ff1" hidden="false" import="true" type="model">
+            <selectionEntry name="Paladin Banner Bearer (5th Edition)" id="5e0-604c-a1b5-15fa-1ff1" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-9bdc-fa0a-0a87-b415" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3716,7 +3716,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Callidus Assassin" id="5e0-c613-1305-8702-7598" hidden="false" import="true" type="unit">
+    <selectionEntry name="Callidus Assassin (5th Edition)" id="5e0-c613-1305-8702-7598" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -3734,7 +3734,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         <infoLink name="Stealth" id="5e0-20bf-c4f3-a789-e80b" hidden="false" targetId="8dc7-2ec3-1248-9d84" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Culexus Assassin" id="5e0-5bc6-51e7-0eea-1823" hidden="false" import="true" type="unit">
+    <selectionEntry name="Culexus Assassin (5th Edition)" id="5e0-5bc6-51e7-0eea-1823" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -3751,7 +3751,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         <infoLink name="Synskin" id="5e0-13ad-1389-0200-6667" hidden="false" targetId="5e0-b2b4-fc06-f848-797d" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Eversor Assassin" id="5e0-abb5-7287-da71-e83d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Eversor Assassin (5th Edition)" id="5e0-abb5-7287-da71-e83d" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="130" />
       </costs>
@@ -3775,7 +3775,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Vindicare Assassin" id="5e0-7dac-7bd0-52cb-8c6d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Vindicare Assassin (5th Edition)" id="5e0-7dac-7bd0-52cb-8c6d" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -3803,7 +3803,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Inquisitorial Henchmen Warband" id="5e0-bea2-0489-74dc-3d9e" hidden="false" import="true" type="unit">
+    <selectionEntry name="Inquisitorial Henchmen Warband (5th Edition)" id="5e0-bea2-0489-74dc-3d9e" hidden="false" import="true" type="unit">
       <selectionEntryGroups>
         <selectionEntryGroup name="Warband" id="5e0-47c6-8b03-cdbc-b9c6" hidden="false">
           <constraints>
@@ -3811,7 +3811,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
             <constraint id="5e0-1ffd-762b-2be6-1d0d" field="selections" scope="self" shared="true" type="max" value="12" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Arco-flagellant" id="5e0-88e1-c3ed-91aa-4036" hidden="false" import="true" type="model">
+            <selectionEntry name="Arco-flagellant (5th Edition)" id="5e0-88e1-c3ed-91aa-4036" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
               </costs>
@@ -3820,7 +3820,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 <infoLink name="Feel No Pain" id="5e0-5322-e248-1740-9234" hidden="false" targetId="d22d-ca74-1014-8212" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Banisher" id="5e0-c902-e997-703a-25a5" hidden="false" import="true" type="model">
+            <selectionEntry name="Banisher (5th Edition)" id="5e0-c902-e997-703a-25a5" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
               </costs>
@@ -3856,7 +3856,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Crusader" id="5e0-156b-caf2-629a-4868" hidden="false" import="true" type="model">
+            <selectionEntry name="Crusader (5th Edition)" id="5e0-156b-caf2-629a-4868" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
               </costs>
@@ -3866,7 +3866,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 <infoLink name="Storm Shield" id="5e0-8548-8c47-2a86-074b" hidden="false" targetId="5567-540d-ea70-31b2" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Daemonhost" id="5e0-4e3b-4fb6-ed2a-f5d8" hidden="false" import="true" type="model">
+            <selectionEntry name="Daemonhost (5th Edition)" id="5e0-4e3b-4fb6-ed2a-f5d8" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -3900,7 +3900,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry name="Death Cult Assassin" id="5e0-49a1-3e01-cb75-9d42" hidden="false" import="true" type="model">
+            <selectionEntry name="Death Cult Assassin (5th Edition)" id="5e0-49a1-3e01-cb75-9d42" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
               </costs>
@@ -3982,7 +3982,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Jokaero Weaponsmith" id="5e0-4cf0-54f0-edd2-b5c3" hidden="false" import="true" type="model">
+            <selectionEntry name="Jokaero Weaponsmith (5th Edition)" id="5e0-4cf0-54f0-edd2-b5c3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
               </costs>
@@ -4021,7 +4021,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry name="Mystic" id="5e0-6d15-1f82-c758-c0aa" hidden="false" import="true" type="model">
+            <selectionEntry name="Mystic (5th Edition)" id="5e0-6d15-1f82-c758-c0aa" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -4037,7 +4037,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry name="Psyker" id="5e0-dfa2-94d3-7844-2e98" hidden="false" import="true" type="model">
+            <selectionEntry name="Psyker (5th Edition)" id="5e0-dfa2-94d3-7844-2e98" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -4047,7 +4047,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 <infoLink name="Psychic Barrage" id="5e0-8906-50b1-df43-b026" hidden="false" targetId="5e0-cd76-f423-1415-db0b" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Warrior Acolyte" id="5e0-d68f-a001-cc96-06af" hidden="false" import="true" type="model">
+            <selectionEntry name="Warrior Acolyte (5th Edition)" id="5e0-d68f-a001-cc96-06af" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="4" />
               </costs>
@@ -4165,7 +4165,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Warrior Acolyte Specialist" id="5e0-2b9d-a5bf-6a00-63e3" hidden="false" import="true" type="model">
+            <selectionEntry name="Warrior Acolyte Specialist (5th Edition)" id="5e0-2b9d-a5bf-6a00-63e3" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-8802-b3fc-ad08-ae93" field="selections" scope="parent" shared="true" type="max" value="3" />
               </constraints>
@@ -4367,17 +4367,17 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
             <constraint id="5e0-cfb8-4b9a-ed13-7bba" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Rhino" id="5e0-7feb-600b-f691-5755" hidden="false" import="true" targetId="5e0-45ef-235f-f7fd-0277" type="selectionEntry">
+            <entryLink name="Rhino (5th Edition)" id="5e0-7feb-600b-f691-5755" hidden="false" import="true" targetId="5e0-45ef-235f-f7fd-0277" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-8fc8-7fed-1389-b266" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Razorback" id="5e0-e2a1-b5d5-11c8-a22c" hidden="false" import="true" targetId="5e0-3b41-dd5b-2895-c947" type="selectionEntry">
+            <entryLink name="Razorback (5th Edition)" id="5e0-e2a1-b5d5-11c8-a22c" hidden="false" import="true" targetId="5e0-3b41-dd5b-2895-c947" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-b244-c826-8f43-9c14" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Inquisitorial Chimera" id="5e0-9913-2470-07ba-90ed" hidden="false" import="true" targetId="5e0-dd0f-1766-5da5-9f2d" type="selectionEntry">
+            <entryLink name="Inquisitorial Chimera (5th Edition)" id="5e0-9913-2470-07ba-90ed" hidden="false" import="true" targetId="5e0-dd0f-1766-5da5-9f2d" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-5c3d-2720-ebd8-5290" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4386,7 +4386,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Grey Knight Terminator Squad" id="5e0-4799-f5ac-8188-ca5d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knight Terminator Squad (5th Edition)" id="5e0-4799-f5ac-8188-ca5d" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Terminator Armour" id="5e0-88d1-40fd-bc58-77b1" hidden="false" targetId="a5fa-5ad7-54d4-fd1a" type="profile" />
         <infoLink name="Frag Grenades" id="5e0-d5aa-1e46-7ad8-15b6" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
@@ -4419,7 +4419,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
             <constraint id="5e0-c469-babd-538a-5d45" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Terminator" id="5e0-38f4-4ff2-cc85-f8ad" defaultAmount="4" hidden="false" import="true" type="model">
+            <selectionEntry name="Terminator (5th Edition)" id="5e0-38f4-4ff2-cc85-f8ad" defaultAmount="4" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="40" />
               </costs>
@@ -4481,7 +4481,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Terminator Justicar" id="5e0-43c8-16b6-4f91-e795" hidden="false" import="true" type="model">
+            <selectionEntry name="Terminator Justicar (5th Edition)" id="5e0-43c8-16b6-4f91-e795" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-2d5f-9f1c-2618-1ec8-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-2d5f-9f1c-2618-1ec8-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -4562,7 +4562,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Terminator Gunner" id="5e0-13d4-caf6-2aaa-a7c2" hidden="false" import="true" type="model">
+            <selectionEntry name="Terminator Gunner (5th Edition)" id="5e0-13d4-caf6-2aaa-a7c2" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-2080-d2cf-86cc-acea" field="selections" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -4664,7 +4664,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Terminator Banner Bearer" id="5e0-cf5d-3f65-dcea-6cbb" hidden="false" import="true" type="model">
+            <selectionEntry name="Terminator Banner Bearer (5th Edition)" id="5e0-cf5d-3f65-dcea-6cbb" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-5255-c89c-14ac-8113" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4718,7 +4718,7 @@ Thawn can act normally in a turn in which he 'resurrects' Thawn does not award k
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Grey Knight Strike Squad" id="5e0-fc99-b6f2-1ffe-8a1f" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knight Strike Squad (5th Edition)" id="5e0-fc99-b6f2-1ffe-8a1f" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Warp Quake" id="5e0-5068-de5c-e30e-a365" hidden="false" targetId="5e0-8957-cc32-ebcb-b80f" type="profile" />
         <infoLink name="Frag Grenades" id="5e0-b60a-c180-534d-1298" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
@@ -4752,7 +4752,7 @@ Thawn can act normally in a turn in which he 'resurrects' Thawn does not award k
             <constraint id="5e0-8925-6c30-0224-06ba" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Grey Knight" id="5e0-7400-acc9-01f9-1c07" defaultAmount="4" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight (5th Edition)" id="5e0-7400-acc9-01f9-1c07" defaultAmount="4" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="20" />
               </costs>
@@ -4812,7 +4812,7 @@ Thawn can act normally in a turn in which he 'resurrects' Thawn does not award k
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Justicar" id="5e0-73a9-b3a7-5fa7-995a" hidden="false" import="true" type="model">
+            <selectionEntry name="Justicar (5th Edition)" id="5e0-73a9-b3a7-5fa7-995a" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-69fb-64d5-7df2-3ce5-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-69fb-64d5-7df2-3ce5-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -4891,7 +4891,7 @@ Thawn can act normally in a turn in which he 'resurrects' Thawn does not award k
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Grey Knight Gunner" id="5e0-2d8b-1fcf-45b5-6aaf" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight Gunner (5th Edition)" id="5e0-2d8b-1fcf-45b5-6aaf" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-e56c-5e02-0c34-6cdc" field="selections" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -4939,7 +4939,7 @@ Thawn can act normally in a turn in which he 'resurrects' Thawn does not award k
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Grey Knight Combatant" id="5e0-7023-aadf-1622-41e8" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight Combatant (5th Edition)" id="5e0-7023-aadf-1622-41e8" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="45" />
               </costs>
@@ -4956,12 +4956,12 @@ Thawn can act normally in a turn in which he 'resurrects' Thawn does not award k
             <constraint id="5e0-bf78-2457-b85f-431e" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Rhino" id="5e0-19b7-6eef-5c18-dc20" hidden="false" import="true" targetId="5e0-45ef-235f-f7fd-0277" type="selectionEntry">
+            <entryLink name="Rhino (5th Edition)" id="5e0-19b7-6eef-5c18-dc20" hidden="false" import="true" targetId="5e0-45ef-235f-f7fd-0277" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-0368-f6dc-5511-8b64" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Razorback" id="5e0-6455-13a9-670a-a211" hidden="false" import="true" targetId="5e0-3b41-dd5b-2895-c947" type="selectionEntry">
+            <entryLink name="Razorback (5th Edition)" id="5e0-6455-13a9-670a-a211" hidden="false" import="true" targetId="5e0-3b41-dd5b-2895-c947" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-a808-10b3-f4fe-6ebe" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5162,7 +5162,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Land Raider" id="5e0-78a7-be9b-cf46-e062" hidden="false" import="true" type="unit">
+    <selectionEntry name="Land Raider (5th Edition)" id="5e0-78a7-be9b-cf46-e062" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="255" />
       </costs>
@@ -5290,7 +5290,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Grey Knight Interceptor Squad" id="5e0-6c55-6d0f-5fdf-78d8" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knight Interceptor Squad (5th Edition)" id="5e0-6c55-6d0f-5fdf-78d8" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Personal Teleporter" id="5e0-6e6c-74f0-de58-a528" hidden="false" targetId="5e0-0e7d-7a50-9a29-daa7" type="profile" />
         <infoLink name="Warp Quake" id="5e0-ff4a-a8f7-ff6a-b5fd" hidden="false" targetId="5e0-8957-cc32-ebcb-b80f" type="profile" />
@@ -5326,7 +5326,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
             <constraint id="5e0-110f-b18b-f682-ceea" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Grey Knight" id="5e0-81ac-7967-28f9-b31e" defaultAmount="4" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight (5th Edition)" id="5e0-81ac-7967-28f9-b31e" defaultAmount="4" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="26" />
               </costs>
@@ -5386,7 +5386,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Justicar" id="5e0-6029-4bfc-8afb-3295" hidden="false" import="true" type="model">
+            <selectionEntry name="Justicar (5th Edition)" id="5e0-6029-4bfc-8afb-3295" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-aba0-654b-3d4d-6e74-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-aba0-654b-3d4d-6e74-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -5465,7 +5465,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Grey Knight Gunner" id="5e0-7922-9c2c-1197-4167" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight Gunner (5th Edition)" id="5e0-7922-9c2c-1197-4167" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-3b39-4657-9453-f654" field="selections" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -5513,7 +5513,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Grey Knight Combatant" id="5e0-bd2c-e999-dd71-8f61" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight Combatant (5th Edition)" id="5e0-bd2c-e999-dd71-8f61" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="49" />
               </costs>
@@ -5527,7 +5527,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Purgation Squad" id="5e0-7444-70e3-05cb-b748" hidden="false" import="true" type="unit">
+    <selectionEntry name="Purgation Squad (5th Edition)" id="5e0-7444-70e3-05cb-b748" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Warp Quake" id="5e0-77e8-1a4f-7b14-5e42" hidden="false" targetId="5e0-8957-cc32-ebcb-b80f" type="profile" />
         <infoLink name="Frag Grenades" id="5e0-0779-2838-60ac-06c3" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
@@ -5567,7 +5567,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
             <constraint id="5e0-2613-66e8-7a7a-92c1" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Grey Knight" id="5e0-ceec-5833-8d79-c303" defaultAmount="4" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight (5th Edition)" id="5e0-ceec-5833-8d79-c303" defaultAmount="4" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="20" />
               </costs>
@@ -5627,7 +5627,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Justicar" id="5e0-ff96-f59d-9dec-8682" hidden="false" import="true" type="model">
+            <selectionEntry name="Justicar (5th Edition)" id="5e0-ff96-f59d-9dec-8682" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-c9e6-03b8-324b-90ed-min" field="selections" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="5e0-c9e6-03b8-324b-90ed-max" field="selections" scope="parent" shared="true" type="max" value="1" />
@@ -5719,7 +5719,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Grey Knight Gunner" id="5e0-f933-5a40-c5eb-3859" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight Gunner (5th Edition)" id="5e0-f933-5a40-c5eb-3859" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e0-8886-eca4-4e14-bdd5" field="selections" scope="parent" shared="true" type="max" value="4" />
               </constraints>
@@ -5767,7 +5767,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Grey Knight Combatant" id="5e0-2f96-776c-2850-27f9" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight Combatant (5th Edition)" id="5e0-2f96-776c-2850-27f9" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="45" />
               </costs>
@@ -5784,12 +5784,12 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
             <constraint id="5e0-d2b5-17b9-8142-bcc0" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Rhino" id="5e0-cf7b-a5b7-c435-ee22" hidden="false" import="true" targetId="5e0-45ef-235f-f7fd-0277" type="selectionEntry">
+            <entryLink name="Rhino (5th Edition)" id="5e0-cf7b-a5b7-c435-ee22" hidden="false" import="true" targetId="5e0-45ef-235f-f7fd-0277" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-b74d-2620-0c4c-8ef5" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Razorback" id="5e0-55d6-a19c-36cb-2469" hidden="false" import="true" targetId="5e0-3b41-dd5b-2895-c947" type="selectionEntry">
+            <entryLink name="Razorback (5th Edition)" id="5e0-55d6-a19c-36cb-2469" hidden="false" import="true" targetId="5e0-3b41-dd5b-2895-c947" type="selectionEntry">
               <constraints>
                 <constraint id="5e0-bc3e-7c2d-5d94-d0a1" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5798,7 +5798,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Dreadnought" id="5e0-c44f-fba3-d3fb-0d7f" hidden="false" import="true" type="unit">
+    <selectionEntry name="Dreadnought (5th Edition)" id="5e0-c44f-fba3-d3fb-0d7f" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -6037,7 +6037,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Nemesis Dreadknight" id="5e0-54bd-3f31-a24e-c692" hidden="false" import="true" type="unit">
+    <selectionEntry name="Nemesis Dreadknight (5th Edition)" id="5e0-54bd-3f31-a24e-c692" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="130" />
       </costs>
@@ -6146,7 +6146,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Land Raider Crusader" id="5e0-63cf-736a-07df-ff8c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Land Raider Crusader (5th Edition)" id="5e0-63cf-736a-07df-ff8c" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="255" />
       </costs>
@@ -6291,7 +6291,7 @@ Therefore, a Land Raider that has moved at combat speed can fire two weapons, an
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Land Raider Redeemer" id="5e0-f1d4-c36b-ad18-b27d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Land Raider Redeemer (5th Edition)" id="5e0-f1d4-c36b-ad18-b27d" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="245" />
       </costs>
@@ -7819,31 +7819,31 @@ Therefore, a Land Raider that has moved at combat speed can fire two weapons, an
   <forceEntries>
     <forceEntry id="comb-force-grey-knights" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-grey-knights-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-grey-knights-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-grey-knights-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

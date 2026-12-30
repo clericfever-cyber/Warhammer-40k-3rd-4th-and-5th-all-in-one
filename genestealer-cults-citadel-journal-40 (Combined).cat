@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-genestealer-cults-citadel-journal-40" name="Genestealer Cults Citadel Journal 40 (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry id="3e0-c406-23d3-1c02-6e7f" name="Genestealer Magus" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-c406-23d3-1c02-6e7f" name="Genestealer Magus (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-9d2f-f8aa-24a5-7ab3" name="He Who Runs Away..." hidden="false">
           <description>The Magus can make a Voluntary Fall-back by making a successful Leadership Test, leaving his Bodyguard to keep on fighting in an Assault. He will automatically Regroup after this movement has ended, or if he reaches the edge of the board.</description>
@@ -79,7 +79,7 @@
                 <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-2a42-d244-25d5-c909" type="min" />
               </constraints>
               <selectionEntries>
-                <selectionEntry id="3e0-832b-9435-5486-3a1b" name="Initiate" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="3e0-832b-9435-5486-3a1b" name="Initiate (3rd Edition)" hidden="false" collective="false" import="true" type="model">
                   <infoLinks>
                     <infoLink id="3e0-ed6d-3c9e-2dbc-b552" name="Initiate Bodyguard" hidden="false" targetId="3e0-139f-4cb3-8a98-0f56" type="profile" />
                   </infoLinks>
@@ -317,7 +317,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="40" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-f3b7-cf64-942c-755e" name="Genestealer Patriarch" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-f3b7-cf64-942c-755e" name="Genestealer Patriarch (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-0f89-af3c-6762-1010" name="Independent Character" hidden="false" targetId="4a60-7f7e-c37f-a4d6" type="rule" />
         <infoLink id="3e0-dbdb-e41a-fea1-5236" name="Hypnotic Gaze" hidden="false" targetId="3e0-7480-6633-9906-f11b" type="rule" />
@@ -337,7 +337,7 @@
                 <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-ec8a-067f-2e7d-7a33" type="min" />
               </constraints>
               <selectionEntries>
-                <selectionEntry id="3e0-e106-66b0-2b8d-dab0" name="Genestealer" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="3e0-e106-66b0-2b8d-dab0" name="Genestealer (3rd Edition)" hidden="false" collective="false" import="true" type="model">
                   <infoLinks>
                     <infoLink id="3e0-39a6-959b-8502-4032" name="Genestealer" hidden="false" targetId="3e0-9425-6f45-da40-bc33" type="profile" />
                   </infoLinks>
@@ -445,7 +445,7 @@
                 <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-621c-7c7e-4e36-1970" type="min" />
               </constraints>
               <selectionEntries>
-                <selectionEntry id="3e0-1c91-ed9e-6394-17d9" name="Initiate" hidden="false" collective="false" import="true" type="model">
+                <selectionEntry id="3e0-1c91-ed9e-6394-17d9" name="Initiate (3rd Edition)" hidden="false" collective="false" import="true" type="model">
                   <infoLinks>
                     <infoLink id="3e0-a46c-f353-f5de-8ab3" name="Initiate Bodyguard" hidden="false" targetId="3e0-139f-4cb3-8a98-0f56" type="profile" />
                   </infoLinks>
@@ -694,7 +694,7 @@
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-5d62-0fda-ddce-87db" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-312b-e265-6d6e-8f45" name="Genestealer" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-312b-e265-6d6e-8f45" name="Genestealer (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3e0-7c13-93c2-5736-0f82" name="Genestealer" hidden="false" targetId="3e0-9425-6f45-da40-bc33" type="profile" />
               </infoLinks>
@@ -758,7 +758,7 @@
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-80a1-fe72-d4b6-ef06" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-77c6-c4a5-b525-197a" name="Hybrid Neophyte" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-77c6-c4a5-b525-197a" name="Hybrid Neophyte (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3e0-4508-5b5e-61a5-57e7" name="Hybrid Neophyte" hidden="false" targetId="3e0-0319-1fd5-60b2-119d" type="profile" />
               </infoLinks>
@@ -766,7 +766,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3e0-6655-8655-4c16-6387" name="Hybrid Acolyte" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-6655-8655-4c16-6387" name="Hybrid Acolyte (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3e0-8690-c1b3-c527-c85d" name="Hybrid Acolyte" hidden="false" targetId="3e0-3ba5-57ad-2116-ee4f" type="profile" />
               </infoLinks>
@@ -1009,7 +1009,7 @@
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-d8c1-2503-4c0f-28cd" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-82ea-6a3c-27f1-57c5" name="Comrade" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-82ea-6a3c-27f1-57c5" name="Comrade (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-01bf-27bd-f645-5469" type="max" />
                 <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-643c-e67a-b304-fc8e" type="min" />
@@ -1021,7 +1021,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="8" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3e0-ddb1-b2ad-c4ef-20c5" name="Hybrid Neophyte" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-ddb1-b2ad-c4ef-20c5" name="Hybrid Neophyte (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -1042,7 +1042,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3e0-765e-f5ea-1ed0-413e" name="Hybrid Acolyte" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-765e-f5ea-1ed0-413e" name="Hybrid Acolyte (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -1319,7 +1319,7 @@
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-bfde-f370-23ad-d337" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-0c26-e247-8f5f-286b" name="Initiate Biker" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-0c26-e247-8f5f-286b" name="Initiate Biker (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="12" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-e6cf-829a-9876-d5de" type="max" />
                 <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-d6bf-140f-776a-0fba" type="min" />
@@ -1331,7 +1331,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3e0-ad5d-9899-0d94-46bd" name="Hybrid Acolyte Bike &amp; Sidecare" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-ad5d-9899-0d94-46bd" name="Hybrid Acolyte Bike &amp; Sidecare (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-08a3-2f6d-ecdd-3a3a" type="max" />
               </constraints>
@@ -1445,7 +1445,7 @@
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-fdff-f75d-3834-c33f" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-1ce4-d8fe-75a1-a8de" name="Initiate" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-1ce4-d8fe-75a1-a8de" name="Initiate (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3e0-d667-57f9-58e8-f2a5" name="Initiate" hidden="false" targetId="3e0-c429-486d-5506-c681" type="profile" />
               </infoLinks>
@@ -1482,7 +1482,7 @@
             <constraint field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-72db-2495-7497-eb44" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-290c-d009-bef5-37ca" name="Comrade" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-290c-d009-bef5-37ca" name="Comrade (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3e0-029e-f356-f5df-13b9" name="Comrade" hidden="false" targetId="3e0-eea0-e41d-886f-0cb1" type="profile" />
               </infoLinks>
@@ -1497,7 +1497,7 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-727d-de7f-c4fb-30c9" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-ee71-c399-7bac-2e2c" name="Hybrid Acolyte" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-ee71-c399-7bac-2e2c" name="Hybrid Acolyte (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-3851-3567-5303-f50c" type="max" />
               </constraints>
@@ -1511,7 +1511,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3e0-37cc-eba1-8272-399a" name="Hybrid Neophyte" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-37cc-eba1-8272-399a" name="Hybrid Neophyte (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-7877-0711-7c1a-0df1" type="max" />
               </constraints>
@@ -1753,7 +1753,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="15" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-7778-7e9b-e1ca-92f8" name="Chimera" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-7778-7e9b-e1ca-92f8" name="Chimera (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-85a3-2605-a4db-6f78" name="Firepoints" hidden="false">
           <description>The Chimera is fitted with six hull lasguns for passengers to use. Up to six passengers can use them to fire at single target. Additionally, one model may fire a weapon from the top hatch using their own weapon, but doing so turns the Chimera into an open topped vehicle until the next turn.</description>
@@ -1845,7 +1845,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="20" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-60a2-3961-8deb-e9aa" name="Brood Brothers Initiates" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-60a2-3961-8deb-e9aa" name="Brood Brothers Initiates (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-d1ac-c308-2f5c-7a15" name="Infiltrate" hidden="false">
           <description>One (and only one) Initiate unit may infiltrate if the scenario allows it, as long as the unit does not have any heavy weapons or a relic bearer, contains 20 or fewer models, and is not in a vehicle.</description>
@@ -1887,7 +1887,7 @@
             <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-1917-3d56-8b83-cfde" type="min" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-728d-7ae3-1c4b-4dd5" name="Initiate" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-728d-7ae3-1c4b-4dd5" name="Initiate (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-bdb1-be47-8cac-86b3" type="min" />
                 <constraint field="selections" scope="parent" value="50" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-05a0-29b2-9621-430b" type="max" />
@@ -1899,7 +1899,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="4" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3e0-0f2f-6b37-eb66-ccb8" name="Hybrid Neophyte" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-0f2f-6b37-eb66-ccb8" name="Hybrid Neophyte (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -1920,7 +1920,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3e0-15f7-d73d-a263-48bf" name="Hybrid Acolyte" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3e0-15f7-d73d-a263-48bf" name="Hybrid Acolyte (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -2147,7 +2147,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-f8e9-87f7-bff2-64fc" name="Manos the Mad" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-f8e9-87f7-bff2-64fc" name="Manos the Mad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <profiles>
         <profile id="3e0-7549-85db-3399-9b81" name="The Flames of Blood" hidden="false" typeId="b399-8a1b-bf0b-c5b7" typeName="Weapon">
           <characteristics>
@@ -2249,7 +2249,7 @@ The power will only work on living creatures, so Vehicles, Daemons, Necrons, Tho
                     <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-5859-3c7c-6191-20f2" type="min" />
                   </constraints>
                   <selectionEntries>
-                    <selectionEntry id="3e0-81af-7b73-224e-460a" name="Protectorate" hidden="false" collective="false" import="true" type="model">
+                    <selectionEntry id="3e0-81af-7b73-224e-460a" name="Protectorate (3rd Edition)" hidden="false" collective="false" import="true" type="model">
                       <rules>
                         <rule id="3e0-94d0-875e-227b-aec7" name="Suicide Bombers" hidden="false">
                           <description>At the start of either player's Assault Phase each Protectorate model may detonate their bomb, instantly killing themselves but causing one model in contact to take an automatic Strength 6 hit. Only models in base contact are effected, and any casualties count toward resolving the Assault. Once all Suicide Bombs are completed, resolve the rest of the Assault Phase as normal.
@@ -2463,7 +2463,7 @@ This special attack can also be used against vehicles as well, with each model c
                     <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-e92e-09c0-a33d-b282" type="min" />
                   </constraints>
                   <selectionEntries>
-                    <selectionEntry id="3e0-3d43-ab2f-bdb4-5c17" name="Genestealer" hidden="false" collective="false" import="true" type="model">
+                    <selectionEntry id="3e0-3d43-ab2f-bdb4-5c17" name="Genestealer (3rd Edition)" hidden="false" collective="false" import="true" type="model">
                       <infoLinks>
                         <infoLink id="3e0-4a55-22c5-8b4a-5c2a" name="Genestealer" hidden="false" targetId="3e0-9425-6f45-da40-bc33" type="profile" />
                       </infoLinks>
@@ -3496,31 +3496,31 @@ If the unit was in combat when this Fall Back move occurs, the enemy unit may on
   <forceEntries>
     <forceEntry id="comb-force-genestealer-cults-citadel-journal-40" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-genestealer-cults-citadel-journal-40-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-genestealer-cults-citadel-journal-40-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

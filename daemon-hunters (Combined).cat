@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-daemon-hunters" name="Daemon Hunters (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry name="Ordo Malleus Inquisitor Lord" id="3e0-27ee-b0a2-0c2a-b518" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ordo Malleus Inquisitor Lord (3rd Edition)" id="3e0-27ee-b0a2-0c2a-b518" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-f198-488a-225e-7c55" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-01ad-66e9-66c2-4749" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -26,7 +26,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Imperial Guard Chimera" id="3e0-883d-ee79-b6df-3a39" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Imperial Guard Chimera (3rd Edition)" id="3e0-883d-ee79-b6df-3a39" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Vehicle" id="3e0-962e-f18b-99b8-afaa" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
         <categoryLink name="Inducted Imperial Guard" id="3e0-9c85-d1aa-613e-0fc3" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
@@ -125,7 +125,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Battle Tank" id="3e0-258d-86aa-7997-4fa8" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Leman Russ Battle Tank (3rd Edition)" id="3e0-258d-86aa-7997-4fa8" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-875d-5a1c-3e00-84d6" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
         <categoryLink name="Heavy Support" id="3e0-49d7-118d-124f-71c9" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
@@ -190,7 +190,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Armoured Fist Squad" id="3e0-bc8a-b970-530a-0bf3" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Armoured Fist Squad (3rd Edition)" id="3e0-bc8a-b970-530a-0bf3" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-3de8-6257-c43f-38a6" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Inducted Imperial Guard" id="3e0-fa4a-28c3-8ec6-fea8" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
@@ -199,7 +199,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Imperial Guard Chimera" id="3e0-5e6a-9eae-75cc-c1bc" collective="false" hidden="false" import="true" targetId="3e0-883d-ee79-b6df-3a39" type="selectionEntry">
+        <entryLink name="Imperial Guard Chimera (3rd Edition)" id="3e0-5e6a-9eae-75cc-c1bc" collective="false" hidden="false" import="true" targetId="3e0-883d-ee79-b6df-3a39" type="selectionEntry">
           <constraints>
             <constraint id="3e0-8db2-ffb6-9680-4c81" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3e0-b925-4afc-719e-aafe" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -351,7 +351,7 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Veteran Sergeant" id="3e0-f98d-5b60-a1bc-0ee8" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Veteran Sergeant (3rd Edition)" id="3e0-f98d-5b60-a1bc-0ee8" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
@@ -406,7 +406,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Junior Officer" id="3e0-bdd1-25c3-fa55-3997" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Junior Officer (3rd Edition)" id="3e0-bdd1-25c3-fa55-3997" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-6ef5-038b-b48e-9050" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
         <categoryLink name="Independent Character" id="3e0-3976-54e7-b762-0050" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -428,7 +428,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Infantry Squad" id="3e0-8ef2-6b84-c4d3-5045" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Infantry Squad (3rd Edition)" id="3e0-8ef2-6b84-c4d3-5045" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-5dfc-7cd7-ef04-22da" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
       </categoryLinks>
@@ -640,7 +640,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Imperial Guard Chimera" id="3e0-ad3b-3c11-092f-080e" collective="false" hidden="false" import="true" targetId="3e0-883d-ee79-b6df-3a39" type="selectionEntry">
+        <entryLink name="Imperial Guard Chimera (3rd Edition)" id="3e0-ad3b-3c11-092f-080e" collective="false" hidden="false" import="true" targetId="3e0-883d-ee79-b6df-3a39" type="selectionEntry">
           <constraints>
             <constraint id="3e0-ea1c-5bf4-1476-31ca" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -697,7 +697,7 @@
             <constraint id="3e0-b564-6808-a722-6aef" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Junior Officer" id="3e0-1b43-ab1c-abc1-c75a" collective="false" hidden="false" import="true" targetId="3e0-bdd1-25c3-fa55-3997" type="selectionEntry">
+            <entryLink name="Junior Officer (3rd Edition)" id="3e0-1b43-ab1c-abc1-c75a" collective="false" hidden="false" import="true" targetId="3e0-bdd1-25c3-fa55-3997" type="selectionEntry">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="40" />
               </costs>
@@ -756,7 +756,7 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Veteran" id="3e0-a9e2-4bfd-a2cf-3c0d" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Veteran (3rd Edition)" id="3e0-a9e2-4bfd-a2cf-3c0d" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="6" />
               </costs>
@@ -844,7 +844,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
               </costs>
               <selectionEntries>
-                <selectionEntry name="Guardsman" id="3e0-fce9-9eed-1866-d8d5" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Guardsman (3rd Edition)" id="3e0-fce9-9eed-1866-d8d5" collective="false" hidden="false" import="true" type="model">
                   <constraints>
                     <constraint id="3e0-7bdd-85cc-3fe8-daea" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
                     <constraint id="3e0-da01-9381-60eb-77ab" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -901,7 +901,7 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Vox-Caster" id="3e0-5822-307a-2fc0-3aff" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Vox-Caster (3rd Edition)" id="3e0-5822-307a-2fc0-3aff" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-4ba6-aecd-cb4d-fbe9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -912,7 +912,7 @@
                 <infoLink name="Vox-Caster" id="3e0-41c5-59bd-fb09-fa14" hidden="false" targetId="3e0-c854-97b0-3b8d-c5d4" type="rule" />
               </infoLinks>
               <selectionEntries>
-                <selectionEntry name="Guardsman" id="3e0-5066-b2f8-de6c-9674" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Guardsman (3rd Edition)" id="3e0-5066-b2f8-de6c-9674" collective="false" hidden="false" import="true" type="model">
                   <constraints>
                     <constraint id="3e0-3453-0e15-13ff-da33" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
                     <constraint id="3e0-c535-bf85-4155-71d8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -969,7 +969,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Infantry Platoon" id="3e0-63ec-c342-8998-62bf" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Infantry Platoon (3rd Edition)" id="3e0-63ec-c342-8998-62bf" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-7945-fe1e-722a-0c64" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
         <categoryLink name="Troops" id="3e0-2a36-6193-d69b-a2eb" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
@@ -981,7 +981,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Infantry Squad" id="3e0-a75e-e140-98d7-e8f0" collective="false" hidden="false" import="true" targetId="3e0-8ef2-6b84-c4d3-5045" type="selectionEntry">
+        <entryLink name="Infantry Squad (3rd Edition)" id="3e0-a75e-e140-98d7-e8f0" collective="false" hidden="false" import="true" targetId="3e0-8ef2-6b84-c4d3-5045" type="selectionEntry">
           <constraints>
             <constraint id="3e0-8505-23dc-be6a-bfd4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
             <constraint id="3e0-437e-d224-9276-5199" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2" />
@@ -995,7 +995,7 @@
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry name="Sentinel" id="3e0-1503-9582-1e82-99d8" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Sentinel (3rd Edition)" id="3e0-1503-9582-1e82-99d8" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Vehicle" id="3e0-5186-165f-65e9-689c" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
         <categoryLink name="Open-Topped" id="3e0-5458-ccb8-9ee1-a1ff" hidden="false" primary="false" targetId="3b60-8955-571e-912d" />
@@ -1058,7 +1058,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Sentinel Squadron" id="3e0-7c04-c975-1819-d67e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Sentinel Squadron (3rd Edition)" id="3e0-7c04-c975-1819-d67e" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-a2ff-3abc-ac8b-39c9" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
         <categoryLink name="Fast Attack" id="3e0-561d-8578-ba72-4d4f" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
@@ -1067,7 +1067,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Sentinel" id="3e0-c841-14b8-afd0-d0f4" collective="false" hidden="false" import="true" targetId="3e0-1503-9582-1e82-99d8" type="selectionEntry">
+        <entryLink name="Sentinel (3rd Edition)" id="3e0-c841-14b8-afd0-d0f4" collective="false" hidden="false" import="true" targetId="3e0-1503-9582-1e82-99d8" type="selectionEntry">
           <constraints>
             <constraint id="3e0-b7d8-51c1-5c11-92c5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
             <constraint id="3e0-c091-18d2-c11f-f698" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -1075,7 +1075,7 @@
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry name="Rough Rider Squadron" id="3e0-a698-14fd-db23-31b7" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Rough Rider Squadron (3rd Edition)" id="3e0-a698-14fd-db23-31b7" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-4975-f75e-23f3-3ec3" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
         <categoryLink name="Fast Attack" id="3e0-723f-df26-f9a6-4d0f" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
@@ -1147,7 +1147,7 @@
             <constraint id="3e0-4e59-06d3-5f0c-680b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Rough Rider Sergeant" id="3e0-6de5-5623-9101-6483" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Rough Rider Sergeant (3rd Edition)" id="3e0-6de5-5623-9101-6483" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-cd12-2d38-2f32-b636" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1201,7 +1201,7 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Rough Rider Veteran Sergeant" id="3e0-03a5-45bf-0d46-4bb3" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Rough Rider Veteran Sergeant (3rd Edition)" id="3e0-03a5-45bf-0d46-4bb3" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="14" />
               </costs>
@@ -1312,7 +1312,7 @@
             <constraint id="3e0-484b-cc62-46fa-0d13" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Rough Rider" id="3e0-3e70-a725-da39-c909" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Rough Rider (3rd Edition)" id="3e0-3e70-a725-da39-c909" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="8" />
               </costs>
@@ -1330,7 +1330,7 @@
                 <infoLink name="Rough Rider" id="3e0-5b4f-a991-b789-0b24" hidden="false" targetId="3e0-9fe4-7997-538d-47ff" type="profile" />
               </infoLinks>
               <selectionEntries>
-                <selectionEntry name="Flamer" id="3e0-8618-9a4b-7e85-145d" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Flamer (3rd Edition)" id="3e0-8618-9a4b-7e85-145d" collective="false" hidden="false" import="true" type="model">
                   <costs>
                     <cost name="pts" typeId="4deb-313d-6685-f48b" value="14" />
                   </costs>
@@ -1338,7 +1338,7 @@
                     <infoLink name="Flamer" id="3e0-540f-f1b9-daa9-0b9f" hidden="false" targetId="9177-ce8a-92e3-157e" type="profile" />
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Grenade Launcher" id="3e0-e6a8-bfaa-6815-f25b" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Grenade Launcher (3rd Edition)" id="3e0-e6a8-bfaa-6815-f25b" collective="false" hidden="false" import="true" type="model">
                   <costs>
                     <cost name="pts" typeId="4deb-313d-6685-f48b" value="16" />
                   </costs>
@@ -1347,7 +1347,7 @@
                     <infoLink name="Grenade Launcher (frag)" id="3e0-64d8-f553-6d00-08b5" hidden="false" targetId="edff-5743-8a17-916e" type="profile" />
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Meltagun" id="3e0-9192-97b3-9c7e-54b9" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Meltagun (3rd Edition)" id="3e0-9192-97b3-9c7e-54b9" collective="false" hidden="false" import="true" type="model">
                   <costs>
                     <cost name="pts" typeId="4deb-313d-6685-f48b" value="18" />
                   </costs>
@@ -1355,7 +1355,7 @@
                     <infoLink name="Meltagun" id="3e0-7985-a2e6-5b72-a3ea" hidden="false" targetId="737d-c7ef-4cb5-e6fa" type="profile" />
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Plasma Gun" id="3e0-43ac-60da-a6c7-e705" collective="false" hidden="false" import="true" type="model">
+                <selectionEntry name="Plasma Gun (3rd Edition)" id="3e0-43ac-60da-a6c7-e705" collective="false" hidden="false" import="true" type="model">
                   <costs>
                     <cost name="pts" typeId="4deb-313d-6685-f48b" value="18" />
                   </costs>
@@ -1369,7 +1369,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Space Marine Tactical Squad" id="3e0-bae5-57a7-1274-2455" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Space Marine Tactical Squad (3rd Edition)" id="3e0-bae5-57a7-1274-2455" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-bf01-d6ef-4a10-3eef" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Space Marine Ally" id="3e0-e520-3be9-2c6f-7308" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -1433,7 +1433,7 @@
             <constraint id="3e0-4022-7bc4-a695-e579" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Space Marine Sergeant" id="3e0-d37a-e083-bddb-4986" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Space Marine Sergeant (3rd Edition)" id="3e0-d37a-e083-bddb-4986" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-ee54-0847-a3cb-b372" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
                 <constraint id="3e0-5620-67c5-ba71-6755" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -1500,7 +1500,7 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Space Marine" id="3e0-a0f0-edb8-8cbe-06e5" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Space Marine (3rd Edition)" id="3e0-a0f0-edb8-8cbe-06e5" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-a4e0-043f-ab06-9581" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
                 <constraint id="3e0-a0fc-e6c0-e3c6-e934" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
@@ -1583,8 +1583,8 @@
             <constraint id="3e0-ac9a-8edd-419c-fbcb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Space Marine Rhino" id="3e0-e47b-135a-9a55-4e62" collective="false" hidden="false" import="true" targetId="3e0-3a1b-3bbd-5a6a-b58c" type="selectionEntry" />
-            <entryLink name="Razorback" id="3e0-a2ed-23fd-68f6-2884" collective="false" hidden="false" import="true" targetId="3e0-0f78-b935-b599-6e97" type="selectionEntry">
+            <entryLink name="Space Marine Rhino (3rd Edition)" id="3e0-e47b-135a-9a55-4e62" collective="false" hidden="false" import="true" targetId="3e0-3a1b-3bbd-5a6a-b58c" type="selectionEntry" />
+            <entryLink name="Razorback (3rd Edition)" id="3e0-a2ed-23fd-68f6-2884" collective="false" hidden="false" import="true" targetId="3e0-0f78-b935-b599-6e97" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-f73e-1176-3d83-87ab" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1600,7 +1600,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Space Marine Rhino" id="3e0-3a1b-3bbd-5a6a-b58c" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Space Marine Rhino (3rd Edition)" id="3e0-3a1b-3bbd-5a6a-b58c" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="3e0-537c-dbb7-8225-b8a5" hidden="false" primary="true" targetId="comb-3e-a090-a855-c7de-f5c3" />
         <categoryLink name="Space Marine Ally" id="3e0-cb78-f6f5-02e7-592d" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -1621,7 +1621,7 @@
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Razorback" id="3e0-0f78-b935-b599-6e97" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Razorback (3rd Edition)" id="3e0-0f78-b935-b599-6e97" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="3e0-da0a-2c57-8c53-ace6" hidden="false" primary="true" targetId="comb-3e-a090-a855-c7de-f5c3" />
         <categoryLink name="Space Marine Ally" id="3e0-1aaf-f596-73ff-5e7f" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -1691,7 +1691,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Scout Squad" id="3e0-7327-bb79-feec-855d" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Scout Squad (3rd Edition)" id="3e0-7327-bb79-feec-855d" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-f8fd-4d1b-b0d3-4c87" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Space Marine Ally" id="3e0-397f-5453-9463-9806" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -1757,7 +1757,7 @@
             <constraint id="3e0-fbd1-23eb-5062-9232" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Scout Sergeant" id="3e0-b3e3-bac3-fa4c-bac6" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Scout Sergeant (3rd Edition)" id="3e0-b3e3-bac3-fa4c-bac6" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-92d3-39a0-ddbe-aae4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
                 <constraint id="3e0-9681-8bab-4f00-9e33" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -1841,7 +1841,7 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Scout" id="3e0-52ff-4949-b56f-3d51" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Scout (3rd Edition)" id="3e0-52ff-4949-b56f-3d51" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-848b-c2a8-00a3-15b1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
                 <constraint id="3e0-15bb-6317-293c-e4db" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
@@ -1935,7 +1935,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Assault Squad" id="3e0-eae2-86b0-8269-5b62" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Assault Squad (3rd Edition)" id="3e0-eae2-86b0-8269-5b62" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-912e-a373-9964-c917" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Space Marine Ally" id="3e0-2efa-7861-fbad-fcee" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2025,7 +2025,7 @@
             <constraint id="3e0-471c-5966-0250-c8fb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Space Marine Sergeant" id="3e0-ca4e-96a7-1241-39fa" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Space Marine Sergeant (3rd Edition)" id="3e0-ca4e-96a7-1241-39fa" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-c78d-b9d4-3050-6d03" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
                 <constraint id="3e0-1aae-49ec-a3f7-26c1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -2075,7 +2075,7 @@
                 </modifier>
               </modifiers>
             </selectionEntry>
-            <selectionEntry name="Space Marine" id="3e0-06c8-c25d-70f7-1039" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Space Marine (3rd Edition)" id="3e0-06c8-c25d-70f7-1039" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-d896-1e85-b4c4-c9a3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
                 <constraint id="3e0-b17c-a3a7-108f-361c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
@@ -2119,7 +2119,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Bike Squadron" id="3e0-856f-846b-69ed-ba13" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Bike Squadron (3rd Edition)" id="3e0-856f-846b-69ed-ba13" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-f078-ded7-6d7b-8152" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Space Marine Ally" id="3e0-05d6-0c46-1996-1159" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2208,7 +2208,7 @@
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Space Marine Biker" id="3e0-5fa4-5bb9-a22c-1ead" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Space Marine Biker (3rd Edition)" id="3e0-5fa4-5bb9-a22c-1ead" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-b0e5-0f04-fb7c-4147" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="4" />
                 <constraint id="3e0-0f2f-3924-b9a2-b07a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2" />
@@ -2266,7 +2266,7 @@
             <constraint id="3e0-8357-ee09-1679-bc21" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Attack Bike with Heavy Bolter" id="3e0-ed11-e890-86cf-a423" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Attack Bike with Heavy Bolter (3rd Edition)" id="3e0-ed11-e890-86cf-a423" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="50" />
               </costs>
@@ -2280,7 +2280,7 @@
                 </infoLink>
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Attack Bike with Multi-melta" id="3e0-570d-24e9-bf96-256d" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Attack Bike with Multi-melta (3rd Edition)" id="3e0-570d-24e9-bf96-256d" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="65" />
               </costs>
@@ -2298,7 +2298,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Land Speeder Tornado" id="3e0-18b3-c5f3-dc8b-d06f" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Land Speeder Tornado (3rd Edition)" id="3e0-18b3-c5f3-dc8b-d06f" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-5d2e-be39-4af6-5a81" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Space Marine Ally" id="3e0-65fb-3d1d-dbbc-91f7" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2362,7 +2362,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Land Speeder Squadron" id="3e0-7d14-87ca-457a-42a6" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Land Speeder Squadron (3rd Edition)" id="3e0-7d14-87ca-457a-42a6" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-aaef-7dcd-161f-3d8b" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Space Marine Ally" id="3e0-57ca-1d1e-ca9a-d96d" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2371,7 +2371,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <selectionEntries>
-        <selectionEntry name="Land Speeder" id="3e0-7c26-daea-9f31-a52d" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Land Speeder (3rd Edition)" id="3e0-7c26-daea-9f31-a52d" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-8e4d-9f24-9a23-9d25" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
             <constraint id="3e0-0725-1fdf-9387-a96c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -2413,7 +2413,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Devastator Squad" id="3e0-22c7-dbbd-4b48-bae4" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Devastator Squad (3rd Edition)" id="3e0-22c7-dbbd-4b48-bae4" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-e536-fc72-8540-be72" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Space Marine Ally" id="3e0-a09a-09a2-c3c1-1d88" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2441,7 +2441,7 @@
             <constraint id="3e0-fb4f-4411-abd6-b7ae" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Space Marine Sergeant" id="3e0-0522-2240-ba05-0299" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Space Marine Sergeant (3rd Edition)" id="3e0-0522-2240-ba05-0299" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-bf30-e0b0-797e-96ec" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
                 <constraint id="3e0-56f8-5449-60fe-376a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -2508,7 +2508,7 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Space Marine" id="3e0-c1bf-8cd3-4301-4577" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Space Marine (3rd Edition)" id="3e0-c1bf-8cd3-4301-4577" collective="false" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="3e0-fa30-a7fa-b762-fe99" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
                 <constraint id="3e0-d78d-ab6a-b387-9310" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="4" />
@@ -2576,8 +2576,8 @@
             <constraint id="3e0-52ac-13c9-3c41-ae3a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Space Marine Rhino" id="3e0-e8e3-491e-29fa-b204" collective="false" hidden="false" import="true" targetId="3e0-3a1b-3bbd-5a6a-b58c" type="selectionEntry" />
-            <entryLink name="Razorback" id="3e0-5ff8-fe51-0662-9adf" collective="false" hidden="false" import="true" targetId="3e0-0f78-b935-b599-6e97" type="selectionEntry">
+            <entryLink name="Space Marine Rhino (3rd Edition)" id="3e0-e8e3-491e-29fa-b204" collective="false" hidden="false" import="true" targetId="3e0-3a1b-3bbd-5a6a-b58c" type="selectionEntry" />
+            <entryLink name="Razorback (3rd Edition)" id="3e0-5ff8-fe51-0662-9adf" collective="false" hidden="false" import="true" targetId="3e0-0f78-b935-b599-6e97" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-b534-472c-edca-1f04" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -2593,7 +2593,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Dreadnought" id="3e0-6852-d18d-8c5c-5c96" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Dreadnought (3rd Edition)" id="3e0-6852-d18d-8c5c-5c96" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Space Marine Ally" id="3e0-856c-a5f0-7c8c-c4e7" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
         <categoryLink name="Heavy Support" id="3e0-e499-d778-4d62-c7dd" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
@@ -2765,7 +2765,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Predator Annihilator" id="3e0-d7f8-65d3-0542-ffb0" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Predator Annihilator (3rd Edition)" id="3e0-d7f8-65d3-0542-ffb0" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-6903-3d82-57f0-9689" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Space Marine Ally" id="3e0-2b3c-5410-eb1a-da37" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2811,7 +2811,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Predator Destructor" id="3e0-1c3e-fcbe-4b17-5480" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Predator Destructor (3rd Edition)" id="3e0-1c3e-fcbe-4b17-5480" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-6939-9409-cd4d-e562" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Space Marine Ally" id="3e0-2b5e-db73-fb24-db47" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2852,7 +2852,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ordo Malleus Inquisitor" id="3e0-341c-1d2c-25d8-af97" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ordo Malleus Inquisitor (3rd Edition)" id="3e0-341c-1d2c-25d8-af97" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-8edd-3e76-a043-dd3d" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Elites" id="3e0-88fb-f981-1bec-2bea" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
@@ -2869,7 +2869,7 @@
         <infoLink name="Inquisitor" id="3e0-85ae-4086-1984-60b8" hidden="false" targetId="3e0-cfef-92dd-80e1-7a99" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Officio Assassinorum Operative" id="3e0-bb35-7be3-e49a-948b" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Officio Assassinorum Operative (3rd Edition)" id="3e0-bb35-7be3-e49a-948b" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-31b3-0ae0-c4df-9e3f" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Independent Character" id="3e0-d6ef-bd3d-1080-654b" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -2884,7 +2884,7 @@
             <constraint id="3e0-cfec-a19c-fca9-459e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Culexus" id="3e0-fffd-523c-10e1-26ef" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Culexus (3rd Edition)" id="3e0-fffd-523c-10e1-26ef" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="105" />
               </costs>
@@ -2934,7 +2934,7 @@
                 </rule>
               </rules>
             </selectionEntry>
-            <selectionEntry name="Eversor" id="3e0-2941-b800-dcf3-45b2" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Eversor (3rd Edition)" id="3e0-2941-b800-dcf3-45b2" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="95" />
               </costs>
@@ -2978,7 +2978,7 @@
                 </rule>
               </rules>
             </selectionEntry>
-            <selectionEntry name="Callidus" id="3e0-6ee2-6e29-c0e8-7f57" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Callidus (3rd Edition)" id="3e0-6ee2-6e29-c0e8-7f57" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
               </costs>
@@ -3031,7 +3031,7 @@
                 </rule>
               </rules>
             </selectionEntry>
-            <selectionEntry name="Vindicare" id="3e0-a7ed-76da-1e53-c52f" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Vindicare (3rd Edition)" id="3e0-a7ed-76da-1e53-c52f" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="110" />
               </costs>
@@ -3120,7 +3120,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Inquisitorial Storm Troopers" id="3e0-d993-03c9-2f08-148a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Inquisitorial Storm Troopers (3rd Edition)" id="3e0-d993-03c9-2f08-148a" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-3482-074e-f53d-c2a6" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -3151,7 +3151,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
             <constraint id="3e0-1fe0-5e68-02bb-c85a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Storm Trooper" id="3e0-584f-34cb-ab6f-bdc3" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Storm Trooper (3rd Edition)" id="3e0-584f-34cb-ab6f-bdc3" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -3232,8 +3232,8 @@ Hellfire Round: The shot wounds on a 2+.</description>
             <constraint id="3e0-3f7a-0aee-742e-b0be" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Daemon Hunter Chimera" id="3e0-e80e-cc08-7532-4f44" collective="false" hidden="false" import="true" targetId="3e0-63c3-384e-b17f-4663" type="selectionEntry" />
-            <entryLink name="Daemon Hunter Rhino" id="3e0-3c49-6261-0071-f1ee" collective="false" hidden="false" import="true" targetId="3e0-9960-ad05-7426-d5f1" type="selectionEntry">
+            <entryLink name="Daemon Hunter Chimera (3rd Edition)" id="3e0-e80e-cc08-7532-4f44" collective="false" hidden="false" import="true" targetId="3e0-63c3-384e-b17f-4663" type="selectionEntry" />
+            <entryLink name="Daemon Hunter Rhino (3rd Edition)" id="3e0-3c49-6261-0071-f1ee" collective="false" hidden="false" import="true" targetId="3e0-9960-ad05-7426-d5f1" type="selectionEntry">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
                   <conditions>
@@ -3322,7 +3322,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Salamander Scout Vehicle (IA)" id="3e0-734b-8428-7609-69a4" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Salamander Scout Vehicle (IA) (3rd Edition)" id="3e0-734b-8428-7609-69a4" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -3358,12 +3358,12 @@ Hellfire Round: The shot wounds on a 2+.</description>
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Cyclops (IA)" id="3e0-c4bd-73dd-7301-aaf6" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Cyclops (IA) (3rd Edition)" id="3e0-c4bd-73dd-7301-aaf6" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
       <entryLinks>
-        <entryLink name="Imperial Guard Chimera" id="3e0-fe56-3ccb-472a-29d6" collective="false" hidden="false" import="true" targetId="3e0-883d-ee79-b6df-3a39" type="selectionEntry">
+        <entryLink name="Imperial Guard Chimera (3rd Edition)" id="3e0-fe56-3ccb-472a-29d6" collective="false" hidden="false" import="true" targetId="3e0-883d-ee79-b6df-3a39" type="selectionEntry">
           <constraints>
             <constraint id="3e0-1e21-9db2-926f-76e9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -3415,7 +3415,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Vanquisher (IA)" id="3e0-4591-996e-2ad6-dfd5" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Leman Russ Vanquisher (IA) (3rd Edition)" id="3e0-4591-996e-2ad6-dfd5" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -3507,7 +3507,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Exterminator (IA)" id="3e0-b52b-834b-51f7-29a8" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Leman Russ Exterminator (IA) (3rd Edition)" id="3e0-b52b-834b-51f7-29a8" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
@@ -3588,7 +3588,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Executioner (IA)" id="3e0-d104-2046-a50f-47ce" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Leman Russ Executioner (IA) (3rd Edition)" id="3e0-d104-2046-a50f-47ce" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="165" />
       </costs>
@@ -3665,7 +3665,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Demolisher" id="3e0-211a-7191-a8af-4f23" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Leman Russ Demolisher (3rd Edition)" id="3e0-211a-7191-a8af-4f23" collective="false" hidden="false" import="true" type="model">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -3756,7 +3756,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Leman Russ Conqueror (IA)" id="3e0-11dc-53aa-aec6-57b7" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Leman Russ Conqueror (IA) (3rd Edition)" id="3e0-11dc-53aa-aec6-57b7" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -3833,7 +3833,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Thunderer Siege Tank (IA)" id="3e0-94ea-8c05-5155-5f00" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Thunderer Siege Tank (IA) (3rd Edition)" id="3e0-94ea-8c05-5155-5f00" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -3866,7 +3866,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Medusa (IA)" id="3e0-3873-ae76-46cc-9a1e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Medusa (IA) (3rd Edition)" id="3e0-3873-ae76-46cc-9a1e" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -3901,7 +3901,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Thunderbolt (IA)" id="3e0-30ec-4778-1764-72bb" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Thunderbolt (IA) (3rd Edition)" id="3e0-30ec-4778-1764-72bb" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="180" />
       </costs>
@@ -3986,7 +3986,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Lightning (IA)" id="3e0-e6f2-8161-bb60-e6d8" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lightning (IA) (3rd Edition)" id="3e0-e6f2-8161-bb60-e6d8" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -4064,7 +4064,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Vulture (IA)" id="3e0-1c7e-b921-5b5e-83ea" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Vulture (IA) (3rd Edition)" id="3e0-1c7e-b921-5b5e-83ea" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -4240,7 +4240,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Daemon Hunter Chimera" id="3e0-63c3-384e-b17f-4663" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Daemon Hunter Chimera (3rd Edition)" id="3e0-63c3-384e-b17f-4663" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Vehicle" id="3e0-ddc2-7473-c9f6-32ac" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
       </categoryLinks>
@@ -4371,7 +4371,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Daemon Hunter Rhino" id="3e0-9960-ad05-7426-d5f1" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Daemon Hunter Rhino (3rd Edition)" id="3e0-9960-ad05-7426-d5f1" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="3e0-00b9-541c-a813-79f0" hidden="false" primary="true" targetId="comb-3e-a090-a855-c7de-f5c3" />
       </categoryLinks>
@@ -4434,7 +4434,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Grey Knight Grand Master" id="3e0-e607-8fd1-1b42-fd3e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knight Grand Master (3rd Edition)" id="3e0-e607-8fd1-1b42-fd3e" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-cb16-a637-cde3-f4bc" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Grey Knight" id="3e0-c2e5-1d64-960b-ff98" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -4472,7 +4472,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
           </costs>
           <entryLinks>
-            <entryLink name="Grey Knight Retinue" id="3e0-d2e3-b349-54a2-6cad" collective="false" hidden="false" import="true" targetId="3e0-7556-d03b-8349-851c" type="selectionEntry">
+            <entryLink name="Grey Knight Retinue (3rd Edition)" id="3e0-d2e3-b349-54a2-6cad" collective="false" hidden="false" import="true" targetId="3e0-7556-d03b-8349-851c" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-a63a-1543-55a9-cf69" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="3e0-572e-c6f8-fdf7-5575" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -4520,7 +4520,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
           </costs>
           <entryLinks>
-            <entryLink name="Grey Knight Retinue" id="3e0-e640-40a8-869a-b2f5" collective="false" hidden="false" import="true" targetId="3e0-7556-d03b-8349-851c" type="selectionEntry">
+            <entryLink name="Grey Knight Retinue (3rd Edition)" id="3e0-e640-40a8-869a-b2f5" collective="false" hidden="false" import="true" targetId="3e0-7556-d03b-8349-851c" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-c456-f167-56bd-d53c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="3e0-153a-6ac6-d81e-4457" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -4530,7 +4530,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Daemonhosts" id="3e0-2eda-f8b1-d925-0a07" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Daemonhosts (3rd Edition)" id="3e0-2eda-f8b1-d925-0a07" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-31dd-4cd3-44c5-bfd5" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -4544,7 +4544,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3e0-e558-2ae0-62e5-9be9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Daemonhost" id="3e0-2ee7-c068-48a0-127e" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Daemonhost (3rd Edition)" id="3e0-2ee7-c068-48a0-127e" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="85" />
               </costs>
@@ -4576,7 +4576,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Grey Knight Terminators" id="3e0-bc58-3d57-04fc-e60f" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knight Terminators (3rd Edition)" id="3e0-bc58-3d57-04fc-e60f" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-8c5c-5b3a-fbad-f297" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Grey Knight" id="3e0-350e-4b97-0ba3-5ed1" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -4588,7 +4588,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <infoLink name="Grey Knights Special Rules" id="3e0-912c-6292-7879-8d52" hidden="false" targetId="3e0-bfcd-86f4-ea4a-9d61" type="infoGroup" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Brother-Captain" id="3e0-bc47-940f-91b4-5e09" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Brother-Captain (3rd Edition)" id="3e0-bc47-940f-91b4-5e09" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-4dec-edda-cf39-7d04" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3e0-ce76-a112-bb7b-5c9a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -4611,7 +4611,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3e0-f785-8442-4b95-5714" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="2" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Grey Knight Terminator" id="3e0-7074-9091-b87a-b155" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight Terminator (3rd Edition)" id="3e0-7074-9091-b87a-b155" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="46" />
               </costs>
@@ -4698,7 +4698,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Grey Knights" id="3e0-a595-9a73-545c-932e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knights (3rd Edition)" id="3e0-a595-9a73-545c-932e" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Grey Knight" id="3e0-3968-bc97-5d48-4b90" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
       </categoryLinks>
@@ -4709,7 +4709,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <infoLink name="Grey Knights Special Rules" id="3e0-2682-3f1e-0106-de0f" hidden="false" targetId="3e0-bfcd-86f4-ea4a-9d61" type="infoGroup" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Justicar" id="3e0-2241-ecbb-fbcc-d61d" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Justicar (3rd Edition)" id="3e0-2241-ecbb-fbcc-d61d" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-64f4-0dd0-9ed1-37c5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3e0-e199-b4ee-14ca-f1fe" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -4734,7 +4734,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3e0-3a6f-d06e-8fcd-989f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Grey Knight" id="3e0-7333-703f-4fc8-8183" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight (3rd Edition)" id="3e0-7333-703f-4fc8-8183" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
               </costs>
@@ -4771,7 +4771,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Grey Knight Purgation Squad" id="3e0-3ea9-bc10-33a5-ae2a" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knight Purgation Squad (3rd Edition)" id="3e0-3ea9-bc10-33a5-ae2a" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-401f-d830-34e5-5538" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Grey Knight" id="3e0-ff04-ffdb-12fb-09af" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -4783,7 +4783,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <infoLink name="Grey Knights Special Rules" id="3e0-daaa-468d-c941-6d38" hidden="false" targetId="3e0-bfcd-86f4-ea4a-9d61" type="infoGroup" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Justicar" id="3e0-9df9-41f8-2365-b653" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Justicar (3rd Edition)" id="3e0-9df9-41f8-2365-b653" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-bfea-5004-c6e4-09d7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3e0-f030-9c2e-a9e4-2583" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -4808,7 +4808,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3e0-e108-2ae1-bcef-2bf4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="9" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Grey Knight" id="3e0-0996-5be3-8756-5695" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight (3rd Edition)" id="3e0-0996-5be3-8756-5695" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
               </costs>
@@ -4860,7 +4860,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Orbital Strike" id="3e0-c1a4-d583-521f-064b" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Orbital Strike (3rd Edition)" id="3e0-c1a4-d583-521f-064b" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-5786-bc0c-be2a-7302" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -4922,7 +4922,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Grey Knights Dreadnought" id="3e0-f536-8829-3d31-7f92" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knights Dreadnought (3rd Edition)" id="3e0-f536-8829-3d31-7f92" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-acf9-015d-6072-b70e" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Grey Knight" id="3e0-1070-57fa-2bd1-0972" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -5055,7 +5055,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Grey Knights Land Raider" id="3e0-2984-3183-a9c0-7270" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knights Land Raider (3rd Edition)" id="3e0-2984-3183-a9c0-7270" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-dba8-c181-ec88-3ce2" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Grey Knight" id="3e0-18bc-6995-2e8f-d3c7" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -5090,7 +5090,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Grey Knights Land Raider Crusader" id="3e0-e9de-342c-e2ef-90ab" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knights Land Raider Crusader (3rd Edition)" id="3e0-e9de-342c-e2ef-90ab" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-db90-fdff-61b3-7d66" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Grey Knight" id="3e0-3ddc-3f21-248a-9404" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -5132,7 +5132,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Grey Knight Retinue" id="3e0-7556-d03b-8349-851c" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knight Retinue (3rd Edition)" id="3e0-7556-d03b-8349-851c" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-0cae-4ba4-9074-c7af" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Grey Knight" id="3e0-81e8-35ba-5537-e315" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -5150,7 +5150,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3e0-930c-7892-c4a3-6c93" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Grey Knight Terminator" id="3e0-aaa0-b93b-7a3a-1403" collective="false" hidden="false" import="true" type="model">
+            <selectionEntry name="Grey Knight Terminator (3rd Edition)" id="3e0-aaa0-b93b-7a3a-1403" collective="false" hidden="false" import="true" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="46" />
               </costs>
@@ -5237,7 +5237,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Grey Knights Thunderhawk Gunship (IA)" id="3e0-33a8-5083-5ef0-7ee5" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grey Knights Thunderhawk Gunship (IA) (3rd Edition)" id="3e0-33a8-5083-5ef0-7ee5" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Super-Heavy" id="3e0-9413-fa3d-4ac2-481b" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
@@ -5355,7 +5355,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Inquisitor Lord Torquemada Coteaz" id="3e0-2345-227b-eb20-31cf" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Inquisitor Lord Torquemada Coteaz (3rd Edition)" id="3e0-2345-227b-eb20-31cf" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-856b-e0fa-f81b-acd2" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -5400,7 +5400,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Brother-Captain Stern" id="3e0-2e61-10ad-9bf7-bd39" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Brother-Captain Stern (3rd Edition)" id="3e0-2e61-10ad-9bf7-bd39" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-8252-a280-8743-65ad" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Grey Knight" id="3e0-8a1b-faa3-3935-03e7" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -5445,7 +5445,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
           </costs>
           <entryLinks>
-            <entryLink name="Grey Knight Retinue" id="3e0-ed68-3241-dc74-1bfc" collective="false" hidden="false" import="true" targetId="3e0-7556-d03b-8349-851c" type="selectionEntry">
+            <entryLink name="Grey Knight Retinue (3rd Edition)" id="3e0-ed68-3241-dc74-1bfc" collective="false" hidden="false" import="true" targetId="3e0-7556-d03b-8349-851c" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-4c59-c0f5-8451-0a8b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
                 <constraint id="3e0-470a-ed05-247e-a261" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -7563,8 +7563,8 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
             <constraint id="3e0-aafc-1fe6-b0c3-8391" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Daemon Hunter Chimera" id="3e0-2eaf-451c-95e7-a720" collective="false" hidden="false" import="true" targetId="3e0-63c3-384e-b17f-4663" type="selectionEntry" />
-            <entryLink name="Daemon Hunter Rhino" id="3e0-c999-1968-4eb7-67e5" collective="false" hidden="false" import="true" targetId="3e0-9960-ad05-7426-d5f1" type="selectionEntry">
+            <entryLink name="Daemon Hunter Chimera (3rd Edition)" id="3e0-2eaf-451c-95e7-a720" collective="false" hidden="false" import="true" targetId="3e0-63c3-384e-b17f-4663" type="selectionEntry" />
+            <entryLink name="Daemon Hunter Rhino (3rd Edition)" id="3e0-c999-1968-4eb7-67e5" collective="false" hidden="false" import="true" targetId="3e0-9960-ad05-7426-d5f1" type="selectionEntry">
               <modifiers>
                 <modifier field="hidden" type="set" value="true">
                   <conditionGroups>
@@ -9520,12 +9520,12 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
             <constraint id="3e0-a6f7-9742-fa4f-ab9c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Predator Annihilator" id="3e0-d8bf-741f-e8fe-478d" collective="false" hidden="false" import="true" targetId="3e0-d7f8-65d3-0542-ffb0" type="selectionEntry">
+            <entryLink name="Predator Annihilator (3rd Edition)" id="3e0-d8bf-741f-e8fe-478d" collective="false" hidden="false" import="true" targetId="3e0-d7f8-65d3-0542-ffb0" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-cc2c-894d-c48c-bd8e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Predator Destructor" id="3e0-7a88-263d-7e1e-8bd8" collective="false" hidden="false" import="true" targetId="3e0-1c3e-fcbe-4b17-5480" type="selectionEntry">
+            <entryLink name="Predator Destructor (3rd Edition)" id="3e0-7a88-263d-7e1e-8bd8" collective="false" hidden="false" import="true" targetId="3e0-1c3e-fcbe-4b17-5480" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-e21e-94f3-3930-9268" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -9572,17 +9572,17 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
             <constraint id="3e0-f6ec-adb7-e396-ab5c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Lightning (IA)" id="3e0-4574-291d-d2e9-d188" collective="false" hidden="false" import="true" targetId="3e0-e6f2-8161-bb60-e6d8" type="selectionEntry">
+            <entryLink name="Lightning (IA) (3rd Edition)" id="3e0-4574-291d-d2e9-d188" collective="false" hidden="false" import="true" targetId="3e0-e6f2-8161-bb60-e6d8" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-6f72-b80e-018e-d4a7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Thunderbolt (IA)" id="3e0-e2ac-c563-daa4-4b3a" collective="false" hidden="false" import="true" targetId="3e0-30ec-4778-1764-72bb" type="selectionEntry">
+            <entryLink name="Thunderbolt (IA) (3rd Edition)" id="3e0-e2ac-c563-daa4-4b3a" collective="false" hidden="false" import="true" targetId="3e0-30ec-4778-1764-72bb" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-6308-5e55-59f7-88c2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Vulture (IA)" id="3e0-7dc5-307a-5f35-a6e9" collective="false" hidden="false" import="true" targetId="3e0-1c7e-b921-5b5e-83ea" type="selectionEntry">
+            <entryLink name="Vulture (IA) (3rd Edition)" id="3e0-7dc5-307a-5f35-a6e9" collective="false" hidden="false" import="true" targetId="3e0-1c7e-b921-5b5e-83ea" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-9365-2dbe-72c6-daaa" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -9644,37 +9644,37 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
             <constraint id="3e0-0420-e197-57b4-83ef" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Leman Russ Battle Tank" id="3e0-be8c-ae4b-31a3-c403" collective="false" hidden="false" import="true" targetId="3e0-258d-86aa-7997-4fa8" type="selectionEntry">
+            <entryLink name="Leman Russ Battle Tank (3rd Edition)" id="3e0-be8c-ae4b-31a3-c403" collective="false" hidden="false" import="true" targetId="3e0-258d-86aa-7997-4fa8" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-065c-f0ff-c3c9-9fcd" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Leman Russ Demolisher" id="3e0-6949-ddf2-811a-1b2c" collective="false" hidden="false" import="true" targetId="3e0-211a-7191-a8af-4f23" type="selectionEntry">
+            <entryLink name="Leman Russ Demolisher (3rd Edition)" id="3e0-6949-ddf2-811a-1b2c" collective="false" hidden="false" import="true" targetId="3e0-211a-7191-a8af-4f23" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-e222-27ce-91cf-9b53" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Leman Russ Executioner (IA)" id="3e0-68ce-1dfd-e35e-0031" collective="false" hidden="false" import="true" targetId="3e0-d104-2046-a50f-47ce" type="selectionEntry">
+            <entryLink name="Leman Russ Executioner (IA) (3rd Edition)" id="3e0-68ce-1dfd-e35e-0031" collective="false" hidden="false" import="true" targetId="3e0-d104-2046-a50f-47ce" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-933f-ee73-ec0b-410a" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Leman Russ Exterminator (IA)" id="3e0-6cdf-8141-2cab-a16e" collective="false" hidden="false" import="true" targetId="3e0-b52b-834b-51f7-29a8" type="selectionEntry">
+            <entryLink name="Leman Russ Exterminator (IA) (3rd Edition)" id="3e0-6cdf-8141-2cab-a16e" collective="false" hidden="false" import="true" targetId="3e0-b52b-834b-51f7-29a8" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-e9c4-296e-9620-cb4f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Leman Russ Vanquisher (IA)" id="3e0-0437-49f4-db89-b1bf" collective="false" hidden="false" import="true" targetId="3e0-4591-996e-2ad6-dfd5" type="selectionEntry">
+            <entryLink name="Leman Russ Vanquisher (IA) (3rd Edition)" id="3e0-0437-49f4-db89-b1bf" collective="false" hidden="false" import="true" targetId="3e0-4591-996e-2ad6-dfd5" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-4917-11c7-db5d-81e1" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Medusa (IA)" id="3e0-f176-7ce5-3200-0512" collective="false" hidden="false" import="true" targetId="3e0-3873-ae76-46cc-9a1e" type="selectionEntry">
+            <entryLink name="Medusa (IA) (3rd Edition)" id="3e0-f176-7ce5-3200-0512" collective="false" hidden="false" import="true" targetId="3e0-3873-ae76-46cc-9a1e" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-7101-e452-951f-6483" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Thunderer Siege Tank (IA)" id="3e0-d83b-02a3-394a-f3f0" collective="false" hidden="false" import="true" targetId="3e0-94ea-8c05-5155-5f00" type="selectionEntry">
+            <entryLink name="Thunderer Siege Tank (IA) (3rd Edition)" id="3e0-d83b-02a3-394a-f3f0" collective="false" hidden="false" import="true" targetId="3e0-94ea-8c05-5155-5f00" type="selectionEntry">
               <constraints>
                 <constraint id="3e0-82e8-7f9c-806f-8273" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -10609,6 +10609,35 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
   <profiles />
   <infoGroups />
   <forceEntries>
+    <forceEntry id="comb-force-daemon-hunters" name="Combined Force (all editions)">
+      <categoryLinks>
+        <categoryLink id="comb-force-daemon-hunters-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-daemon-hunters-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+      </categoryLinks>
+    </forceEntry>
     <forceEntry name="Daemon Hunter Allies (3rd Edition)" id="3e0-39f0-aa54-c246-1ac7" hidden="false">
       <categoryLinks>
         <categoryLink name="Configuration" id="3e0-caf0-31ea-3006-0e12" hidden="false" targetId="comb-3e-18d4-c759-8e80-4eb6" />
@@ -10633,35 +10662,25 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
             <constraint id="3e0-4a33-3fdf-58fa-5d21" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
         </categoryLink>
-      </categoryLinks>
-    </forceEntry>
-    <forceEntry id="comb-force-daemon-hunters" name="Combined Force (all editions)">
-      <categoryLinks>
-        <categoryLink id="cf-daemon-hunters-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-daemon-hunters-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="3e0-39f0-aa54-c246-1ac7-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

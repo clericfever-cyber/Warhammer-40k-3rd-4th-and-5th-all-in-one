@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-dark-eldar" name="Dark Eldar (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry name="Archon Lord" id="3e0-7a61-a52d-11c2-0a92" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Archon Lord (3rd Edition)" id="3e0-7a61-a52d-11c2-0a92" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-af5a-56df-7103-7162" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-56fc-b6b8-0945-b008" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -34,7 +34,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Wych Archite" id="3e0-5f66-3ec8-dd9d-0c06" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Wych Archite (3rd Edition)" id="3e0-5f66-3ec8-dd9d-0c06" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-ee81-6ba9-d6ad-82d6" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-699d-2af1-8ec7-fa37" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -69,7 +69,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Dracon Lord" id="3e0-ca59-9bd6-bd62-fd74" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Dracon Lord (3rd Edition)" id="3e0-ca59-9bd6-bd62-fd74" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-eefe-275f-5037-119b" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-1b9a-0c7f-1ebe-6b80" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -86,7 +86,7 @@
         <infoLink name="Dracon" id="3e0-e8b4-dc21-9898-83e9" hidden="false" targetId="3e0-f541-e806-88b8-0d12" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Wych Dracite" id="3e0-1807-7f0f-8101-7ef9" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Wych Dracite (3rd Edition)" id="3e0-1807-7f0f-8101-7ef9" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-3c5b-785f-2de7-9579" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-02d5-6e49-0e47-78a8" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -112,7 +112,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Raider" id="3e0-d3db-acd0-896c-cb43" collective="false" hidden="false" import="true" sortIndex="5" targetId="3e0-719b-61b0-b347-5f41" type="selectionEntry">
+        <entryLink name="Raider (3rd Edition)" id="3e0-d3db-acd0-896c-cb43" collective="false" hidden="false" import="true" sortIndex="5" targetId="3e0-719b-61b0-b347-5f41" type="selectionEntry">
           <constraints>
             <constraint id="3e0-9dc6-0e1f-9fcb-dffd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -145,7 +145,7 @@
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Venom" id="3e0-venom-001" collective="false" hidden="true" import="true" sortIndex="6" targetId="3e0-552b-611b-8737-5317" type="selectionEntry">
+        <entryLink name="Venom (3rd Edition)" id="3e0-venom-001" collective="false" hidden="true" import="true" sortIndex="6" targetId="3e0-552b-611b-8737-5317" type="selectionEntry">
           <constraints>
             <constraint id="3e0-venom-constraint" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -249,7 +249,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3e0-e5d5-3298-aaf3-bb24" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Wyche" id="3e0-fbf6-bba2-c1fc-8ce0" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Wyche (3rd Edition)" id="3e0-fbf6-bba2-c1fc-8ce0" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
@@ -260,7 +260,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Dodge" id="3e0-8d4d-fb80-c63a-8dbd" hidden="false" targetId="3e0-e9cd-e2b7-a40a-a0a0" type="rule" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Succubus" id="3e0-309f-54ac-1d33-adf0" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Succubus (3rd Edition)" id="3e0-309f-54ac-1d33-adf0" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3e0-ceff-3fa9-fbb0-9bb2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -304,7 +304,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Raider" id="3e0-719b-61b0-b347-5f41" collapsible="true" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Raider (3rd Edition)" id="3e0-719b-61b0-b347-5f41" collapsible="true" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="3e0-46eb-2139-dcda-ad82" hidden="false" primary="true" targetId="comb-3e-a090-a855-c7de-f5c3" />
       </categoryLinks>
@@ -456,7 +456,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Haemonculus" id="3e0-ee01-17f7-2e54-3f2e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Haemonculus (3rd Edition)" id="3e0-ee01-17f7-2e54-3f2e" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-823f-e9f4-7556-bafc" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-8418-e4d6-afe9-5190" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -465,7 +465,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <selectionEntries>
-        <selectionEntry name="Haemonculus" id="3e0-3e5c-1be1-d304-a112" collapsible="true" collective="false" hidden="false" import="true" type="unit">
+        <selectionEntry name="Haemonculus (3rd Edition)" id="3e0-3e5c-1be1-d304-a112" collapsible="true" collective="false" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="3e0-04cd-b3e2-76ae-240c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
             <constraint id="3e0-c73f-433d-e86e-7485" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -483,7 +483,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Grotesques" id="3e0-e8cb-12c6-d071-65aa" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grotesques (3rd Edition)" id="3e0-e8cb-12c6-d071-65aa" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-3869-3adf-dbe7-c3d2" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -491,7 +491,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Raider" id="3e0-912b-7dbf-efaf-8d6b" collective="false" hidden="false" import="true" sortIndex="2" targetId="3e0-719b-61b0-b347-5f41" type="selectionEntry">
+        <entryLink name="Raider (3rd Edition)" id="3e0-912b-7dbf-efaf-8d6b" collective="false" hidden="false" import="true" sortIndex="2" targetId="3e0-719b-61b0-b347-5f41" type="selectionEntry">
           <constraints>
             <constraint id="3e0-984b-2539-afbf-df35" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -508,7 +508,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry name="Grotesque" id="3e0-cb42-ccfe-5c22-043d" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Grotesque (3rd Edition)" id="3e0-cb42-ccfe-5c22-043d" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3e0-659c-cdf5-fbdc-76c0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
             <constraint id="3e0-2ac9-b723-79d4-eb3f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="10" />
@@ -525,7 +525,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Mandrakes" id="3e0-2aaa-5105-fcf0-2282" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mandrakes (3rd Edition)" id="3e0-2aaa-5105-fcf0-2282" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-196b-4b27-0210-c9b7" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -543,7 +543,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Mandrake" id="3e0-602e-e613-b03c-89dd" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Mandrake (3rd Edition)" id="3e0-602e-e613-b03c-89dd" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-d843-4776-eaa0-c156" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="10" />
             <constraint id="3e0-0a4f-4e14-d8dd-a2ac" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
@@ -561,7 +561,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Warp Beast Pack" id="3e0-9d23-3c32-3e72-68bf" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Warp Beast Pack (3rd Edition)" id="3e0-9d23-3c32-3e72-68bf" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-73b7-a2a6-2520-dde5" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -569,7 +569,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <selectionEntries>
-        <selectionEntry name="Beastmaster" id="3e0-1d91-8354-0536-f3ff" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+        <selectionEntry name="Beastmaster (3rd Edition)" id="3e0-1d91-8354-0536-f3ff" collective="false" hidden="false" import="true" sortIndex="2" type="model">
           <constraints>
             <constraint id="3e0-5f6b-2374-252b-653e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3e0-d4ed-d712-f319-ae87" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -599,7 +599,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Warrior Squad" id="3e0-90b0-c1c3-0eb5-5751" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Warrior Squad (3rd Edition)" id="3e0-90b0-c1c3-0eb5-5751" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-ef69-1848-cc44-7c2b" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -628,7 +628,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3e0-5fbd-63a3-65cc-6f14" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Warrior" id="3e0-0d70-07c8-7771-827f" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Warrior (3rd Edition)" id="3e0-0d70-07c8-7771-827f" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="8" />
               </costs>
@@ -637,7 +637,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Splinter Rifle" id="3e0-aaf1-ab2c-1756-f352" hidden="false" targetId="7551-db77-f751-a050" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Sybarite" id="3e0-5989-4306-bb53-c0b6" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Sybarite (3rd Edition)" id="3e0-5989-4306-bb53-c0b6" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3e0-bedf-b4c7-f619-f59a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -732,7 +732,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Raider Squad" id="3e0-db69-fd2e-b675-38ce" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Raider Squad (3rd Edition)" id="3e0-db69-fd2e-b675-38ce" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-eabc-5560-7b95-c814" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -740,7 +740,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Raider" id="3e0-cac3-df86-ae88-3310" collective="false" hidden="false" import="true" sortIndex="3" targetId="3e0-719b-61b0-b347-5f41" type="selectionEntry">
+        <entryLink name="Raider (3rd Edition)" id="3e0-cac3-df86-ae88-3310" collective="false" hidden="false" import="true" sortIndex="3" targetId="3e0-719b-61b0-b347-5f41" type="selectionEntry">
           <constraints>
             <constraint id="3e0-e214-4102-7dee-f607" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3e0-37d9-908f-0981-a4dc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -757,7 +757,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3e0-579e-0d17-c55c-60c1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Warrior" id="3e0-3b83-136e-1445-c7e0" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Warrior (3rd Edition)" id="3e0-3b83-136e-1445-c7e0" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="8" />
               </costs>
@@ -766,8 +766,8 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Splinter Rifle" id="3e0-24d6-f73d-a899-3156" hidden="false" targetId="7551-db77-f751-a050" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <entryLink name="Venom Squad" id="3e0-venom-squad-ref-001" collective="false" hidden="false" import="true" targetId="3e0-venom-squad-001" type="selectionEntry" />
-            <selectionEntry name="Sybarite" id="3e0-9ea8-032e-a95e-356e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <entryLink name="Venom Squad (3rd Edition)" id="3e0-venom-squad-ref-001" collective="false" hidden="false" import="true" targetId="3e0-venom-squad-001" type="selectionEntry" />
+            <selectionEntry name="Sybarite (3rd Edition)" id="3e0-9ea8-032e-a95e-356e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3e0-f19a-aebf-2f12-7e18" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -862,7 +862,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Venom Squad" id="3e0-venom-squad-001" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Venom Squad (3rd Edition)" id="3e0-venom-squad-001" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-venom-squad-troops-002" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -870,7 +870,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Venom" id="3e0-venom-squad-venom-001" collapsible="true" collective="false" hidden="true" import="true" sortIndex="1" targetId="3e0-552b-611b-8737-5317" type="selectionEntry">
+        <entryLink name="Venom (3rd Edition)" id="3e0-venom-squad-venom-001" collapsible="true" collective="false" hidden="true" import="true" sortIndex="1" targetId="3e0-552b-611b-8737-5317" type="selectionEntry">
           <constraints>
             <constraint id="3e0-venom-squad-venom-constraint" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -898,7 +898,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3e0-venom-warrior-min-001" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Warrior" id="3e0-venom-warrior-001" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Warrior (3rd Edition)" id="3e0-venom-warrior-001" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="8" />
               </costs>
@@ -907,7 +907,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Splinter Rifle" id="3e0-venom-splinter-rifle-001" hidden="false" targetId="7551-db77-f751-a050" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Sybarite" id="3e0-venom-sybarite-001" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Sybarite (3rd Edition)" id="3e0-venom-sybarite-001" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3e0-venom-sybarite-max-001" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -986,7 +986,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Reaver Jetbike Squad" id="3e0-89d0-b76f-819a-ffc8" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Reaver Jetbike Squad (3rd Edition)" id="3e0-89d0-b76f-819a-ffc8" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1000,7 +1000,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3e0-716b-1042-566a-4335" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Reaver" id="3e0-f96a-ebeb-af85-541f" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Reaver (3rd Edition)" id="3e0-f96a-ebeb-af85-541f" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
               </costs>
@@ -1012,7 +1012,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Splinter Rifle" id="3e0-14eb-cc93-ae29-5b3b" hidden="false" targetId="7551-db77-f751-a050" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Succubus" id="3e0-5ebd-28f6-d6be-b958" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Succubus (3rd Edition)" id="3e0-5ebd-28f6-d6be-b958" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3e0-d599-04fc-11d7-947e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1057,7 +1057,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Hellions" id="3e0-f73e-f2f6-1774-94ca" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hellions (3rd Edition)" id="3e0-f73e-f2f6-1774-94ca" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1075,7 +1075,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3e0-0f40-a9ff-8f00-49f6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Hellion" id="3e0-aabb-0568-80b4-4b62" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Hellion (3rd Edition)" id="3e0-aabb-0568-80b4-4b62" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="18" />
               </costs>
@@ -1084,7 +1084,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Hellglaive" id="3e0-c3a7-ef15-bade-4f02" hidden="false" targetId="3e0-8307-de36-e7d3-16c0" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Succubus" id="3e0-35b3-fdf9-f105-0821" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Succubus (3rd Edition)" id="3e0-35b3-fdf9-f105-0821" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3e0-5796-51c0-54c0-4857" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1126,7 +1126,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Dark Eldar Scourges" id="3e0-3609-d55b-7004-f5b7" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Dark Eldar Scourges (3rd Edition)" id="3e0-3609-d55b-7004-f5b7" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1140,7 +1140,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3e0-8ef1-17d8-8f25-81a3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Scourge" id="3e0-09b1-7f07-c923-592d" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Scourge (3rd Edition)" id="3e0-09b1-7f07-c923-592d" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="16" />
               </costs>
@@ -1150,7 +1150,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Jump Packs" id="3e0-6316-964b-193a-f4fc" hidden="false" targetId="2563-092a-a5bc-992f" type="rule" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Sybarite" id="3e0-f193-6faa-5298-ba62" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Sybarite (3rd Edition)" id="3e0-f193-6faa-5298-ba62" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3e0-9695-0e03-2696-966a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1222,7 +1222,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ravager" id="3e0-349f-55e3-aa81-cbce" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ravager (3rd Edition)" id="3e0-349f-55e3-aa81-cbce" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -1315,7 +1315,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Talos" id="3e0-2755-50a2-cad5-37ea" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Talos (3rd Edition)" id="3e0-2755-50a2-cad5-37ea" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -1331,7 +1331,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Asdrubael Vect" id="3e0-e8e8-6964-113f-e463" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Asdrubael Vect (3rd Edition)" id="3e0-e8e8-6964-113f-e463" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Vehicle" id="3e0-03c4-d043-62c3-cbc5" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
         <categoryLink name="Independent Character" id="3e0-3592-5b42-1334-c3a7" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -1384,7 +1384,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Kruellagh" id="3e0-28bb-2ff2-0f7f-da5b" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Kruellagh (3rd Edition)" id="3e0-28bb-2ff2-0f7f-da5b" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-1c06-246d-22a8-76cf" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
       </categoryLinks>
@@ -1438,7 +1438,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Lelith Hesperax" id="3e0-9af5-2fc3-2b24-d02c" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lelith Hesperax (3rd Edition)" id="3e0-9af5-2fc3-2b24-d02c" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-26d2-1d7a-9039-eeab" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-580d-dd15-1700-5081" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -1531,7 +1531,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Uber Grotesques" id="3e0-dac9-2144-2969-6831" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Uber Grotesques (3rd Edition)" id="3e0-dac9-2144-2969-6831" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3e0-1795-c4d9-4052-6a8c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
             <constraint id="3e0-065f-b3a3-34db-c407" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="0" />
@@ -1555,7 +1555,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Decapitator" id="3e0-1e2f-7759-ebec-f774" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Decapitator (3rd Edition)" id="3e0-1e2f-7759-ebec-f774" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-5e53-7406-d75b-13fc" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-71f3-a8de-2abb-d02e" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -1591,7 +1591,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Raven (IA)" id="3e0-9e22-6546-2603-ccc1" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Raven (IA) (3rd Edition)" id="3e0-9e22-6546-2603-ccc1" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 page 22</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="162" />
@@ -1611,7 +1611,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Razorwing (IA)" id="3e0-de47-545a-8669-8f10" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Razorwing (IA) (3rd Edition)" id="3e0-de47-545a-8669-8f10" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 page 22</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="187" />
@@ -1633,7 +1633,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Voidraven Bomber (Homebrew)" id="3e0-876a-e65e-de19-bd7e" collective="false" hidden="false" import="true" type="upgrade" />
-    <selectionEntry name="Venom" id="3e0-552b-611b-8737-5317" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Venom (3rd Edition)" id="3e0-552b-611b-8737-5317" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="3e0-8c2a-4f1b-9e3d-7a5c" hidden="false" primary="true" targetId="comb-3e-a090-a855-c7de-f5c3" />
       </categoryLinks>
@@ -1714,7 +1714,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Asdrubael Vect" id="5e1-586d-932e-90f6-ed16" hidden="false" import="true" type="unit">
+    <selectionEntry name="Asdrubael Vect (5th Edition)" id="5e1-586d-932e-90f6-ed16" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="240" />
       </costs>
@@ -1750,7 +1750,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="The Dais of Destruction" id="5e1-c02d-0d86-e914-93c7" hidden="false" import="true" type="unit">
+        <selectionEntry name="The Dais of Destruction (5th Edition)" id="5e1-c02d-0d86-e914-93c7" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="5e1-1d65-a887-9bfc-5031" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1779,7 +1779,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Raider" id="5e1-929e-2bbf-484c-6782" hidden="false" import="true" type="unit">
+    <selectionEntry name="Raider (5th Edition)" id="5e1-929e-2bbf-484c-6782" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -1940,7 +1940,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Lady Malys" id="5e1-4f8e-1865-6201-6fc8" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lady Malys (5th Edition)" id="5e1-4f8e-1865-6201-6fc8" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="130" />
       </costs>
@@ -1971,7 +1971,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Drazhar, Master of Blades" id="5e1-82dd-438d-c828-85de" hidden="false" import="true" type="unit">
+    <selectionEntry name="Drazhar, Master of Blades (5th Edition)" id="5e1-82dd-438d-c828-85de" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="230" />
       </costs>
@@ -2003,7 +2003,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Lelith Hasperax" id="5e1-851f-8334-aa53-7a21" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lelith Hasperax (5th Edition)" id="5e1-851f-8334-aa53-7a21" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -2034,7 +2034,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Urien Rakarth" id="5e1-032c-4f5e-d141-0f82" hidden="false" import="true" type="unit">
+    <selectionEntry name="Urien Rakarth (5th Edition)" id="5e1-032c-4f5e-d141-0f82" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="190" />
       </costs>
@@ -2074,7 +2074,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Duke Sliscus the Serpent" id="5e1-7e5f-e287-9b08-c869" hidden="false" import="true" type="unit">
+    <selectionEntry name="Duke Sliscus the Serpent (5th Edition)" id="5e1-7e5f-e287-9b08-c869" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -2113,7 +2113,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Kheradruakh, the Decapitator" id="5e1-6330-898b-9f6b-e483" hidden="false" import="true" type="unit">
+    <selectionEntry name="Kheradruakh, the Decapitator (5th Edition)" id="5e1-6330-898b-9f6b-e483" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -2145,7 +2145,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Baron Sathonyx" id="5e1-9619-8374-9fae-3d2a" hidden="false" import="true" type="unit">
+    <selectionEntry name="Baron Sathonyx (5th Edition)" id="5e1-9619-8374-9fae-3d2a" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -2194,12 +2194,12 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Archon" id="5e1-4984-6297-3f08-3933" hidden="false" import="true" type="unit">
+    <selectionEntry name="Archon (5th Edition)" id="5e1-4984-6297-3f08-3933" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
       <entryLinks>
-        <entryLink name="Court of the Archon" id="5e1-8571-20b6-0137-3220" hidden="false" import="true" targetId="5e1-bad0-9e56-83c1-6e64" type="selectionEntry">
+        <entryLink name="Court of the Archon (5th Edition)" id="5e1-8571-20b6-0137-3220" hidden="false" import="true" targetId="5e1-bad0-9e56-83c1-6e64" type="selectionEntry">
           <constraints>
             <constraint id="5e1-f698-8757-a47c-9584" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -2412,9 +2412,9 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Court of the Archon" id="5e1-bad0-9e56-83c1-6e64" hidden="false" import="true" type="unit">
+    <selectionEntry name="Court of the Archon (5th Edition)" id="5e1-bad0-9e56-83c1-6e64" hidden="false" import="true" type="unit">
       <selectionEntries>
-        <selectionEntry name="Medusae" id="5e1-e234-1a8c-200f-18cc" hidden="false" import="true" type="model">
+        <selectionEntry name="Medusae (5th Edition)" id="5e1-e234-1a8c-200f-18cc" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e1-f13b-2d7b-aeef-6f50" field="selections" scope="parent" shared="true" type="max" value="2" />
             <constraint id="5e1-08c8-f96b-a463-b0e5" field="selections" scope="parent" shared="true" type="min" value="1" />
@@ -2457,7 +2457,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="Sslyth" id="5e1-fa3d-067f-5f55-9fb3" hidden="false" import="true" type="model">
+        <selectionEntry name="Sslyth (5th Edition)" id="5e1-fa3d-067f-5f55-9fb3" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e1-fff1-1d79-52a1-e940" field="selections" scope="parent" shared="true" type="max" value="3" />
             <constraint id="5e1-d172-da8f-d516-b0bc" field="selections" scope="parent" shared="true" type="min" value="1" />
@@ -2474,7 +2474,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <infoLink name="Feel No Pain" id="5e1-d47b-786c-e217-c6e8" hidden="false" targetId="d22d-ca74-1014-8212" type="profile" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry name="Ur-Ghuls" id="5e1-c185-9435-2731-eeee" hidden="false" import="true" type="model">
+        <selectionEntry name="Ur-Ghuls (5th Edition)" id="5e1-c185-9435-2731-eeee" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e1-baa6-5941-744c-759d" field="selections" scope="parent" shared="true" type="max" value="5" />
             <constraint id="5e1-cb68-31dd-dad5-ef51" field="selections" scope="parent" shared="true" type="min" value="1" />
@@ -2497,23 +2497,23 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-c69e-cc72-ae2b-37f8" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Raider" id="5e1-7964-d681-a9fc-8f27" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
+            <entryLink name="Raider (5th Edition)" id="5e1-7964-d681-a9fc-8f27" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-803e-f627-d792-ff43" field="selections" scope="parent" shared="true" type="max" value="1" />
                 <constraint id="5e1-e8a2-ebd7-65bd-8851" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Venom" id="5e1-12bb-2c78-38d1-575a" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
+            <entryLink name="Venom (5th Edition)" id="5e1-12bb-2c78-38d1-575a" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-7104-3e84-6a60-0cc7" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Tantalus" id="5e1-9527-0db5-a5e1-26cc" hidden="false" import="true" targetId="5e1-2d92-1637-2403-ef9b" type="selectionEntry" />
+            <entryLink name="Tantalus (5th Edition)" id="5e1-9527-0db5-a5e1-26cc" hidden="false" import="true" targetId="5e1-2d92-1637-2403-ef9b" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Venom" id="5e1-b117-93d3-01f8-74cb" hidden="false" import="true" type="unit">
+    <selectionEntry name="Venom (5th Edition)" id="5e1-b117-93d3-01f8-74cb" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="55" />
       </costs>
@@ -2625,7 +2625,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Succubus" id="5e1-a72d-82c8-61c1-4455" hidden="false" import="true" type="unit">
+    <selectionEntry name="Succubus (5th Edition)" id="5e1-a72d-82c8-61c1-4455" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="65" />
       </costs>
@@ -2775,7 +2775,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Haemonculus" id="5e1-51db-3ac5-de8a-bd3d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Haemonculus (5th Edition)" id="5e1-51db-3ac5-de8a-bd3d" hidden="false" import="true" type="unit">
       <modifiers>
         <modifier affects="self.entries.forces.recursive.392e-aaab-8035-166c" field="hidden" scope="f9e0-9be9-a007-5d68" type="set" value="false" />
         <modifier affects="self.entries.forces.recursive.0aeb-8ced-83c5-3dcd" field="hidden" scope="f9e0-9be9-a007-5d68" type="set" value="true" />
@@ -2787,7 +2787,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-ec8d-e83c-02b7-9928" field="selections" scope="self" shared="true" type="max" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Haemonculus" id="5e1-116e-4b4e-eaac-cfb1" defaultAmount="1" hidden="false" import="true" type="unit">
+            <selectionEntry name="Haemonculus (5th Edition)" id="5e1-116e-4b4e-eaac-cfb1" defaultAmount="1" hidden="false" import="true" type="unit">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
               </costs>
@@ -2922,7 +2922,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Haemonculus Ancient" id="5e1-b1b9-564d-4be9-4fb9" hidden="false" import="true" type="unit">
+            <selectionEntry name="Haemonculus Ancient (5th Edition)" id="5e1-b1b9-564d-4be9-4fb9" hidden="false" import="true" type="unit">
               <constraints>
                 <constraint id="5e1-5c40-ae32-388d-9ae9" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3064,7 +3064,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Incubi" id="5e1-e2d6-e0ca-23fa-0715" hidden="false" import="true" type="unit">
+    <selectionEntry name="Incubi (5th Edition)" id="5e1-e2d6-e0ca-23fa-0715" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Fleet" id="5e1-cad5-e942-32f0-5588" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
         <infoLink name="Night Vision" id="5e1-151d-1042-3164-15ce" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
@@ -3077,7 +3077,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-67be-ac32-8303-13e4" field="selections" scope="parent" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Incubus" id="5e1-4ab5-3465-aa84-7d86" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Incubus (5th Edition)" id="5e1-4ab5-3465-aa84-7d86" defaultAmount="3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="22" />
               </costs>
@@ -3086,7 +3086,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 <infoLink name="Klaive" id="5e1-acbe-684a-b2b6-0035" hidden="false" targetId="5e1-cd1f-0081-a1cc-dc1d" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Klaivex" id="5e1-da21-db93-e571-3844" hidden="false" import="true" type="model">
+            <selectionEntry name="Klaivex (5th Edition)" id="5e1-da21-db93-e571-3844" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-49bc-aa6a-11b3-3ad7" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3180,12 +3180,12 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-e069-75a7-3d6b-44d4" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Raider" id="5e1-d8a7-df00-5386-3eaa" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
+            <entryLink name="Raider (5th Edition)" id="5e1-d8a7-df00-5386-3eaa" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-6024-e559-4b53-5fe5" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Venom" id="5e1-5bac-fa6d-9f56-2e56" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
+            <entryLink name="Venom (5th Edition)" id="5e1-5bac-fa6d-9f56-2e56" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-758f-aac4-84dd-bcd7" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3194,7 +3194,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Grotesques" id="5e1-e01e-f933-32fb-be08" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grotesques (5th Edition)" id="5e1-e01e-f933-32fb-be08" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Night Vision" id="5e1-2d94-8d77-4b83-577b" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
         <infoLink name="Power from Pain" id="5e1-98ac-f98a-2593-8137" hidden="false" targetId="5e1-1dd1-ffaa-9d8f-ee0f" type="profile" />
@@ -3219,7 +3219,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-2b1e-a0a9-9402-e67b" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Grotesque" id="5e1-f0b5-735e-25e3-c779" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Grotesque (5th Edition)" id="5e1-f0b5-735e-25e3-c779" defaultAmount="3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
               </costs>
@@ -3228,7 +3228,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 <infoLink name="Close-Combat Weapon" id="5e1-43bd-84ef-89f0-62e5" hidden="false" targetId="662b-09f1-bd5b-b334" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Aberration" id="5e1-46ec-874c-b470-d4fb" hidden="false" import="true" type="model">
+            <selectionEntry name="Aberration (5th Edition)" id="5e1-46ec-874c-b470-d4fb" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-e5a7-50ae-6c07-68b9" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3292,7 +3292,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Grotesque Gunner" id="5e1-8f82-2d8e-1a2f-df14" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Grotesque Gunner (5th Edition)" id="5e1-8f82-2d8e-1a2f-df14" defaultAmount="3" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-9931-b43c-5d8e-b75e" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3311,12 +3311,12 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-df09-2af0-a3d6-031b" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Raider" id="5e1-5e84-8e4b-080b-d0ca" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
+            <entryLink name="Raider (5th Edition)" id="5e1-5e84-8e4b-080b-d0ca" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-8694-b79c-8884-4ece" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Venom" id="5e1-7a8e-bc0d-5163-1a36" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
+            <entryLink name="Venom (5th Edition)" id="5e1-7a8e-bc0d-5163-1a36" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-a478-6ad6-6000-433b" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3325,7 +3325,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Wracks" id="5e1-b0db-84b6-c02e-712d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Wracks (5th Edition)" id="5e1-b0db-84b6-c02e-712d" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Night Vision" id="5e1-e58c-745b-d5a5-5499" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
         <infoLink name="Power from Pain" id="5e1-042c-8600-535f-23a0" hidden="false" targetId="5e1-1dd1-ffaa-9d8f-ee0f" type="profile" />
@@ -3338,7 +3338,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-53ce-9a41-0426-b8aa" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Wrack" id="5e1-8ab0-a9e6-e7db-5e60" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Wrack (5th Edition)" id="5e1-8ab0-a9e6-e7db-5e60" defaultAmount="3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -3353,7 +3353,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry name="Acothyst" id="5e1-b4b0-5495-d3df-53ec" hidden="false" import="true" type="model">
+            <selectionEntry name="Acothyst (5th Edition)" id="5e1-b4b0-5495-d3df-53ec" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-87da-019c-fcb9-5618" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3468,7 +3468,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Wrack Gunner" id="5e1-fb33-ebf5-9512-4e33" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Wrack Gunner (5th Edition)" id="5e1-fb33-ebf5-9512-4e33" defaultAmount="3" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-e8b4-04ae-d6bc-b671" field="selections" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -3487,12 +3487,12 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-77ee-bfbd-8e2c-bb38" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Raider" id="5e1-4beb-a3f2-f5dd-2aa9" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
+            <entryLink name="Raider (5th Edition)" id="5e1-4beb-a3f2-f5dd-2aa9" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-e988-5e05-7288-8b5a" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Venom" id="5e1-a892-63a9-c593-bd25" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
+            <entryLink name="Venom (5th Edition)" id="5e1-a892-63a9-c593-bd25" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-becb-80c3-637b-a62f" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3501,7 +3501,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Mandrakes" id="5e1-39f1-2a12-9645-d1f8" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mandrakes (5th Edition)" id="5e1-39f1-2a12-9645-d1f8" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Fleet" id="5e1-65bb-0752-6472-a2ce" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
         <infoLink name="Night Vision" id="5e1-242d-0280-4b7b-5b4a" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
@@ -3518,7 +3518,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-4b9c-09b0-e0cc-0181" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Mandrake" id="5e1-bb47-f38a-82a3-ce70" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Mandrake (5th Edition)" id="5e1-bb47-f38a-82a3-ce70" defaultAmount="3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
               </costs>
@@ -3527,7 +3527,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 <infoLink name="Close-Combat Weapon" id="5e1-0fe0-2a89-4795-890d" hidden="false" targetId="662b-09f1-bd5b-b334" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Nightfiend" id="5e1-0631-059f-2f31-eeac" hidden="false" import="true" type="model">
+            <selectionEntry name="Nightfiend (5th Edition)" id="5e1-0631-059f-2f31-eeac" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-5012-92c2-8701-648f" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3543,7 +3543,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Harlequins" id="5e1-514e-c85a-786b-6794" hidden="false" import="true" type="unit">
+    <selectionEntry name="Harlequins (5th Edition)" id="5e1-514e-c85a-786b-6794" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Flip Belt" id="5e1-40ac-2910-d815-118c" hidden="false" targetId="5e1-26c8-eaba-c262-44b4" type="profile" />
         <infoLink name="Fleet" id="5e1-188d-41e2-d83c-7e08" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
@@ -3562,7 +3562,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-bb20-c21b-7072-f79f" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Harlequin" id="5e1-cffa-99e1-34ef-7563" defaultAmount="5" hidden="false" import="true" type="model">
+            <selectionEntry name="Harlequin (5th Edition)" id="5e1-cffa-99e1-34ef-7563" defaultAmount="5" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="18" />
               </costs>
@@ -3600,7 +3600,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Death Jester" id="5e1-ba3c-1f56-9761-73ed" hidden="false" import="true" type="model">
+            <selectionEntry name="Death Jester (5th Edition)" id="5e1-ba3c-1f56-9761-73ed" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-2a1a-7241-847d-185b" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3641,7 +3641,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Shadowseer" id="5e1-3027-f8f1-1292-f331" hidden="false" import="true" type="model">
+            <selectionEntry name="Shadowseer (5th Edition)" id="5e1-3027-f8f1-1292-f331" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-69e4-2136-340b-962e" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3683,7 +3683,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Troupe Master" id="5e1-1d71-b396-997e-1d04" hidden="false" import="true" type="model">
+            <selectionEntry name="Troupe Master (5th Edition)" id="5e1-1d71-b396-997e-1d04" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-4445-8448-2094-4988" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3721,7 +3721,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Harlequin Gunner" id="5e1-40de-7792-03c6-7988" hidden="false" import="true" type="model">
+            <selectionEntry name="Harlequin Gunner (5th Edition)" id="5e1-40de-7792-03c6-7988" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-fe51-4dd9-fbf0-25ea" field="selections" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -3766,7 +3766,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Kabalite Trueborn" id="5e1-17a8-5fe3-5074-119e" hidden="false" import="true" type="unit">
+    <selectionEntry name="Kabalite Trueborn (5th Edition)" id="5e1-17a8-5fe3-5074-119e" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Fleet" id="5e1-3265-8d7b-8419-db2a" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
         <infoLink name="Night Vision" id="5e1-8c7f-0960-8bb7-9c71" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
@@ -3779,7 +3779,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-666f-db3b-29ca-84c9" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Kabalite Trueborn" id="5e1-a4bd-a6b5-0fdd-ac01" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Kabalite Trueborn (5th Edition)" id="5e1-a4bd-a6b5-0fdd-ac01" defaultAmount="3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
@@ -3849,7 +3849,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Dracon" id="5e1-351e-c672-437f-c8d0" hidden="false" import="true" type="model">
+            <selectionEntry name="Dracon (5th Edition)" id="5e1-351e-c672-437f-c8d0" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-35d9-2870-1ae0-2a74" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4126,12 +4126,12 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-1325-d309-4f99-9162" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Raider" id="5e1-321d-cca5-5394-baa3" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
+            <entryLink name="Raider (5th Edition)" id="5e1-321d-cca5-5394-baa3" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-3856-7a4c-ec87-bd86" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Venom" id="5e1-e593-39f7-a644-cc03" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
+            <entryLink name="Venom (5th Edition)" id="5e1-e593-39f7-a644-cc03" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-774d-c373-305a-6249" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4140,7 +4140,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Hekatrix Bloodbrides" id="5e1-8535-13ba-bbdf-95e8" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hekatrix Bloodbrides (5th Edition)" id="5e1-8535-13ba-bbdf-95e8" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Combat Drugs" id="5e1-c000-5d19-735f-90ed" hidden="false" targetId="5e1-1d3c-77f4-2b5c-3785" type="profile" />
         <infoLink name="Plasma Grenades" id="5e1-abea-1bb4-5178-3795" hidden="false" targetId="f199-6b5f-7b3d-f011" type="profile" />
@@ -4156,7 +4156,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-2c66-47e2-1e18-637d" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Hekatrix Bloodbride" id="5e1-04e0-34cd-436c-46cf" hidden="false" import="true" type="model">
+            <selectionEntry name="Hekatrix Bloodbride (5th Edition)" id="5e1-04e0-34cd-436c-46cf" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="13" />
               </costs>
@@ -4179,7 +4179,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Syren" id="5e1-3e68-2a78-2d6c-2ab4" hidden="false" import="true" type="model">
+            <selectionEntry name="Syren (5th Edition)" id="5e1-3e68-2a78-2d6c-2ab4" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-584d-3194-ea10-a687" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4287,7 +4287,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Hekatrix Bloodbride Combat Master" id="5e1-35b3-80eb-4005-e963" hidden="false" import="true" type="model">
+            <selectionEntry name="Hekatrix Bloodbride Combat Master (5th Edition)" id="5e1-35b3-80eb-4005-e963" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-be9f-e539-0b5e-2948" field="selections" scope="parent" shared="true" type="max" value="3" />
               </constraints>
@@ -4361,12 +4361,12 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-31e2-66a5-75d6-937b" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Raider" id="5e1-8155-6a45-1aed-6ad4" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
+            <entryLink name="Raider (5th Edition)" id="5e1-8155-6a45-1aed-6ad4" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-abdc-eff6-2582-9292" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Venom" id="5e1-17e8-d0b1-fefe-f3e3" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
+            <entryLink name="Venom (5th Edition)" id="5e1-17e8-d0b1-fefe-f3e3" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-edcc-513d-82c2-0be4" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4375,7 +4375,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Kabalite Warrior" id="5e1-da24-fb6b-a4ba-09ce" hidden="false" import="true" type="unit">
+    <selectionEntry name="Kabalite Warrior (5th Edition)" id="5e1-da24-fb6b-a4ba-09ce" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Splinter Rifle" id="5e1-2db4-0b12-1e67-98fa" hidden="false" targetId="5e1-06a9-be17-626e-08de" type="profile" />
         <infoLink name="Fleet" id="5e1-8a5d-f436-7156-acf1" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
@@ -4389,7 +4389,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-dd81-0cda-315f-bb35" field="selections" scope="self" shared="true" type="max" value="20" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Kabalite Warrior" id="5e1-1913-2fe2-6925-f833" defaultAmount="5" hidden="false" import="true" type="model">
+            <selectionEntry name="Kabalite Warrior (5th Edition)" id="5e1-1913-2fe2-6925-f833" defaultAmount="5" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="9" />
               </costs>
@@ -4397,7 +4397,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 <infoLink name="Kabalite Warrior" id="5e1-e34f-e04b-609f-00b0" hidden="false" targetId="5e1-e5d0-c99d-fd4b-2a20" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Sybarite" id="5e1-505c-2284-157f-fe0a" hidden="false" import="true" type="model">
+            <selectionEntry name="Sybarite (5th Edition)" id="5e1-505c-2284-157f-fe0a" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-4d0a-2fcd-79f5-5400" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4606,12 +4606,12 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-40bf-37cc-1924-1a6d" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Raider" id="5e1-b9e4-7e6b-3318-2e73" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
+            <entryLink name="Raider (5th Edition)" id="5e1-b9e4-7e6b-3318-2e73" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-f94b-2cb6-6945-f2d5" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Venom" id="5e1-51fe-d303-3263-0f02" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
+            <entryLink name="Venom (5th Edition)" id="5e1-51fe-d303-3263-0f02" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-1317-4f8f-a04a-1cd1" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4620,7 +4620,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Wyches" id="5e1-e155-c0ea-4134-b7c0" hidden="false" import="true" type="unit">
+    <selectionEntry name="Wyches (5th Edition)" id="5e1-e155-c0ea-4134-b7c0" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Combat Drugs" id="5e1-0cea-24dd-d90e-2337" hidden="false" targetId="5e1-1d3c-77f4-2b5c-3785" type="profile" />
         <infoLink name="Night Vision" id="5e1-b404-f80f-d72d-3d96" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
@@ -4636,7 +4636,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-e0a9-c477-68ab-e006" field="selections" scope="self" shared="true" type="max" value="15" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Wych" id="5e1-97ec-3d19-c85d-1a51" defaultAmount="5" hidden="false" import="true" type="model">
+            <selectionEntry name="Wych (5th Edition)" id="5e1-97ec-3d19-c85d-1a51" defaultAmount="5" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -4659,7 +4659,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Hekatrix" id="5e1-4840-d611-7fca-37c8" hidden="false" import="true" type="model">
+            <selectionEntry name="Hekatrix (5th Edition)" id="5e1-4840-d611-7fca-37c8" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-b20a-2101-e0ec-05d6" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4775,7 +4775,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Wych Combat Expert" id="5e1-b595-e501-5366-b2e6" defaultAmount="5" hidden="false" import="true" type="model">
+            <selectionEntry name="Wych Combat Expert (5th Edition)" id="5e1-b595-e501-5366-b2e6" defaultAmount="5" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-8d38-afb7-6023-381f" field="selections" scope="parent" shared="true" type="max" value="3" />
               </constraints>
@@ -4851,12 +4851,12 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-7576-740d-625f-e43a" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Raider" id="5e1-3ee1-728f-cca3-09b2" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
+            <entryLink name="Raider (5th Edition)" id="5e1-3ee1-728f-cca3-09b2" hidden="false" import="true" targetId="5e1-929e-2bbf-484c-6782" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-d7de-01f9-740d-6d23" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Venom" id="5e1-aa06-6f62-b262-99b4" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
+            <entryLink name="Venom (5th Edition)" id="5e1-aa06-6f62-b262-99b4" hidden="false" import="true" targetId="5e1-b117-93d3-01f8-74cb" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-936a-a065-aaab-e6a9" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4865,7 +4865,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Hellions" id="5e1-b633-e1ba-6fd2-bc47" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hellions (5th Edition)" id="5e1-b633-e1ba-6fd2-bc47" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Combat Drugs" id="5e1-3229-9d6c-9327-9d2e" hidden="false" targetId="5e1-1d3c-77f4-2b5c-3785" type="profile" />
         <infoLink name="Jump Infantry" id="5e1-9fce-c326-8cd1-8cfd" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
@@ -4882,7 +4882,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-718e-fe8a-e7ae-1ed0" field="selections" scope="self" shared="true" type="max" value="20" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Hellion" id="5e1-d7b9-312e-565c-233b" hidden="false" import="true" type="model">
+            <selectionEntry name="Hellion (5th Edition)" id="5e1-d7b9-312e-565c-233b" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="16" />
               </costs>
@@ -4891,7 +4891,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 <infoLink name="Hellglaive" id="5e1-2e42-f920-6f64-c9fa" hidden="false" targetId="5e1-86d7-f826-2b76-96e5" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Helliarch" id="5e1-01b5-2765-21f0-5862" hidden="false" import="true" type="model">
+            <selectionEntry name="Helliarch (5th Edition)" id="5e1-01b5-2765-21f0-5862" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-39a4-62ef-cd60-efc0" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -4982,7 +4982,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Scourges" id="5e1-5329-2522-4020-2847" hidden="false" import="true" type="unit">
+    <selectionEntry name="Scourges (5th Edition)" id="5e1-5329-2522-4020-2847" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e1-c4ce-122b-c390-3e43" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Plasma Grenades" id="5e1-1653-08b1-d027-9782" hidden="false" targetId="f199-6b5f-7b3d-f011" type="profile" />
@@ -4997,7 +4997,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-f909-13fe-7823-708b" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Scourge" id="5e1-fe91-6200-df80-6989" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Scourge (5th Edition)" id="5e1-fe91-6200-df80-6989" defaultAmount="3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="22" />
               </costs>
@@ -5006,7 +5006,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 <infoLink name="Shardcarbine" id="5e1-02a3-d143-3f46-c280" hidden="false" targetId="5e1-1456-dcab-6e9b-1165" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Solarite" id="5e1-1939-9300-d85a-15da" hidden="false" import="true" type="model">
+            <selectionEntry name="Solarite (5th Edition)" id="5e1-1939-9300-d85a-15da" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-9696-4bd5-9e8a-6436" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5111,7 +5111,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Scourge Gunner" id="5e1-dc5f-dc9b-24fc-74e3" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Scourge Gunner (5th Edition)" id="5e1-dc5f-dc9b-24fc-74e3" defaultAmount="3" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-377f-377a-9345-25fd" field="selections" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -5184,7 +5184,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Beastmasters" id="5e1-c032-69dd-20ff-58dc" hidden="false" import="true" type="unit">
+    <selectionEntry name="Beastmasters (5th Edition)" id="5e1-c032-69dd-20ff-58dc" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Power from Pain" id="5e1-7850-d25b-08bb-5bd3" hidden="false" targetId="5e1-1dd1-ffaa-9d8f-ee0f" type="profile" />
         <infoLink name="Night Vision" id="5e1-8bdb-e6f6-8727-8a4f" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
@@ -5197,7 +5197,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-9365-e184-f8b4-82d1" field="selections" scope="self" shared="true" type="min" value="1" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Beastmaster" id="5e1-7b60-f9db-67a7-1fb1" hidden="false" import="true" type="model">
+            <selectionEntry name="Beastmaster (5th Edition)" id="5e1-7b60-f9db-67a7-1fb1" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
@@ -5212,9 +5212,9 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                     <constraint id="5e1-e0c7-3528-1a4a-2d13" field="selections" scope="self" shared="true" type="max" value="1" />
                   </constraints>
                   <selectionEntries>
-                    <selectionEntry name="Khymerae" id="5e1-f50f-623b-beb7-2395" hidden="false" import="true" type="model">
+                    <selectionEntry name="Khymerae (5th Edition)" id="5e1-f50f-623b-beb7-2395" hidden="false" import="true" type="model">
                       <selectionEntries>
-                        <selectionEntry name="Khymerae" id="5e1-23d8-6f98-12b1-d930" hidden="false" import="true" type="model">
+                        <selectionEntry name="Khymerae (5th Edition)" id="5e1-23d8-6f98-12b1-d930" hidden="false" import="true" type="model">
                           <constraints>
                             <constraint id="5e1-5b2b-5bbf-abbb-b06d" field="selections" scope="parent" shared="true" type="min" value="1" />
                             <constraint id="5e1-60dc-e763-eb5f-3760" field="selections" scope="parent" shared="true" type="max" value="5" />
@@ -5228,7 +5228,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                         </selectionEntry>
                       </selectionEntries>
                     </selectionEntry>
-                    <selectionEntry name="Clawed Fiend" id="5e1-4977-dd78-49bc-7074" hidden="false" import="true" type="model">
+                    <selectionEntry name="Clawed Fiend (5th Edition)" id="5e1-4977-dd78-49bc-7074" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="40" />
                       </costs>
@@ -5243,7 +5243,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                         </profile>
                       </profiles>
                     </selectionEntry>
-                    <selectionEntry name="Razorwing Flocks" id="5e1-ca08-94cf-2941-bfaf" hidden="false" import="true" type="model">
+                    <selectionEntry name="Razorwing Flocks (5th Edition)" id="5e1-ca08-94cf-2941-bfaf" hidden="false" import="true" type="model">
                       <selectionEntries>
                         <selectionEntry name="Razorwing" id="5e1-d60a-8998-82af-62cd" hidden="false" import="true" type="upgrade">
                           <constraints>
@@ -5270,7 +5270,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Beastmaster Combat Master" id="5e1-3ec9-c739-57c2-fd9b" hidden="false" import="true" type="model">
+            <selectionEntry name="Beastmaster Combat Master (5th Edition)" id="5e1-3ec9-c739-57c2-fd9b" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-216c-ebbc-e947-24e8" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5287,9 +5287,9 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                     <constraint id="5e1-9d00-6d2f-8963-a9e0" field="selections" scope="self" shared="true" type="max" value="1" />
                   </constraints>
                   <selectionEntries>
-                    <selectionEntry name="Khymerae" id="5e1-638c-43cc-fc29-89f2" hidden="false" import="true" type="model">
+                    <selectionEntry name="Khymerae (5th Edition)" id="5e1-638c-43cc-fc29-89f2" hidden="false" import="true" type="model">
                       <selectionEntries>
-                        <selectionEntry name="Khymerae" id="5e1-c5f2-039b-b40e-eca8" hidden="false" import="true" type="model">
+                        <selectionEntry name="Khymerae (5th Edition)" id="5e1-c5f2-039b-b40e-eca8" hidden="false" import="true" type="model">
                           <constraints>
                             <constraint id="5e1-b5df-e6b9-92d5-ad12" field="selections" scope="parent" shared="true" type="min" value="1" />
                             <constraint id="5e1-f0c3-ab66-e164-85d3" field="selections" scope="parent" shared="true" type="max" value="5" />
@@ -5303,7 +5303,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                         </selectionEntry>
                       </selectionEntries>
                     </selectionEntry>
-                    <selectionEntry name="Clawed Fiend" id="5e1-ecd2-ae3a-0966-631f" hidden="false" import="true" type="model">
+                    <selectionEntry name="Clawed Fiend (5th Edition)" id="5e1-ecd2-ae3a-0966-631f" hidden="false" import="true" type="model">
                       <costs>
                         <cost name="Points" typeId="4deb-313d-6685-f48b" value="40" />
                       </costs>
@@ -5318,7 +5318,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                         </profile>
                       </profiles>
                     </selectionEntry>
-                    <selectionEntry name="Razorwing Flocks" id="5e1-d90c-7b2e-e9c9-64f7" hidden="false" import="true" type="model">
+                    <selectionEntry name="Razorwing Flocks (5th Edition)" id="5e1-d90c-7b2e-e9c9-64f7" hidden="false" import="true" type="model">
                       <selectionEntries>
                         <selectionEntry name="Razorwing" id="5e1-b42f-c998-b328-b303" hidden="false" import="true" type="upgrade">
                           <constraints>
@@ -5389,7 +5389,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Reavers" id="5e1-14c7-c015-cf17-18fa" hidden="false" import="true" type="unit">
+    <selectionEntry name="Reavers (5th Edition)" id="5e1-14c7-c015-cf17-18fa" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Reaver Jetbike" id="5e1-14fa-4fed-7cfd-61be" hidden="false" targetId="5e1-a153-039f-1a51-ace7" type="profile" />
         <infoLink name="Combat Drugs" id="5e1-03ab-87e7-9f79-9290" hidden="false" targetId="5e1-1d3c-77f4-2b5c-3785" type="profile" />
@@ -5408,7 +5408,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
             <constraint id="5e1-ec4c-c893-0703-40c6" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Reaver" id="5e1-1422-2124-5efb-a6c5" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Reaver (5th Edition)" id="5e1-1422-2124-5efb-a6c5" defaultAmount="3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="22" />
               </costs>
@@ -5418,7 +5418,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 <infoLink name="Close-Combat Weapon" id="5e1-cd23-64b6-3e62-b284" hidden="false" targetId="662b-09f1-bd5b-b334" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Arena Champion" id="5e1-4234-32fe-6e2e-3aa8" hidden="false" import="true" type="model">
+            <selectionEntry name="Arena Champion (5th Edition)" id="5e1-4234-32fe-6e2e-3aa8" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-1662-bac6-e7cd-53b5" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -5481,7 +5481,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Reaver Expert" id="5e1-b1e1-54bf-f18c-1c6a" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Reaver Expert (5th Edition)" id="5e1-b1e1-54bf-f18c-1c6a" defaultAmount="3" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-a528-525c-8b17-c556" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="3" />
               </constraints>
@@ -5526,7 +5526,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Reaver Heavy Gunner" id="5e1-6dc9-cf63-0865-1e2c" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Reaver Heavy Gunner (5th Edition)" id="5e1-6dc9-cf63-0865-1e2c" defaultAmount="3" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-9013-c718-8252-6bf1" field="selections" scope="parent" shared="true" type="max" value="3" />
               </constraints>
@@ -5583,7 +5583,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ravager" id="5e1-529e-af12-a562-b764" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ravager (5th Edition)" id="5e1-529e-af12-a562-b764" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -5719,7 +5719,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Talos Pain Engine" id="5e1-45b4-4b58-a045-f399" hidden="false" import="true" type="unit">
+    <selectionEntry name="Talos Pain Engine (5th Edition)" id="5e1-45b4-4b58-a045-f399" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -5856,7 +5856,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Cronos Parasite Engine" id="5e1-38cf-bace-412a-908c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Cronos Parasite Engine (5th Edition)" id="5e1-38cf-bace-412a-908c" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -5899,7 +5899,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Razorwing Jetfighter" id="5e1-cae2-455f-f5e7-896f" hidden="false" import="true" type="unit">
+    <selectionEntry name="Razorwing Jetfighter (5th Edition)" id="5e1-cae2-455f-f5e7-896f" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -6023,7 +6023,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Voidraven Bomber" id="5e1-bf80-6369-2df7-433b" hidden="false" import="true" type="unit">
+    <selectionEntry name="Voidraven Bomber (5th Edition)" id="5e1-bf80-6369-2df7-433b" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -6107,7 +6107,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Tantalus" id="5e1-2d92-1637-2403-ef9b" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tantalus (5th Edition)" id="5e1-2d92-1637-2403-ef9b" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="215" />
       </costs>
@@ -6197,7 +6197,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Reaper" id="5e1-4671-d97f-7fa6-950d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Reaper (5th Edition)" id="5e1-4671-d97f-7fa6-950d" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -6308,7 +6308,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Raven Strike Fighter" id="5e1-c828-4f3a-55f4-00b6" hidden="false" import="true" type="unit">
+    <selectionEntry name="Raven Strike Fighter (5th Edition)" id="5e1-c828-4f3a-55f4-00b6" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="125" />
       </costs>
@@ -7007,7 +7007,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <categoryLink name="Infantry" id="3e0-5ead-6d5b-a799-e87c" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
       <entryLinks>
-        <entryLink name="Raider" id="3e0-e231-6b65-b8ce-8b7c" collective="false" hidden="false" import="true" sortIndex="4" targetId="3e0-719b-61b0-b347-5f41" type="selectionEntry">
+        <entryLink name="Raider (3rd Edition)" id="3e0-e231-6b65-b8ce-8b7c" collective="false" hidden="false" import="true" sortIndex="4" targetId="3e0-719b-61b0-b347-5f41" type="selectionEntry">
           <constraints>
             <constraint id="3e0-9a50-0ac7-2aaf-280c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -7027,7 +7027,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Venom" id="3e0-e231-6b65-b8ce-8b7d" collective="false" hidden="true" import="true" sortIndex="5" targetId="3e0-552b-611b-8737-5317" type="selectionEntry">
+        <entryLink name="Venom (3rd Edition)" id="3e0-e231-6b65-b8ce-8b7d" collective="false" hidden="true" import="true" sortIndex="5" targetId="3e0-552b-611b-8737-5317" type="selectionEntry">
           <constraints>
             <constraint id="3e0-9a50-0ac7-2aaf-280d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -7166,7 +7166,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </modifier>
           </modifiers>
           <selectionEntries>
-            <selectionEntry name="Incubi" id="3e0-22c6-dcd7-b819-94e4" collective="false" hidden="false" import="true" sortIndex="3" type="model">
+            <selectionEntry name="Incubi (3rd Edition)" id="3e0-22c6-dcd7-b819-94e4" collective="false" hidden="false" import="true" sortIndex="3" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
               </costs>
@@ -7175,7 +7175,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Tormentor Helm" id="3e0-5ddc-ebcb-d3f3-5a29" hidden="false" targetId="3e0-c9f2-b82c-69fe-a365" type="rule" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Incubi Master" id="3e0-4c9c-756d-9c3c-030e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="4" type="model">
+            <selectionEntry name="Incubi Master (3rd Edition)" id="3e0-4c9c-756d-9c3c-030e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="4" type="model">
               <constraints>
                 <constraint id="3e0-65bc-0f47-a9f3-78b6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -7197,7 +7197,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 </modifier>
               </modifiers>
             </selectionEntry>
-            <selectionEntry name="Warrior" id="3e0-8658-874a-fa91-cd63" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Warrior (3rd Edition)" id="3e0-8658-874a-fa91-cd63" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="8" />
               </costs>
@@ -7205,7 +7205,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Warrior" id="3e0-7b81-a558-b293-67cd" hidden="false" targetId="3e0-cd5e-2c2b-9efa-5231" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Drazhar" id="3e0-68d4-2d67-cb68-2094" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Drazhar (3rd Edition)" id="3e0-68d4-2d67-cb68-2094" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <constraints>
                 <constraint id="3e0-f883-dc90-59a5-0421" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="1" />
                 <constraint id="3e0-de4b-982a-87ae-9eac" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -7234,7 +7234,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
     </selectionEntryGroup>
     <selectionEntryGroup name="Wych Retinue" id="3e0-3aba-da8d-2619-3fc4" collapsible="true" collective="false" hidden="false" import="true">
       <entryLinks>
-        <entryLink name="Raider" id="3e0-8c2b-c510-1bdb-35f4" collective="false" hidden="false" import="true" sortIndex="5" targetId="3e0-719b-61b0-b347-5f41" type="selectionEntry">
+        <entryLink name="Raider (3rd Edition)" id="3e0-8c2b-c510-1bdb-35f4" collective="false" hidden="false" import="true" sortIndex="5" targetId="3e0-719b-61b0-b347-5f41" type="selectionEntry">
           <constraints>
             <constraint id="3e0-ad43-3a56-b1b7-608a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -7272,7 +7272,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Venom" id="3e0-8c2b-c510-1bdb-35f5" collective="false" hidden="true" import="true" sortIndex="6" targetId="3e0-552b-611b-8737-5317" type="selectionEntry">
+        <entryLink name="Venom (3rd Edition)" id="3e0-8c2b-c510-1bdb-35f5" collective="false" hidden="true" import="true" sortIndex="6" targetId="3e0-552b-611b-8737-5317" type="selectionEntry">
           <constraints>
             <constraint id="3e0-ad43-3a56-b1b7-608b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -7429,7 +7429,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </modifier>
           </modifiers>
           <selectionEntries>
-            <selectionEntry name="Wych" id="3e0-0cc0-0a2a-ab5c-7e2e" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Wych (3rd Edition)" id="3e0-0cc0-0a2a-ab5c-7e2e" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
@@ -7440,7 +7440,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Dodge" id="3e0-1b6e-961a-9748-7af4" hidden="false" targetId="3e0-e9cd-e2b7-a40a-a0a0" type="rule" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Succubus" id="3e0-5737-1d7a-e009-9e9e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Succubus (3rd Edition)" id="3e0-5737-1d7a-e009-9e9e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3e0-f4d4-2569-5145-bec8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -10029,31 +10029,31 @@ If a Dark Eldar unit is joined by one or more characters with pain tokens, all t
   <forceEntries>
     <forceEntry id="comb-force-dark-eldar" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-dark-eldar-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

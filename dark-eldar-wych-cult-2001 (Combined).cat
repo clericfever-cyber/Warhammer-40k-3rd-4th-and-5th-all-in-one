@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-dark-eldar-wych-cult-2001" name="Dark Eldar Wych Cult 2001 (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry name="Archon Lord" id="3eL1-7a61-a52d-11c2-0a92" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Archon Lord (3rd Edition)" id="3eL1-7a61-a52d-11c2-0a92" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-af5a-56df-7103-7162" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3eL1-56fc-b6b8-0945-b008" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -34,7 +34,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Wych Archite" id="3eL1-5f66-3ec8-dd9d-0c06" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Wych Archite (3rd Edition)" id="3eL1-5f66-3ec8-dd9d-0c06" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-ee81-6ba9-d6ad-82d6" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3eL1-699d-2af1-8ec7-fa37" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -69,7 +69,7 @@
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Dracon Lord" id="3eL1-ca59-9bd6-bd62-fd74" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Dracon Lord (3rd Edition)" id="3eL1-ca59-9bd6-bd62-fd74" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-eefe-275f-5037-119b" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3eL1-1b9a-0c7f-1ebe-6b80" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -86,7 +86,7 @@
         <infoLink name="Dracon" id="3eL1-e8b4-dc21-9898-83e9" hidden="false" targetId="3eL1-f541-e806-88b8-0d12" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Wych Dracite" id="3eL1-1807-7f0f-8101-7ef9" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Wych Dracite (3rd Edition)" id="3eL1-1807-7f0f-8101-7ef9" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-3c5b-785f-2de7-9579" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3eL1-02d5-6e49-0e47-78a8" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -112,7 +112,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Raider" id="3eL1-d3db-acd0-896c-cb43" collective="false" hidden="false" import="true" sortIndex="5" targetId="3eL1-719b-61b0-b347-5f41" type="selectionEntry">
+        <entryLink name="Raider (3rd Edition)" id="3eL1-d3db-acd0-896c-cb43" collective="false" hidden="false" import="true" sortIndex="5" targetId="3eL1-719b-61b0-b347-5f41" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-9dc6-0e1f-9fcb-dffd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -145,7 +145,7 @@
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Venom" id="3eL1-venom-001" collective="false" hidden="true" import="true" sortIndex="6" targetId="3eL1-552b-611b-8737-5317" type="selectionEntry">
+        <entryLink name="Venom (3rd Edition)" id="3eL1-venom-001" collective="false" hidden="true" import="true" sortIndex="6" targetId="3eL1-552b-611b-8737-5317" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-venom-constraint" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -249,7 +249,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3eL1-e5d5-3298-aaf3-bb24" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Wyche" id="3eL1-fbf6-bba2-c1fc-8ce0" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Wyche (3rd Edition)" id="3eL1-fbf6-bba2-c1fc-8ce0" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
@@ -260,7 +260,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Dodge" id="3eL1-8d4d-fb80-c63a-8dbd" hidden="false" targetId="3eL1-e9cd-e2b7-a40a-a0a0" type="rule" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Succubus" id="3eL1-309f-54ac-1d33-adf0" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Succubus (3rd Edition)" id="3eL1-309f-54ac-1d33-adf0" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3eL1-ceff-3fa9-fbb0-9bb2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -304,7 +304,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Raider" id="3eL1-719b-61b0-b347-5f41" collapsible="true" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Raider (3rd Edition)" id="3eL1-719b-61b0-b347-5f41" collapsible="true" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="3eL1-46eb-2139-dcda-ad82" hidden="false" primary="true" targetId="comb-3e-a090-a855-c7de-f5c3" />
       </categoryLinks>
@@ -456,7 +456,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Haemonculus" id="3eL1-ee01-17f7-2e54-3f2e" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Haemonculus (3rd Edition)" id="3eL1-ee01-17f7-2e54-3f2e" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-823f-e9f4-7556-bafc" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3eL1-8418-e4d6-afe9-5190" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -465,7 +465,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <selectionEntries>
-        <selectionEntry name="Haemonculus" id="3eL1-3e5c-1be1-d304-a112" collapsible="true" collective="false" hidden="false" import="true" type="unit">
+        <selectionEntry name="Haemonculus (3rd Edition)" id="3eL1-3e5c-1be1-d304-a112" collapsible="true" collective="false" hidden="false" import="true" type="unit">
           <constraints>
             <constraint id="3eL1-04cd-b3e2-76ae-240c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="3" />
             <constraint id="3eL1-c73f-433d-e86e-7485" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -483,7 +483,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Grotesques" id="3eL1-e8cb-12c6-d071-65aa" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Grotesques (3rd Edition)" id="3eL1-e8cb-12c6-d071-65aa" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="3eL1-3869-3adf-dbe7-c3d2" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -491,7 +491,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Raider" id="3eL1-912b-7dbf-efaf-8d6b" collective="false" hidden="false" import="true" sortIndex="2" targetId="3eL1-719b-61b0-b347-5f41" type="selectionEntry">
+        <entryLink name="Raider (3rd Edition)" id="3eL1-912b-7dbf-efaf-8d6b" collective="false" hidden="false" import="true" sortIndex="2" targetId="3eL1-719b-61b0-b347-5f41" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-984b-2539-afbf-df35" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -508,7 +508,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry name="Grotesque" id="3eL1-cb42-ccfe-5c22-043d" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Grotesque (3rd Edition)" id="3eL1-cb42-ccfe-5c22-043d" collective="false" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="3eL1-659c-cdf5-fbdc-76c0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
             <constraint id="3eL1-2ac9-b723-79d4-eb3f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="10" />
@@ -525,7 +525,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Mandrakes" id="3eL1-2aaa-5105-fcf0-2282" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mandrakes (3rd Edition)" id="3eL1-2aaa-5105-fcf0-2282" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="3eL1-196b-4b27-0210-c9b7" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -543,7 +543,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Mandrake" id="3eL1-602e-e613-b03c-89dd" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Mandrake (3rd Edition)" id="3eL1-602e-e613-b03c-89dd" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3eL1-d843-4776-eaa0-c156" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="10" />
             <constraint id="3eL1-0a4f-4e14-d8dd-a2ac" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
@@ -561,7 +561,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Warp Beast Pack" id="3eL1-9d23-3c32-3e72-68bf" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Warp Beast Pack (3rd Edition)" id="3eL1-9d23-3c32-3e72-68bf" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="3eL1-73b7-a2a6-2520-dde5" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -569,7 +569,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <selectionEntries>
-        <selectionEntry name="Beastmaster" id="3eL1-1d91-8354-0536-f3ff" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+        <selectionEntry name="Beastmaster (3rd Edition)" id="3eL1-1d91-8354-0536-f3ff" collective="false" hidden="false" import="true" sortIndex="2" type="model">
           <constraints>
             <constraint id="3eL1-5f6b-2374-252b-653e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3eL1-d4ed-d712-f319-ae87" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -599,7 +599,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Warrior Squad" id="3eL1-90b0-c1c3-0eb5-5751" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Warrior Squad (3rd Edition)" id="3eL1-90b0-c1c3-0eb5-5751" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="3eL1-ef69-1848-cc44-7c2b" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -628,7 +628,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3eL1-5fbd-63a3-65cc-6f14" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Warrior" id="3eL1-0d70-07c8-7771-827f" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Warrior (3rd Edition)" id="3eL1-0d70-07c8-7771-827f" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="8" />
               </costs>
@@ -637,7 +637,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Splinter Rifle" id="3eL1-aaf1-ab2c-1756-f352" hidden="false" targetId="7551-db77-f751-a050" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Sybarite" id="3eL1-5989-4306-bb53-c0b6" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Sybarite (3rd Edition)" id="3eL1-5989-4306-bb53-c0b6" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3eL1-bedf-b4c7-f619-f59a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -732,7 +732,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Raider Squad" id="3eL1-db69-fd2e-b675-38ce" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Raider Squad (3rd Edition)" id="3eL1-db69-fd2e-b675-38ce" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="3eL1-eabc-5560-7b95-c814" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -740,7 +740,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Raider" id="3eL1-cac3-df86-ae88-3310" collective="false" hidden="false" import="true" sortIndex="3" targetId="3eL1-719b-61b0-b347-5f41" type="selectionEntry">
+        <entryLink name="Raider (3rd Edition)" id="3eL1-cac3-df86-ae88-3310" collective="false" hidden="false" import="true" sortIndex="3" targetId="3eL1-719b-61b0-b347-5f41" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-e214-4102-7dee-f607" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
             <constraint id="3eL1-37d9-908f-0981-a4dc" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="1" />
@@ -757,7 +757,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3eL1-579e-0d17-c55c-60c1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Warrior" id="3eL1-3b83-136e-1445-c7e0" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Warrior (3rd Edition)" id="3eL1-3b83-136e-1445-c7e0" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="8" />
               </costs>
@@ -766,8 +766,8 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Splinter Rifle" id="3eL1-24d6-f73d-a899-3156" hidden="false" targetId="7551-db77-f751-a050" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <entryLink name="Venom Squad" id="3eL1-venom-squad-ref-001" collective="false" hidden="false" import="true" targetId="3eL1-venom-squad-001" type="selectionEntry" />
-            <selectionEntry name="Sybarite" id="3eL1-9ea8-032e-a95e-356e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <entryLink name="Venom Squad (3rd Edition)" id="3eL1-venom-squad-ref-001" collective="false" hidden="false" import="true" targetId="3eL1-venom-squad-001" type="selectionEntry" />
+            <selectionEntry name="Sybarite (3rd Edition)" id="3eL1-9ea8-032e-a95e-356e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3eL1-f19a-aebf-2f12-7e18" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -862,7 +862,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Venom Squad" id="3eL1-venom-squad-001" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Venom Squad (3rd Edition)" id="3eL1-venom-squad-001" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-venom-squad-troops-002" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -870,7 +870,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
       <entryLinks>
-        <entryLink name="Venom" id="3eL1-venom-squad-venom-001" collapsible="true" collective="false" hidden="true" import="true" sortIndex="1" targetId="3eL1-552b-611b-8737-5317" type="selectionEntry">
+        <entryLink name="Venom (3rd Edition)" id="3eL1-venom-squad-venom-001" collapsible="true" collective="false" hidden="true" import="true" sortIndex="1" targetId="3eL1-552b-611b-8737-5317" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-venom-squad-venom-constraint" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -898,7 +898,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3eL1-venom-warrior-min-001" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Warrior" id="3eL1-venom-warrior-001" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Warrior (3rd Edition)" id="3eL1-venom-warrior-001" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="8" />
               </costs>
@@ -907,7 +907,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Splinter Rifle" id="3eL1-venom-splinter-rifle-001" hidden="false" targetId="7551-db77-f751-a050" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Sybarite" id="3eL1-venom-sybarite-001" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Sybarite (3rd Edition)" id="3eL1-venom-sybarite-001" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3eL1-venom-sybarite-max-001" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -986,7 +986,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Reaver Jetbike Squad" id="3eL1-89d0-b76f-819a-ffc8" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Reaver Jetbike Squad (3rd Edition)" id="3eL1-89d0-b76f-819a-ffc8" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1000,7 +1000,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3eL1-716b-1042-566a-4335" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Reaver" id="3eL1-f96a-ebeb-af85-541f" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Reaver (3rd Edition)" id="3eL1-f96a-ebeb-af85-541f" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
               </costs>
@@ -1012,7 +1012,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Splinter Rifle" id="3eL1-14eb-cc93-ae29-5b3b" hidden="false" targetId="7551-db77-f751-a050" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Succubus" id="3eL1-5ebd-28f6-d6be-b958" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Succubus (3rd Edition)" id="3eL1-5ebd-28f6-d6be-b958" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3eL1-d599-04fc-11d7-947e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1057,7 +1057,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Hellions" id="3eL1-f73e-f2f6-1774-94ca" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Hellions (3rd Edition)" id="3eL1-f73e-f2f6-1774-94ca" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1075,7 +1075,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3eL1-0f40-a9ff-8f00-49f6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="3" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Hellion" id="3eL1-aabb-0568-80b4-4b62" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Hellion (3rd Edition)" id="3eL1-aabb-0568-80b4-4b62" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="18" />
               </costs>
@@ -1084,7 +1084,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Hellglaive" id="3eL1-c3a7-ef15-bade-4f02" hidden="false" targetId="3eL1-8307-de36-e7d3-16c0" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Succubus" id="3eL1-35b3-fdf9-f105-0821" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Succubus (3rd Edition)" id="3eL1-35b3-fdf9-f105-0821" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3eL1-5796-51c0-54c0-4857" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1126,7 +1126,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Dark Eldar Scourges" id="3eL1-3609-d55b-7004-f5b7" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Dark Eldar Scourges (3rd Edition)" id="3eL1-3609-d55b-7004-f5b7" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1140,7 +1140,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             <constraint id="3eL1-8ef1-17d8-8f25-81a3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="5" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Scourge" id="3eL1-09b1-7f07-c923-592d" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Scourge (3rd Edition)" id="3eL1-09b1-7f07-c923-592d" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="16" />
               </costs>
@@ -1150,7 +1150,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Jump Packs" id="3eL1-6316-964b-193a-f4fc" hidden="false" targetId="2563-092a-a5bc-992f" type="rule" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Sybarite" id="3eL1-f193-6faa-5298-ba62" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Sybarite (3rd Edition)" id="3eL1-f193-6faa-5298-ba62" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3eL1-9695-0e03-2696-966a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1222,7 +1222,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ravager" id="3eL1-349f-55e3-aa81-cbce" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ravager (3rd Edition)" id="3eL1-349f-55e3-aa81-cbce" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -1315,7 +1315,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Talos" id="3eL1-2755-50a2-cad5-37ea" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Talos (3rd Edition)" id="3eL1-2755-50a2-cad5-37ea" collective="false" hidden="false" import="true" type="unit">
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -1331,7 +1331,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Asdrubael Vect" id="3eL1-e8e8-6964-113f-e463" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Asdrubael Vect (3rd Edition)" id="3eL1-e8e8-6964-113f-e463" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Vehicle" id="3eL1-03c4-d043-62c3-cbc5" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
         <categoryLink name="Independent Character" id="3eL1-3592-5b42-1334-c3a7" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -1384,7 +1384,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Kruellagh" id="3eL1-28bb-2ff2-0f7f-da5b" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Kruellagh (3rd Edition)" id="3eL1-28bb-2ff2-0f7f-da5b" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-1c06-246d-22a8-76cf" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
       </categoryLinks>
@@ -1438,7 +1438,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Lelith Hesperax" id="3eL1-9af5-2fc3-2b24-d02c" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lelith Hesperax (3rd Edition)" id="3eL1-9af5-2fc3-2b24-d02c" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-26d2-1d7a-9039-eeab" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3eL1-580d-dd15-1700-5081" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -1531,7 +1531,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
         </rule>
       </rules>
       <selectionEntries>
-        <selectionEntry name="Uber Grotesques" id="3eL1-dac9-2144-2969-6831" collective="false" hidden="false" import="true" type="model">
+        <selectionEntry name="Uber Grotesques (3rd Edition)" id="3eL1-dac9-2144-2969-6831" collective="false" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="3eL1-1795-c4d9-4052-6a8c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
             <constraint id="3eL1-065f-b3a3-34db-c407" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="min" value="0" />
@@ -1555,7 +1555,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Decapitator" id="3eL1-1e2f-7759-ebec-f774" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Decapitator (3rd Edition)" id="3eL1-1e2f-7759-ebec-f774" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-5e53-7406-d75b-13fc" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3eL1-71f3-a8de-2abb-d02e" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -1591,7 +1591,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry name="Raven (IA)" id="3eL1-9e22-6546-2603-ccc1" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Raven (IA) (3rd Edition)" id="3eL1-9e22-6546-2603-ccc1" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 page 22</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="162" />
@@ -1611,7 +1611,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Razorwing (IA)" id="3eL1-de47-545a-8669-8f10" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Razorwing (IA) (3rd Edition)" id="3eL1-de47-545a-8669-8f10" collective="false" hidden="false" import="true" type="unit">
       <comment>Imperial Armour 2 page 22</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="187" />
@@ -1633,7 +1633,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Voidraven Bomber (Homebrew)" id="3eL1-876a-e65e-de19-bd7e" collective="false" hidden="false" import="true" type="upgrade" />
-    <selectionEntry name="Venom" id="3eL1-552b-611b-8737-5317" collective="false" hidden="false" import="true" type="unit">
+    <selectionEntry name="Venom (3rd Edition)" id="3eL1-552b-611b-8737-5317" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="3eL1-8c2a-4f1b-9e3d-7a5c" hidden="false" primary="true" targetId="comb-3e-a090-a855-c7de-f5c3" />
       </categoryLinks>
@@ -2368,7 +2368,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
         <categoryLink name="Infantry" id="3eL1-5ead-6d5b-a799-e87c" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
       <entryLinks>
-        <entryLink name="Raider" id="3eL1-e231-6b65-b8ce-8b7c" collective="false" hidden="false" import="true" sortIndex="4" targetId="3eL1-719b-61b0-b347-5f41" type="selectionEntry">
+        <entryLink name="Raider (3rd Edition)" id="3eL1-e231-6b65-b8ce-8b7c" collective="false" hidden="false" import="true" sortIndex="4" targetId="3eL1-719b-61b0-b347-5f41" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-9a50-0ac7-2aaf-280c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -2388,7 +2388,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Venom" id="3eL1-e231-6b65-b8ce-8b7d" collective="false" hidden="true" import="true" sortIndex="5" targetId="3eL1-552b-611b-8737-5317" type="selectionEntry">
+        <entryLink name="Venom (3rd Edition)" id="3eL1-e231-6b65-b8ce-8b7d" collective="false" hidden="true" import="true" sortIndex="5" targetId="3eL1-552b-611b-8737-5317" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-9a50-0ac7-2aaf-280d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -2527,7 +2527,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </modifier>
           </modifiers>
           <selectionEntries>
-            <selectionEntry name="Incubi" id="3eL1-22c6-dcd7-b819-94e4" collective="false" hidden="false" import="true" sortIndex="3" type="model">
+            <selectionEntry name="Incubi (3rd Edition)" id="3eL1-22c6-dcd7-b819-94e4" collective="false" hidden="false" import="true" sortIndex="3" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
               </costs>
@@ -2536,7 +2536,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Tormentor Helm" id="3eL1-5ddc-ebcb-d3f3-5a29" hidden="false" targetId="3eL1-c9f2-b82c-69fe-a365" type="rule" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Incubi Master" id="3eL1-4c9c-756d-9c3c-030e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="4" type="model">
+            <selectionEntry name="Incubi Master (3rd Edition)" id="3eL1-4c9c-756d-9c3c-030e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="4" type="model">
               <constraints>
                 <constraint id="3eL1-65bc-0f47-a9f3-78b6" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -2558,7 +2558,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 </modifier>
               </modifiers>
             </selectionEntry>
-            <selectionEntry name="Warrior" id="3eL1-8658-874a-fa91-cd63" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Warrior (3rd Edition)" id="3eL1-8658-874a-fa91-cd63" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="8" />
               </costs>
@@ -2566,7 +2566,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Warrior" id="3eL1-7b81-a558-b293-67cd" hidden="false" targetId="3eL1-cd5e-2c2b-9efa-5231" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Drazhar" id="3eL1-68d4-2d67-cb68-2094" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Drazhar (3rd Edition)" id="3eL1-68d4-2d67-cb68-2094" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <constraints>
                 <constraint id="3eL1-f883-dc90-59a5-0421" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="1" />
                 <constraint id="3eL1-de4b-982a-87ae-9eac" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
@@ -2595,7 +2595,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
     </selectionEntryGroup>
     <selectionEntryGroup name="Wych Retinue" id="3eL1-3aba-da8d-2619-3fc4" collapsible="true" collective="false" hidden="false" import="true">
       <entryLinks>
-        <entryLink name="Raider" id="3eL1-8c2b-c510-1bdb-35f4" collective="false" hidden="false" import="true" sortIndex="5" targetId="3eL1-719b-61b0-b347-5f41" type="selectionEntry">
+        <entryLink name="Raider (3rd Edition)" id="3eL1-8c2b-c510-1bdb-35f4" collective="false" hidden="false" import="true" sortIndex="5" targetId="3eL1-719b-61b0-b347-5f41" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-ad43-3a56-b1b7-608a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -2633,7 +2633,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink name="Venom" id="3eL1-8c2b-c510-1bdb-35f5" collective="false" hidden="true" import="true" sortIndex="6" targetId="3eL1-552b-611b-8737-5317" type="selectionEntry">
+        <entryLink name="Venom (3rd Edition)" id="3eL1-8c2b-c510-1bdb-35f5" collective="false" hidden="true" import="true" sortIndex="6" targetId="3eL1-552b-611b-8737-5317" type="selectionEntry">
           <constraints>
             <constraint id="3eL1-ad43-3a56-b1b7-608b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -2790,7 +2790,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
             </modifier>
           </modifiers>
           <selectionEntries>
-            <selectionEntry name="Wych" id="3eL1-0cc0-0a2a-ab5c-7e2e" collective="false" hidden="false" import="true" sortIndex="1" type="model">
+            <selectionEntry name="Wych (3rd Edition)" id="3eL1-0cc0-0a2a-ab5c-7e2e" collective="false" hidden="false" import="true" sortIndex="1" type="model">
               <costs>
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
@@ -2801,7 +2801,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
                 <infoLink name="Dodge" id="3eL1-1b6e-961a-9748-7af4" hidden="false" targetId="3eL1-e9cd-e2b7-a40a-a0a0" type="rule" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Succubus" id="3eL1-5737-1d7a-e009-9e9e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
+            <selectionEntry name="Succubus (3rd Edition)" id="3eL1-5737-1d7a-e009-9e9e" collapsible="true" collective="false" hidden="false" import="true" sortIndex="2" type="model">
               <constraints>
                 <constraint id="3eL1-f4d4-2569-5145-bec8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -3571,17 +3571,17 @@ f) +1 Attack</description>
         <categoryLink id="3e0-63b0-b58e-f0cb-e4a1" name="New CategoryLink" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Archon Lord" id="3eL1-a236-2a94-733b-317a" collective="false" hidden="true" import="true" targetId="3eL1-7a61-a52d-11c2-0a92" type="selectionEntry">
+    <entryLink name="Archon Lord (3rd Edition)" id="3eL1-a236-2a94-733b-317a" collective="false" hidden="true" import="true" targetId="3eL1-7a61-a52d-11c2-0a92" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-3711-8d9b-3754-38fa" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Dracon Lord" id="3eL1-5e5e-1797-9937-dc9b" collective="false" hidden="true" import="true" targetId="3eL1-ca59-9bd6-bd62-fd74" type="selectionEntry">
+    <entryLink name="Dracon Lord (3rd Edition)" id="3eL1-5e5e-1797-9937-dc9b" collective="false" hidden="true" import="true" targetId="3eL1-ca59-9bd6-bd62-fd74" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-c055-919d-7585-48cd" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Wych Dracite" id="3eL1-fd8c-d5d1-93cd-802c" collective="false" hidden="true" import="true" targetId="3eL1-1807-7f0f-8101-7ef9" type="selectionEntry">
+    <entryLink name="Wych Dracite (3rd Edition)" id="3eL1-fd8c-d5d1-93cd-802c" collective="false" hidden="true" import="true" targetId="3eL1-1807-7f0f-8101-7ef9" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-2d77-4340-cb0c-4b63" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -3601,12 +3601,12 @@ f) +1 Attack</description>
         <categoryLink name="Elites" id="3eL1-7cab-eb11-065b-ca8b" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Grotesques" id="3eL1-21b6-bfa9-7f66-f766" collective="false" hidden="true" import="true" targetId="3eL1-e8cb-12c6-d071-65aa" type="selectionEntry">
+    <entryLink name="Grotesques (3rd Edition)" id="3eL1-21b6-bfa9-7f66-f766" collective="false" hidden="true" import="true" targetId="3eL1-e8cb-12c6-d071-65aa" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-24dd-9851-c359-a3a2" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Warp Beast Pack" id="3eL1-6701-99c5-27ae-4eaa" collective="false" hidden="true" import="true" targetId="3eL1-9d23-3c32-3e72-68bf" type="selectionEntry">
+    <entryLink name="Warp Beast Pack (3rd Edition)" id="3eL1-6701-99c5-27ae-4eaa" collective="false" hidden="true" import="true" targetId="3eL1-9d23-3c32-3e72-68bf" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-2aaa-23f2-2e2d-b307" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -3614,57 +3614,57 @@ f) +1 Attack</description>
         <constraint id="3eL1-2c2b-f4c8-4bbe-d7b1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1" />
       </constraints>
     </entryLink>
-    <entryLink name="Dark Eldar Scourges" id="3eL1-d65a-a544-3efd-623d" collective="false" hidden="true" import="true" targetId="3eL1-3609-d55b-7004-f5b7" type="selectionEntry">
+    <entryLink name="Dark Eldar Scourges (3rd Edition)" id="3eL1-d65a-a544-3efd-623d" collective="false" hidden="true" import="true" targetId="3eL1-3609-d55b-7004-f5b7" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-a39c-3b25-2779-9218" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Haemonculus" id="3eL1-b4ba-d72b-c4fe-ea2f" collective="false" hidden="true" import="true" targetId="3eL1-ee01-17f7-2e54-3f2e" type="selectionEntry">
+    <entryLink name="Haemonculus (3rd Edition)" id="3eL1-b4ba-d72b-c4fe-ea2f" collective="false" hidden="true" import="true" targetId="3eL1-ee01-17f7-2e54-3f2e" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-7622-b4c8-3938-16b4" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Hellions" id="3eL1-b6aa-b3e8-dd6f-dfce" collective="false" hidden="true" import="true" targetId="3eL1-f73e-f2f6-1774-94ca" type="selectionEntry">
+    <entryLink name="Hellions (3rd Edition)" id="3eL1-b6aa-b3e8-dd6f-dfce" collective="false" hidden="true" import="true" targetId="3eL1-f73e-f2f6-1774-94ca" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-c97a-34e0-3271-575a" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Mandrakes" id="3eL1-5085-42cd-90df-9255" collective="false" hidden="true" import="true" targetId="3eL1-2aaa-5105-fcf0-2282" type="selectionEntry">
+    <entryLink name="Mandrakes (3rd Edition)" id="3eL1-5085-42cd-90df-9255" collective="false" hidden="true" import="true" targetId="3eL1-2aaa-5105-fcf0-2282" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-4424-6465-59a7-5a0a" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Raider Squad" id="3eL1-f5d6-d3d0-4020-cdaf" collective="false" hidden="true" import="true" targetId="3eL1-db69-fd2e-b675-38ce" type="selectionEntry">
+    <entryLink name="Raider Squad (3rd Edition)" id="3eL1-f5d6-d3d0-4020-cdaf" collective="false" hidden="true" import="true" targetId="3eL1-db69-fd2e-b675-38ce" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-15cc-445d-85e0-3149" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Venom Squad" id="3eL1-venom-squad-entry-001" collective="false" hidden="true" import="true" targetId="3eL1-venom-squad-001" type="selectionEntry">
+    <entryLink name="Venom Squad (3rd Edition)" id="3eL1-venom-squad-entry-001" collective="false" hidden="true" import="true" targetId="3eL1-venom-squad-001" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-venom-squad-troops-001" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Ravager" id="3eL1-e94b-73eb-bdc7-d6f8" collective="false" hidden="true" import="true" targetId="3eL1-349f-55e3-aa81-cbce" type="selectionEntry">
+    <entryLink name="Ravager (3rd Edition)" id="3eL1-e94b-73eb-bdc7-d6f8" collective="false" hidden="true" import="true" targetId="3eL1-349f-55e3-aa81-cbce" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-7e4e-b320-25b9-254a" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Reaver Jetbike Squad" id="3eL1-f6f7-7b7d-977c-9ee5" collective="false" hidden="true" import="true" targetId="3eL1-89d0-b76f-819a-ffc8" type="selectionEntry">
+    <entryLink name="Reaver Jetbike Squad (3rd Edition)" id="3eL1-f6f7-7b7d-977c-9ee5" collective="false" hidden="true" import="true" targetId="3eL1-89d0-b76f-819a-ffc8" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-18de-58bf-bfeb-3e37" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Talos" id="3eL1-fa25-c24f-b800-04ea" collective="false" hidden="true" import="true" targetId="3eL1-2755-50a2-cad5-37ea" type="selectionEntry">
+    <entryLink name="Talos (3rd Edition)" id="3eL1-fa25-c24f-b800-04ea" collective="false" hidden="true" import="true" targetId="3eL1-2755-50a2-cad5-37ea" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-1fc7-80e5-e988-fb24" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Warrior Squad" id="3eL1-be8b-4d5c-1e22-e2a9" collective="false" hidden="true" import="true" targetId="3eL1-90b0-c1c3-0eb5-5751" type="selectionEntry">
+    <entryLink name="Warrior Squad (3rd Edition)" id="3eL1-be8b-4d5c-1e22-e2a9" collective="false" hidden="true" import="true" targetId="3eL1-90b0-c1c3-0eb5-5751" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-e893-a313-449d-50f2" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Decapitator" id="3eL1-c943-6e8a-531f-ce72" collective="false" hidden="true" import="true" targetId="3eL1-1e2f-7759-ebec-f774" type="selectionEntry">
+    <entryLink name="Decapitator (3rd Edition)" id="3eL1-c943-6e8a-531f-ce72" collective="false" hidden="true" import="true" targetId="3eL1-1e2f-7759-ebec-f774" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-2d05-cafe-aa93-b26a" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -3674,22 +3674,22 @@ f) +1 Attack</description>
         <categoryLink name="HQ" id="3eL1-5cfb-9eb7-3968-12be" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Kruellagh" id="3eL1-0102-e582-22a1-e581" collective="false" hidden="true" import="true" targetId="3eL1-28bb-2ff2-0f7f-da5b" type="selectionEntry">
+    <entryLink name="Kruellagh (3rd Edition)" id="3eL1-0102-e582-22a1-e581" collective="false" hidden="true" import="true" targetId="3eL1-28bb-2ff2-0f7f-da5b" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-a31f-49bb-6ad8-8d6e" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Asdrubael Vect" id="3eL1-32d6-5fd0-c6b1-0d50" collective="false" hidden="true" import="true" targetId="3eL1-e8e8-6964-113f-e463" type="selectionEntry">
+    <entryLink name="Asdrubael Vect (3rd Edition)" id="3eL1-32d6-5fd0-c6b1-0d50" collective="false" hidden="true" import="true" targetId="3eL1-e8e8-6964-113f-e463" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-b2ee-9333-a2f7-5430" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Razorwing (IA)" id="3eL1-0665-7ae1-dd05-2467" collective="false" hidden="true" import="true" targetId="3eL1-de47-545a-8669-8f10" type="selectionEntry">
+    <entryLink name="Razorwing (IA) (3rd Edition)" id="3eL1-0665-7ae1-dd05-2467" collective="false" hidden="true" import="true" targetId="3eL1-de47-545a-8669-8f10" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-23e2-185e-0818-6f42" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
     </entryLink>
-    <entryLink name="Raven (IA)" id="3eL1-fc29-36de-1527-594e" collective="false" hidden="true" import="true" targetId="3eL1-9e22-6546-2603-ccc1" type="selectionEntry">
+    <entryLink name="Raven (IA) (3rd Edition)" id="3eL1-fc29-36de-1527-594e" collective="false" hidden="true" import="true" targetId="3eL1-9e22-6546-2603-ccc1" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-621e-787b-6036-c20d" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -3703,31 +3703,31 @@ f) +1 Attack</description>
   <forceEntries>
     <forceEntry id="comb-force-dark-eldar-wych-cult-2001" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-dark-eldar-wych-cult-2001-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-dark-eldar-wych-cult-2001-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>
