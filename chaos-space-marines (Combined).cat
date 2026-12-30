@@ -15533,7 +15533,7 @@ War Machine CCW = 10x4x4=160
 Daemonic Possession = 20
 Destroyer=25</comment>
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e1-4808-b201-42c8-2eaa" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e1-4808-b201-42c8-2eaa" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="325" />
@@ -21912,7 +21912,7 @@ If the model that is possessed by the Greater Daemon is inside a transport, the 
     </selectionEntry>
     <selectionEntry name="Khorne Lord of Skulls" id="5e3-385b-4f3a-126e-912d" hidden="false" import="true" type="upgrade">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e3-cec3-d2ee-2c59-5607" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e3-cec3-d2ee-2c59-5607" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="888" />
@@ -35580,7 +35580,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
     </selectionEntry>
     <selectionEntry name="Plaguereaper of Nurgle (5th Edition)" id="5e3-3cf3-bdfc-c5f4-7cc5" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e3-5407-9e72-7265-a936" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e3-5407-9e72-7265-a936" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="450" />
@@ -35666,7 +35666,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
     </selectionEntry>
     <selectionEntry name="Brass Scorpion of Khorne (5th Edition)" id="5e3-f82d-ee76-7f39-36cd" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e3-b959-6ca5-e369-c9b3" hidden="false" primary="false" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e3-b959-6ca5-e369-c9b3" hidden="false" primary="false" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="400" />
@@ -36877,7 +36877,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
     <entryLink name="Khorne Lord of Skulls (5th Edition)" id="5e3-e8be-26eb-565d-84a7" hidden="false" import="true" targetId="5e3-385b-4f3a-126e-912d" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e3-30f0-440d-d146-1588" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
-        <categoryLink name="Apocalypse" id="5e3-ffbb-efa0-7c74-7324" primary="false" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e3-ffbb-efa0-7c74-7324" primary="false" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Custom Content (5th Edition)" id="5e3-43b1-76dd-53a0-c794" hidden="false" import="true" targetId="f04b-cec3-c568-abd9" type="selectionEntry">
@@ -36932,6 +36932,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <categoryLink id="comb-force-chaos-space-marines-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
         <categoryLink id="comb-force-chaos-space-marines-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
         <categoryLink id="comb-force-chaos-space-marines-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-space-marines-comb-3e-6b90-dc9c-1a49-3fdc" name="slot" targetId="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" primary="false" />
         <categoryLink id="comb-force-chaos-space-marines-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
         <categoryLink id="comb-force-chaos-space-marines-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
         <categoryLink id="comb-force-chaos-space-marines-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
@@ -36946,6 +36947,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
         <categoryLink id="comb-force-chaos-space-marines-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
         <categoryLink id="comb-force-chaos-space-marines-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
         <categoryLink id="comb-force-chaos-space-marines-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-chaos-space-marines-comb-5e-5968-f35e-18fd-612b" name="slot" targetId="comb-5e-5968-f35e-18fd-612b" hidden="false" primary="false" />
         <categoryLink id="comb-force-chaos-space-marines-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
         <categoryLink id="comb-force-chaos-space-marines-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>

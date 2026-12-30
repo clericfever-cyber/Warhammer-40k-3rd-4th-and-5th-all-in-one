@@ -12081,7 +12081,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </selectionEntry>
     <selectionEntry name="Grey Knights Thunderhawk Gunship (IA) (3rd Edition)" id="3eL1-33a8-5083-5ef0-7ee5" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL1-9413-fa3d-4ac2-481b" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL1-9413-fa3d-4ac2-481b" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="680" />
@@ -21359,6 +21359,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
         <categoryLink id="comb-force-alien-hunters-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
         <categoryLink id="comb-force-alien-hunters-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
         <categoryLink id="comb-force-alien-hunters-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-alien-hunters-comb-3e-6b90-dc9c-1a49-3fdc" name="slot" targetId="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" primary="false" />
         <categoryLink id="comb-force-alien-hunters-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
         <categoryLink id="comb-force-alien-hunters-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
         <categoryLink id="comb-force-alien-hunters-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
@@ -21373,6 +21374,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
         <categoryLink id="comb-force-alien-hunters-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
         <categoryLink id="comb-force-alien-hunters-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
         <categoryLink id="comb-force-alien-hunters-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-alien-hunters-comb-5e-5968-f35e-18fd-612b" name="slot" targetId="comb-5e-5968-f35e-18fd-612b" hidden="false" primary="false" />
         <categoryLink id="comb-force-alien-hunters-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
         <categoryLink id="comb-force-alien-hunters-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
@@ -21404,6 +21406,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
         <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
         <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
         <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-3e-6b90-dc9c-1a49-3fdc" name="slot" targetId="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" primary="false" />
         <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
         <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
         <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
@@ -21418,6 +21421,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
         <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
         <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
         <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-5e-5968-f35e-18fd-612b" name="slot" targetId="comb-5e-5968-f35e-18fd-612b" hidden="false" primary="false" />
         <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
         <categoryLink id="3e0-5d9c-8ecf-a31e-bc37-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>

@@ -7202,7 +7202,7 @@ After the first turn of firing the Deathwind cannot fire again.</description>
     </selectionEntry>
     <selectionEntry name="Thunderhawk Gunship (IA) (3rd Edition)" id="3eL1-81c2-8110-65c2-82cd" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL1-295b-dced-556b-1305" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL1-295b-dced-556b-1305" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="680" />
@@ -29262,7 +29262,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </selectionEntry>
     <selectionEntry name="Grey Knights Thunderhawk Gunship (IA) (3rd Edition)" id="3eL4-33a8-5083-5ef0-7ee5" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL4-9413-fa3d-4ac2-481b" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL4-9413-fa3d-4ac2-481b" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="680" />
@@ -58068,12 +58068,12 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
     </entryLink>
     <entryLink name="Stormsword (IA)" id="3eL3-5864-3c93-2dc9-64a8" collective="false" hidden="true" import="true" targetId="3eL3-ba66-66f2-0fdd-1c91" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL3-5bca-4acd-f041-9d4e" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL3-5bca-4acd-f041-9d4e" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Maximillian Weisemann (IA)" id="3eL3-ba18-6b2f-03de-859e" collective="false" hidden="true" import="true" targetId="3eL3-9385-dfc6-bdf8-c42f" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL3-be86-88af-fc88-1929" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL3-be86-88af-fc88-1929" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Cyclops (IA) (3rd Edition)" id="3eL3-83b2-a7bf-b406-fc7f" collective="false" hidden="true" import="true" targetId="3eL3-11d2-9ada-a903-a290" type="selectionEntry">
@@ -58119,12 +58119,12 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
     </entryLink>
     <entryLink name="Baneblade (IA) (3rd Edition)" id="3eL3-1fb7-2aa1-314c-ca30" collective="false" hidden="true" import="true" targetId="3eL3-0e4b-7bca-acca-8824" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL3-c628-0050-836c-5fd2" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL3-c628-0050-836c-5fd2" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Shadowsword (IA)" id="3eL3-7c81-be36-7a90-2833" collective="false" hidden="true" import="true" targetId="3eL3-1a10-d4e7-6977-58a8" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL3-df28-48d4-e00f-41a5" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL3-df28-48d4-e00f-41a5" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Salamander Command Vehicle (IA) (3rd Edition)" id="3eL3-02ad-5859-c578-b528" collective="false" hidden="true" import="true" targetId="3eL3-a780-e004-8d28-030f" type="selectionEntry">
@@ -58189,12 +58189,12 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
     </entryLink>
     <entryLink name="Marauder Bomber (IA)" id="3eL3-037a-3954-0666-bdae" collective="false" hidden="true" import="true" targetId="3eL3-416c-65a1-3ce3-3cce" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL3-262e-9c81-f1df-de17" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL3-262e-9c81-f1df-de17" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Marauder Destroyer (IA)" id="3eL3-f3d6-f924-a731-7213" collective="false" hidden="true" import="true" targetId="3eL3-8be0-47e5-6a5a-a2bf" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL3-0e60-9011-28c9-1658" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL3-0e60-9011-28c9-1658" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Vulture (IA) (3rd Edition)" id="3eL3-bf4f-1132-8f98-e595" collective="false" hidden="true" import="true" targetId="3eL3-7525-0f6e-647b-f492" type="selectionEntry">
@@ -58209,7 +58209,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
     </entryLink>
     <entryLink name="Stormblade (IA)" id="3eL3-11cc-fea3-4ba2-9bf1" collective="false" hidden="true" import="true" targetId="3eL3-b3af-1551-3789-b7a3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL3-b1ea-9a3b-b5c2-b512" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL3-b1ea-9a3b-b5c2-b512" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Leman Russ Exterminator (IA) (3rd Edition)" id="3eL3-ca42-bd13-82c4-9b3e" collective="false" hidden="true" import="true" targetId="3eL3-4023-f9e5-10b2-b681" type="selectionEntry">
@@ -65096,7 +65096,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
     </entryLink>
     <entryLink id="3eL8-7907-6dca-c8bc-7c4f" name="Baneblade (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL8-bb16-f01c-0c2c-4ac3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL8-ab0a-7793-5402-805f" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL8-ab0a-7793-5402-805f" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -65228,7 +65228,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
     </entryLink>
     <entryLink id="3eL8-f924-90f9-bf1c-0ae1" name="Marauder (IA)" hidden="true" collective="false" import="true" targetId="3eL8-9867-0e73-80ab-cef6" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL8-305a-339c-1435-11b6" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL8-305a-339c-1435-11b6" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -65240,7 +65240,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
     </entryLink>
     <entryLink id="3eL8-7aab-0ec3-8b49-ce9f" name="Marauder Destroyer (IA)" hidden="true" collective="false" import="true" targetId="3eL8-89f3-6427-5641-04d4" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL8-b9a5-a527-c87a-fd0f" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL8-b9a5-a527-c87a-fd0f" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -65252,7 +65252,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
     </entryLink>
     <entryLink id="3eL8-0d48-2202-c3c5-9269" name="Shadowsword (IA)" hidden="true" collective="false" import="true" targetId="3eL8-5e44-508d-e6b7-6cb3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL8-6cf0-d91e-5d89-ba07" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL8-6cf0-d91e-5d89-ba07" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -65312,7 +65312,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
     </entryLink>
     <entryLink id="3eL8-bea6-f09c-b5ff-a6ed" name="Maximillian Weisemann (IA)" hidden="true" collective="false" import="true" targetId="3eL8-7f91-71cf-ff50-c98b" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL8-420d-7257-57ef-a2e9" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL8-420d-7257-57ef-a2e9" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -65324,7 +65324,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
     </entryLink>
     <entryLink id="3eL8-09df-0166-0795-af63" name="Stormsword (IA)" hidden="true" collective="false" import="true" targetId="3eL8-05a8-f26f-828b-b9ec" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL8-d0db-5931-e418-7d8a" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL8-d0db-5931-e418-7d8a" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -65747,6 +65747,7 @@ In addition to this, any model that may usually take a plasma pistol may instead
         <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
         <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
         <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-3e-6b90-dc9c-1a49-3fdc" name="slot" targetId="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" primary="false" />
         <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
         <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
         <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
@@ -65761,6 +65762,7 @@ In addition to this, any model that may usually take a plasma pistol may instead
         <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
         <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
         <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-5e-5968-f35e-18fd-612b" name="slot" targetId="comb-5e-5968-f35e-18fd-612b" hidden="false" primary="false" />
         <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
         <categoryLink id="comb-force-blood-angels-death-company-chapter-approved-2001-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
