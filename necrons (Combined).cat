@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-necrons" name="Necrons (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry id="3e0-8fc7-a6c7-799f-bef7" name="Necron Lord" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-8fc7-a6c7-799f-bef7" name="Necron Lord (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-0c23-2b58-b38e-b2ed" name="Necron Lord" hidden="false" targetId="3e0-e74a-1780-4c85-52aa" type="profile" />
         <infoLink id="3e0-7868-2be5-78f7-7d57" name="Independent Character" hidden="false" targetId="4a60-7f7e-c37f-a4d6" type="rule" />
@@ -52,7 +52,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-6a23-f5e5-3524-26e7" name="Pariahs" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-6a23-f5e5-3524-26e7" name="Pariahs (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-cce2-a46f-55e9-d9dd" name="Souless" hidden="false">
           <description>Any enemy unit with a model within 12" of a Pariah counts as having Leadership 7, unless it would normally be less than that.</description>
@@ -69,7 +69,7 @@
         <categoryLink id="3e0-b6ac-df30-9c47-46b7" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-d0d1-dec4-3964-aef4" name="Pariah" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3e0-d0d1-dec4-3964-aef4" name="Pariah (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-b56e-6254-8ac8-edc4" type="max" />
             <constraint field="selections" scope="parent" value="4" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-0e7d-4aa8-b586-55aa" type="min" />
@@ -102,7 +102,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-c7be-1edd-74e6-3de9" name="Immortals" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-c7be-1edd-74e6-3de9" name="Immortals (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-67ca-baa2-7eb3-78e3" name="Gauss Blaster" hidden="false" targetId="9dcd-a606-8c49-1862" type="profile" />
         <infoLink id="3e0-17e3-7c31-a3bc-7f1d" name="We'll Be Back!" hidden="false" targetId="3e0-e957-8c69-1203-279c" type="rule" />
@@ -113,7 +113,7 @@
         <categoryLink id="3e0-5b7a-f8c3-ea45-d701" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-d8bd-8843-f1b3-1958" name="Immortal" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3e0-d8bd-8843-f1b3-1958" name="Immortal (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-e19f-eab1-ad15-bdcd" type="max" />
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-69bf-a987-10c8-4913" type="min" />
@@ -153,7 +153,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-c638-34fb-6b53-35cc" name="Flayed Ones" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-c638-34fb-6b53-35cc" name="Flayed Ones (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-9052-9dc0-1e76-8b50" name="We'll Be Back!" hidden="false" targetId="3e0-e957-8c69-1203-279c" type="rule" />
         <infoLink id="3e0-68a2-f54c-7d13-d337" name="Phase Out" hidden="false" targetId="3e0-d2b0-ba08-4fb1-d9f3" type="rule" />
@@ -168,7 +168,7 @@
         <categoryLink id="3e0-43aa-e723-9e0b-c567" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-f640-3ca3-60c1-6794" name="Flayed One" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3e0-f640-3ca3-60c1-6794" name="Flayed One (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f76c-1ef1-d8eb-3d26" type="max" />
             <constraint field="selections" scope="parent" value="4" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-2650-215a-f6f9-b65f" type="min" />
@@ -208,7 +208,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-7fdf-5e14-4871-22ad" name="Warriors" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-7fdf-5e14-4871-22ad" name="Warriors (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-1937-1967-cbd8-4603" name="Reserves" hidden="false">
           <description>Any warrior units in excess of the minimum required by the Force Org Chart for the mission being played may begin the game in reserve even for missions without the Reserves special rule. When they arrive they must emerge from a Monolith portal. Any Warriors which do not get deployed by the end of the game count as having been destroyed for the purposes of calculating victory points.</description>
@@ -225,7 +225,7 @@
         <categoryLink id="3e0-ba12-e5b2-ee54-f17e" name="Infantry" hidden="false" targetId="6953-6bba-0bb9-d49d" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-d56a-c986-f6c8-0257" name="Warrior" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3e0-d56a-c986-f6c8-0257" name="Warrior (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="20" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-1ce0-b928-a25c-7570" type="max" />
             <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-6e67-f3d0-b87a-fb1a" type="min" />
@@ -279,7 +279,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-9605-3b01-4680-5ca1" name="Wraiths" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-9605-3b01-4680-5ca1" name="Wraiths (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-6e17-91e9-e720-9012" name="Phase Shift" hidden="false">
           <description>Wraiths have a 3+ invulnerable save. When attacking models in or behind cover, Wraiths count as having frag grenades so will strike simultaneously.</description>
@@ -297,7 +297,7 @@
         <categoryLink id="3e0-8b42-ab99-86aa-bcd2" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-0b55-572d-2bf2-1528" name="Wraith" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3e0-0b55-572d-2bf2-1528" name="Wraith (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-9bd0-0ca9-3bec-4655" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f435-daa6-759c-dfae" type="min" />
@@ -317,7 +317,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-410f-93e6-a768-471f" name="Destroyers" publicationId="263c-b15e-84a3-a711" page="19" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-410f-93e6-a768-471f" name="Destroyers (3rd Edition)" publicationId="263c-b15e-84a3-a711" page="19" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-934a-76fb-8bac-7103" name="Destroyers" publicationId="263c-b15e-84a3-a711" page="19" hidden="false">
           <description>Destroyers may move and fire thieir gauss cannons.</description>
@@ -333,7 +333,7 @@
         <categoryLink id="3e0-d905-fef8-4f4d-2509" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-8b66-1dc8-0223-646c" name="Destroyer" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3e0-8b66-1dc8-0223-646c" name="Destroyer (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-75ac-0899-0cac-cacf" type="max" />
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f578-09b0-84de-b195" type="min" />
@@ -353,7 +353,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-d450-12e3-bb56-1724" name="Scarab Swarms" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-d450-12e3-bb56-1724" name="Scarab Swarms (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-0815-f6b7-716f-f502" name="Swarms" hidden="false">
           <description>Scarab Swarms move and fight in the same manner as jetbikes, but don't get the +1 Toughness bonus and may move through difficult terrain with no need to take a Difficult Terrain test. For the purpose of mission objectives, Scarabs can't capture table quarters, hold objectives, or count as surviving troops in a Meat Grinder battle.</description>
@@ -374,7 +374,7 @@
         <categoryLink id="3e0-6a13-0ac0-1b3d-44cf" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-7f23-0035-68df-1e55" name="Scarab Swarm" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3e0-7f23-0035-68df-1e55" name="Scarab Swarm (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-8278-28e4-da9c-a9dd" type="max" />
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f1dc-b6ef-ac85-b0fd" type="min" />
@@ -411,7 +411,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-0164-f47e-2789-9154" name="Tomb Spyders" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-0164-f47e-2789-9154" name="Tomb Spyders (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-5289-117d-d3d6-efa7" name="Tomb Spyders" hidden="false">
           <description>You may include 1-3 Tomb Spyders as a single Heavy Support choice, but Tomb Spyders are deployed as a single unit but do not have to be placed together and operate as independent units during the game.</description>
@@ -421,7 +421,7 @@
         <categoryLink id="3e0-90fe-224b-ba35-5368" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-6c61-378b-e6c1-13dd" name="Tomb Spyder" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3e0-6c61-378b-e6c1-13dd" name="Tomb Spyder (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-fe7a-1a6e-ad7a-43eb" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f693-8c31-813e-9ba9" type="min" />
@@ -473,7 +473,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-ada5-503a-1327-f244" name="Heavy Destroyers" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-ada5-503a-1327-f244" name="Heavy Destroyers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-f369-48c8-60f0-f5c6" name="Heavy Gauss Cannon" hidden="false" targetId="9530-25e5-5f48-0b82" type="profile" />
         <infoLink id="3e0-591f-7627-e626-a4c1" name="Phase Out" hidden="false" targetId="3e0-d2b0-ba08-4fb1-d9f3" type="rule" />
@@ -484,7 +484,7 @@
         <categoryLink id="3e0-7553-57d6-d4c2-8f95" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-43d1-e0bb-ad90-e01a" name="Destroyer" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3e0-43d1-e0bb-ad90-e01a" name="Destroyer (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-8b9d-feb6-6faf-7c2b" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f61c-6dc9-4330-95f5" type="min" />
@@ -504,7 +504,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-dc9f-b5be-d617-3729" name="Monolith" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-dc9f-b5be-d617-3729" name="Monolith (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-3acc-28e8-8fb3-f339" name="Ponderous" hidden="false">
           <description>The Monolith is a skimmer which can move up to 6" a turn and can if it wished remain totally stationary. It will not drift if stunned or shaken and if immobilised will not crash like other skimmers.</description>
@@ -537,7 +537,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="235" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-7a63-eaa2-fd49-2b4e" name="The Deceiver" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-7a63-eaa2-fd49-2b4e" name="The Deceiver (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="3e0-d46d-f5cf-1648-f7dd" value="0">
           <conditions>
@@ -580,7 +580,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="300" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-06be-7c68-43af-b0c4" name="The Nightbringer" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-06be-7c68-43af-b0c4" name="The Nightbringer (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="3e0-4d99-7daa-b467-798a" value="0">
           <conditions>
@@ -823,7 +823,7 @@ Skimmer=20</comment>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry id="3e0-5aee-d841-f349-f1f5" name="Triarch Stalkers (Homebrew)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-5aee-d841-f349-f1f5" name="Triarch Stalkers (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -924,12 +924,12 @@ CCW = 1*4*3 = 12</comment>
     <selectionEntry id="3e0-0cd8-9292-3e38-d87d" name="Canoptek Doomstalker (Homebrew)" hidden="false" collective="false" import="true" type="upgrade" />
     <selectionEntry id="3e0-55ea-12f8-2cba-01d9" name="Canoptek Spyder (Homebrew)" hidden="false" collective="false" import="true" type="upgrade" />
     <selectionEntry id="3e0-c72b-fda7-eeb5-d1ca" name="Doomsday Ark (Homebrew)" hidden="false" collective="false" import="true" type="upgrade" />
-    <selectionEntry name="Imotekh The Stormlord" id="5e1-f113-adfe-faf5-9b5d" hidden="false" import="true" type="unit">
+    <selectionEntry name="Imotekh The Stormlord (5th Edition)" id="5e1-f113-adfe-faf5-9b5d" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="225" />
       </costs>
       <entryLinks>
-        <entryLink name="Catacomb Command Barge" id="5e1-350b-4e1b-a9ef-da1e" hidden="false" import="true" targetId="5e1-f30f-c9a7-53b4-2bba" type="selectionEntry">
+        <entryLink name="Catacomb Command Barge (5th Edition)" id="5e1-350b-4e1b-a9ef-da1e" hidden="false" import="true" targetId="5e1-f30f-c9a7-53b4-2bba" type="selectionEntry">
           <constraints>
             <constraint id="5e1-8372-a7ee-64b8-7151" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -974,7 +974,7 @@ In addition, whilst the Night Fighting rules remain in play, roll a D6 for each 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Catacomb Command Barge" id="5e1-f30f-c9a7-53b4-2bba" hidden="false" import="true" type="unit">
+    <selectionEntry name="Catacomb Command Barge (5th Edition)" id="5e1-f30f-c9a7-53b4-2bba" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -1035,17 +1035,17 @@ Roll To Hit and To Wound seperately for each Sweet Attack. If the Catacomb Comma
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Nemesor Zahndrekh" id="5e1-20f0-3b61-2d65-0796" hidden="false" import="true" type="unit">
+    <selectionEntry name="Nemesor Zahndrekh (5th Edition)" id="5e1-20f0-3b61-2d65-0796" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="185" />
       </costs>
       <entryLinks>
-        <entryLink name="Catacomb Command Barge" id="5e1-7389-bd98-749d-018f" hidden="false" import="true" targetId="5e1-f30f-c9a7-53b4-2bba" type="selectionEntry">
+        <entryLink name="Catacomb Command Barge (5th Edition)" id="5e1-7389-bd98-749d-018f" hidden="false" import="true" targetId="5e1-f30f-c9a7-53b4-2bba" type="selectionEntry">
           <constraints>
             <constraint id="5e1-cce5-9c86-5838-328d" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
         </entryLink>
-        <entryLink name="Vanguard Obyron" id="5e1-209e-214c-0250-78ae" hidden="false" import="true" targetId="5e1-b1c3-f8e7-45b2-7359" type="selectionEntry" />
+        <entryLink name="Vanguard Obyron (5th Edition)" id="5e1-209e-214c-0250-78ae" hidden="false" import="true" targetId="5e1-b1c3-f8e7-45b2-7359" type="selectionEntry" />
         <entryLink name="Royal Court" id="5e1-5012-9c8c-c52a-d352" hidden="false" import="true" targetId="5e1-c8b2-45b3-4924-7da0" type="selectionEntryGroup" />
       </entryLinks>
       <infoLinks>
@@ -1076,7 +1076,7 @@ Roll To Hit and To Wound seperately for each Sweet Attack. If the Catacomb Comma
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Vanguard Obyron" id="5e1-b1c3-f8e7-45b2-7359" hidden="false" import="true" type="unit">
+    <selectionEntry name="Vanguard Obyron (5th Edition)" id="5e1-b1c3-f8e7-45b2-7359" hidden="false" import="true" type="unit">
       <constraints>
         <constraint id="5e1-6f8d-e246-fd61-a74e" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1" />
       </constraints>
@@ -1109,7 +1109,7 @@ Roll To Hit and To Wound seperately for each Sweet Attack. If the Catacomb Comma
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Illuminor Szeras" id="5e1-6b80-5054-8052-1db2" hidden="false" import="true" type="unit">
+    <selectionEntry name="Illuminor Szeras (5th Edition)" id="5e1-6b80-5054-8052-1db2" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -1138,7 +1138,7 @@ Roll To Hit and To Wound seperately for each Sweet Attack. If the Catacomb Comma
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Orikan the Diviner" id="5e1-deb5-5858-ec16-7155" hidden="false" import="true" type="unit">
+    <selectionEntry name="Orikan the Diviner (5th Edition)" id="5e1-deb5-5858-ec16-7155" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="165" />
       </costs>
@@ -1174,12 +1174,12 @@ Roll To Hit and To Wound seperately for each Sweet Attack. If the Catacomb Comma
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Anrakyr The Traveller" id="5e1-9952-67f0-b6c7-64dc" hidden="false" import="true" type="unit">
+    <selectionEntry name="Anrakyr The Traveller (5th Edition)" id="5e1-9952-67f0-b6c7-64dc" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="165" />
       </costs>
       <entryLinks>
-        <entryLink name="Catacomb Command Barge" id="5e1-54b8-a8f8-2558-096f" hidden="false" import="true" targetId="5e1-f30f-c9a7-53b4-2bba" type="selectionEntry">
+        <entryLink name="Catacomb Command Barge (5th Edition)" id="5e1-54b8-a8f8-2558-096f" hidden="false" import="true" targetId="5e1-f30f-c9a7-53b4-2bba" type="selectionEntry">
           <constraints>
             <constraint id="5e1-2235-cf51-ec77-fc8e" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1212,12 +1212,12 @@ These are treated exactly as Necron Immortals except they have the Furious Charg
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Trazyn the Infinite" id="5e1-5f49-e772-96db-1839" hidden="false" import="true" type="unit">
+    <selectionEntry name="Trazyn the Infinite (5th Edition)" id="5e1-5f49-e772-96db-1839" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
       <entryLinks>
-        <entryLink name="Catacomb Command Barge" id="5e1-d44b-4cbe-8027-74f1" hidden="false" import="true" targetId="5e1-f30f-c9a7-53b4-2bba" type="selectionEntry">
+        <entryLink name="Catacomb Command Barge (5th Edition)" id="5e1-d44b-4cbe-8027-74f1" hidden="false" import="true" targetId="5e1-f30f-c9a7-53b4-2bba" type="selectionEntry">
           <constraints>
             <constraint id="5e1-3ba0-d0a4-d7e3-a1db" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1253,12 +1253,12 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Necron Overlord" id="5e1-c9ea-7492-396d-a0a9" hidden="false" import="true" type="unit">
+    <selectionEntry name="Necron Overlord (5th Edition)" id="5e1-c9ea-7492-396d-a0a9" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
       <entryLinks>
-        <entryLink name="Catacomb Command Barge" id="5e1-db23-5fb7-6f44-3d46" hidden="false" import="true" targetId="5e1-f30f-c9a7-53b4-2bba" type="selectionEntry">
+        <entryLink name="Catacomb Command Barge (5th Edition)" id="5e1-db23-5fb7-6f44-3d46" hidden="false" import="true" targetId="5e1-f30f-c9a7-53b4-2bba" type="selectionEntry">
           <constraints>
             <constraint id="5e1-a53c-787f-124c-3f94" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -1425,7 +1425,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Destroyer Lord" id="5e1-f355-15e9-12a3-f5c2" hidden="false" import="true" type="unit">
+    <selectionEntry name="Destroyer Lord (5th Edition)" id="5e1-f355-15e9-12a3-f5c2" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="125" />
       </costs>
@@ -1531,7 +1531,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Necron Lord" id="5e1-98a8-50a8-0256-0b68" hidden="false" import="true" type="unit">
+    <selectionEntry name="Necron Lord (5th Edition)" id="5e1-98a8-50a8-0256-0b68" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
@@ -1865,7 +1865,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Necron Warriors" id="5e1-c872-29a0-23be-1c8b" hidden="false" import="true" type="unit">
+    <selectionEntry name="Necron Warriors (5th Edition)" id="5e1-c872-29a0-23be-1c8b" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1893,12 +1893,12 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
             <constraint id="5e1-eeef-09ea-e0ec-2099" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Ghost Ark" id="5e1-d5c0-55e9-0c05-cbbe" hidden="false" import="true" targetId="5e1-e6c2-325b-2d0b-e1b7" type="selectionEntry">
+            <entryLink name="Ghost Ark (5th Edition)" id="5e1-d5c0-55e9-0c05-cbbe" hidden="false" import="true" targetId="5e1-e6c2-325b-2d0b-e1b7" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-23e7-cca9-8728-be9c" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Night Scythe" id="5e1-b137-3003-2a76-fc94" hidden="false" import="true" targetId="5e1-ffe6-528a-fa3b-9bef" type="selectionEntry">
+            <entryLink name="Night Scythe (5th Edition)" id="5e1-b137-3003-2a76-fc94" hidden="false" import="true" targetId="5e1-ffe6-528a-fa3b-9bef" type="selectionEntry">
               <constraints>
                 <constraint id="5e1-855a-08b7-cd13-6f8a" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -1907,7 +1907,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ghost Ark" id="5e1-e6c2-325b-2d0b-e1b7" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ghost Ark (5th Edition)" id="5e1-e6c2-325b-2d0b-e1b7" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -1934,7 +1934,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Night Scythe" id="5e1-ffe6-528a-fa3b-9bef" hidden="false" import="true" type="unit">
+    <selectionEntry name="Night Scythe (5th Edition)" id="5e1-ffe6-528a-fa3b-9bef" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -1958,9 +1958,9 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Necron Immortals" id="5e1-fc97-40c5-7775-6a74" hidden="false" import="true" type="unit">
+    <selectionEntry name="Necron Immortals (5th Edition)" id="5e1-fc97-40c5-7775-6a74" hidden="false" import="true" type="unit">
       <entryLinks>
-        <entryLink name="Night Scythe" id="5e1-54c3-a2ff-5752-8f16" hidden="false" import="true" targetId="5e1-ffe6-528a-fa3b-9bef" type="selectionEntry">
+        <entryLink name="Night Scythe (5th Edition)" id="5e1-54c3-a2ff-5752-8f16" hidden="false" import="true" targetId="5e1-ffe6-528a-fa3b-9bef" type="selectionEntry">
           <constraints>
             <constraint id="5e1-2166-9018-bf9f-e82b" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -2010,9 +2010,9 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Deathmarks" id="5e1-3f6d-50f3-3a6d-7ad3" hidden="false" import="true" type="unit">
+    <selectionEntry name="Deathmarks (5th Edition)" id="5e1-3f6d-50f3-3a6d-7ad3" hidden="false" import="true" type="unit">
       <entryLinks>
-        <entryLink name="Night Scythe" id="5e1-7ea3-9e22-5e77-2d18" hidden="false" import="true" targetId="5e1-ffe6-528a-fa3b-9bef" type="selectionEntry">
+        <entryLink name="Night Scythe (5th Edition)" id="5e1-7ea3-9e22-5e77-2d18" hidden="false" import="true" targetId="5e1-ffe6-528a-fa3b-9bef" type="selectionEntry">
           <constraints>
             <constraint id="5e1-551e-1c2f-0e03-4782" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -2035,7 +2035,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Deathmark" id="5e1-793b-32b2-81db-4cd0" hidden="false" import="true" type="model">
+        <selectionEntry name="Deathmark (5th Edition)" id="5e1-793b-32b2-81db-4cd0" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e1-655c-8b72-c4f4-d889" field="selections" scope="parent" shared="true" type="min" value="5" />
             <constraint id="5e1-eab0-5536-81b1-1ce2" field="selections" scope="parent" shared="true" type="max" value="10" />
@@ -2050,9 +2050,9 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Lychguards" id="5e1-d14b-dae2-cce2-6d17" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lychguards (5th Edition)" id="5e1-d14b-dae2-cce2-6d17" hidden="false" import="true" type="unit">
       <entryLinks>
-        <entryLink name="Night Scythe" id="5e1-63bd-cade-8d2b-163c" hidden="false" import="true" targetId="5e1-ffe6-528a-fa3b-9bef" type="selectionEntry">
+        <entryLink name="Night Scythe (5th Edition)" id="5e1-63bd-cade-8d2b-163c" hidden="false" import="true" targetId="5e1-ffe6-528a-fa3b-9bef" type="selectionEntry">
           <constraints>
             <constraint id="5e1-b1cc-0c17-18fd-2c48" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -2062,7 +2062,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         <infoLink name="Reanimation Protocols" id="5e1-2d44-4967-5428-4645" hidden="false" targetId="5e1-fb34-58b6-d306-faa2" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Lychguard" id="5e1-26ba-da65-213b-7637" hidden="false" import="true" type="model">
+        <selectionEntry name="Lychguard (5th Edition)" id="5e1-26ba-da65-213b-7637" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e1-709d-da93-c2b0-2998" field="selections" scope="parent" shared="true" type="min" value="5" />
             <constraint id="5e1-0d14-4bbe-f195-06e8" field="selections" scope="parent" shared="true" type="max" value="10" />
@@ -2102,14 +2102,14 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Triarch Praetorians" id="5e1-f0cc-722a-5c64-7fbd" hidden="false" import="true" type="unit">
+    <selectionEntry name="Triarch Praetorians (5th Edition)" id="5e1-f0cc-722a-5c64-7fbd" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e1-37e9-4663-e46c-043b" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Fearless" id="5e1-c742-12b9-9c37-4d53" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
         <infoLink name="Reanimation Protocols" id="5e1-ed8b-501c-47b5-8bac" hidden="false" targetId="5e1-fb34-58b6-d306-faa2" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Praetorian" id="5e1-81d7-8427-83c5-d66d" hidden="false" import="true" type="model">
+        <selectionEntry name="Praetorian (5th Edition)" id="5e1-81d7-8427-83c5-d66d" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e1-bd9c-8aea-a1fc-1893" field="selections" scope="parent" shared="true" type="min" value="5" />
             <constraint id="5e1-6064-1ada-0de3-1d92" field="selections" scope="parent" shared="true" type="max" value="10" />
@@ -2149,7 +2149,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="C'tan Shard" id="5e1-5a73-8391-ea3e-a310" hidden="false" import="true" type="unit">
+    <selectionEntry name="C'tan Shard (5th Edition)" id="5e1-5a73-8391-ea3e-a310" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="185" />
       </costs>
@@ -2304,14 +2304,14 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Flayed One Pack" id="5e1-8c7a-a344-7026-ade2" hidden="false" import="true" type="unit">
+    <selectionEntry name="Flayed One Pack (5th Edition)" id="5e1-8c7a-a344-7026-ade2" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Deep Strike" id="5e1-f0aa-b46d-11e7-3a13" hidden="false" targetId="a4d9-aab7-6c66-e4da" type="profile" />
         <infoLink name="Infiltrate" id="5e1-f6fe-7326-a254-7b0a" hidden="false" targetId="db64-5b1f-d306-b354" type="profile" />
         <infoLink name="Reanimation Protocols" id="5e1-608e-ca7c-00c5-8db2" hidden="false" targetId="5e1-fb34-58b6-d306-faa2" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Flayed One" id="5e1-3c32-f12a-3fa3-7d10" hidden="false" import="true" type="model">
+        <selectionEntry name="Flayed One (5th Edition)" id="5e1-3c32-f12a-3fa3-7d10" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e1-19c9-a2a2-1737-2ebf" field="selections" scope="parent" shared="true" type="min" value="5" />
             <constraint id="5e1-db46-169f-34a2-10df" field="selections" scope="parent" shared="true" type="max" value="20" />
@@ -2325,7 +2325,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Triarch Stalker" id="5e1-a98c-b1cb-21d6-1c03" hidden="false" import="true" type="unit">
+    <selectionEntry name="Triarch Stalker (5th Edition)" id="5e1-a98c-b1cb-21d6-1c03" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -2386,7 +2386,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Canoptek Wraiths" id="5e1-0616-738d-2071-df1a" hidden="false" import="true" type="unit">
+    <selectionEntry name="Canoptek Wraiths (5th Edition)" id="5e1-0616-738d-2071-df1a" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Phase Shifter" id="5e1-b3e5-76f6-6e9c-76d7" hidden="false" targetId="5e1-40ab-5096-0f21-97e9" type="profile" />
         <infoLink name="Fearless" id="5e1-d49b-de00-0064-b736" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
@@ -2405,7 +2405,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Wraith" id="5e1-46dd-cfed-1a18-d132" hidden="false" import="true" type="model">
+        <selectionEntry name="Wraith (5th Edition)" id="5e1-46dd-cfed-1a18-d132" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e1-71e9-8c97-e1ad-236c" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e1-7457-e309-f8ae-b9b5" field="selections" scope="parent" shared="true" type="max" value="6" />
@@ -2465,7 +2465,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Canoptek Scarabs" id="5e1-a65a-ab2c-c775-2d34" hidden="false" import="true" type="unit">
+    <selectionEntry name="Canoptek Scarabs (5th Edition)" id="5e1-a65a-ab2c-c775-2d34" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Beast" id="5e1-a85e-0964-aea4-9ba8" hidden="false" targetId="0b22-19ae-f545-c0ba" type="rule" />
         <infoLink name="Fearless" id="5e1-9483-1e32-8667-7327" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
@@ -2473,7 +2473,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         <infoLink name="Swarm" id="5e1-9e88-7ab7-2efc-3818" hidden="false" targetId="d74e-1928-0d91-b80a" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Scarabs" id="5e1-3642-f438-8279-17b8" hidden="false" import="true" type="model">
+        <selectionEntry name="Scarabs (5th Edition)" id="5e1-3642-f438-8279-17b8" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e1-fc1a-a9e0-4163-f186" field="selections" scope="parent" shared="true" type="min" value="3" />
             <constraint id="5e1-43b7-a6ec-c35d-d87b" field="selections" scope="parent" shared="true" type="max" value="10" />
@@ -2487,13 +2487,13 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Tomb Blades" id="5e1-a016-0796-7fb7-410a" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tomb Blades (5th Edition)" id="5e1-a016-0796-7fb7-410a" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jetbike" id="5e1-b29e-15ef-1d32-3423" hidden="false" targetId="a523-0c5b-eb97-f0a0" type="rule" />
         <infoLink name="Reanimation Protocols" id="5e1-0abb-0b92-3a0b-47d6" hidden="false" targetId="5e1-fb34-58b6-d306-faa2" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Tomb Blade" id="5e1-7e2c-5da6-f284-139f" hidden="false" import="true" type="model">
+        <selectionEntry name="Tomb Blade (5th Edition)" id="5e1-7e2c-5da6-f284-139f" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e1-3497-bbe5-2832-1a85" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e1-b29c-81c5-1615-0f59" field="selections" scope="parent" shared="true" type="max" value="5" />
@@ -2593,7 +2593,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Necron Destroyers" id="5e1-0ba3-b4c0-09d8-efdd" hidden="false" import="true" type="unit">
+    <selectionEntry name="Necron Destroyers (5th Edition)" id="5e1-0ba3-b4c0-09d8-efdd" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e1-4851-1ebc-4473-c36e" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Preferred Enemy" id="5e1-ef98-c2e0-f337-3b91" hidden="false" targetId="1d62-9aab-05fd-0a35" type="profile" />
@@ -2618,7 +2618,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
                 <infoLink name="Gauss Cannon" id="5e1-1331-fd9d-7e55-4e06" hidden="false" targetId="5e1-d2ed-ca20-e2ce-9763" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Heavy Destroyer" id="5e1-d84d-5594-6941-f86b" hidden="false" import="true" type="model">
+            <selectionEntry name="Heavy Destroyer (5th Edition)" id="5e1-d84d-5594-6941-f86b" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e1-1ceb-4e7a-2937-a018" field="selections" scope="parent" shared="true" type="max" value="3" />
               </constraints>
@@ -2634,7 +2634,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Doomsday Ark" id="5e1-e268-4d70-21ab-7f61" hidden="false" import="true" type="unit">
+    <selectionEntry name="Doomsday Ark (5th Edition)" id="5e1-e268-4d70-21ab-7f61" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -2649,7 +2649,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         <infoLink name="Quantum Shielding" id="5e1-ef0e-5121-7076-0c44" hidden="false" targetId="5e1-e4ed-9f4a-71e8-cd3a" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Annihilation Barge" id="5e1-6c2f-77e6-539c-f880" hidden="false" import="true" type="unit">
+    <selectionEntry name="Annihilation Barge (5th Edition)" id="5e1-6c2f-77e6-539c-f880" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -2688,7 +2688,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Necron Monolith" id="5e1-6195-cf41-c6e1-367a" hidden="false" import="true" type="unit">
+    <selectionEntry name="Necron Monolith (5th Edition)" id="5e1-6195-cf41-c6e1-367a" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -2723,7 +2723,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Doom Scythe" id="5e1-3db4-8a49-abae-927a" hidden="false" import="true" type="unit">
+    <selectionEntry name="Doom Scythe (5th Edition)" id="5e1-3db4-8a49-abae-927a" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -2738,7 +2738,7 @@ To resolve the psionic shockwave, roll a D6 for every model in the combat (frien
         <infoLink name="Aerial Assault" id="5e1-3254-ab2b-f517-5dc2" hidden="false" targetId="5e1-17c6-045d-4a27-cd75" type="profile" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Canoptek Spyder" id="5e1-9e86-7865-d938-e140" hidden="false" import="true" type="unit">
+    <selectionEntry name="Canoptek Spyder (5th Edition)" id="5e1-9e86-7865-d938-e140" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Monstrous Creature" id="5e1-f0d1-678e-f3fe-2717" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
         <infoLink name="Fearless" id="5e1-d5fd-c246-1e18-85f5" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
@@ -2754,7 +2754,7 @@ Nominate a Canoptek Scarab unit within 6" and roll a D6. On a roll of 2-6, add o
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry name="Spyder" id="5e1-7a7c-ecc5-0b72-0d1a" hidden="false" import="true" type="model">
+        <selectionEntry name="Spyder (5th Edition)" id="5e1-7a7c-ecc5-0b72-0d1a" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e1-eef7-2b2f-4b8e-9707" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e1-11ff-f244-5bcd-fdf8" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -2985,7 +2985,7 @@ The Solar Pulse is used at the beginning of the Necron turn. If the Night Fighti
     </selectionEntryGroup>
     <selectionEntryGroup name="Royal Court" id="5e1-c8b2-45b3-4924-7da0" hidden="false">
       <entryLinks>
-        <entryLink name="Necron Lord" id="5e1-4c59-3e44-031c-29f9" hidden="false" import="true" targetId="5e1-98a8-50a8-0256-0b68" type="selectionEntry">
+        <entryLink name="Necron Lord (5th Edition)" id="5e1-4c59-3e44-031c-29f9" hidden="false" import="true" targetId="5e1-98a8-50a8-0256-0b68" type="selectionEntry">
           <constraints>
             <constraint id="5e1-f1fd-def8-46f6-b296" field="selections" scope="parent" shared="true" type="max" value="5" />
           </constraints>
@@ -4513,31 +4513,31 @@ If the model had joined a unit when it was removed as a casualty, and the roll w
   <forceEntries>
     <forceEntry id="comb-force-necrons" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-necrons-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-necrons-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-necrons-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

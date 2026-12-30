@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-orks" name="Orks (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry id="3e0-b32d-5cad-2d37-2401" name="Warboss" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-b32d-5cad-2d37-2401" name="Warboss (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-d0d8-472e-4c7d-c038" type="max">
           <comment>Per Q&amp;A Chapter Approved 2001</comment>
@@ -31,7 +31,7 @@
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-552e-9106-e888-2b5b" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-41c2-2469-15e1-6582" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
+            <entryLink id="3e0-41c2-2469-15e1-6582" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -40,7 +40,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="3e0-7e02-785e-1242-966d" name="Battlewagon" hidden="false" collective="false" import="true" targetId="3e0-edb7-4d2e-35fd-21b2" type="selectionEntry" sortIndex="2" collapsible="true">
+            <entryLink id="3e0-7e02-785e-1242-966d" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-edb7-4d2e-35fd-21b2" type="selectionEntry" sortIndex="2" collapsible="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -60,7 +60,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-54fe-3f68-d142-362b" name="Wartrukk" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-54fe-3f68-d142-362b" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-8ade-9993-a948-f58d" name="Wartrukk" hidden="false" targetId="3e0-c816-cc0c-cf26-0627" type="profile" />
         <infoLink id="3e0-419c-2f69-25ac-b7d5" name="Fast" hidden="false" targetId="b35d-993f-e267-1ec0" type="rule" />
@@ -142,7 +142,7 @@
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-4c39-eca6-380f-b60e" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-fd61-c1ec-6862-68ee" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
+            <entryLink id="3e0-fd61-c1ec-6862-68ee" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -151,7 +151,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="3e0-bfb6-3363-bff7-f7e1" name="Battlewagon" hidden="false" collective="false" import="true" targetId="3e0-edb7-4d2e-35fd-21b2" type="selectionEntry" collapsible="true" sortIndex="2">
+            <entryLink id="3e0-bfb6-3363-bff7-f7e1" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-edb7-4d2e-35fd-21b2" type="selectionEntry" collapsible="true" sortIndex="2">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -199,7 +199,7 @@
             </selectionEntry>
           </selectionEntries>
           <entryLinks>
-            <entryLink id="3e0-0767-64c9-05c9-4c8c" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="2" collapsible="true">
+            <entryLink id="3e0-0767-64c9-05c9-4c8c" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="2" collapsible="true">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-b612-b9b8-9fb0-e350" type="max" />
               </constraints>
@@ -217,7 +217,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-89ad-7891-8c63-1cbd" name="Stormboyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-89ad-7891-8c63-1cbd" name="Stormboyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-3738-3217-6d5b-4d0f" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
         <infoLink id="3e0-f2ee-8f4d-1441-dca7" name="Jump Packs" hidden="false" targetId="2563-092a-a5bc-992f" type="rule" />
@@ -299,7 +299,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-94c0-0e84-8e2c-99fb" name="Kommandos" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-94c0-0e84-8e2c-99fb" name="Kommandos (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-c50a-ab8f-32be-4d26" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-8c3f-edd1-c395-8a8b" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -469,7 +469,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-c4f1-e2d7-cc90-9cfb" name="'Ard Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-c4f1-e2d7-cc90-9cfb" name="'Ard Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-5ef2-5985-a712-1ae4" name="'Eavy Armor" hidden="false" targetId="3e0-e312-e1c4-31fb-733d" type="rule" />
         <infoLink id="3e0-54d7-adc5-c07b-8a19" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
@@ -551,7 +551,7 @@
             <constraint field="selections" scope="parent" value="20" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-bf96-089f-fcd9-601b" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-676a-768d-d701-47d2" name="'Ard Boy w/ Shoota" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+            <selectionEntry id="3e0-676a-768d-d701-47d2" name="'Ard Boy w/ Shoota (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
               <infoLinks>
                 <infoLink id="3e0-c0a7-f01d-3457-7a4d" name="'Ard Boyz" hidden="false" targetId="3e0-c462-62fd-a9a0-36b2" type="profile" />
                 <infoLink id="3e0-77c4-4479-cff9-2dfc" name="Shoota" hidden="false" targetId="894f-1760-04e4-77c4" type="profile" />
@@ -560,7 +560,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3e0-f540-97d8-d8e0-ea28" name="'Ard Boy w/ Slugga and Choppa" hidden="false" collective="false" import="true" type="model" sortIndex="2">
+            <selectionEntry id="3e0-f540-97d8-d8e0-ea28" name="'Ard Boy w/ Slugga and Choppa (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="2">
               <infoLinks>
                 <infoLink id="3e0-20c1-edeb-668c-9654" name="Choppa" hidden="false" targetId="3d19-a53f-85b3-6cf3" type="profile" />
                 <infoLink id="3e0-299d-c414-dd92-dcbf" name="Slugga" hidden="false" targetId="1aaa-4805-c346-107e" type="profile" />
@@ -609,7 +609,7 @@
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-b476-e56f-92dd-b546" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-c75a-6dcd-ca49-4b05" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
+            <entryLink id="3e0-c75a-6dcd-ca49-4b05" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -618,7 +618,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="3e0-cab4-80d8-f605-5703" name="Battlewagon" hidden="false" collective="false" import="true" targetId="3e0-edb7-4d2e-35fd-21b2" type="selectionEntry" sortIndex="2" collapsible="true" />
+            <entryLink id="3e0-cab4-80d8-f605-5703" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-edb7-4d2e-35fd-21b2" type="selectionEntry" sortIndex="2" collapsible="true" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -626,7 +626,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-4f6d-3a61-ad00-60a4" name="Skarboyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-4f6d-3a61-ad00-60a4" name="Skarboyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-1b11-96b5-d87c-31a1" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-3c45-ba04-b83a-b338" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -707,7 +707,7 @@
             <constraint field="selections" scope="parent" value="20" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-223d-931b-1544-59c6" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-55b6-f591-8930-51db" name="Skarboy w/ Shoota" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+            <selectionEntry id="3e0-55b6-f591-8930-51db" name="Skarboy w/ Shoota (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
               <infoLinks>
                 <infoLink id="3e0-14bd-827c-96b3-93d4" name="Skarboyz" hidden="false" targetId="3e0-0dca-d410-85db-8f66" type="profile" />
                 <infoLink id="3e0-ae39-0c25-0f27-0ca0" name="Shoota" hidden="false" targetId="894f-1760-04e4-77c4" type="profile" />
@@ -716,7 +716,7 @@
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="11" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3e0-8dce-d230-8988-bcfd" name="Skarboy w/ Slugga and Choppa" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+            <selectionEntry id="3e0-8dce-d230-8988-bcfd" name="Skarboy w/ Slugga and Choppa (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
               <infoLinks>
                 <infoLink id="3e0-b869-3458-01d8-ce9c" name="Choppa" hidden="false" targetId="3d19-a53f-85b3-6cf3" type="profile" />
                 <infoLink id="3e0-d716-8a65-d20f-2651" name="Slugga" hidden="false" targetId="1aaa-4805-c346-107e" type="profile" />
@@ -761,7 +761,7 @@
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-8e18-6b91-d2ad-1505" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-3f87-b20d-866f-2312" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
+            <entryLink id="3e0-3f87-b20d-866f-2312" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="1" collapsible="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -770,7 +770,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="3e0-bca2-df47-bce9-42dd" name="Battlewagon" hidden="false" collective="false" import="true" targetId="3e0-edb7-4d2e-35fd-21b2" type="selectionEntry" collapsible="true" sortIndex="2" />
+            <entryLink id="3e0-bca2-df47-bce9-42dd" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-edb7-4d2e-35fd-21b2" type="selectionEntry" collapsible="true" sortIndex="2" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -778,7 +778,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-24cc-91ab-7f7a-8653" name="Flash Gitz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-24cc-91ab-7f7a-8653" name="Flash Gitz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-b462-7d2c-d758-b826" type="max" />
       </constraints>
@@ -907,7 +907,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-285b-4446-6152-f35f" name="Slugga Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-285b-4446-6152-f35f" name="Slugga Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-7fab-ddd2-61fd-fa8a" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-c68f-78db-13b4-e99c" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -982,7 +982,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-89ec-0742-328f-2510" name="Shoota Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-89ec-0742-328f-2510" name="Shoota Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-3647-a72a-4d6f-badb" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-1e1d-473e-fc13-7797" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -1055,7 +1055,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-8af2-a75e-84d4-f4f9" name="Stikk Bommas" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-8af2-a75e-84d4-f4f9" name="Stikk Bommas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f225-f53e-a738-38c3" type="max" />
       </constraints>
@@ -1149,7 +1149,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-541f-ccfc-684a-de6f" name="Burna Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-541f-ccfc-684a-de6f" name="Burna Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-0616-78e6-1af5-923c" type="max" />
       </constraints>
@@ -1242,7 +1242,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="3e0-4309-cce5-ba9f-5e50" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
+        <entryLink id="3e0-4309-cce5-ba9f-5e50" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
           <modifiers>
             <modifier type="set" field="3e0-fcae-6862-1432-a7ed" value="1">
               <conditions>
@@ -1265,7 +1265,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-094b-2b8c-7290-bc19" name="Tankbustas" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-094b-2b8c-7290-bc19" name="Tankbustas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-d2ec-4f2b-0974-467b" type="max" />
       </constraints>
@@ -1298,7 +1298,7 @@
             <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-b9a6-5d88-c700-f62f" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3e0-f89c-c9c2-bae0-f169" name="Tankbusta" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+            <selectionEntry id="3e0-f89c-c9c2-bae0-f169" name="Tankbusta (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
               <infoLinks>
                 <infoLink id="3e0-6b8b-f7bd-641f-dff6" name="Tankbusta Bombz" hidden="false" targetId="3e0-d652-3dc5-266e-637c" type="profile" />
                 <infoLink id="3e0-0aaf-3772-bd05-74be" name="Slugga" hidden="false" targetId="1aaa-4805-c346-107e" type="profile" />
@@ -1331,7 +1331,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="3e0-7153-aa9d-9001-d79a" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
+        <entryLink id="3e0-7153-aa9d-9001-d79a" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
           <modifiers>
             <modifier type="set" field="3e0-7f36-32ef-51d2-e30a" value="1">
               <conditions>
@@ -1404,7 +1404,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-ac36-01bb-d582-7960" name="Trukk Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-ac36-01bb-d582-7960" name="Trukk Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-2e3b-5c64-3f93-e68f" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-8a2d-b736-7e8f-6e44" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -1494,7 +1494,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="3e0-0946-594a-5820-14fc" name="Wartrukk" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
+        <entryLink id="3e0-0946-594a-5820-14fc" name="Wartrukk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-54fe-3f68-d142-362b" type="selectionEntry" sortIndex="3" collapsible="true">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-2d48-0a14-ebb4-f8b2" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-28e6-e667-8954-8f82" type="min" />
@@ -1508,7 +1508,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-fa6d-a3e1-88db-a566" name="Warbuggies" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-fa6d-a3e1-88db-a566" name="Warbuggies (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <selectionEntries>
         <selectionEntry id="3e0-cf13-cf74-9e81-1d38" name="Warbuggy" hidden="false" collective="false" import="true" type="upgrade" collapsible="true">
           <constraints>
@@ -1582,7 +1582,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-7fe1-5292-1d58-9196" name="Warbike Mobz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-7fe1-5292-1d58-9196" name="Warbike Mobz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-6f67-17a1-7708-bfd3" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
         <infoLink id="3e0-a28d-7c59-7669-69b9" name="Bikes" hidden="false" targetId="6bd6-e738-e144-6db9" type="rule" />
@@ -1746,7 +1746,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-8b9b-622e-a912-7e44" name="Lootas" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-8b9b-622e-a912-7e44" name="Lootas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-992a-3c99-6609-db81" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-3ac1-3631-0fd0-1739" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -2250,7 +2250,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-f2f9-3e63-0705-0d93" name="Ork Deadnought" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-f2f9-3e63-0705-0d93" name="Ork Deadnought (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-d0f9-a5dc-7221-17b2" name="Ork Dreadnought" hidden="false" targetId="3e0-4e62-97d5-655f-66b9" type="profile">
           <modifiers>
@@ -2604,7 +2604,7 @@
         <entryLink import="true" name="Ork Vehicle Upgrades" hidden="false" id="3e0-a30d-778a-31e0-845d" type="selectionEntryGroup" targetId="3e0-7ab0-3a69-56f8-540b" sortIndex="3" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry id="3e0-b73d-0887-9593-4929" name="Killer Kan" hidden="false" collective="false" import="true" type="model">
+    <selectionEntry id="3e0-b73d-0887-9593-4929" name="Killer Kan (3rd Edition)" hidden="false" collective="false" import="true" type="model">
       <infoLinks>
         <infoLink id="3e0-7f2a-8c8c-81d7-e98b" name="Killer Kan" hidden="false" targetId="3e0-dfff-5faf-008a-4dd9" type="profile" />
         <infoLink id="3e0-beb4-1f26-e038-b5e7" name="Dreadnought Close Combat Weapons" hidden="false" targetId="c7f7-e5ab-17a7-1cf9" type="profile" />
@@ -2646,9 +2646,9 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-e34b-7a81-e4da-b497" name="Killer Kanz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-e34b-7a81-e4da-b497" name="Killer Kanz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <entryLinks>
-        <entryLink id="3e0-b3ba-7891-5462-375f" name="Killer Kan" hidden="false" collective="false" import="true" targetId="3e0-b73d-0887-9593-4929" type="selectionEntry" collapsible="true">
+        <entryLink id="3e0-b3ba-7891-5462-375f" name="Killer Kan (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-b73d-0887-9593-4929" type="selectionEntry" collapsible="true">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-6c2b-f5ba-356c-5db9" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-d048-607d-3401-2434" type="min" />
@@ -2659,7 +2659,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-1259-8620-82df-85e9" name="Looted Razorback" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3e0-1259-8620-82df-85e9" name="Looted Razorback (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3e0-96c4-e1fa-a588-3edc" name="Looted Razorback" hidden="false" targetId="3e0-6904-607f-2348-5b53" type="profile" />
       </infoLinks>
@@ -2729,7 +2729,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-9894-434b-9e2b-f998" name="Looted Rhino" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3e0-9894-434b-9e2b-f998" name="Looted Rhino (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3e0-7c9f-200e-4f14-c1ff" name="Looted Rhino" hidden="false" targetId="3e0-b7a6-8c10-1ba5-70ee" type="profile" />
         <infoLink id="3e0-3ab5-a31e-902a-8914" name="Storm Bolter" hidden="false" targetId="4c6c-9de1-00a8-8016" type="profile" />
@@ -2745,7 +2745,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-feca-fa37-9022-4782" name="Looted Land Raider" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3e0-feca-fa37-9022-4782" name="Looted Land Raider (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3e0-fd3d-e804-f84a-c244" name="Looted Land Raider" hidden="false" targetId="3e0-3ea9-8740-f07a-87b2" type="profile" />
       </infoLinks>
@@ -2813,7 +2813,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-ca31-cf66-31ef-1193" name="Looted Predator Destructor" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3e0-ca31-cf66-31ef-1193" name="Looted Predator Destructor (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3e0-e035-ca02-a01b-ffe7" name="Looted Predator" hidden="false" targetId="3e0-bb96-525a-c3da-ed15" type="profile" />
       </infoLinks>
@@ -2873,7 +2873,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-d0cb-c260-cf2d-e3db" name="Looted Predator Annihilator" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3e0-d0cb-c260-cf2d-e3db" name="Looted Predator Annihilator (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3e0-0d39-0d73-34ee-e090" name="Looted Predator" hidden="false" targetId="3e0-bb96-525a-c3da-ed15" type="profile" />
       </infoLinks>
@@ -2933,7 +2933,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-3549-12b7-2a39-dfc1" name="Looted Chimera" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3e0-3549-12b7-2a39-dfc1" name="Looted Chimera (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3e0-e8df-13ec-83bc-aa6d" name="Looted Chimera" hidden="false" targetId="3e0-b847-a6cd-6dfc-e999" type="profile" />
         <infoLink id="3e0-42c6-ca4f-5507-9b05" name="Storm Bolter" hidden="false" targetId="4c6c-9de1-00a8-8016" type="profile" />
@@ -3006,7 +3006,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-6fbb-1cfd-ca27-133e" name="Looted Hellhound" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3e0-6fbb-1cfd-ca27-133e" name="Looted Hellhound (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3e0-3db6-409a-51be-13b2" name="Looted Hellhound" hidden="false" targetId="3e0-e50d-e201-6902-6cee" type="profile" />
         <infoLink id="3e0-64dd-7f26-5f47-29e9" name="Inferno Cannon" hidden="false" targetId="6a00-06f9-5972-4b79" type="profile" />
@@ -3019,7 +3019,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-4e34-a249-ecf3-fa3f" name="Looted Leman Russ Battle Tank" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3e0-4e34-a249-ecf3-fa3f" name="Looted Leman Russ Battle Tank (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3e0-baf1-4719-f235-3b8f" name="Battle Cannon" hidden="false" targetId="3a2e-94e4-b9a3-bb11" type="profile" />
         <infoLink id="3e0-b383-4e9c-d5dc-be87" name="Looted Leman Russ Battle Tank" hidden="false" targetId="3e0-88f8-8410-8638-6623" type="profile" />
@@ -3080,7 +3080,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-0314-e9e3-9106-3e46" name="Looted Leman Russ Demolisher" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3e0-0314-e9e3-9106-3e46" name="Looted Leman Russ Demolisher (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3e0-5775-5a2d-b1c0-c16f" name="Looted Leman Russ Demolisher" hidden="false" targetId="3e0-5d1b-43a5-a92c-67dc" type="profile" />
         <infoLink id="3e0-2836-2730-362d-f563" name="Demolisher" hidden="false" targetId="720f-5c52-b5ff-ee75" type="profile" />
@@ -3157,7 +3157,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-f7e4-fcb1-7a5a-3d14" name="Looted Basilisk" hidden="false" collective="false" import="true" type="model" collapsible="true">
+    <selectionEntry id="3e0-f7e4-fcb1-7a5a-3d14" name="Looted Basilisk (3rd Edition)" hidden="false" collective="false" import="true" type="model" collapsible="true">
       <infoLinks>
         <infoLink id="3e0-2b1f-97a9-d476-cdf0" name="Looted Basilisk" hidden="false" targetId="3e0-af1a-2e82-6c41-8e6e" type="profile" />
         <infoLink id="3e0-bf82-c234-7b0d-b5e6" name="Open-Topped" hidden="false" targetId="4795-fd7c-2846-78ba" type="rule" />
@@ -3186,7 +3186,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-b563-0f4e-01c7-07a0" name="Looted Vehicle" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-b563-0f4e-01c7-07a0" name="Looted Vehicle (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f94b-d062-d548-c5a1" type="max" />
       </constraints>
@@ -3216,16 +3216,16 @@
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-74b6-85d0-6bdb-31b4" type="min" />
           </constraints>
           <entryLinks>
-            <entryLink id="3e0-7c13-70e1-7749-ad5c" name="Looted Basilisk" hidden="false" collective="false" import="true" targetId="3e0-f7e4-fcb1-7a5a-3d14" type="selectionEntry" />
-            <entryLink id="3e0-4613-6007-18ce-3ce4" name="Looted Chimera" hidden="false" collective="false" import="true" targetId="3e0-3549-12b7-2a39-dfc1" type="selectionEntry" />
-            <entryLink id="3e0-aba2-cb70-8ccd-06f3" name="Looted Hellhound" hidden="false" collective="false" import="true" targetId="3e0-6fbb-1cfd-ca27-133e" type="selectionEntry" />
-            <entryLink id="3e0-39dc-7afa-12b2-c302" name="Looted Land Raider" hidden="false" collective="false" import="true" targetId="3e0-feca-fa37-9022-4782" type="selectionEntry" />
-            <entryLink id="3e0-edea-0b6d-9c3d-18e9" name="Looted Leman Russ Battle Tank" hidden="false" collective="false" import="true" targetId="3e0-4e34-a249-ecf3-fa3f" type="selectionEntry" />
-            <entryLink id="3e0-b3ce-066a-8a01-1df6" name="Looted Leman Russ Demolisher" hidden="false" collective="false" import="true" targetId="3e0-0314-e9e3-9106-3e46" type="selectionEntry" />
-            <entryLink id="3e0-74d1-d41c-79d2-0c1f" name="Looted Predator Annihilator" hidden="false" collective="false" import="true" targetId="3e0-d0cb-c260-cf2d-e3db" type="selectionEntry" />
-            <entryLink id="3e0-b0e4-be66-8bcc-321e" name="Looted Predator Destructor" hidden="false" collective="false" import="true" targetId="3e0-ca31-cf66-31ef-1193" type="selectionEntry" />
-            <entryLink id="3e0-5fc8-74c9-447e-bbea" name="Looted Razorback" hidden="false" collective="false" import="true" targetId="3e0-1259-8620-82df-85e9" type="selectionEntry" />
-            <entryLink id="3e0-e888-93df-a18e-9fea" name="Looted Rhino" hidden="false" collective="false" import="true" targetId="3e0-9894-434b-9e2b-f998" type="selectionEntry" />
+            <entryLink id="3e0-7c13-70e1-7749-ad5c" name="Looted Basilisk (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-f7e4-fcb1-7a5a-3d14" type="selectionEntry" />
+            <entryLink id="3e0-4613-6007-18ce-3ce4" name="Looted Chimera (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-3549-12b7-2a39-dfc1" type="selectionEntry" />
+            <entryLink id="3e0-aba2-cb70-8ccd-06f3" name="Looted Hellhound (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-6fbb-1cfd-ca27-133e" type="selectionEntry" />
+            <entryLink id="3e0-39dc-7afa-12b2-c302" name="Looted Land Raider (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-feca-fa37-9022-4782" type="selectionEntry" />
+            <entryLink id="3e0-edea-0b6d-9c3d-18e9" name="Looted Leman Russ Battle Tank (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-4e34-a249-ecf3-fa3f" type="selectionEntry" />
+            <entryLink id="3e0-b3ce-066a-8a01-1df6" name="Looted Leman Russ Demolisher (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-0314-e9e3-9106-3e46" type="selectionEntry" />
+            <entryLink id="3e0-74d1-d41c-79d2-0c1f" name="Looted Predator Annihilator (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-d0cb-c260-cf2d-e3db" type="selectionEntry" />
+            <entryLink id="3e0-b0e4-be66-8bcc-321e" name="Looted Predator Destructor (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-ca31-cf66-31ef-1193" type="selectionEntry" />
+            <entryLink id="3e0-5fc8-74c9-447e-bbea" name="Looted Razorback (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-1259-8620-82df-85e9" type="selectionEntry" />
+            <entryLink id="3e0-e888-93df-a18e-9fea" name="Looted Rhino (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-9894-434b-9e2b-f998" type="selectionEntry" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -3233,7 +3233,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-edb7-4d2e-35fd-21b2" name="Battlewagon" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-edb7-4d2e-35fd-21b2" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3e0-e0b4-eb1b-4bc4-c008" name="Battlewagon" hidden="false" targetId="3e0-ac4a-a177-0659-3450" type="profile" />
         <infoLink id="3e0-fc2f-d4ae-3a83-d45e" name="Open-Topped" hidden="false" targetId="4795-fd7c-2846-78ba" type="rule" />
@@ -3356,7 +3356,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-63f3-37b6-de94-f5f6" name="Warlord Ghazghkull Mag Uruk Thraka" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-63f3-37b6-de94-f5f6" name="Warlord Ghazghkull Mag Uruk Thraka (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-2e1b-ac13-ab83-4b7e" name="Powr of the WAAAGH!" hidden="false">
           <description>Once, during a battle, Ghazghkull can unleash the power of the waaagh!. This can be summoned at any time including during an opponent's turn. For the remainder of that player's turn and all of the following player's turn Ghazghkull gains a 2+ Invulnerable save. In addition, for the duration of the Waaagh! all Orks pass their Leadership tests and Morale checks automatically and recover from pinning immediately. Orks fighting in close combat double their Initiative just as if they had charged and passed a mob size check this turn.</description>
@@ -3487,7 +3487,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="226" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-a9e0-22b3-d3be-c67a" name="Warlord Nazdreg Ug Urdgrub" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-a9e0-22b3-d3be-c67a" name="Warlord Nazdreg Ug Urdgrub (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-1431-6826-fe5e-7f4f" name="Kunnin' Plans" hidden="false">
           <description>One Elites or Troops mob in Nazdreg's army can use either the Infiltrators or Deep Strike rules. If the option to Deep Strike is chosen, this may be used regardless of whether the scenario normally uses these rules. The mob chosen must be on foot and may not number more than twenty models.</description>
@@ -3587,7 +3587,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="186" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-4805-3831-715e-f40a" name="Boss Zagstruk and Da Vulcha Boyz" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-4805-3831-715e-f40a" name="Boss Zagstruk and Da Vulcha Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-663d-fc2b-56a1-3b5e" type="max" />
       </constraints>
@@ -3595,7 +3595,7 @@
         <infoLink id="3e0-3ca8-f090-86fa-37d4" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-c49c-7b71-0660-5a32" name="Boss Zagstruk" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+        <selectionEntry id="3e0-c49c-7b71-0660-5a32" name="Boss Zagstruk (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-689e-4106-f9b9-bf55" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-37ec-8dd1-3cd6-7eba" type="min" />
@@ -3642,7 +3642,7 @@
             <cost name="pts" typeId="4deb-313d-6685-f48b" value="55" />
           </costs>
         </selectionEntry>
-        <selectionEntry id="3e0-c5c5-e217-5ed6-065a" name="Da Vulcha Boyz" hidden="false" collective="false" import="true" type="unit" sortIndex="2">
+        <selectionEntry id="3e0-c5c5-e217-5ed6-065a" name="Da Vulcha Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit" sortIndex="2">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-3922-c653-a46c-c93f" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-9304-f57e-5a92-8c8c" type="min" />
@@ -3732,7 +3732,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-66b8-0644-f61f-4b12" name="Mad Dok Grotsnik" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-66b8-0644-f61f-4b12" name="Mad Dok Grotsnik (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-c792-e5b8-3503-cc66" name="Mad!" hidden="false">
           <description>Nutso, two slices short of a loaf, not playing with a full deck of Grot teeth - you get the picture! Because of this Grotsnik is completely immune to the effects of moral and pinning. During the Ork turn Grotsnik will always move straight towards the nearest enemy and assault if he is within range.</description>
@@ -3829,7 +3829,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="96" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-c174-d709-9cb9-c386" name="Boss Snikrot and Da Redskull Kommandos" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-c174-d709-9cb9-c386" name="Boss Snikrot and Da Redskull Kommandos (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="3e0-3a8f-c40b-6120-7b0c" type="max" />
       </constraints>
@@ -3838,7 +3838,7 @@
         <infoLink id="3e0-abd4-3f7a-23ea-077f" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry id="3e0-8829-0d9a-ed04-c645" name="Boss Snikrot" hidden="false" collective="false" import="true" type="model" sortIndex="1">
+        <selectionEntry id="3e0-8829-0d9a-ed04-c645" name="Boss Snikrot (3rd Edition)" hidden="false" collective="false" import="true" type="model" sortIndex="1">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-4800-08a7-ba93-ec5c" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-9fe2-162e-5db2-32f4" type="min" />
@@ -3864,7 +3864,7 @@
             <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
           </costs>
         </selectionEntry>
-        <selectionEntry id="3e0-05fc-48b0-591e-34a1" name="Da Redskull Kommandos" hidden="false" collective="false" import="true" type="unit" sortIndex="2">
+        <selectionEntry id="3e0-05fc-48b0-591e-34a1" name="Da Redskull Kommandos (3rd Edition)" hidden="false" collective="false" import="true" type="unit" sortIndex="2">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-837c-d806-ce98-5711" type="max" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-fd01-55fa-1cfe-6a2c" type="min" />
@@ -4021,7 +4021,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-f69e-6bea-3be8-6f17" name="Wazzdakka Gutzmek" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-f69e-6bea-3be8-6f17" name="Wazzdakka Gutzmek (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <rules>
         <rule id="3e0-235b-5972-e99e-fb46" name="Warbiker" hidden="false">
           <description>Wazzdakka is mounted on a warbike and follows all the normal rules for warbikes. He can fire the autocannons during the first round of combat if he charges just like warkikers firing their big shoots, however he may not fire the kustom blasta in close combat.</description>
@@ -4102,7 +4102,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="20" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-6371-229b-5720-03f6" name="Gunwagon (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-6371-229b-5720-03f6" name="Gunwagon (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4212,7 +4212,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-e2e8-e321-6af7-930b" name="Battle Fortress (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-e2e8-e321-6af7-930b" name="Battle Fortress (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4364,7 +4364,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="325" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-4d7b-5a0c-e271-a9b9" name="Grot Bomb Launcha (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-4d7b-5a0c-e271-a9b9" name="Grot Bomb Launcha (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4401,7 +4401,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-2488-6a18-2432-f920" name="Bommer (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-2488-6a18-2432-f920" name="Bommer (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4481,7 +4481,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="208" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-c5cb-7e0f-0338-db0d" name="Fighta-Bommer (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-c5cb-7e0f-0338-db0d" name="Fighta-Bommer (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4589,7 +4589,7 @@
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-f012-dffc-9e6f-00f4" name="Gargantuan Squiggoth (IA)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-f012-dffc-9e6f-00f4" name="Gargantuan Squiggoth (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4857,7 +4857,7 @@ Speed: Fast = 20pts</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-d35c-4cd0-4d45-dd39" name="Attack Fighta (Homebrew)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-d35c-4cd0-4d45-dd39" name="Attack Fighta (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Normal Flyer
 Armor 10-10-10 = 0-20-10=30
 Flyer = 40
@@ -4928,7 +4928,7 @@ Flyer = 40
         <categoryLink targetId="comb-3e-aacb-8a81-62c0-3db8" id="3e0-fd71-7a00-cb0b-9e61" primary="true" name="Heavy Support" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry id="3e0-d74d-e6b5-8f89-cd59" name="Stompa (Homebrew)" hidden="false" collective="false" import="true" type="model">
+    <selectionEntry id="3e0-d74d-e6b5-8f89-cd59" name="Stompa (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="model">
       <comment>Walker - War Machine - Lumbering
 Armour 13-13-12 = 20 + 60 + 30 = 110
 Lumbering: 20pts
@@ -5047,7 +5047,7 @@ Supa Gatler = 35 * 150% = 85pt</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="1015" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-36cb-7dec-78c6-c34a" name="Gorkanaut (Homebrew)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-36cb-7dec-78c6-c34a" name="Gorkanaut (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Super Heavy Walker
 Armour 13-13-12: 20+60+30 = 110
 Lumbering = 20
@@ -5119,7 +5119,7 @@ Gatling Mega-Big Shoota: 15+300% = 60</comment>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="460" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-7783-a4ed-6c10-41e5" name="Morkanaut (Homebrew)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3e0-7783-a4ed-6c10-41e5" name="Morkanaut (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <comment>Super Heavy Walker
 Armour 13-13-12: 20+60+30 = 110
 Lumbering = 20
@@ -5197,7 +5197,7 @@ Kustom Mega Cannon: 20+150%+100%=70
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="475" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3e0-4fb4-db5f-551f-a05d" name="Big Squiggoth (IA)" hidden="false" collective="false" import="true" type="unit" publicationId="f5c8-02b4-8873-cb63" page="13">
+    <selectionEntry id="3e0-4fb4-db5f-551f-a05d" name="Big Squiggoth (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit" publicationId="f5c8-02b4-8873-cb63" page="13">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -6058,7 +6058,7 @@ Unique characters can not be given cybork bodies.</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Ghazghkull Thraka" id="5e2-6abe-ecc3-945d-68ee" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ghazghkull Thraka (5th Edition)" id="5e2-6abe-ecc3-945d-68ee" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="225" />
       </costs>
@@ -6108,7 +6108,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Mad Dok Grotsnik" id="5e2-a209-10ec-9860-7ac7" hidden="false" import="true" type="unit">
+    <selectionEntry name="Mad Dok Grotsnik (5th Edition)" id="5e2-a209-10ec-9860-7ac7" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -6132,7 +6132,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Wazdakka Gutsmek" id="5e2-9051-10d0-f999-0e20" hidden="false" import="true" type="unit">
+    <selectionEntry name="Wazdakka Gutsmek (5th Edition)" id="5e2-9051-10d0-f999-0e20" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="180" />
       </costs>
@@ -6167,7 +6167,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Old Zogwort" id="5e2-af2e-abbe-0ad6-80f6" hidden="false" import="true" type="unit">
+    <selectionEntry name="Old Zogwort (5th Edition)" id="5e2-af2e-abbe-0ad6-80f6" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -6206,7 +6206,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Warboss" id="5e2-46ab-d737-8369-46c1" hidden="false" import="true" type="unit">
+    <selectionEntry name="Warboss (5th Edition)" id="5e2-46ab-d737-8369-46c1" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -6396,7 +6396,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Warboss in Mega-Armour" id="5e2-4f2a-e31e-1dbc-7ae8" hidden="false" import="true" type="unit">
+    <selectionEntry name="Warboss in Mega-Armour (5th Edition)" id="5e2-4f2a-e31e-1dbc-7ae8" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -6473,7 +6473,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Big Mek" id="5e2-cb0d-250a-b8f4-e940" hidden="false" import="true" type="unit">
+    <selectionEntry name="Big Mek (5th Edition)" id="5e2-cb0d-250a-b8f4-e940" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
@@ -6690,7 +6690,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Weirdboy" id="5e2-925e-c084-20d4-e745" hidden="false" import="true" type="unit">
+    <selectionEntry name="Weirdboy (5th Edition)" id="5e2-925e-c084-20d4-e745" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="55" />
       </costs>
@@ -6721,7 +6721,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Nobz" id="5e2-bdf3-6247-488d-f20a" hidden="false" import="true" type="unit">
+    <selectionEntry name="Nobz (5th Edition)" id="5e2-bdf3-6247-488d-f20a" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-2b35-28f7-2e04-ccf2" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-f936-1ace-7823-05c2" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -6734,7 +6734,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-def9-7250-ca74-7d42" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Nob" id="5e2-2743-af08-abdb-4965" defaultAmount="3" hidden="false" import="true" type="model">
+            <selectionEntry name="Nob (5th Edition)" id="5e2-2743-af08-abdb-4965" defaultAmount="3" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="20" />
               </costs>
@@ -6882,7 +6882,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Painboy" id="5e2-57af-8a2d-7f5b-d06a" hidden="false" import="true" type="model">
+            <selectionEntry name="Painboy (5th Edition)" id="5e2-57af-8a2d-7f5b-d06a" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-2682-5efd-e890-f070" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -6929,12 +6929,12 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-cc2a-9bf9-597c-e31c" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Trukk" id="5e2-c14d-991e-c8d8-0e80" hidden="false" import="true" targetId="5e2-f15f-cf9a-ff59-228f" type="selectionEntry">
+            <entryLink name="Trukk (5th Edition)" id="5e2-c14d-991e-c8d8-0e80" hidden="false" import="true" targetId="5e2-f15f-cf9a-ff59-228f" type="selectionEntry">
               <constraints>
                 <constraint id="5e2-a3a3-001b-4d22-eb1c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Battlewagon" id="5e2-e59d-8cd0-16a4-efd8" hidden="false" import="true" targetId="5e2-43ac-0ac9-44bb-185c" type="selectionEntry">
+            <entryLink name="Battlewagon (5th Edition)" id="5e2-e59d-8cd0-16a4-efd8" hidden="false" import="true" targetId="5e2-43ac-0ac9-44bb-185c" type="selectionEntry">
               <constraints>
                 <constraint id="5e2-906a-77f5-27c4-0a7c" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -6943,7 +6943,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Trukk" id="5e2-f15f-cf9a-ff59-228f" hidden="false" import="true" type="unit">
+    <selectionEntry name="Trukk (5th Edition)" id="5e2-f15f-cf9a-ff59-228f" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
@@ -7086,7 +7086,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Battlewagon" id="5e2-43ac-0ac9-44bb-185c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Battlewagon (5th Edition)" id="5e2-43ac-0ac9-44bb-185c" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -7305,7 +7305,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Meganobz" id="5e2-167d-785f-dab8-db03" hidden="false" import="true" type="unit">
+    <selectionEntry name="Meganobz (5th Edition)" id="5e2-167d-785f-dab8-db03" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Stikkbomb" id="5e2-032d-83ae-84e1-dd7d" hidden="false" targetId="5e2-9e56-a965-6c2e-f383" type="profile" />
         <infoLink name="Mega Armour" id="5e2-a1ee-e599-3d4f-53d1" hidden="false" targetId="5e2-fe2e-b047-c235-e67e" type="profile" />
@@ -7314,7 +7314,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         <infoLink name="Waaagh!" id="5e2-0a25-25c9-7cc7-5b3d" hidden="false" targetId="5e2-7b0a-52ae-ae3a-4538" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Meganob" id="5e2-67f7-1e5d-7509-c82b" hidden="false" import="true" type="model">
+        <selectionEntry name="Meganob (5th Edition)" id="5e2-67f7-1e5d-7509-c82b" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e2-33c3-08ae-5f55-a8da" field="selections" scope="parent" shared="true" type="min" value="3" />
             <constraint id="5e2-ea8a-7bc7-f130-e0c0" field="selections" scope="parent" shared="true" type="max" value="10" />
@@ -7362,12 +7362,12 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-3fcb-c955-7790-8d05" field="selections" scope="self" shared="true" type="max" value="1" />
           </constraints>
           <entryLinks>
-            <entryLink name="Battlewagon" id="5e2-489d-2059-f939-f1e4" hidden="false" import="true" targetId="5e2-43ac-0ac9-44bb-185c" type="selectionEntry">
+            <entryLink name="Battlewagon (5th Edition)" id="5e2-489d-2059-f939-f1e4" hidden="false" import="true" targetId="5e2-43ac-0ac9-44bb-185c" type="selectionEntry">
               <constraints>
                 <constraint id="5e2-3acc-d6ea-4796-9f17" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
             </entryLink>
-            <entryLink name="Trukk" id="5e2-3c35-561f-3c2c-3d95" hidden="false" import="true" targetId="5e2-f15f-cf9a-ff59-228f" type="selectionEntry">
+            <entryLink name="Trukk (5th Edition)" id="5e2-3c35-561f-3c2c-3d95" hidden="false" import="true" targetId="5e2-f15f-cf9a-ff59-228f" type="selectionEntry">
               <constraints>
                 <constraint id="5e2-ea47-a380-059c-37e8" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -7376,7 +7376,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Burna Boyz" id="5e2-d4c9-5e90-70fc-e5fa" hidden="false" import="true" type="unit">
+    <selectionEntry name="Burna Boyz (5th Edition)" id="5e2-d4c9-5e90-70fc-e5fa" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-5639-b5af-bfd1-469c" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-dab1-ad52-5e4e-c12d" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -7389,7 +7389,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-cdc4-b55a-ffb5-0d05" field="selections" scope="self" shared="true" type="max" value="15" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Burna Boy" id="5e2-ada8-ea0a-47e4-f404" defaultAmount="5" hidden="false" import="true" type="model">
+            <selectionEntry name="Burna Boy (5th Edition)" id="5e2-ada8-ea0a-47e4-f404" defaultAmount="5" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
               </costs>
@@ -7398,7 +7398,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 <infoLink name="Burnas" id="5e2-668b-6a91-cb30-acb8" hidden="false" targetId="5e2-bf3f-e3cb-ceca-2958" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Mek" id="5e2-5109-93a9-09d8-fea2" hidden="false" import="true" type="model">
+            <selectionEntry name="Mek (5th Edition)" id="5e2-5109-93a9-09d8-fea2" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-c792-0a18-fe4d-a8bf" field="selections" scope="parent" shared="true" type="max" value="3" />
               </constraints>
@@ -7475,7 +7475,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Tankbustas" id="5e2-6578-eb4d-e60d-377f" hidden="false" import="true" type="unit">
+    <selectionEntry name="Tankbustas (5th Edition)" id="5e2-6578-eb4d-e60d-377f" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-09a4-85ea-69c7-6c81" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-0b05-fcdd-44b1-f64c" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -7495,7 +7495,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-1396-a3df-d515-f12a" field="selections" scope="self" shared="true" type="max" value="15" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Tankbusta" id="5e2-4e74-14f6-236f-2b89" hidden="false" import="true" type="model">
+            <selectionEntry name="Tankbusta (5th Edition)" id="5e2-4e74-14f6-236f-2b89" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
               </costs>
@@ -7505,7 +7505,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 <infoLink name="Tankbusta Bombs" id="5e2-9368-7d37-c3f9-f6f4" hidden="false" targetId="5e2-70fb-44c8-f239-f39e" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Nob" id="5e2-628a-06c0-da46-f010" hidden="false" import="true" type="model">
+            <selectionEntry name="Nob (5th Edition)" id="5e2-628a-06c0-da46-f010" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-cce0-1e1a-3263-70b6" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -7603,7 +7603,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Lootas" id="5e2-891b-80fa-7a66-3f6a" hidden="false" import="true" type="unit">
+    <selectionEntry name="Lootas (5th Edition)" id="5e2-891b-80fa-7a66-3f6a" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-2c3d-b0d4-6136-eb6b" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-f27b-c6bb-654d-d4e5" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -7616,7 +7616,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-51d2-ab0f-ebb1-a331" field="selections" scope="self" shared="true" type="max" value="15" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Loota" id="5e2-187a-cad8-8a73-d060" defaultAmount="5" hidden="false" import="true" type="model">
+            <selectionEntry name="Loota (5th Edition)" id="5e2-187a-cad8-8a73-d060" defaultAmount="5" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="15" />
               </costs>
@@ -7625,7 +7625,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 <infoLink name="Deffguns" id="5e2-4dd2-8a69-1e0f-77a2" hidden="false" targetId="5e2-c3fe-a1a9-1292-05d3" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Mek" id="5e2-d896-9418-6960-f589" hidden="false" import="true" type="model">
+            <selectionEntry name="Mek (5th Edition)" id="5e2-d896-9418-6960-f589" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-04c5-3443-450f-6ac8" field="selections" scope="parent" shared="true" type="max" value="3" />
               </constraints>
@@ -7700,7 +7700,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Kommandos" id="5e2-627a-40d7-c5c0-d5d7" hidden="false" import="true" type="unit">
+    <selectionEntry name="Kommandos (5th Edition)" id="5e2-627a-40d7-c5c0-d5d7" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-fec4-96a9-d4bf-a303" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-2faf-e9b3-7dd5-8dd6" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -7715,7 +7715,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-db04-03e6-4a51-499f" field="selections" includeChildSelections="true" scope="self" shared="true" type="max" value="15" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Kommando" id="5e2-dae7-7fc5-cea1-ef21" defaultAmount="5" hidden="false" import="true" type="model">
+            <selectionEntry name="Kommando (5th Edition)" id="5e2-dae7-7fc5-cea1-ef21" defaultAmount="5" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -7726,7 +7726,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 <infoLink name="Stikkbomb" id="5e2-2106-ffbc-7a7b-91c8" hidden="false" targetId="5e2-9e56-a965-6c2e-f383" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Kommando Gunner" id="5e2-8be0-c86e-bc91-d0da" hidden="false" import="true" type="model">
+            <selectionEntry name="Kommando Gunner (5th Edition)" id="5e2-8be0-c86e-bc91-d0da" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-989b-32af-6dc7-4b8a" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="2" />
               </constraints>
@@ -7788,7 +7788,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 <constraint id="5e2-d0cf-43ae-768f-fc33" field="selections" scope="self" shared="true" type="max" value="1" />
               </constraints>
               <selectionEntries>
-                <selectionEntry name="Nob" id="5e2-ece5-2b1b-e33b-fdc5" hidden="false" import="true" type="model">
+                <selectionEntry name="Nob (5th Edition)" id="5e2-ece5-2b1b-e33b-fdc5" hidden="false" import="true" type="model">
                   <constraints>
                     <constraint id="5e2-73df-2605-5c86-64e5" field="selections" scope="parent" shared="true" type="max" value="1" />
                   </constraints>
@@ -7866,7 +7866,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                     </selectionEntryGroup>
                   </selectionEntryGroups>
                 </selectionEntry>
-                <selectionEntry name="Boss Snikrot" id="5e2-d713-772a-eb2e-7354" hidden="false" import="true" type="model">
+                <selectionEntry name="Boss Snikrot (5th Edition)" id="5e2-d713-772a-eb2e-7354" hidden="false" import="true" type="model">
                   <constraints>
                     <constraint id="5e2-d6ab-bc86-c6c9-4fd8" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1" />
                   </constraints>
@@ -7901,7 +7901,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Nob" id="5e2-df5d-a456-052f-b22e" hidden="false" import="true" type="model">
+    <selectionEntry name="Nob (5th Edition)" id="5e2-df5d-a456-052f-b22e" hidden="false" import="true" type="model">
       <constraints>
         <constraint id="5e2-b6dd-8722-f296-de79" field="selections" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -7964,7 +7964,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ork Boyz" id="5e2-3908-2593-d77a-7e00" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ork Boyz (5th Edition)" id="5e2-3908-2593-d77a-7e00" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-8255-b757-19b8-39a0" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-bb0c-812c-38a1-4764" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -7977,7 +7977,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-9452-591f-b2e1-80bf" field="selections" scope="self" shared="true" type="max" value="30" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Boy" id="5e2-c802-5342-19a4-6d36" hidden="false" import="true" type="model">
+            <selectionEntry name="Boy (5th Edition)" id="5e2-c802-5342-19a4-6d36" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="6" />
               </costs>
@@ -8025,7 +8025,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Nob" id="5e2-05fd-cc8a-cfa3-f132" hidden="false" import="true" type="model">
+            <selectionEntry name="Nob (5th Edition)" id="5e2-05fd-cc8a-cfa3-f132" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-4b03-6b16-57ab-9941" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -8163,7 +8163,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
         <selectionEntryGroup name="Mobs of 12 or fewer models may take a Trukk" id="5e2-0679-4916-83dc-6961" hidden="false">
           <entryLinks>
-            <entryLink name="Trukk" id="5e2-3973-a952-ea10-e97f" hidden="false" import="true" targetId="5e2-f15f-cf9a-ff59-228f" type="selectionEntry">
+            <entryLink name="Trukk (5th Edition)" id="5e2-3973-a952-ea10-e97f" hidden="false" import="true" targetId="5e2-f15f-cf9a-ff59-228f" type="selectionEntry">
               <constraints>
                 <constraint id="5e2-746b-d252-f609-cf31" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -8172,7 +8172,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Ork 'Ard Boyz" id="5e2-ca6a-1c00-8d66-4ce5" hidden="false" import="true" type="unit">
+    <selectionEntry name="Ork 'Ard Boyz (5th Edition)" id="5e2-ca6a-1c00-8d66-4ce5" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-1353-2fb1-d95a-8699" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-f6ac-4217-0eb8-7d87" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -8185,7 +8185,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-149e-c9b4-6f07-22b9" field="selections" scope="self" shared="true" type="max" value="30" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="'Ard Boy" id="5e2-fe16-7fd1-755c-e691" hidden="false" import="true" type="model">
+            <selectionEntry name="'Ard Boy (5th Edition)" id="5e2-fe16-7fd1-755c-e691" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
@@ -8233,7 +8233,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="'Ard Boy Nob" id="5e2-0674-8ec7-9215-0271" hidden="false" import="true" type="model">
+            <selectionEntry name="'Ard Boy Nob (5th Edition)" id="5e2-0674-8ec7-9215-0271" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-58ca-3432-fad9-6cc9" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -8291,7 +8291,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="'Ard Boy Gunner" id="5e2-2856-02fd-9814-8a81" hidden="false" import="true" type="model">
+            <selectionEntry name="'Ard Boy Gunner (5th Edition)" id="5e2-2856-02fd-9814-8a81" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-6ef5-29f3-1ca4-bbed" field="selections" scope="parent" shared="true" type="max" value="3" />
               </constraints>
@@ -8351,7 +8351,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
         <selectionEntryGroup name="Mobs of 12 or fewer models may take a Trukk" id="5e2-eb25-9b52-6d57-b742" hidden="false">
           <entryLinks>
-            <entryLink name="Trukk" id="5e2-8c5c-a82e-2b5c-58bc" hidden="false" import="true" targetId="5e2-f15f-cf9a-ff59-228f" type="selectionEntry">
+            <entryLink name="Trukk (5th Edition)" id="5e2-8c5c-a82e-2b5c-58bc" hidden="false" import="true" targetId="5e2-f15f-cf9a-ff59-228f" type="selectionEntry">
               <constraints>
                 <constraint id="5e2-1e64-8028-8617-99e5" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -8360,7 +8360,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Gretchin" id="5e2-d9d6-974f-8a89-d1a7" hidden="false" import="true" type="unit">
+    <selectionEntry name="Gretchin (5th Edition)" id="5e2-d9d6-974f-8a89-d1a7" hidden="false" import="true" type="unit">
       <profiles>
         <profile name="It's a Grot's Life" id="5e2-2b44-d751-2eff-f23e" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
           <characteristics>
@@ -8371,7 +8371,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       <selectionEntryGroups>
         <selectionEntryGroup name="Mob" id="5e2-5b85-cb23-9470-02cf" hidden="false">
           <selectionEntries>
-            <selectionEntry name="Gretchin" id="5e2-97be-0365-3da5-fa72" hidden="false" import="true" type="model">
+            <selectionEntry name="Gretchin (5th Edition)" id="5e2-97be-0365-3da5-fa72" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-c623-764b-4526-f9b7" field="selections" scope="parent" shared="true" type="min" value="10" />
                 <constraint id="5e2-110f-02e7-1d58-c43c" field="selections" scope="parent" shared="true" type="max" value="30" />
@@ -8384,7 +8384,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 <infoLink name="Grot Blasta" id="5e2-7bed-291c-884d-b5d9" hidden="false" targetId="5e2-2d25-0e50-600d-90b1" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Runtherd (for every 10 Gretchin)" id="5e2-defd-1aa0-0933-d511" hidden="false" import="true" type="model">
+            <selectionEntry name="Runtherd (for every 10 Gretchin) (5th Edition)" id="5e2-defd-1aa0-0933-d511" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-9960-8697-8f59-ed3a" field="selections" scope="parent" shared="true" type="max" value="3" />
                 <constraint id="5e2-4ec1-cded-0c1b-c694" field="selections" scope="parent" shared="true" type="min" value="1" />
@@ -8434,7 +8434,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Stormboyz" id="5e2-921d-59f6-1373-3a97" hidden="false" import="true" type="unit">
+    <selectionEntry name="Stormboyz (5th Edition)" id="5e2-921d-59f6-1373-3a97" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e2-ab5d-65e1-b402-27e1" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Stormboyz Rokkit Pack" id="5e2-a98e-c321-ccfa-f781" hidden="false" targetId="5e2-ca15-e261-7493-3e4f" type="profile" />
@@ -8448,7 +8448,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-a0eb-b607-0406-c01e" field="selections" scope="self" shared="true" type="max" value="20" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Stormboy" id="5e2-05dd-7886-8e78-2e91" defaultAmount="5" hidden="false" import="true" type="model">
+            <selectionEntry name="Stormboy (5th Edition)" id="5e2-05dd-7886-8e78-2e91" defaultAmount="5" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="12" />
               </costs>
@@ -8459,7 +8459,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 <infoLink name="Stikkbomb" id="5e2-a631-6c3e-765d-a933" hidden="false" targetId="5e2-9e56-a965-6c2e-f383" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Nob" id="5e2-999d-d221-5f09-0613" hidden="false" import="true" type="model">
+            <selectionEntry name="Nob (5th Edition)" id="5e2-999d-d221-5f09-0613" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-35d9-150e-8d76-3756" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -8539,7 +8539,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Boss Zagstruk" id="5e2-d640-bb70-1f7b-eea8" hidden="false" import="true" type="model">
+            <selectionEntry name="Boss Zagstruk (5th Edition)" id="5e2-d640-bb70-1f7b-eea8" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-b443-76b5-eae3-e570" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="max" value="1" />
               </constraints>
@@ -8576,13 +8576,13 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Warbuggies" id="5e2-a634-68aa-bd9e-e759" hidden="false" import="true" type="unit">
+    <selectionEntry name="Warbuggies (5th Edition)" id="5e2-a634-68aa-bd9e-e759" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Fast" id="5e2-92fa-cfb4-72e3-ba05" hidden="false" targetId="4d59-8511-a8e5-1f62" type="rule" />
         <infoLink name="Open-topped" id="5e2-aeaa-fecc-2fb0-acc7" hidden="false" targetId="21d9-2669-1dba-9fb2" type="rule" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Warbuggy" id="5e2-4f47-7ed6-0937-439d" hidden="false" import="true" type="model">
+        <selectionEntry name="Warbuggy (5th Edition)" id="5e2-4f47-7ed6-0937-439d" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e2-266c-b57f-24ab-358c" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e2-97ca-6dff-cf86-410a" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -8695,7 +8695,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Warbikes" id="5e2-2469-a334-374d-3c73" hidden="false" import="true" type="unit">
+    <selectionEntry name="Warbikes (5th Edition)" id="5e2-2469-a334-374d-3c73" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Warbike" id="5e2-44cb-4ca0-676a-1218" hidden="false" targetId="5e2-719e-aa29-8b6f-e437" type="profile" />
         <infoLink name="Bike" id="5e2-4ce6-1544-ee9b-9309" hidden="false" targetId="3326-67e1-a5e9-b3e7" type="rule" />
@@ -8716,7 +8716,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-953f-4bc6-65ae-18e8" field="selections" scope="self" shared="true" type="max" value="12" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Warbiker" id="5e2-d48a-1bef-648f-749d" hidden="false" import="true" type="model">
+            <selectionEntry name="Warbiker (5th Edition)" id="5e2-d48a-1bef-648f-749d" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="25" />
               </costs>
@@ -8727,7 +8727,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 <infoLink name="Dakkaguns" id="5e2-2358-eea5-d7fb-3d95" hidden="false" targetId="5e2-3a03-309c-19a5-9b1f" type="profile" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry name="Nob" id="5e2-41be-0a21-ab57-de6a" hidden="false" import="true" type="model">
+            <selectionEntry name="Nob (5th Edition)" id="5e2-41be-0a21-ab57-de6a" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-5e22-121c-55da-5ee7" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -8797,7 +8797,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Deffkoptas" id="5e2-b5da-d503-9ccf-512c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Deffkoptas (5th Edition)" id="5e2-b5da-d503-9ccf-512c" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Jetbike" id="5e2-7b7f-99dc-b97e-2cd3" hidden="false" targetId="a523-0c5b-eb97-f0a0" type="rule" />
         <infoLink name="Furious Charge" id="5e2-33f8-75ea-bef8-e299" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
@@ -8806,7 +8806,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         <infoLink name="Hit and Run" id="5e2-be11-8c1b-79f4-ae70" hidden="false" targetId="17a2-9db7-3461-361c" type="profile" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry name="Deffkopta" id="5e2-884b-7d05-a3ed-1cb7" hidden="false" import="true" type="model">
+        <selectionEntry name="Deffkopta (5th Edition)" id="5e2-884b-7d05-a3ed-1cb7" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e2-ba88-33d2-18d1-c7c3" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e2-c220-1937-3637-2f4a" field="selections" scope="parent" shared="true" type="max" value="5" />
@@ -8895,7 +8895,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Deff Dread" id="5e2-59ba-03b6-7dc2-6369" hidden="false" import="true" type="unit">
+    <selectionEntry name="Deff Dread (5th Edition)" id="5e2-59ba-03b6-7dc2-6369" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -8982,9 +8982,9 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Killa Kans" id="5e2-fbdd-cc21-6eba-4a71" hidden="false" import="true" type="unit">
+    <selectionEntry name="Killa Kans (5th Edition)" id="5e2-fbdd-cc21-6eba-4a71" hidden="false" import="true" type="unit">
       <selectionEntries>
-        <selectionEntry name="Killa Kan" id="5e2-c62a-259b-00c3-6a4e" hidden="false" import="true" type="model">
+        <selectionEntry name="Killa Kan (5th Edition)" id="5e2-c62a-259b-00c3-6a4e" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e2-56dd-5246-2291-82a1" field="selections" scope="parent" shared="true" type="min" value="1" />
             <constraint id="5e2-c834-3c92-3988-cf3c" field="selections" scope="parent" shared="true" type="max" value="3" />
@@ -9090,7 +9090,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry name="Flash Gitz" id="5e2-e18b-6c8a-6f82-70ca" hidden="false" import="true" type="unit">
+    <selectionEntry name="Flash Gitz (5th Edition)" id="5e2-e18b-6c8a-6f82-70ca" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-8312-886d-5f0d-3f93" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-3d28-78fb-2612-5a97" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -9115,7 +9115,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <infoLink name="Ammo Runt" id="5e2-4b04-cb6a-a7dd-5a95" hidden="false" targetId="5e2-0569-d662-c6dd-c21a" type="profile" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry name="One Flashgitz mob may be led by Kaptin Badrukk" id="5e2-fe32-6e48-03db-692b" hidden="false" import="true" type="model">
+        <selectionEntry name="One Flashgitz mob may be led by Kaptin Badrukk (5th Edition)" id="5e2-fe32-6e48-03db-692b" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e2-2465-6f05-eb26-c4f6" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="1" />
           </constraints>
@@ -9153,7 +9153,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             <constraint id="5e2-e02e-9c83-a645-2ce7" field="selections" scope="self" shared="true" type="max" value="10" />
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Flash Git" id="5e2-7705-04b8-bddb-4604" hidden="false" import="true" type="model">
+            <selectionEntry name="Flash Git (5th Edition)" id="5e2-7705-04b8-bddb-4604" hidden="false" import="true" type="model">
               <costs>
                 <cost name="Points" typeId="4deb-313d-6685-f48b" value="25" />
               </costs>
@@ -9213,7 +9213,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Painboy" id="5e2-1cce-e27e-089a-a507" hidden="false" import="true" type="model">
+            <selectionEntry name="Painboy (5th Edition)" id="5e2-1cce-e27e-089a-a507" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="5e2-e635-08c2-05b3-81fa" field="selections" scope="parent" shared="true" type="max" value="1" />
               </constraints>
@@ -9257,7 +9257,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Big Gunz" id="5e2-6bae-4c44-d281-4757" hidden="false" import="true" type="unit">
+    <selectionEntry name="Big Gunz (5th Edition)" id="5e2-6bae-4c44-d281-4757" hidden="false" import="true" type="unit">
       <infoLinks>
         <infoLink name="Artillery" id="5e2-15d2-06be-2d23-1e8c" hidden="false" targetId="d466-164a-2f8e-6e4a" type="rule" />
       </infoLinks>
@@ -9317,7 +9317,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
             </selectionEntryGroup>
           </selectionEntryGroups>
         </selectionEntry>
-        <selectionEntry name="Runtherd" id="5e2-1284-1107-ca5f-b010" hidden="false" import="true" type="model">
+        <selectionEntry name="Runtherd (5th Edition)" id="5e2-1284-1107-ca5f-b010" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="5e2-b0ce-77d4-f971-adb2" field="selections" scope="parent" shared="true" type="max" value="1" />
           </constraints>
@@ -9390,7 +9390,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Looted Wagon" id="5e2-8814-6340-dc3b-3609" hidden="false" import="true" type="unit">
+    <selectionEntry name="Looted Wagon (5th Edition)" id="5e2-8814-6340-dc3b-3609" hidden="false" import="true" type="unit">
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
@@ -10956,7 +10956,7 @@ The ammo runt may not be chosen as a casualtiy caused by enemy shooting, but Bla
         <constraint id="4e1-32bd-6d5d-05f5-127f" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
       <entryLinks>
-        <entryLink name="Battlewagon" id="4e1-95cc-a520-9b7e-7a8f" hidden="false" import="true" sortIndex="2" targetId="4e1-41e0-58c4-016b-cd49" type="selectionEntry">
+        <entryLink name="Battlewagon (4th Edition)" id="4e1-95cc-a520-9b7e-7a8f" hidden="false" import="true" sortIndex="2" targetId="4e1-41e0-58c4-016b-cd49" type="selectionEntry">
           <modifiers>
             <modifier field="hidden" type="set" value="true">
               <conditions>
@@ -10975,7 +10975,7 @@ The ammo runt may not be chosen as a casualtiy caused by enemy shooting, but Bla
         </modifier>
       </modifiers>
       <selectionEntries>
-        <selectionEntry name="Trukk" id="4e1-1c9d-c527-b1b9-e1eb" hidden="false" import="true" sortIndex="1" type="unit">
+        <selectionEntry name="Trukk (4th Edition)" id="4e1-1c9d-c527-b1b9-e1eb" hidden="false" import="true" sortIndex="1" type="unit">
           <costs>
             <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
           </costs>
@@ -14288,7 +14288,7 @@ D6 Result
         <entryLink name="Cybork Bodies" id="4e1-49d3-bed3-8ba7-dc78" hidden="false" import="true" sortIndex="3" targetId="4e1-866a-9bb3-3f78-4db2" type="selectionEntry" />
       </entryLinks>
       <selectionEntries>
-        <selectionEntry name="Gretchin" id="4e1-5aea-e78b-fb1a-66b0" hidden="false" import="true" sortIndex="1" type="model">
+        <selectionEntry name="Gretchin (4th Edition)" id="4e1-5aea-e78b-fb1a-66b0" hidden="false" import="true" sortIndex="1" type="model">
           <constraints>
             <constraint id="4e1-98d7-3f83-453d-63c6" automatic="true" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="10" />
             <constraint id="4e1-4eb1-5f87-bf3c-f854" automatic="true" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="30" />
@@ -17309,31 +17309,31 @@ D6 Result
   <forceEntries>
     <forceEntry id="comb-force-orks" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-orks-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-orks-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-orks-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

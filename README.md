@@ -19,7 +19,16 @@ from the original game systems are kept as well (labeled with their edition).
 Naming: every top-level unit/character gets `(<edition>)`; the source is added
 — `(<edition> - <source>)` — only when the same name would otherwise appear
 twice from the same edition (e.g. Battle Sisters Squad from Witch Hunters and
-from CA2001).
+from CA2001). Nested unit choices (e.g. a Priest inside Allied Contingents,
+retinues, dedicated transports) are labeled the same way, so every recruitable
+unit shows its edition. Each edition keeps its own stats: Saint Celestine
+(3rd Edition) has WS 5, Saint Celestine (5th Edition) has WS 7.
+
+Forces: the first/default force is **Combined Force (all editions)**, and every
+other force in a merged catalogue also accepts all editions' slots, so any army
+can recruit cross-edition. The original single-edition mission forces from the
+game systems are kept only as hidden anchors (they would otherwise lock a
+roster into one edition's force org).
 
 ## Files
 

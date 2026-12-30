@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-imperial-knights-homebrew" name="Imperial Knights Homebrew (Combined Editions)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
-    <selectionEntry type="unit" import="true" name="Castellan" hidden="false" id="3e0-e8e2-5fb5-cc5d-0064">
+    <selectionEntry type="unit" import="true" name="Castellan (3rd Edition)" hidden="false" id="3e0-e8e2-5fb5-cc5d-0064">
       <infoLinks>
         <infoLink name="Castellan-class Knight" id="3e0-4536-67ea-d7c7-a83d" hidden="false" type="profile" targetId="3e0-1bc8-9015-5abf-79eb" />
         <infoLink name="Lumbering" id="3e0-71ca-c699-f1ad-fd24" hidden="false" type="rule" targetId="3e0-0fa4-8082-7ee6-db44" />
@@ -78,7 +78,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="House Noble" hidden="false" id="3e0-1ae4-5b34-8da7-382d">
+    <selectionEntry type="unit" import="true" name="House Noble (3rd Edition)" hidden="false" id="3e0-1ae4-5b34-8da7-382d">
       <infoLinks>
         <infoLink name="Questoris-class Knight" id="3e0-e1fb-58be-eff6-38b2" hidden="false" type="profile" targetId="3e0-d30e-2c0a-3303-66ba">
           <modifiers>
@@ -281,7 +281,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Cerastus Knight Banner" hidden="false" id="3e0-eba5-490a-64b9-2ae9">
+    <selectionEntry type="unit" import="true" name="Cerastus Knight Banner (3rd Edition)" hidden="false" id="3e0-eba5-490a-64b9-2ae9">
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Cerastus Knight" hidden="false" id="3e0-50db-e51b-58f3-9615">
           <constraints>
@@ -450,7 +450,7 @@
         <categoryLink targetId="comb-3e-6d25-b346-c314-6911" id="3e0-669e-48ec-d33e-228f" primary="true" name="Elites" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Questoris Knight Banner" hidden="false" id="3e0-f578-0744-d296-4e0a">
+    <selectionEntry type="unit" import="true" name="Questoris Knight Banner (3rd Edition)" hidden="false" id="3e0-f578-0744-d296-4e0a">
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Questoris Knight" hidden="false" id="3e0-b8de-8e4e-8139-ab77">
           <constraints>
@@ -657,7 +657,7 @@
         <categoryLink targetId="comb-3e-0ef5-5056-d52e-3cfd" id="3e0-9add-0f0b-ede4-b4e6" primary="true" name="Troops" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Armiger Knight Banner" hidden="false" id="3e0-feb4-57a7-7276-fc70">
+    <selectionEntry type="unit" import="true" name="Armiger Knight Banner (3rd Edition)" hidden="false" id="3e0-feb4-57a7-7276-fc70">
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Armiger Knight" hidden="false" id="3e0-9a22-4e5f-c997-7890" collapsible="true">
           <constraints>
@@ -779,7 +779,7 @@
         <categoryLink targetId="comb-3e-34e2-d53c-28ab-44cf" id="3e0-34af-4c8a-79e4-848d" primary="true" name="Fast Attack" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="House High Noble" hidden="false" id="3e0-3640-51f6-a63e-e275">
+    <selectionEntry type="unit" import="true" name="House High Noble (3rd Edition)" hidden="false" id="3e0-3640-51f6-a63e-e275">
       <infoLinks>
         <infoLink name="Dominus-class Knight" id="3e0-7f30-23b1-e85f-50f9" hidden="false" type="profile" targetId="3e0-0695-848b-9810-966a" />
         <infoLink name="Lumbering" id="3e0-fcdd-3357-71a8-7afa" hidden="false" type="rule" targetId="3e0-0fa4-8082-7ee6-db44" />
@@ -1161,31 +1161,31 @@
   <forceEntries>
     <forceEntry id="comb-force-imperial-knights-homebrew" name="Combined Force (all editions)">
       <categoryLinks>
-        <categoryLink id="cf-imperial-knights-homebrew-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
-        <categoryLink id="cf-imperial-knights-homebrew-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-3e-a8a7-7a4b-5f7e-2138" name="slot" targetId="comb-3e-a8a7-7a4b-5f7e-2138" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-3e-6d25-b346-c314-6911" name="slot" targetId="comb-3e-6d25-b346-c314-6911" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-3e-0ef5-5056-d52e-3cfd" name="slot" targetId="comb-3e-0ef5-5056-d52e-3cfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-3e-34e2-d53c-28ab-44cf" name="slot" targetId="comb-3e-34e2-d53c-28ab-44cf" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-3e-aacb-8a81-62c0-3db8" name="slot" targetId="comb-3e-aacb-8a81-62c0-3db8" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-3e-a090-a855-c7de-f5c3" name="slot" targetId="comb-3e-a090-a855-c7de-f5c3" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-4e-11cf-dc94-5c14-2c2a" name="slot" targetId="comb-4e-11cf-dc94-5c14-2c2a" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-4e-6a52-1951-5b0c-024e" name="slot" targetId="comb-4e-6a52-1951-5b0c-024e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-4e-7466-cf81-3a11-64ab" name="slot" targetId="comb-4e-7466-cf81-3a11-64ab" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-4e-c918-96c1-1ff1-3df1" name="slot" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-4e-0589-7c29-bfa2-d566" name="slot" targetId="comb-4e-0589-7c29-bfa2-d566" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-5e-default-category" name="slot" targetId="comb-5e-default-category" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-5e-ac8d-efba-1884-d3ad" name="slot" targetId="comb-5e-ac8d-efba-1884-d3ad" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-5e-978c-e18f-8aeb-f4c1" name="slot" targetId="comb-5e-978c-e18f-8aeb-f4c1" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-knights-homebrew-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>
