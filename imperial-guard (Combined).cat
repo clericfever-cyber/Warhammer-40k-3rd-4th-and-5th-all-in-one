@@ -27408,7 +27408,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Baneblade (5th Edition)" id="5e4-dded-2c7b-b274-21de" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-b046-6a4d-780d-54a2" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-b046-6a4d-780d-54a2" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="500" />
@@ -27573,7 +27573,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Hellhammer (5th Edition)" id="5e4-a7b4-ab1b-460d-1462" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-ae27-dd38-a971-e5a4" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-ae27-dd38-a971-e5a4" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="500" />
@@ -27737,7 +27737,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Stormlord (5th Edition)" id="5e4-49ac-5b0b-e6e7-898e" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-0059-9ac3-11a8-5280" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-0059-9ac3-11a8-5280" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="500" />
@@ -27916,7 +27916,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Banehammer (5th Edition)" id="5e4-83fe-ebc3-74fb-fb12" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-1485-6ad7-a158-8d04" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-1485-6ad7-a158-8d04" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="460" />
@@ -28109,7 +28109,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Banesword (5th Edition)" id="5e4-5384-55a5-29ea-625f" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-0181-75f6-ce24-b338" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-0181-75f6-ce24-b338" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="480" />
@@ -28290,7 +28290,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Doomhammer (5th Edition)" id="5e4-5b2c-1fca-432a-2695" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-b105-cac9-4f61-d14a" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-b105-cac9-4f61-d14a" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="470" />
@@ -28478,7 +28478,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Shadowsword (5th Edition)" id="5e4-5e28-dd39-2b56-9bf5" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-1720-6eef-9ada-7d21" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-1720-6eef-9ada-7d21" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="500" />
@@ -28659,7 +28659,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
     </selectionEntry>
     <selectionEntry name="Stormsword (5th Edition)" id="5e4-296c-978b-a41e-1067" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-bc69-77f2-0c54-1942" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-bc69-77f2-0c54-1942" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="530" />
@@ -36322,7 +36322,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink id="3e0-7907-6dca-c8bc-7c4f" name="Baneblade (IA) (3rd Edition - 1999)" hidden="false" collective="false" import="true" targetId="3e0-bb16-f01c-0c2c-4ac3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-ab0a-7793-5402-805f" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-ab0a-7793-5402-805f" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -36454,7 +36454,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink id="3e0-f924-90f9-bf1c-0ae1" name="Marauder (IA) (3rd Edition - 1999)" hidden="false" collective="false" import="true" targetId="3e0-9867-0e73-80ab-cef6" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-305a-339c-1435-11b6" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-305a-339c-1435-11b6" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -36466,7 +36466,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink id="3e0-7aab-0ec3-8b49-ce9f" name="Marauder Destroyer (IA) (3rd Edition - 1999)" hidden="false" collective="false" import="true" targetId="3e0-89f3-6427-5641-04d4" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-b9a5-a527-c87a-fd0f" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-b9a5-a527-c87a-fd0f" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -36478,7 +36478,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink id="3e0-0d48-2202-c3c5-9269" name="Shadowsword (IA) (3rd Edition - 1999)" hidden="false" collective="false" import="true" targetId="3e0-5e44-508d-e6b7-6cb3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-6cf0-d91e-5d89-ba07" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-6cf0-d91e-5d89-ba07" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -36538,7 +36538,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink id="3e0-bea6-f09c-b5ff-a6ed" name="Maximillian Weisemann (IA) (3rd Edition - 1999)" hidden="false" collective="false" import="true" targetId="3e0-7f91-71cf-ff50-c98b" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-420d-7257-57ef-a2e9" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-420d-7257-57ef-a2e9" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -36550,7 +36550,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink id="3e0-09df-0166-0795-af63" name="Stormsword (IA) (3rd Edition - 1999)" hidden="false" collective="false" import="true" targetId="3e0-05a8-f26f-828b-b9ec" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-d0db-5931-e418-7d8a" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-d0db-5931-e418-7d8a" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -36801,12 +36801,12 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink name="Stormsword (IA) (3rd Edition - 2003 / Eye of Terror)" id="3e1-5864-3c93-2dc9-64a8" collective="false" hidden="false" import="true" targetId="3e1-ba66-66f2-0fdd-1c91" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e1-5bca-4acd-f041-9d4e" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e1-5bca-4acd-f041-9d4e" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Maximillian Weisemann (IA) (3rd Edition - 2003 / Eye of Terror)" id="3e1-ba18-6b2f-03de-859e" collective="false" hidden="false" import="true" targetId="3e1-9385-dfc6-bdf8-c42f" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e1-be86-88af-fc88-1929" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e1-be86-88af-fc88-1929" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Cyclops (IA) (3rd Edition - 2003 / Eye of Terror)" id="3e1-83b2-a7bf-b406-fc7f" collective="false" hidden="false" import="true" targetId="3e1-11d2-9ada-a903-a290" type="selectionEntry">
@@ -36852,12 +36852,12 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink name="Baneblade (IA) (3rd Edition - 2003 / Eye of Terror)" id="3e1-1fb7-2aa1-314c-ca30" collective="false" hidden="false" import="true" targetId="3e1-0e4b-7bca-acca-8824" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e1-c628-0050-836c-5fd2" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e1-c628-0050-836c-5fd2" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Shadowsword (IA) (3rd Edition - 2003 / Eye of Terror)" id="3e1-7c81-be36-7a90-2833" collective="false" hidden="false" import="true" targetId="3e1-1a10-d4e7-6977-58a8" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e1-df28-48d4-e00f-41a5" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e1-df28-48d4-e00f-41a5" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Salamander Command Vehicle (IA) (3rd Edition - 2003 / Eye of Terror)" id="3e1-02ad-5859-c578-b528" collective="false" hidden="false" import="true" targetId="3e1-a780-e004-8d28-030f" type="selectionEntry">
@@ -36922,12 +36922,12 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink name="Marauder Bomber (IA) (3rd Edition)" id="3e1-037a-3954-0666-bdae" collective="false" hidden="false" import="true" targetId="3e1-416c-65a1-3ce3-3cce" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e1-262e-9c81-f1df-de17" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e1-262e-9c81-f1df-de17" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Marauder Destroyer (IA) (3rd Edition - 2003 / Eye of Terror)" id="3e1-f3d6-f924-a731-7213" collective="false" hidden="false" import="true" targetId="3e1-8be0-47e5-6a5a-a2bf" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e1-0e60-9011-28c9-1658" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e1-0e60-9011-28c9-1658" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Vulture (IA) (3rd Edition)" id="3e1-bf4f-1132-8f98-e595" collective="false" hidden="false" import="true" targetId="3e1-7525-0f6e-647b-f492" type="selectionEntry">
@@ -36942,7 +36942,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink name="Stormblade (IA) (3rd Edition)" id="3e1-11cc-fea3-4ba2-9bf1" collective="false" hidden="false" import="true" targetId="3e1-b3af-1551-3789-b7a3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e1-b1ea-9a3b-b5c2-b512" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e1-b1ea-9a3b-b5c2-b512" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Leman Russ Exterminator (IA) (3rd Edition)" id="3e1-ca42-bd13-82c4-9b3e" collective="false" hidden="false" import="true" targetId="3e1-4023-f9e5-10b2-b681" type="selectionEntry">
@@ -37107,7 +37107,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink id="3e3-05e6-8b24-d295-206b" name="Baneblade (IA) (3rd Edition - Catachan)" hidden="false" collective="false" import="true" targetId="3e0-bb16-f01c-0c2c-4ac3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e3-945d-3ea2-e235-4fc9" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e3-945d-3ea2-e235-4fc9" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
         <categoryLink id="3e3-b957-67b6-bde1-927c" name="Catachan" hidden="false" targetId="3e0-d79c-fe5a-5220-47df" primary="false" />
       </categoryLinks>
       <modifiers>
@@ -37313,7 +37313,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink id="3e3-8c6e-b05d-d3ea-d186" name="Marauder (IA) (3rd Edition - Catachan)" hidden="false" collective="false" import="true" targetId="3e0-9867-0e73-80ab-cef6" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e3-980a-6e05-d798-3634" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e3-980a-6e05-d798-3634" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -37325,7 +37325,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink id="3e3-1c7c-d98c-3a68-b13e" name="Marauder Destroyer (IA) (3rd Edition - Catachan)" hidden="false" collective="false" import="true" targetId="3e0-89f3-6427-5641-04d4" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e3-8b36-f3bd-6ac7-e586" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e3-8b36-f3bd-6ac7-e586" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -37406,7 +37406,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink id="3e3-f49a-a5b2-b453-ecf1" name="Shadowsword (IA) (3rd Edition - Catachan)" hidden="false" collective="false" import="true" targetId="3e0-5e44-508d-e6b7-6cb3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e3-eb30-151b-cb57-af2a" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e3-eb30-151b-cb57-af2a" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
         <categoryLink id="3e3-fc79-f13a-60aa-c6fd" name="Catachan" hidden="false" targetId="3e0-d79c-fe5a-5220-47df" primary="false" />
       </categoryLinks>
       <modifiers>
@@ -37425,7 +37425,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink id="3e3-060e-7983-bccf-1070" name="Stormsword (IA) (3rd Edition - Catachan)" hidden="false" collective="false" import="true" targetId="3e0-05a8-f26f-828b-b9ec" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e3-d3c3-c16d-4dd4-3cc6" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e3-d3c3-c16d-4dd4-3cc6" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
         <categoryLink id="3e3-93d7-1591-ebee-f4e5" name="Catachan" hidden="false" targetId="3e0-d79c-fe5a-5220-47df" primary="false" />
       </categoryLinks>
       <modifiers>
@@ -37805,42 +37805,42 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
     </entryLink>
     <entryLink name="Baneblade (5th Edition)" id="5e4-153f-d458-3027-effe" hidden="false" import="true" targetId="5e4-dded-2c7b-b274-21de" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-1f84-f11d-ae12-7320" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-1f84-f11d-ae12-7320" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Hellhammer (5th Edition)" id="5e4-92c4-3a01-7a4b-2d84" hidden="false" import="true" targetId="5e4-a7b4-ab1b-460d-1462" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-2845-63fd-0f6b-2db7" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-2845-63fd-0f6b-2db7" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Stormlord (5th Edition)" id="5e4-bf9c-0cb3-c3e9-032e" hidden="false" import="true" targetId="5e4-49ac-5b0b-e6e7-898e" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-90bf-7373-4de6-1d3e" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-90bf-7373-4de6-1d3e" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Banehammer (5th Edition)" id="5e4-ed7e-2acf-a854-d5d1" hidden="false" import="true" targetId="5e4-83fe-ebc3-74fb-fb12" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-0b6f-30a9-48d4-211a" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-0b6f-30a9-48d4-211a" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Banesword (5th Edition)" id="5e4-f544-8705-789b-2eb8" hidden="false" import="true" targetId="5e4-5384-55a5-29ea-625f" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-ead8-3cad-40fc-9d52" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-ead8-3cad-40fc-9d52" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Doomhammer (5th Edition)" id="5e4-2674-7beb-a73e-96eb" hidden="false" import="true" targetId="5e4-5b2c-1fca-432a-2695" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-18fe-c4f4-d2b6-ae74" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-18fe-c4f4-d2b6-ae74" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Shadowsword (5th Edition)" id="5e4-144d-b16c-ee30-573a" hidden="false" import="true" targetId="5e4-5e28-dd39-2b56-9bf5" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-3d7a-51dd-8c97-be3f" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-3d7a-51dd-8c97-be3f" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Stormsword (5th Edition)" id="5e4-15eb-e2f5-5632-745c" hidden="false" import="true" targetId="5e4-296c-978b-a41e-1067" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e4-a11f-2485-8094-fa4e" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e4-a11f-2485-8094-fa4e" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Vendetta Gunship Squadron (5th Edition)" id="5e4-e0aa-3821-ffd9-3eef" hidden="false" import="true" targetId="5e4-a01b-097a-2a17-45b1" type="selectionEntry">
@@ -37988,6 +37988,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
         <categoryLink id="comb-force-imperial-guard-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
         <categoryLink id="comb-force-imperial-guard-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
         <categoryLink id="comb-force-imperial-guard-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-guard-comb-3e-6b90-dc9c-1a49-3fdc" name="slot" targetId="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" primary="false" />
         <categoryLink id="comb-force-imperial-guard-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
         <categoryLink id="comb-force-imperial-guard-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
         <categoryLink id="comb-force-imperial-guard-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
@@ -38002,6 +38003,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
         <categoryLink id="comb-force-imperial-guard-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
         <categoryLink id="comb-force-imperial-guard-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
         <categoryLink id="comb-force-imperial-guard-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-imperial-guard-comb-5e-5968-f35e-18fd-612b" name="slot" targetId="comb-5e-5968-f35e-18fd-612b" hidden="false" primary="false" />
         <categoryLink id="comb-force-imperial-guard-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
         <categoryLink id="comb-force-imperial-guard-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>

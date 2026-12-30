@@ -4974,7 +4974,7 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
     <entryLink id="3e0-6b2d-c85d-0e4b-4eb2" name="Cobra (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-8b22-5a58-01b5-dab3" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3e0-4395-9645-f2dd-182b" name="Iyanden" hidden="false" targetId="3eL1-5271-ffb6-46ff-8c2e" primary="false" />
-        <categoryLink id="3e0-f0fa-035d-5c2c-4c22" name="New CategoryLink" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-f0fa-035d-5c2c-4c22" name="New CategoryLink" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
     <entryLink id="3e0-0d5c-35c2-c01b-24cd" name="Dark Reapers (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-5fe4-0c62-cde4-77c4" type="selectionEntry">
@@ -5064,7 +5064,7 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
     <entryLink id="3e0-a3e4-b129-970f-5ade" name="Scorpion (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-d431-bb95-c1e1-fe66" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3e0-ec50-a731-5ae0-0c15" name="Iyanden" hidden="false" targetId="3eL1-5271-ffb6-46ff-8c2e" primary="false" />
-        <categoryLink id="3e0-a647-4987-f1c9-8909" name="New CategoryLink" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-a647-4987-f1c9-8909" name="New CategoryLink" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
     <entryLink id="3e0-b3e9-67c9-8925-a889" name="Shining Spears (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-ac77-965d-6973-5c3a" type="selectionEntry">
@@ -5094,13 +5094,13 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
     <entryLink id="3e0-abbb-0a76-a079-879f" name="Vampire Hunter (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-3e81-6444-edc0-185d" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3e0-dbdf-09cb-cb9e-779b" name="Iyanden" hidden="false" targetId="3eL1-5271-ffb6-46ff-8c2e" primary="false" />
-        <categoryLink id="3e0-ea4e-880d-fb61-ff3f" name="New CategoryLink" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-ea4e-880d-fb61-ff3f" name="New CategoryLink" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
     <entryLink id="3e0-e108-d961-8ffa-b8a9" name="Vampire Raider (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-15be-6f70-5785-eec5" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3e0-ef26-ea7c-8d7a-c565" name="Iyanden" hidden="false" targetId="3eL1-5271-ffb6-46ff-8c2e" primary="false" />
-        <categoryLink id="3e0-ae12-129d-7491-bd20" name="New CategoryLink" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-ae12-129d-7491-bd20" name="New CategoryLink" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
     <entryLink id="3e0-2bd9-f5ff-3622-a462" name="Void Dragon Phoenix (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-cb1a-bfbb-b7a1-4d76" type="selectionEntry">
@@ -5360,7 +5360,7 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
     </entryLink>
     <entryLink name="Cobra (IA) (3rd Edition)" id="3eL1-67e5-79dc-b9fc-83e7" collective="false" hidden="true" import="true" targetId="3eL1-8b22-5a58-01b5-dab3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL1-f35e-ae89-a196-f9dd" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL1-f35e-ae89-a196-f9dd" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Nightwing (IA) (3rd Edition)" id="3eL1-e679-533d-7333-3f00" collective="false" hidden="true" import="true" targetId="3eL1-4071-07cc-a2b7-d555" type="selectionEntry">
@@ -5370,17 +5370,17 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
     </entryLink>
     <entryLink name="Scorpion (IA) (3rd Edition)" id="3eL1-05c5-8c67-c102-8bb7" collective="false" hidden="true" import="true" targetId="3eL1-d431-bb95-c1e1-fe66" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL1-d7a2-011a-1769-92d4" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL1-d7a2-011a-1769-92d4" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Vampire Raider (IA) (3rd Edition)" id="3eL1-452c-049f-d267-fe25" collective="false" hidden="true" import="true" targetId="3eL1-15be-6f70-5785-eec5" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL1-e0e6-b791-c437-6b28" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL1-e0e6-b791-c437-6b28" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Vampire Hunter (IA) (3rd Edition)" id="3eL1-494d-76a0-633c-0b70" collective="false" hidden="true" import="true" targetId="3eL1-3e81-6444-edc0-185d" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3eL1-b757-89eb-2b05-209a" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3eL1-b757-89eb-2b05-209a" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Phoenix (IA) (3rd Edition)" id="3eL1-16e2-78d3-4aea-df6c" collective="false" hidden="true" import="true" targetId="3eL1-66f2-0ddd-90f0-daf5" type="selectionEntry">
@@ -5706,7 +5706,7 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
     <entryLink id="3eL2-5417-d1a1-aac8-ad3f" name="Scorpion (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-d431-bb95-c1e1-fe66" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-1f36-0c14-3fdf-c126" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
-        <categoryLink id="3eL2-4527-2aa3-da3e-b924" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL2-4527-2aa3-da3e-b924" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
     <entryLink id="3eL2-0250-de42-9216-3411" name="Shining Spears (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-ac77-965d-6973-5c3a" type="selectionEntry">
@@ -5808,13 +5808,13 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
     <entryLink id="3eL2-13c0-064a-81b4-e6fa" name="Vampire Hunter (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-3e81-6444-edc0-185d" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-83e1-6c69-346a-7df0" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
-        <categoryLink id="3eL2-6671-ac4b-baa6-4eb4" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL2-6671-ac4b-baa6-4eb4" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
     <entryLink id="3eL2-5ad7-4cf1-275f-db5a" name="Vampire Raider (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-15be-6f70-5785-eec5" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL2-bad1-745e-12e9-970d" name="Ulthwe" hidden="false" targetId="3eL1-2585-cdc1-80b7-c393" primary="false" />
-        <categoryLink id="3eL2-9d94-7260-7348-1962" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL2-9d94-7260-7348-1962" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
     <entryLink id="3eL2-fa0d-e626-64df-4e1a" name="Void Dragon Phoenix (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-cb1a-bfbb-b7a1-4d76" type="selectionEntry">
@@ -6204,6 +6204,7 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
         <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
         <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-3e-6b90-dc9c-1a49-3fdc" name="slot" targetId="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" primary="false" />
         <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
         <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
         <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
@@ -6218,6 +6219,7 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
         <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
         <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
         <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-5e-5968-f35e-18fd-612b" name="slot" targetId="comb-5e-5968-f35e-18fd-612b" hidden="false" primary="false" />
         <categoryLink id="comb-force-iyanden-ghost-warriors-2000-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
         <categoryLink id="comb-force-iyanden-ghost-warriors-2000-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>

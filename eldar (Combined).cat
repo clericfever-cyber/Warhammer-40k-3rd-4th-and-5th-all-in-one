@@ -14943,7 +14943,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
     </selectionEntry>
     <selectionEntry name="Revenant Titan (5th Edition)" id="5e2-9391-5d20-3140-54fa" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e2-c653-e21d-168a-50dc" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e2-c653-e21d-168a-50dc" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="800" />
@@ -15014,7 +15014,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
     </selectionEntry>
     <selectionEntry name="Nightwing Interceptor (5th Edition)" id="5e2-822d-3cd5-d924-ef19" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e2-6eb9-a0c4-7a22-5885" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e2-6eb9-a0c4-7a22-5885" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="285" />
@@ -15231,7 +15231,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
     </entryLink>
     <entryLink name="Cobra (IA) (3rd Edition)" id="3e0-67e5-79dc-b9fc-83e7" collective="false" hidden="false" import="true" targetId="3e0-8b22-5a58-01b5-dab3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e0-f35e-ae89-a196-f9dd" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e0-f35e-ae89-a196-f9dd" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Nightwing (IA) (3rd Edition)" id="3e0-e679-533d-7333-3f00" collective="false" hidden="false" import="true" targetId="3e0-4071-07cc-a2b7-d555" type="selectionEntry">
@@ -15241,17 +15241,17 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
     </entryLink>
     <entryLink name="Scorpion (IA) (3rd Edition)" id="3e0-05c5-8c67-c102-8bb7" collective="false" hidden="false" import="true" targetId="3e0-d431-bb95-c1e1-fe66" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e0-d7a2-011a-1769-92d4" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e0-d7a2-011a-1769-92d4" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Vampire Raider (IA) (3rd Edition)" id="3e0-452c-049f-d267-fe25" collective="false" hidden="false" import="true" targetId="3e0-15be-6f70-5785-eec5" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e0-e0e6-b791-c437-6b28" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e0-e0e6-b791-c437-6b28" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Vampire Hunter (IA) (3rd Edition)" id="3e0-494d-76a0-633c-0b70" collective="false" hidden="false" import="true" targetId="3e0-3e81-6444-edc0-185d" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e0-b757-89eb-2b05-209a" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e0-b757-89eb-2b05-209a" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </entryLink>
     <entryLink name="Phoenix (IA) (3rd Edition)" id="3e0-16e2-78d3-4aea-df6c" collective="false" hidden="false" import="true" targetId="3e0-66f2-0ddd-90f0-daf5" type="selectionEntry">
@@ -15891,7 +15891,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
     <entryLink id="3eL3-5417-d1a1-aac8-ad3f" name="Scorpion (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-d431-bb95-c1e1-fe66" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL3-1f36-0c14-3fdf-c126" name="Ulthwe" hidden="false" targetId="3e0-2585-cdc1-80b7-c393" primary="false" />
-        <categoryLink id="3eL3-4527-2aa3-da3e-b924" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL3-4527-2aa3-da3e-b924" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
     <entryLink id="3eL3-0250-de42-9216-3411" name="Shining Spears (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-ac77-965d-6973-5c3a" type="selectionEntry">
@@ -15993,13 +15993,13 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
     <entryLink id="3eL3-13c0-064a-81b4-e6fa" name="Vampire Hunter (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-3e81-6444-edc0-185d" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL3-83e1-6c69-346a-7df0" name="Ulthwe" hidden="false" targetId="3e0-2585-cdc1-80b7-c393" primary="false" />
-        <categoryLink id="3eL3-6671-ac4b-baa6-4eb4" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL3-6671-ac4b-baa6-4eb4" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
     <entryLink id="3eL3-5ad7-4cf1-275f-db5a" name="Vampire Raider (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-15be-6f70-5785-eec5" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL3-bad1-745e-12e9-970d" name="Ulthwe" hidden="false" targetId="3e0-2585-cdc1-80b7-c393" primary="false" />
-        <categoryLink id="3eL3-9d94-7260-7348-1962" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL3-9d94-7260-7348-1962" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
     <entryLink id="3eL3-fa0d-e626-64df-4e1a" name="Void Dragon Phoenix (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-cb1a-bfbb-b7a1-4d76" type="selectionEntry">
@@ -16390,6 +16390,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
         <categoryLink id="comb-force-eldar-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
         <categoryLink id="comb-force-eldar-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
         <categoryLink id="comb-force-eldar-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-eldar-comb-3e-6b90-dc9c-1a49-3fdc" name="slot" targetId="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" primary="false" />
         <categoryLink id="comb-force-eldar-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
         <categoryLink id="comb-force-eldar-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
         <categoryLink id="comb-force-eldar-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
@@ -16404,6 +16405,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
         <categoryLink id="comb-force-eldar-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
         <categoryLink id="comb-force-eldar-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
         <categoryLink id="comb-force-eldar-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-eldar-comb-5e-5968-f35e-18fd-612b" name="slot" targetId="comb-5e-5968-f35e-18fd-612b" hidden="false" primary="false" />
         <categoryLink id="comb-force-eldar-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
         <categoryLink id="comb-force-eldar-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
