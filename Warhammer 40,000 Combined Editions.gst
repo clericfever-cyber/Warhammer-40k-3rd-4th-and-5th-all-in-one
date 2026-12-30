@@ -23,7 +23,7 @@
     <categoryEntry name="Walkers" id="8f6c-e0de-fded-2875" hidden="false" />
     <categoryEntry name="No Force Org (3rd Edition)" id="comb-3e-be45-5314-4388-5bfd" hidden="false" />
     <categoryEntry name="Psyker" id="3cb1-645b-8bbb-3d49" hidden="false" />
-    <categoryEntry name="Super-Heavy" id="6b90-dc9c-1a49-3fdc" hidden="false" />
+    <categoryEntry name="Super-Heavy (3rd Edition)" id="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" />
     <categoryEntry name="Space Wolf" id="9bbd-df2b-520d-778d" hidden="false" />
     <categoryEntry name="DW Special Weapon User" id="7257-1919-a6a4-e5b2" hidden="true" />
     <categoryEntry name="HQ (4th Edition)" id="comb-4e-0d45-9523-cfd8-4efd" hidden="false" />
@@ -47,7 +47,7 @@
     <categoryEntry name="Heavy Support (5th Edition)" id="comb-5e-9260-7d57-be5c-bd52" hidden="false" />
     <categoryEntry name="Dedicated Transport (5th Edition)" id="comb-5e-168b-a772-94f7-83f5" hidden="false" />
     <categoryEntry name="Unique" id="1f0d-7d41-7ef9-ce4a" hidden="false" />
-    <categoryEntry name="Apocalypse" id="5968-f35e-18fd-612b" hidden="false" />
+    <categoryEntry name="Apocalypse (5th Edition)" id="comb-5e-5968-f35e-18fd-612b" hidden="false" />
     <categoryEntry name="Homebrew" id="df0c-6e22-d859-7f22" hidden="false" />
     <categoryEntry name="Forgeworld" id="1d90-693c-460a-0301" hidden="false" />
     <categoryEntry name="Configuration (5th Edition)" id="comb-5e-525f-0a42-3f5c-5613" hidden="false" />
@@ -10529,7 +10529,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
             </modifier>
           </modifiers>
         </categoryLink>
-        <categoryLink name="Super-Heavy" id="comb-3e-949f-fced-04a6-c467-6396-e5a7-b57a-66e4" hidden="false" primary="false" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="comb-3e-949f-fced-04a6-c467-6396-e5a7-b57a-66e4" hidden="false" primary="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </forceEntry>
     <forceEntry name="9-Unrestricted (3rd Edition)" id="comb-3e-8b56-2596-2bfa-9f1b" hidden="true">
@@ -10544,7 +10544,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <categoryLink name="Troops" id="comb-3e-8b56-2596-2bfa-9f1b-edaf-2b40-06c9-15ac" hidden="false" primary="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Fast Attack" id="comb-3e-8b56-2596-2bfa-9f1b-7e36-fb64-6321-6a2f" hidden="false" primary="false" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Heavy Support" id="comb-3e-8b56-2596-2bfa-9f1b-ab1f-e078-11fb-c46f" hidden="false" primary="false" targetId="comb-3e-aacb-8a81-62c0-3db8" />
-        <categoryLink name="Super-Heavy" id="comb-3e-8b56-2596-2bfa-9f1b-6dfb-7f6b-7c09-7e91" hidden="false" primary="false" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="comb-3e-8b56-2596-2bfa-9f1b-6dfb-7f6b-7c09-7e91" hidden="false" primary="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
     </forceEntry>
     <forceEntry name="3A-Battle Attacker (3rd Edition)" id="comb-3e-3f32-74fc-e29a-38e3" hidden="true">
@@ -11945,7 +11945,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
         <categoryLink name="Dedicated Transport" id="comb-5e-94f3-b37b-35c0-f66d-0746-293e-1ad3-e420" hidden="false" targetId="comb-5e-168b-a772-94f7-83f5" />
         <categoryLink name="Unique" id="comb-5e-94f3-b37b-35c0-f66d-8d64-1a3e-bef0-7218" hidden="false" targetId="1f0d-7d41-7ef9-ce4a" />
         <categoryLink name="Configuration" id="comb-5e-94f3-b37b-35c0-f66d-b6cf-af43-baa4-dec7" hidden="false" targetId="comb-5e-525f-0a42-3f5c-5613" />
-        <categoryLink name="Apocalypse" id="comb-5e-94f3-b37b-35c0-f66d-6881-e058-caaa-afbe" hidden="false" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="comb-5e-94f3-b37b-35c0-f66d-6881-e058-caaa-afbe" hidden="false" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
     </forceEntry>
   </forceEntries>

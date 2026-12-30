@@ -1339,7 +1339,7 @@ Additionally, any Tau unit joined by Aun'shi gain +1 I and +1 A in close combat 
     </selectionEntry>
     <selectionEntry name="Tiger Shark (IA) (3rd Edition)" id="3e0-3335-09bc-e144-dc02" collective="false" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e0-c9f1-dda5-b60c-7b8f" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e0-c9f1-dda5-b60c-7b8f" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="353" />
@@ -1773,7 +1773,7 @@ Armor 12-12-12: 10+40+30 = 80
 Normal: 20
 Structure Points: 100</comment>
       <categoryLinks>
-        <categoryLink name="Super-Heavy" id="3e0-ee1e-34e8-9420-4668" hidden="false" primary="true" targetId="6b90-dc9c-1a49-3fdc" />
+        <categoryLink name="Super-Heavy" id="3e0-ee1e-34e8-9420-4668" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="200" />
@@ -14306,7 +14306,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
     </selectionEntry>
     <selectionEntry name="Barracuda Air Superiority Fighter (5th Edition)" id="5e2-135f-21df-df6d-e515" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e2-0fca-a210-0d72-c272" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e2-0fca-a210-0d72-c272" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="220" />
@@ -14344,7 +14344,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
     </selectionEntry>
     <selectionEntry name="Great Knarloc Pack (5th Edition)" id="5e2-2e5c-108a-72a1-e931" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e2-a296-96cf-0c96-c02a" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e2-a296-96cf-0c96-c02a" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup name="Pack" id="5e2-73bf-1633-7708-599a" hidden="false">
@@ -14598,6 +14598,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         <categoryLink id="comb-force-tau-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
         <categoryLink id="comb-force-tau-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
         <categoryLink id="comb-force-tau-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-3e-6b90-dc9c-1a49-3fdc" name="slot" targetId="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" primary="false" />
         <categoryLink id="comb-force-tau-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
         <categoryLink id="comb-force-tau-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
         <categoryLink id="comb-force-tau-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
@@ -14612,6 +14613,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         <categoryLink id="comb-force-tau-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
         <categoryLink id="comb-force-tau-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
         <categoryLink id="comb-force-tau-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-tau-comb-5e-5968-f35e-18fd-612b" name="slot" targetId="comb-5e-5968-f35e-18fd-612b" hidden="false" primary="false" />
         <categoryLink id="comb-force-tau-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
         <categoryLink id="comb-force-tau-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
