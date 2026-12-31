@@ -32,7 +32,8 @@ PTS = "4deb-313d-6685-f48b"
 
 FOC = {"HQ", "Elites", "Troops", "Fast Attack", "Heavy Support", "Dedicated Transport",
        "Independent Character", "Character", "Configuration", "Force Customization",
-       "No Force Org", "No Force Org Slot", "Additional Units"}
+       "No Force Org", "No Force Org Slot", "Additional Units",
+       "Apocalypse", "Super-Heavy"}
 
 # (key, label, repo dir, gst path) - 5e resolved at runtime
 EDS = {
@@ -116,7 +117,7 @@ def build_gst():
     shared_entries = ET.SubElement(gst, f"{{{G}}}sharedSelectionEntries")
     shared_groups = ET.SubElement(gst, f"{{{G}}}sharedSelectionEntryGroups")
     shared_ig = ET.SubElement(gst, f"{{{G}}}sharedInfoGroups")
-    catmap, costmap, gstremap, forcemap = {}, {}, {}, {}
+    catmap, costmap, gstremap, forcemap, catname, foc_by_name = {}, {}, {}, {}, {}, {}
     tag_ids = {}
     seen_ids = set()
     forces_dst = ET.SubElement(gst, f"{{{G}}}forceEntries")
@@ -135,6 +136,8 @@ def build_gst():
         r = parse(gstpath)
         costmap[ed] = {}
         catmap[ed] = {}
+        catname[ed] = {}
+        foc_by_name[ed] = {}
         for e in r.iter():
             t = L(e.tag)
             if t == "costType":
@@ -151,6 +154,9 @@ def build_gst():
                             d.set("id", f"{new}-{d.get('id')}")
                     cat_entries.append(ce)
                     catmap[ed][e.get("id")] = new
+                    canon = "IC" if name in ("Independent Character", "Character") else name
+                    catname[ed][e.get("id")] = canon
+                    foc_by_name[ed][canon] = new
                 else:
                     if name not in tag_ids:
                         ce = copy.deepcopy(e)
@@ -180,6 +186,9 @@ def build_gst():
                 forcemap[ed][old] = new
                 ce.set("id", new)
                 ce.set("name", (ce.get("name") or "Force") + f" ({label})")
+                # single-edition mission forces would trap rosters in one
+                # edition's FOC; keep them only as hidden id anchors
+                ce.set("hidden", "true")
                 for d in ce.iter():
                     if d is not ce and d.get("id"):
                         d.set("id", f"{new}-{d.get('id')}")
@@ -191,8 +200,9 @@ def build_gst():
     # 5E data models Independent Character as a rule, not a slot; synthesize one
     ET.SubElement(cat_entries, f"{{{G}}}categoryEntry",
                   {"id": "comb-5e-ic", "name": "Independent Character (5th Edition)", "hidden": "false"})
+    foc_by_name.setdefault("5e", {})["IC"] = "comb-5e-ic"
     GST_KEPT.update(all_ids(gst))
-    return gst, catmap, costmap, gstremap, forcemap
+    return gst, catmap, costmap, gstremap, forcemap, catname, foc_by_name
 
 
 # ---- faction merge ----------------------------------------------------------
@@ -219,8 +229,11 @@ def label_for(path, ed):
     return EDS[ed][0] if ed in EDS else resolve_5e()[0]
 
 
-def merge_faction(fam, sources, gstmaps, outdir):
-    catmap, costmap, gstremap, forcemap = gstmaps
+def merge_faction(fam, sources, gstmaps, outdir, host=None):
+    catmap, costmap, gstremap, forcemap, catname, foc_by_name = gstmaps
+    hostlabel = (EDS[host][0] if host in EDS else resolve_5e()[0]) if host else None
+    root_id = f"comb-{fam}-{host}" if host else f"comb-{fam}"
+    root_name = (fam.replace("-", " ").title() + f" ({hostlabel})") if host else fam.replace("-", " ").title() + " (Combined Editions)"
     parsed = []
     for ed, path, short in sources:
         parsed.append({"ed": ed, "path": path, "short": short, "root": parse(path),
@@ -257,6 +270,10 @@ def merge_faction(fam, sources, gstmaps, outdir):
     faction_map = {}
     for m in idmaps.values():
         faction_map.update(m)
+    ed_counts = {}
+    for s in parsed:
+        if not s.get("lib"):
+            ed_counts[s["label"]] = ed_counts.get(s["label"], 0) + 1
     name_counts = {}
     for s in parsed:
         if s.get("lib"):
@@ -293,7 +310,7 @@ def merge_faction(fam, sources, gstmaps, outdir):
         # force-instance checks against a source catalogue become checks
         # against the merged catalogue itself
         if v in root_ids:
-            return f"comb-{fam}"
+            return root_id
         if v in idmaps[s["path"]]:
             return idmaps[s["path"]][v]
         if v in faction_map:
@@ -339,7 +356,7 @@ def merge_faction(fam, sources, gstmaps, outdir):
                           {"id": f"ic5e-{s['tag']}-{key}", "name": "Independent Character",
                            "targetId": "comb-5e-ic", "hidden": "false", "primary": "false"})
 
-    root = ET.Element(q("catalogue"), {"id": f"comb-{fam}", "name": fam.replace("-", " ").title() + " (Combined Editions)",
+    root = ET.Element(q("catalogue"), {"id": root_id, "name": root_name,
                                        "revision": "1", "battleScribeVersion": "2.03",
                                        "gameSystemId": COMB_GST_ID, "author": "homebrew combined-editions generator"})
     containers = {}
@@ -353,6 +370,32 @@ def merge_faction(fam, sources, gstmaps, outdir):
     root_profiles = ET.SubElement(root, q("profiles"))
     root_ig = ET.SubElement(root, q("infoGroups"))
     forces = ET.SubElement(root, q("forceEntries"))
+
+    def add_all_slots(fe):
+        cl = fe.find(q("categoryLinks"))
+        if cl is None:
+            cl = ET.SubElement(fe, q("categoryLinks"))
+        have = {c.get("targetId") for c in cl}
+        for ed, m in catmap.items():
+            for orig, new in m.items():
+                if new.startswith("comb-") and new not in have:
+                    ET.SubElement(cl, q("categoryLink"), {"id": f"{fe.get('id')}-{new}", "name": "slot",
+                                                          "targetId": new, "hidden": "false", "primary": "false"})
+                    have.add(new)
+        if "comb-5e-ic" not in have:
+            ET.SubElement(cl, q("categoryLink"), {"id": f"{fe.get('id')}-ic5e", "name": "slot",
+                                                  "targetId": "comb-5e-ic", "hidden": "false", "primary": "false"})
+
+    if host:
+        # host-edition force: this edition's formation rules; unit pool is cross-edition
+        hf = ET.SubElement(forces, q("forceEntry"), {"id": f"comb-force-{fam}-{host}", "name": f"{hostlabel} Force"})
+        hcl = ET.SubElement(hf, q("categoryLinks"))
+        for name, cid in foc_by_name[host].items():
+            ET.SubElement(hcl, q("categoryLink"), {"id": f"hf-{fam}-{host}-{cid}", "name": "slot",
+                                                   "targetId": cid, "hidden": "false", "primary": "false"})
+    else:
+        cf = ET.SubElement(forces, q("forceEntry"), {"id": f"comb-force-{fam}", "name": "Combined Force (all editions)"})
+        add_all_slots(cf)
     for s in parsed:
         r = s["root"]
         for cont in containers:
@@ -420,17 +463,78 @@ def merge_faction(fam, sources, gstmaps, outdir):
                 e = remap_tree(copy.deepcopy(e), s)
                 b = e.get("name") or "Force"
                 e.set("name", b + suffix(s, b))
+                if host:
+                    e.set("hidden", "true")
+                else:
+                    add_all_slots(e)
                 forces.append(e)
-    # combined force exposing every edition's slots
-    cf = ET.SubElement(forces, q("forceEntry"), {"id": f"comb-force-{fam}", "name": "Combined Force (all editions)"})
-    cats = ET.SubElement(cf, q("categoryLinks"))
-    for ed, m in catmap.items():
-        for orig, new in m.items():
-            if new.startswith("comb-"):
-                ET.SubElement(cats, q("categoryLink"), {"id": f"cf-{fam}-{new}", "name": "slot",
-                                                        "targetId": new, "hidden": "false", "primary": "false"})
-    ET.SubElement(cats, q("categoryLink"), {"id": f"cf-{fam}-ic5e", "name": "slot",
-                                            "targetId": "comb-5e-ic", "hidden": "false", "primary": "false"})
+    # label nested unit choices (e.g. Priest inside Allied Contingents) too
+    ent_by_id = {e.get("id"): e for e in root.iter(q("selectionEntry"))}
+    tag_src = {s["tag"]: s for s in parsed}
+
+    def src_of(i):
+        for t, s in tag_src.items():
+            if (i or "").startswith(t + "-"):
+                return s
+        return None
+
+    def lab(s):
+        if s.get("lib") or s["short"] == "lib":
+            return f" ({s['label']})"
+        return f" ({s['label']} - {s['short']})" if ed_counts.get(s["label"], 1) > 1 else f" ({s['label']})"
+
+    rootids = {}
+    for s in parsed:
+        ids = set()
+        se = s["root"].find(q("selectionEntries"))
+        if se is not None:
+            ids |= {e.get("id") for e in se if e.get("type") in ("unit", "model")}
+        elc = s["root"].find(q("entryLinks"))
+        if elc is not None:
+            ids |= {e.get("targetId") for e in elc}
+        rootids[s["path"]] = {idmaps[s["path"]].get(i, i) for i in ids}
+    lab_re = re.compile(r"Edition(\)| -)")
+    for d in list(root.iter()):
+        n = d.get("name") or ""
+        if lab_re.search(n):
+            continue
+        s = src_of(d.get("id"))
+        if s is None:
+            continue
+        def is_char(t):
+            if any("Character" in (c.get("name") or "") for c in t.iter(q("categoryLink"))):
+                return True
+            if any((i.get("name") or "") == "Independent Character" for i in t.iter(q("infoLink"))):
+                return True
+            tn = t.get("name") or ""
+            return any((i.get("name") or "") and ((i.get("name") in tn) or (tn in i.get("name"))) for i in t.iter(q("infoLink")))
+        if d.tag == q("entryLink"):
+            t = ent_by_id.get(d.get("targetId"))
+            if t is None:
+                continue
+            ty = t.get("type")
+            ts = src_of(t.get("id")) or s
+            if ty == "unit" or (ty == "model" and (t.get("id") in rootids.get(ts["path"], set()) or is_char(t))):
+                d.set("name", n + lab(s))
+        elif d.tag == q("selectionEntry"):
+            ty = d.get("type")
+            if ty == "unit" or (ty == "model" and (d.get("id") in rootids.get(s["path"], set()) or is_char(d))):
+                d.set("name", n + lab(s))
+    if host:
+        # normalize every edition's FOC categories onto the host edition's slots
+        focid_name = {}
+        for ed, m in catmap.items():
+            for orig, cid in m.items():
+                if cid.startswith("comb-"):
+                    focid_name[cid] = catname[ed][orig]
+        focid_name["comb-5e-ic"] = "IC"
+        for d in root.iter():
+            for a in ("targetId", "childId"):
+                v = d.get(a)
+                if v in focid_name:
+                    hid = foc_by_name[host].get(focid_name[v])
+                    if hid:
+                        d.set(a, hid)
     seen = set()
     for d in root.iter():
         i = d.get("id")
@@ -444,7 +548,7 @@ def merge_faction(fam, sources, gstmaps, outdir):
     os.makedirs(outdir, exist_ok=True)
     tree = ET.ElementTree(root)
     ET.indent(tree, space="  ")
-    out = os.path.join(outdir, fam + " (Combined).cat")
+    out = os.path.join(outdir, (f"{fam}-{host}" if host else fam + " (Combined)") + ".cat")
     tree.write(out, encoding="UTF-8", xml_declaration=True)
     return out
 
@@ -453,11 +557,11 @@ MAPPING = [
     ("sisters-of-battle", [("3e", "Witch Hunters (2003)", "Witch Hunters"),
                            ("3e", "Sisters of Battle (Chapter Approved 2001)", "CA2001"),
                            ("5e", "Sisters of Battle", "Sisters")]),
-    ("imperial-guard", [("3e", "Imperial Guard (1999)", "1999"),
+    ("imperial-guard-3rd-edition", [("3e", "Imperial Guard (1999)", "1999"),
                         ("3e", "Imperial Guard (2003)", "2003 / Eye of Terror"),
                         ("3e", "Cadian Shock Troops (2003)", "Cadian"),
-                        ("3e", "Catachan (2000)", "Catachan"),
-                        ("5e", "Imperial Guard", "5e")]),
+                        ("3e", "Catachan (2000)", "Catachan")]),
+    ("imperial-guard-5th-edition", [("5e", "Imperial Guard", "5e")]),
     ("space-marines", [("3e", "Space Marines (1999)", "1999"),
                        ("4e", "Space Marines (4E)", "4e"),
                        ("5e", "Space Marines", "5e")]),
@@ -508,11 +612,15 @@ def slug(name):
 
 
 def main():
-    gst, catmap, costmap, gstremap, forcemap = build_gst()
+    gst, catmap, costmap, gstremap, forcemap, catname, foc_by_name = build_gst()
     os.makedirs(OUT, exist_ok=True)
     gt = ET.ElementTree(gst)
     ET.indent(gt, space="  ")
+    # NewRecruit's parser matches the raw root tag name: the gst must use the
+    # default gameSystem namespace (no ns0: prefix), catalogues the catalogue one
+    ET.register_namespace("", G)
     gt.write(os.path.join(OUT, "Warhammer 40,000 Combined Editions.gst"), encoding="UTF-8", xml_declaration=True)
+    ET.register_namespace("", C)
     used = set()
     families = list(MAPPING)
     for fam, specs in families:
@@ -535,8 +643,9 @@ def main():
                 sources.append((ed, f, short))
         if not sources:
             continue
-        out = merge_faction(fam, sources, (catmap, costmap, gstremap, forcemap), OUT)
-        print("wrote", os.path.basename(out))
+        for host in dict.fromkeys(ed for ed, _, _ in sources):
+            out = merge_faction(fam, sources, (catmap, costmap, gstremap, forcemap, catname, foc_by_name), OUT, host=host)
+            print("wrote", os.path.basename(out))
 
 
 if __name__ == "__main__":
