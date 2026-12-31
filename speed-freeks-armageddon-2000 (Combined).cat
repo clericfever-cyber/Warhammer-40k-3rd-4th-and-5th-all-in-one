@@ -4546,7 +4546,7 @@
         <infoLink id="3eL1-2410-e412-b415-844f" name="Battle Fortress" hidden="false" targetId="3eL1-9388-8c78-ce61-689c" type="profile" />
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="3eL1-7390-7e76-6d15-df61" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL1-7390-7e76-6d15-df61" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="3eL1-09a6-d50c-c027-6098" name="Bolt-on Big Shootas" hidden="false" collective="false" import="true" type="upgrade" sortIndex="2">
@@ -5326,7 +5326,7 @@ Supa Gatler = 35 * 150% = 85pt</comment>
         </infoLink>
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="3eL1-85e4-09e2-4570-2865" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL1-85e4-09e2-4570-2865" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="3eL1-9c92-0858-4422-f488" name="Mega-Choppa" hidden="false" collective="false" import="true" type="upgrade">
@@ -5421,7 +5421,7 @@ Gatling Mega-Big Shoota: 15+300% = 60</comment>
         <infoLink id="3eL1-a86e-2d4d-7925-ef34" name="Skorcha" hidden="false" targetId="a162-3683-bca7-8f2c" type="profile" />
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="3eL1-cff2-a25e-90f7-f934" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL1-cff2-a25e-90f7-f934" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="460" />
@@ -5499,7 +5499,7 @@ Kustom Mega Cannon: 20+150%+100%=70
         <infoLink id="3eL1-2577-c8dd-a2d8-404a" name="Kustom Mega-Blasta" hidden="false" targetId="3eL1-530b-6616-a80d-8699" type="profile" />
       </infoLinks>
       <categoryLinks>
-        <categoryLink id="3eL1-b316-710c-544f-c9e1" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL1-b316-710c-544f-c9e1" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="475" />
@@ -8157,12 +8157,12 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
     </entryLink>
     <entryLink import="true" name="Gorkanaut (Homebrew) (3rd Edition)" hidden="true" id="3eL1-427d-8895-1670-f46a" type="selectionEntry" targetId="3eL1-36cb-7dec-78c6-c34a">
       <categoryLinks>
-        <categoryLink targetId="6b90-dc9c-1a49-3fdc" id="3eL1-6931-01f5-700b-a229" primary="true" name="Super-Heavy" />
+        <categoryLink targetId="comb-3e-6b90-dc9c-1a49-3fdc" id="3eL1-6931-01f5-700b-a229" primary="true" name="Super-Heavy" />
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Morkanaut (Homebrew) (3rd Edition)" hidden="true" id="3eL1-f9c1-11cf-60a9-80a2" type="selectionEntry" targetId="3eL1-7783-a4ed-6c10-41e5">
       <categoryLinks>
-        <categoryLink targetId="6b90-dc9c-1a49-3fdc" id="3eL1-eb3f-b549-59d4-86d4" primary="true" name="Super-Heavy" />
+        <categoryLink targetId="comb-3e-6b90-dc9c-1a49-3fdc" id="3eL1-eb3f-b549-59d4-86d4" primary="true" name="Super-Heavy" />
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Big Squiggoth (IA) (3rd Edition)" hidden="true" id="3eL1-e6d7-16d9-3664-d40b" type="selectionEntry" targetId="3eL1-4fb4-db5f-551f-a05d">
@@ -8197,6 +8197,7 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
         <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
         <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-3e-6b90-dc9c-1a49-3fdc" name="slot" targetId="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" primary="false" />
         <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
         <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
         <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
@@ -8211,6 +8212,7 @@ Hits against the Gretchin krew are resolved as normal, Gunz count as vehicle wit
         <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
         <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
         <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-5968-f35e-18fd-612b" name="slot" targetId="comb-5e-5968-f35e-18fd-612b" hidden="false" primary="false" />
         <categoryLink id="comb-force-speed-freeks-armageddon-2000-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
         <categoryLink id="comb-force-speed-freeks-armageddon-2000-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>

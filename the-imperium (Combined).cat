@@ -138,7 +138,7 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
   <selectionEntries>
     <selectionEntry name="Warlord Titan (5th Edition)" id="5e0-59be-57e8-eb5f-f7e7" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e0-2f1e-f946-eee6-21fc" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e0-2f1e-f946-eee6-21fc" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="2500" />
@@ -281,7 +281,7 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
     </selectionEntry>
     <selectionEntry name="Warhound Scout Titan (5th Edition)" id="5e0-c153-ca7a-2142-2e97" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e0-1d3c-4494-9655-8318" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e0-1d3c-4494-9655-8318" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="750" />
@@ -355,7 +355,7 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
     </selectionEntry>
     <selectionEntry name="Thunderbolt Fighter (5th Edition)" id="5e0-56b7-d3bf-b69c-ce2c" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e0-595b-860e-1b25-96b8" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e0-595b-860e-1b25-96b8" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="180" />
@@ -415,7 +415,7 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
     </selectionEntry>
     <selectionEntry name="Marauder Bomber (5th Edition)" id="5e0-8f5a-3e5c-20eb-3eab" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Apocalypse" id="5e0-15fd-cf16-9347-fb37" hidden="false" primary="true" targetId="5968-f35e-18fd-612b" />
+        <categoryLink name="Apocalypse" id="5e0-15fd-cf16-9347-fb37" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="400" />
@@ -497,6 +497,7 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
         <categoryLink id="comb-force-the-imperium-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
         <categoryLink id="comb-force-the-imperium-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
         <categoryLink id="comb-force-the-imperium-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-the-imperium-comb-3e-6b90-dc9c-1a49-3fdc" name="slot" targetId="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" primary="false" />
         <categoryLink id="comb-force-the-imperium-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
         <categoryLink id="comb-force-the-imperium-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
         <categoryLink id="comb-force-the-imperium-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
@@ -511,6 +512,7 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
         <categoryLink id="comb-force-the-imperium-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
         <categoryLink id="comb-force-the-imperium-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
         <categoryLink id="comb-force-the-imperium-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-the-imperium-comb-5e-5968-f35e-18fd-612b" name="slot" targetId="comb-5e-5968-f35e-18fd-612b" hidden="false" primary="false" />
         <categoryLink id="comb-force-the-imperium-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
         <categoryLink id="comb-force-the-imperium-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>

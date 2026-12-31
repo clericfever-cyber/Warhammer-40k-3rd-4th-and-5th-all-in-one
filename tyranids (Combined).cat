@@ -17012,7 +17012,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
     </entryLink>
     <entryLink name="Custom Content (5th Edition)" id="5e3-0dac-8535-ce50-f5a9" hidden="false" import="true" targetId="f04b-cec3-c568-abd9" type="selectionEntry" />
-    <entryLink id="3eL4-5a3e-ebf6-ba08-dc86" name="Hive Tyrant (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-23fb-5a5c-921c-6ebc" type="selectionEntry">
+    <entryLink id="3eL4-5a3e-ebf6-ba08-dc86" name="Hive Tyrant (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-23fb-5a5c-921c-6ebc" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="3eL4-9b77-f196-88b0-54b4" value="0">
           <conditions>
@@ -17031,7 +17031,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-b8b5-e96a-16dc-3061" name="HQ" hidden="false" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-a446-2375-210c-7a78" name="Warrior Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-2183-b5ee-51a1-f263" type="selectionEntry">
+    <entryLink id="3eL4-a446-2375-210c-7a78" name="Warrior Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-2183-b5ee-51a1-f263" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-d7d4-36ac-5cbe-0e5f" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17040,7 +17040,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-c1f9-1a52-8910-79a1" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-6063-9d53-813d-f029" name="Warrior Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-2183-b5ee-51a1-f263" type="selectionEntry">
+    <entryLink id="3eL4-6063-9d53-813d-f029" name="Warrior Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-2183-b5ee-51a1-f263" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-b67e-d8c3-395b-e524" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17049,7 +17049,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-87b2-7706-eb22-4a08" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-affb-2b8b-a2b0-4b72" name="Lictors (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-dce0-4e85-7b46-b0a5" type="selectionEntry">
+    <entryLink id="3eL4-affb-2b8b-a2b0-4b72" name="Lictors (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-dce0-4e85-7b46-b0a5" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-9515-e499-aff7-fea2" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17058,7 +17058,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-4a49-4fb5-32a0-7f81" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-6d3f-6c8b-f07a-2082" name="Hormagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
+    <entryLink id="3eL4-6d3f-6c8b-f07a-2082" name="Hormagant Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-cbd3-03b0-9555-3a05" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17067,7 +17067,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-4d8d-6f1b-67d7-1553" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-8ea3-248d-9666-7986" name="Termagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
+    <entryLink id="3eL4-8ea3-248d-9666-7986" name="Termagant Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-517e-6649-9a5b-d93a" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17076,7 +17076,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-9f7c-1b3f-f7c8-8f08" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-735c-05e2-bdd6-e3ed" name="Genestealer Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
+    <entryLink id="3eL4-735c-05e2-bdd6-e3ed" name="Genestealer Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-6669-22af-b1c6-be90" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17085,7 +17085,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-8bd9-2960-b070-6fea" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-7639-82fd-2d39-366e" name="Gargoyle Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-43f9-9623-b772-57e0" type="selectionEntry">
+    <entryLink id="3eL4-7639-82fd-2d39-366e" name="Gargoyle Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-43f9-9623-b772-57e0" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-9c9e-cb7e-2fd4-f4d8" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
       </infoLinks>
@@ -17094,7 +17094,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-e938-d942-cb05-6190" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-9e18-2590-e96f-8b64" name="Ravener (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-da56-1de7-9711-7572" type="selectionEntry">
+    <entryLink id="3eL4-9e18-2590-e96f-8b64" name="Ravener (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-da56-1de7-9711-7572" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL4-f06b-5ba4-89dd-9235" type="max" />
       </constraints>
@@ -17106,7 +17106,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-a5ee-43fe-9e95-216d" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-06de-09e7-7f7a-58f2" name="Zoanthropes (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-7869-3878-3862-1dfe" type="selectionEntry">
+    <entryLink id="3eL4-06de-09e7-7f7a-58f2" name="Zoanthropes (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-7869-3878-3862-1dfe" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL4-1b53-e1d4-7151-8164" type="max" />
       </constraints>
@@ -17118,7 +17118,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-1598-dc6a-6fd4-c9c0" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-ff52-e802-b300-a736" name="Carnifex (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-bbfd-59b7-4ca8-e5fa" type="selectionEntry">
+    <entryLink id="3eL4-ff52-e802-b300-a736" name="Carnifex (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-bbfd-59b7-4ca8-e5fa" type="selectionEntry">
       <modifiers>
         <modifier type="decrement" field="3eL4-6b6d-2d66-b8d6-d7fb" value="1">
           <repeats>
@@ -17137,7 +17137,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-d260-ece5-6596-164d" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-4734-1bc5-5a58-55e7" name="Mutable Carnifex (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-b942-c0dd-8ce7-a0a9" type="selectionEntry">
+    <entryLink id="3eL4-4734-1bc5-5a58-55e7" name="Mutable Carnifex (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-b942-c0dd-8ce7-a0a9" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditions>
@@ -17161,7 +17161,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-09f9-1004-a794-012c" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-1e68-0d05-4638-7221" name="Mutable Hive Tyrant (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-dcd8-3fc8-73e4-8b73" type="selectionEntry">
+    <entryLink id="3eL4-1e68-0d05-4638-7221" name="Mutable Hive Tyrant (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-dcd8-3fc8-73e4-8b73" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditions>
@@ -17185,7 +17185,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-6fdf-2dfb-088a-74ba" name="Seeding Swarm" hidden="false" targetId="3e0-e504-ec2b-fa1a-4ab3" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-57d9-3f22-1899-b9c4" name="Mutable Warrior Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink id="3eL4-57d9-3f22-1899-b9c4" name="Mutable Warrior Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditions>
@@ -17202,7 +17202,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
       <comment>HQ</comment>
     </entryLink>
-    <entryLink id="3eL4-871b-4275-fb1f-aa09" name="Mutable Guant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
+    <entryLink id="3eL4-871b-4275-fb1f-aa09" name="Mutable Guant Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditions>
@@ -17220,7 +17220,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       <comment>Troops</comment>
     </entryLink>
     <entryLink id="3eL4-4b46-b607-d593-5ff8" name="Custom Hive Fleet" hidden="true" collective="false" import="true" targetId="3e0-af8c-3313-5a1c-fa4e" type="selectionEntry" />
-    <entryLink id="3eL4-4f27-4f76-728a-6251" name="Genestealer Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
+    <entryLink id="3eL4-4f27-4f76-728a-6251" name="Genestealer Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-b951-92ff-2f53-e8d3" name="Ferocious" hidden="false" targetId="3e0-b131-2f3f-d5c2-700b" type="rule" />
         <infoLink id="3eL4-2006-ce0b-c673-c76f" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17230,7 +17230,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-b3d8-55aa-05c3-f986" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-e538-6068-45a4-a68a" name="Genestealer Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
+    <entryLink id="3eL4-e538-6068-45a4-a68a" name="Genestealer Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-23ce-e2e4-99d6-0d7e" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-90f9-74ec-140a-9c23" name="Without Number!" hidden="false" targetId="3e0-c933-82a4-d069-b937" type="rule" />
         <infoLink id="3eL4-3b2d-34d1-7f56-6ae5" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17240,7 +17240,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-9f40-45d4-a764-e350" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-4cf2-4250-c8ff-cda4" name="Termagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
+    <entryLink id="3eL4-4cf2-4250-c8ff-cda4" name="Termagant Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-11c0-8512-474b-e21b" name="Ferocious" hidden="false" targetId="3e0-b131-2f3f-d5c2-700b" type="rule" />
         <infoLink id="3eL4-0449-ab3e-b8c2-bb59" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17250,7 +17250,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-e9e7-ebcb-b84d-d72b" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-80b8-28a5-8eda-d343" name="Termagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
+    <entryLink id="3eL4-80b8-28a5-8eda-d343" name="Termagant Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-f92d-d366-4ca0-5f4a" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-f1b2-b545-73cc-24ff" name="Without Number!" hidden="false" targetId="3e0-c933-82a4-d069-b937" type="rule" />
         <infoLink id="3eL4-e3f4-6a60-58be-9d0e" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17260,7 +17260,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-9abc-cf45-0970-29f4" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-2c7d-0f35-8b1b-c7e3" name="Hormagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
+    <entryLink id="3eL4-2c7d-0f35-8b1b-c7e3" name="Hormagant Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-fea0-ab71-afe3-a170" name="Ferocious" hidden="false" targetId="3e0-b131-2f3f-d5c2-700b" type="rule" />
         <infoLink id="3eL4-9593-f4b5-0fda-6a54" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17270,7 +17270,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-8a3e-1982-4f70-e7cb" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL4-73fd-9627-90d6-d351" name="Hormagant Brood (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
+    <entryLink id="3eL4-73fd-9627-90d6-d351" name="Hormagant Brood (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-f4a8-7f8b-6899-61ff" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL4-4bc8-d548-9565-e5e6" name="Without Number!" hidden="false" targetId="3e0-c933-82a4-d069-b937" type="rule" />
         <infoLink id="3eL4-0fb9-e903-0d98-32d2" name="Seeding Swarm" hidden="false" targetId="3e0-c532-77f0-dae5-2872" type="rule" />
@@ -17280,7 +17280,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
         <categoryLink id="3eL4-c01d-197a-448c-7902" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Mutable Guant Brood (3rd Edition - lib)" hidden="true" id="3eL4-8ac6-a02d-15ee-d7e0" collective="false" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
+    <entryLink import="true" name="Mutable Guant Brood (3rd Edition)" hidden="true" id="3eL4-8ac6-a02d-15ee-d7e0" collective="false" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="false" field="hidden">
           <conditions>
@@ -17297,7 +17297,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
       <comment>Fast Attack</comment>
     </entryLink>
-    <entryLink import="true" name="Mutable Guant Brood (3rd Edition - lib)" hidden="true" id="3eL4-8871-fba0-e927-54cd" collective="false" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
+    <entryLink import="true" name="Mutable Guant Brood (3rd Edition)" hidden="true" id="3eL4-8871-fba0-e927-54cd" collective="false" targetId="3e0-9c27-a7dd-097f-d8e5" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="false" field="hidden">
           <conditions>
@@ -17314,7 +17314,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
       <comment>Heavy Support</comment>
     </entryLink>
-    <entryLink import="true" name="Mutable Warrior Brood (3rd Edition - lib)" hidden="true" id="3eL4-d520-98ff-785d-921b" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink import="true" name="Mutable Warrior Brood (3rd Edition)" hidden="true" id="3eL4-d520-98ff-785d-921b" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="false" field="hidden">
           <conditions>
@@ -17331,7 +17331,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
       <comment>Elite</comment>
     </entryLink>
-    <entryLink import="true" name="Mutable Warrior Brood (3rd Edition - lib)" hidden="true" id="3eL4-030b-de44-1f4e-4755" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink import="true" name="Mutable Warrior Brood (3rd Edition)" hidden="true" id="3eL4-030b-de44-1f4e-4755" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="false" field="hidden">
           <conditions>
@@ -17348,7 +17348,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </categoryLinks>
       <comment>Fast Attack</comment>
     </entryLink>
-    <entryLink import="true" name="Mutable Warrior Brood (3rd Edition - lib)" hidden="true" id="3eL4-443a-f096-d9f4-dc02" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
+    <entryLink import="true" name="Mutable Warrior Brood (3rd Edition)" hidden="true" id="3eL4-443a-f096-d9f4-dc02" collective="false" targetId="3e0-dcfb-1ac8-a2e3-d4a4" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="false" field="hidden">
           <conditions>
