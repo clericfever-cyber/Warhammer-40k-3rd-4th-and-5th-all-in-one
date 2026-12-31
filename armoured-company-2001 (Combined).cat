@@ -8648,7 +8648,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3e0-8970-fa39-435e-0527" name="Marauder (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-9867-0e73-80ab-cef6" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-b9e3-b1eb-eef7-6b4f" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-b9e3-b1eb-eef7-6b4f" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -8660,7 +8660,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3e0-c81a-5aad-0d2e-2748" name="Marauder Destroyer (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-89f3-6427-5641-04d4" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-7e76-02f1-3f53-9ce3" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-7e76-02f1-3f53-9ce3" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -8672,7 +8672,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3e0-c82e-3b4c-79f1-fa20" name="Baneblade (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-bb16-f01c-0c2c-4ac3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-d2e2-0415-f53c-84e8" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-d2e2-0415-f53c-84e8" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -8684,7 +8684,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3e0-7b17-9879-4375-f353" name="Maximillian Weisemann (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-7f91-71cf-ff50-c98b" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-a08a-9ca8-8c77-6fa3" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-a08a-9ca8-8c77-6fa3" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -8696,7 +8696,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3e0-58a0-f864-00b1-e67f" name="Shadowsword (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-5e44-508d-e6b7-6cb3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-9e75-2744-4bf7-aee7" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-9e75-2744-4bf7-aee7" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -8708,7 +8708,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3e0-2ebf-0b75-6190-b061" name="Stormsword (IA) (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-05a8-f26f-828b-b9ec" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3e0-097c-cb46-ad36-8f95" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3e0-097c-cb46-ad36-8f95" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -8932,7 +8932,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3eL1-7907-6dca-c8bc-7c4f" name="Baneblade (IA) (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL1-bb16-f01c-0c2c-4ac3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL1-ab0a-7793-5402-805f" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL1-ab0a-7793-5402-805f" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -9064,7 +9064,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3eL1-f924-90f9-bf1c-0ae1" name="Marauder (IA)" hidden="true" collective="false" import="true" targetId="3eL1-9867-0e73-80ab-cef6" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL1-305a-339c-1435-11b6" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL1-305a-339c-1435-11b6" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -9076,7 +9076,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3eL1-7aab-0ec3-8b49-ce9f" name="Marauder Destroyer (IA)" hidden="true" collective="false" import="true" targetId="3eL1-89f3-6427-5641-04d4" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL1-b9a5-a527-c87a-fd0f" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL1-b9a5-a527-c87a-fd0f" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -9088,7 +9088,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3eL1-0d48-2202-c3c5-9269" name="Shadowsword (IA)" hidden="true" collective="false" import="true" targetId="3eL1-5e44-508d-e6b7-6cb3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL1-6cf0-d91e-5d89-ba07" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL1-6cf0-d91e-5d89-ba07" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -9148,7 +9148,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3eL1-bea6-f09c-b5ff-a6ed" name="Maximillian Weisemann (IA)" hidden="true" collective="false" import="true" targetId="3eL1-7f91-71cf-ff50-c98b" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL1-420d-7257-57ef-a2e9" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL1-420d-7257-57ef-a2e9" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -9160,7 +9160,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
     </entryLink>
     <entryLink id="3eL1-09df-0166-0795-af63" name="Stormsword (IA)" hidden="true" collective="false" import="true" targetId="3eL1-05a8-f26f-828b-b9ec" type="selectionEntry">
       <categoryLinks>
-        <categoryLink id="3eL1-d0db-5931-e418-7d8a" name="Super-Heavy" hidden="false" targetId="6b90-dc9c-1a49-3fdc" primary="true" />
+        <categoryLink id="3eL1-d0db-5931-e418-7d8a" name="Super-Heavy" hidden="false" targetId="comb-3e-6b90-dc9c-1a49-3fdc" primary="true" />
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
@@ -9212,6 +9212,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <categoryLink id="comb-force-armoured-company-2001-comb-3e-18d4-c759-8e80-4eb6" name="slot" targetId="comb-3e-18d4-c759-8e80-4eb6" hidden="false" primary="false" />
         <categoryLink id="comb-force-armoured-company-2001-comb-3e-3c96-248b-affd-e504" name="slot" targetId="comb-3e-3c96-248b-affd-e504" hidden="false" primary="false" />
         <categoryLink id="comb-force-armoured-company-2001-comb-3e-be45-5314-4388-5bfd" name="slot" targetId="comb-3e-be45-5314-4388-5bfd" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-company-2001-comb-3e-6b90-dc9c-1a49-3fdc" name="slot" targetId="comb-3e-6b90-dc9c-1a49-3fdc" hidden="false" primary="false" />
         <categoryLink id="comb-force-armoured-company-2001-comb-4e-0d45-9523-cfd8-4efd" name="slot" targetId="comb-4e-0d45-9523-cfd8-4efd" hidden="false" primary="false" />
         <categoryLink id="comb-force-armoured-company-2001-comb-4e-39ab-2bcd-49d1-cfef" name="slot" targetId="comb-4e-39ab-2bcd-49d1-cfef" hidden="false" primary="false" />
         <categoryLink id="comb-force-armoured-company-2001-comb-4e-23e2-2a28-50f4-a3c1" name="slot" targetId="comb-4e-23e2-2a28-50f4-a3c1" hidden="false" primary="false" />
@@ -9226,6 +9227,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
         <categoryLink id="comb-force-armoured-company-2001-comb-5e-74fe-37c3-fbbf-849e" name="slot" targetId="comb-5e-74fe-37c3-fbbf-849e" hidden="false" primary="false" />
         <categoryLink id="comb-force-armoured-company-2001-comb-5e-9260-7d57-be5c-bd52" name="slot" targetId="comb-5e-9260-7d57-be5c-bd52" hidden="false" primary="false" />
         <categoryLink id="comb-force-armoured-company-2001-comb-5e-168b-a772-94f7-83f5" name="slot" targetId="comb-5e-168b-a772-94f7-83f5" hidden="false" primary="false" />
+        <categoryLink id="comb-force-armoured-company-2001-comb-5e-5968-f35e-18fd-612b" name="slot" targetId="comb-5e-5968-f35e-18fd-612b" hidden="false" primary="false" />
         <categoryLink id="comb-force-armoured-company-2001-comb-5e-525f-0a42-3f5c-5613" name="slot" targetId="comb-5e-525f-0a42-3f5c-5613" hidden="false" primary="false" />
         <categoryLink id="comb-force-armoured-company-2001-ic5e" name="slot" targetId="comb-5e-ic" hidden="false" primary="false" />
       </categoryLinks>
