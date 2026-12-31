@@ -28,7 +28,18 @@ Forces: the first/default force is **Combined Force (all editions)**, and every
 other force in a merged catalogue also accepts all editions' slots, so any army
 can recruit cross-edition. The original single-edition mission forces from the
 game systems are kept only as hidden anchors (they would otherwise lock a
-roster into one edition's force org).
+roster into one edition's force org). Apocalypse / Super-Heavy are fieldable
+slots, so Forge World titans and flyers can be taken.
+
+Imperial Armour: the Forge World / Imperial Armour armies are kept as separate
+per-formation lists (Armoured Company, Armoured Battle Group, IG Armoured
+Company, Krieg, Elysian, Deathworld, Cityfighting, PDF, Steel Legion, Tanith,
+Salvar, Armageddon, etc.), because each formation's mandatory composition is not
+compatible with the others in a single combined force. The 5E Imperium
+titans/flyers form their own list with a fieldable Apocalypse slot. Cadian and
+Catachan also appear as labeled copies in the Imperial Guard list. Within a
+formation list, required selections (e.g. an Armoured Company's Command Tank)
+are auto-added by the builder as the datasheet mandates.
 
 ## Files
 
