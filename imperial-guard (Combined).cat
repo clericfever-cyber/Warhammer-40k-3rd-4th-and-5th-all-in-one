@@ -28940,7 +28940,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry id="3eL5-a4d7-56cb-bf76-4ef6" name="Sly Marbo (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+    <selectionEntry id="3eL5-a4d7-56cb-bf76-4ef6" name="Sly Marbo (3rd Edition)" hidden="false" collective="false" import="true" type="model">
       <profiles>
         <profile id="3eL5-52e3-bb06-5689-86d7" name="Ripper Pistol" hidden="false" typeId="b399-8a1b-bf0b-c5b7" typeName="Weapon">
           <characteristics>
@@ -28970,7 +28970,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL5-eb4c-ad79-916c-8155" name="Colonel Iron Hand Straken (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+    <selectionEntry id="3eL5-eb4c-ad79-916c-8155" name="Colonel Iron Hand Straken (3rd Edition)" hidden="false" collective="false" import="true" type="model">
       <rules>
         <rule id="3eL5-8ef6-6b2d-a5c7-ef83" name="Unique Bionics" hidden="false">
           <description>Straken's arm mimics the effect of a power fist, but devices in the chest allow him to strike using his initiative value instead of going last. In addition he counts as having bionics. If Straken ever makes his special bionics saving roll, then it is assumed his bionic arm has been disabled and he can no longer use it.</description>
@@ -28989,7 +28989,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="130" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL5-2fe3-cfe6-022f-be61" name="Booby Traps (3rd Edition - lib)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL5-2fe3-cfe6-022f-be61" name="Booby Traps (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL5-e4e9-8f2a-4350-b811" name="Set-Up" hidden="false" targetId="3eL5-e3ad-147a-43f5-a00a" type="rule" />
         <infoLink id="3eL5-7450-f9ee-660d-429f" name="Ignore Cover Saves" hidden="false" targetId="3eL5-ef50-ea59-9c80-ccd7" type="rule" />
@@ -29045,7 +29045,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL5-e075-b1b2-d6de-d5c2" name="Mortar Heavy Weapons Squad (3rd Edition - lib)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL5-e075-b1b2-d6de-d5c2" name="Mortar Heavy Weapons Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL5-2647-3259-66e3-4f54" name="Deathworld Veterans" hidden="false" targetId="3eL5-0b0d-c34d-0b36-560d" type="rule">
           <modifiers>
@@ -29091,7 +29091,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL5-7d04-f4b5-0f24-e224" name="Deathworld Veterans Patrol (3rd Edition - lib)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL5-7d04-f4b5-0f24-e224" name="Deathworld Veterans Patrol (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL5-16e2-1fba-5282-b51b" name="Deathworld Veterans" hidden="false" targetId="3eL5-0b0d-c34d-0b36-560d" type="rule">
           <modifiers>
@@ -29151,7 +29151,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3eL5-81e1-a735-9615-08d9" name="Veteran Sergeant (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-81e1-a735-9615-08d9" name="Veteran Sergeant (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-fa85-5ee6-27a6-5cb0" name="Deathworld Veteran Sergeant" hidden="false" targetId="3eL5-816c-552b-f363-3bd4" type="profile" />
               </infoLinks>
@@ -29170,7 +29170,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-4b5f-4033-8688-5190" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL5-0ddd-3f9f-0703-9766" name="Deathworld Veteran (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-0ddd-3f9f-0703-9766" name="Deathworld Veteran (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-9a48-1e7c-68fe-7a70" name="Deathworld Veteran" hidden="false" targetId="3eL5-3173-cfab-abb8-2403" type="profile" />
                 <infoLink id="3eL5-eb3d-304b-71a7-47cd" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile" />
@@ -29253,7 +29253,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL5-4128-ef2a-7b3f-1202" name="Deathworld Sentinel Squadron (3rd Edition - lib)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL5-4128-ef2a-7b3f-1202" name="Deathworld Sentinel Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <selectionEntryGroups>
         <selectionEntryGroup id="3eL5-70a8-aa56-3b99-c85c" name="Sentinels" hidden="false" collective="false" import="true" defaultSelectionEntryId="3eL5-7652-9fb2-052c-212b">
           <constraints>
@@ -29261,7 +29261,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-8367-726c-b221-fce6" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL5-7652-9fb2-052c-212b" name="Deathworld Sentinel (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-7652-9fb2-052c-212b" name="Deathworld Sentinel (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <rules>
                 <rule id="3eL5-7c02-4088-dcbc-0f3e" name="Rough Terrain Modification" hidden="false">
                   <description>Deathworld Sentinels can re-roll the dice for how far they move through difficult terrain.</description>
@@ -29348,7 +29348,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL5-0159-b061-bb4d-5afb" name="Deathworld Infantry Platoon (3rd Edition - lib)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL5-0159-b061-bb4d-5afb" name="Deathworld Infantry Platoon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <selectionEntryGroups>
         <selectionEntryGroup id="3eL5-537a-7901-3923-8b6e" name="Platoon Commander" hidden="false" collective="false" import="true" defaultSelectionEntryId="3eL5-2435-850b-d681-c514" collapsible="true">
           <constraints>
@@ -29356,7 +29356,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-5c47-ce29-5a34-c33c" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL5-56bb-0ca4-d461-eeb4" name="Captain (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-56bb-0ca4-d461-eeb4" name="Captain (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-7b39-42f0-2063-613c" name="Deathworld Captain" hidden="false" targetId="3eL5-2953-6d19-ef91-b403" type="profile" />
                 <infoLink id="3eL5-b79e-93f8-889a-a56e" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile" />
@@ -29393,7 +29393,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="35" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3eL5-2435-850b-d681-c514" name="Lieutenant (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-2435-850b-d681-c514" name="Lieutenant (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-c2b7-a89d-3d59-48f7" name="Deathworld Lieutenant" hidden="false" targetId="3eL5-c9f9-e626-5f54-6035" type="profile" />
                 <infoLink id="3eL5-989c-cbab-f3de-5a7e" name="Laspistol" hidden="false" targetId="95a9-d270-d218-1772" type="profile" />
@@ -29440,7 +29440,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-267e-d3d2-ff59-0bdc" type="min" />
           </constraints>
         </entryLink>
-        <entryLink id="3eL5-c1dc-02d6-50a2-044f" name="Deathworld Fire Support Weapons Squad (3rd Edition - lib)" hidden="false" collective="false" import="true" targetId="3eL5-1d98-5c4d-72cc-d244" type="selectionEntry" collapsible="true">
+        <entryLink id="3eL5-c1dc-02d6-50a2-044f" name="Deathworld Fire Support Weapons Squad (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL5-1d98-5c4d-72cc-d244" type="selectionEntry" collapsible="true">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-32c9-6f44-0064-bfd1" type="max" />
           </constraints>
@@ -29509,7 +29509,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-1b2d-15ff-c207-6ab5" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL5-ab88-55f8-d434-8fdc" name="Deathworld Veteran (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-ab88-55f8-d434-8fdc" name="Deathworld Veteran (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-b5cc-d08c-e08f-8a8a" name="Deathworld Veteran" hidden="false" targetId="3eL5-3173-cfab-abb8-2403" type="profile" />
                 <infoLink id="3eL5-0889-1f43-13ab-a3e3" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile" />
@@ -29537,7 +29537,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="9" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3eL5-3ba7-65ca-aaad-499b" name="Veteran Sergeant (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-3ba7-65ca-aaad-499b" name="Veteran Sergeant (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-d2d6-8581-a0c8-4c76" name="Deathworld Veteran Sergeant" hidden="false" targetId="3eL5-816c-552b-f363-3bd4" type="profile" />
               </infoLinks>
@@ -29627,7 +29627,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL5-1d98-5c4d-72cc-d244" name="Deathworld Fire Support Weapons Squad (3rd Edition - lib)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL5-1d98-5c4d-72cc-d244" name="Deathworld Fire Support Weapons Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL5-cbf4-470a-2dc2-18df" name="Deathworld Veterans" hidden="false" targetId="3eL5-0b0d-c34d-0b36-560d" type="rule">
           <modifiers>
@@ -29684,7 +29684,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL5-e611-965d-d82d-e7c4" name="Deathworld Veteran Snipers (3rd Edition - lib)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL5-e611-965d-d82d-e7c4" name="Deathworld Veteran Snipers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <selectionEntryGroups>
         <selectionEntryGroup id="3eL5-2aa4-241e-76cd-3ba5" name="Snipers" hidden="false" collective="false" import="true" defaultSelectionEntryId="3eL5-f182-59f2-c811-c38c">
           <constraints>
@@ -29692,7 +29692,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-f97f-ca78-4ffb-10be" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL5-f182-59f2-c811-c38c" name="Sniper (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-f182-59f2-c811-c38c" name="Sniper (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-d82e-f8f5-4407-7a1a" name="Sniper Rifle" hidden="false" targetId="3825-4a6b-6aaa-8c99" type="profile" />
                 <infoLink id="3eL5-ca08-533d-a326-5c31" name="Deathworld Veteran" hidden="false" targetId="3eL5-3173-cfab-abb8-2403" type="profile" />
@@ -29708,7 +29708,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             </selectionEntry>
           </selectionEntries>
           <entryLinks>
-            <entryLink id="3eL5-2548-6921-ddcb-e17e" name="Sly Marbo (3rd Edition - lib)" hidden="false" collective="false" import="true" targetId="3eL5-a4d7-56cb-bf76-4ef6" type="selectionEntry">
+            <entryLink id="3eL5-2548-6921-ddcb-e17e" name="Sly Marbo (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL5-a4d7-56cb-bf76-4ef6" type="selectionEntry">
               <constraints>
                 <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="3eL5-80f5-d5dd-efbc-a905" type="max" />
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-dc79-5b64-421d-809e" type="max" />
@@ -29721,7 +29721,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL5-5798-34fb-74d2-ba71" name="Deathworld Veteran Assault Team (3rd Edition - lib)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL5-5798-34fb-74d2-ba71" name="Deathworld Veteran Assault Team (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="name" value="Ork Hunters Fire Sweep Team">
           <conditions>
@@ -29801,7 +29801,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="10" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3eL5-a7ed-43e4-b5c0-86b3" name="Veteran Sergeant (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-a7ed-43e4-b5c0-86b3" name="Veteran Sergeant (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-0080-4052-3a25-db23" name="Deathworld Veteran Sergeant" hidden="false" targetId="3eL5-816c-552b-f363-3bd4" type="profile" />
               </infoLinks>
@@ -29820,7 +29820,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             <constraint field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-53bd-19c6-3fa3-a2a4" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL5-5e90-9c3b-f4ed-a9c5" name="Deathworld Veteran (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-5e90-9c3b-f4ed-a9c5" name="Deathworld Veteran (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-69a9-fe5a-4862-e3e8" name="Deathworld Veteran" hidden="false" targetId="3eL5-3173-cfab-abb8-2403" type="profile" />
                 <infoLink id="3eL5-9f7b-1488-51d6-607b" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile" />
@@ -29933,7 +29933,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL5-64dc-bb42-4ccf-542c" name="Catachan Devils Squad (3rd Edition - lib)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL5-64dc-bb42-4ccf-542c" name="Catachan Devils Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="3eL5-ab9d-3937-b8eb-2314" name="Deathworld Veterans" hidden="false" targetId="3eL5-0b0d-c34d-0b36-560d" type="rule">
           <modifiers>
@@ -29958,7 +29958,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         </infoLink>
       </infoLinks>
       <selectionEntries>
-        <selectionEntry id="3eL5-fefc-0ab3-7355-6654" name="Veteran Sergeant (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3eL5-fefc-0ab3-7355-6654" name="Veteran Sergeant (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-e56d-c30f-876d-5a32" type="min" />
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-5000-4d98-f306-61fe" type="max" />
@@ -29976,7 +29976,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             <cost name="pts" typeId="4deb-313d-6685-f48b" value="23" />
           </costs>
         </selectionEntry>
-        <selectionEntry id="3eL5-684f-f90c-485b-7a98" name="Veteran Officer (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+        <selectionEntry id="3eL5-684f-f90c-485b-7a98" name="Veteran Officer (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-d191-e464-038a-46e9" type="max" />
           </constraints>
@@ -30019,7 +30019,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-3706-9f83-7502-cb27" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL5-5a19-7237-c5b0-6214" name="Catachan Devil (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-5a19-7237-c5b0-6214" name="Catachan Devil (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-28be-e946-d19c-931c" name="Catachan Devil" hidden="false" targetId="3eL5-91fb-dfad-a302-c1b8" type="profile" />
                 <infoLink id="3eL5-efb9-28f8-7846-b066" name="Lasgun" hidden="false" targetId="ce92-3ccf-ee54-f6b1" type="profile" />
@@ -30107,7 +30107,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
     </selectionEntry>
-    <selectionEntry id="3eL5-ab2f-eeaa-e419-04c5" name="Deathworld Veteran Command HQ (3rd Edition - lib)" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3eL5-ab2f-eeaa-e419-04c5" name="Deathworld Veteran Command HQ (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
       <selectionEntries>
         <selectionEntry id="3eL5-5b4b-58eb-0d89-6f10" name="Comm-Link" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -30151,7 +30151,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-cd32-def2-839f-b618" type="max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry id="3eL5-9fb7-05bc-c864-0731" name="Colonel (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-9fb7-05bc-c864-0731" name="Colonel (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-a997-1884-eeeb-7a95" name="Deathworld Colonel" hidden="false" targetId="3eL5-a20d-a7ce-be07-38be" type="profile" />
                 <infoLink id="3eL5-53e3-81fb-9633-e42b" name="Deathworld Veterans" hidden="false" targetId="3eL5-0b0d-c34d-0b36-560d" type="rule">
@@ -30184,7 +30184,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
                 <cost name="pts" typeId="4deb-313d-6685-f48b" value="50" />
               </costs>
             </selectionEntry>
-            <selectionEntry id="3eL5-aa0e-bdb5-9080-e38c" name="Captain (3rd Edition - lib)" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="3eL5-aa0e-bdb5-9080-e38c" name="Captain (3rd Edition)" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="3eL5-fb61-ab45-5aab-c324" name="Deathworld Captain" hidden="false" targetId="3eL5-2953-6d19-ef91-b403" type="profile" />
                 <infoLink id="3eL5-328a-36ce-cfc3-1b62" name="Leadership" hidden="false" targetId="3e0-11ff-f612-addd-577e" type="rule" />
@@ -30219,7 +30219,7 @@ A single Cyclops and its operator may be transported inside a Chimera. They coun
             </selectionEntry>
           </selectionEntries>
           <entryLinks>
-            <entryLink id="3eL5-4b50-77dd-722b-9d5b" name="Colonel Iron Hand Straken (3rd Edition - lib)" hidden="false" collective="false" import="true" targetId="3eL5-eb4c-ad79-916c-8155" type="selectionEntry">
+            <entryLink id="3eL5-4b50-77dd-722b-9d5b" name="Colonel Iron Hand Straken (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL5-eb4c-ad79-916c-8155" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -37853,12 +37853,12 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
         <categoryLink name="Configuration" id="5e4-5f65-c24c-f1ba-d48c" primary="true" targetId="comb-5e-525f-0a42-3f5c-5613" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL5-72ea-1bed-c1ac-33c1" name="Booby Traps (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3eL5-2fe3-cfe6-022f-be61" type="selectionEntry">
+    <entryLink id="3eL5-72ea-1bed-c1ac-33c1" name="Booby Traps (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL5-2fe3-cfe6-022f-be61" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL5-18fb-7b92-d5ba-a69d" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL5-e3a6-4aa6-155a-b500" name="Mortar Heavy Weapons Squad (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3eL5-e075-b1b2-d6de-d5c2" type="selectionEntry">
+    <entryLink id="3eL5-e3a6-4aa6-155a-b500" name="Mortar Heavy Weapons Squad (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL5-e075-b1b2-d6de-d5c2" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-ca5f-3e7a-f191-ac3c" type="max" />
       </constraints>
@@ -37866,17 +37866,17 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
         <categoryLink id="3eL5-9a20-0876-5674-42dc" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL5-73b2-9bdd-1eeb-a8ec" name="Deathworld Veterans Patrol (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3eL5-7d04-f4b5-0f24-e224" type="selectionEntry">
+    <entryLink id="3eL5-73b2-9bdd-1eeb-a8ec" name="Deathworld Veterans Patrol (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL5-7d04-f4b5-0f24-e224" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL5-7181-a34a-4f7b-6e5c" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL5-33b0-d0c6-4a12-c62a" name="Deathworld Sentinel Squadron (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3eL5-4128-ef2a-7b3f-1202" type="selectionEntry">
+    <entryLink id="3eL5-33b0-d0c6-4a12-c62a" name="Deathworld Sentinel Squadron (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL5-4128-ef2a-7b3f-1202" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL5-b38c-35f2-0a1f-9b58" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL5-b0f4-766c-c600-1f30" name="Ogryns (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-beba-f3ec-f257-0211" type="selectionEntry">
+    <entryLink id="3eL5-b0f4-766c-c600-1f30" name="Ogryns (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-beba-f3ec-f257-0211" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-b4c8-fe7b-3955-b1c7" type="max" />
       </constraints>
@@ -37885,22 +37885,22 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
         <categoryLink id="3eL5-901f-3f91-6806-2db4" name="Catachan" hidden="false" targetId="3e0-d79c-fe5a-5220-47df" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL5-bd2d-c92c-5a58-353d" name="Deathworld Infantry Platoon (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3eL5-0159-b061-bb4d-5afb" type="selectionEntry">
+    <entryLink id="3eL5-bd2d-c92c-5a58-353d" name="Deathworld Infantry Platoon (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL5-0159-b061-bb4d-5afb" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL5-ecfc-3fbd-dcc6-420a" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL5-7e62-4865-25db-7251" name="Deathworld Veteran Snipers (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3eL5-e611-965d-d82d-e7c4" type="selectionEntry">
+    <entryLink id="3eL5-7e62-4865-25db-7251" name="Deathworld Veteran Snipers (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL5-e611-965d-d82d-e7c4" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL5-6f73-7bde-022c-014b" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL5-7deb-9e2a-6e15-e4da" name="Deathworld Veteran Assault Team (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3eL5-5798-34fb-74d2-ba71" type="selectionEntry">
+    <entryLink id="3eL5-7deb-9e2a-6e15-e4da" name="Deathworld Veteran Assault Team (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL5-5798-34fb-74d2-ba71" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3eL5-b5f2-17cd-a5c2-d915" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL5-9623-0830-bf99-9d1c" name="Catachan Devils Squad (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3eL5-64dc-bb42-4ccf-542c" type="selectionEntry">
+    <entryLink id="3eL5-9623-0830-bf99-9d1c" name="Catachan Devils Squad (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL5-64dc-bb42-4ccf-542c" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="3eL5-c579-883c-8b9c-bc84" value="3">
           <conditions>
@@ -37915,7 +37915,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
         <categoryLink id="3eL5-d83f-9a13-91c1-0e66" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL5-6e26-c513-5904-8757" name="Catachan Devils Squad (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3eL5-64dc-bb42-4ccf-542c" type="selectionEntry">
+    <entryLink id="3eL5-6e26-c513-5904-8757" name="Catachan Devils Squad (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL5-64dc-bb42-4ccf-542c" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditions>
@@ -37927,12 +37927,12 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
         <categoryLink id="3eL5-5185-b455-cb91-d387" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
     </entryLink>
-    <entryLink id="3eL5-442b-f24e-60ff-99c3" name="Commissar (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3e0-2ef0-9292-7021-90d0" type="selectionEntry">
+    <entryLink id="3eL5-442b-f24e-60ff-99c3" name="Commissar (3rd Edition)" hidden="true" collective="false" import="true" targetId="3e0-2ef0-9292-7021-90d0" type="selectionEntry">
       <infoLinks>
         <infoLink id="3eL5-f15b-a4cd-fb36-6a56" name="Oops, Sorry Sir!" hidden="false" targetId="3eL5-32a8-a559-293a-a999" type="rule" />
       </infoLinks>
     </entryLink>
-    <entryLink id="3eL5-8c28-3737-5e19-066e" name="Deathworld Veteran Command HQ (3rd Edition - lib)" hidden="true" collective="false" import="true" targetId="3eL5-ab2f-eeaa-e419-04c5" type="selectionEntry">
+    <entryLink id="3eL5-8c28-3737-5e19-066e" name="Deathworld Veteran Command HQ (3rd Edition)" hidden="true" collective="false" import="true" targetId="3eL5-ab2f-eeaa-e419-04c5" type="selectionEntry">
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-4ead-8058-287c-b6d5" type="min" />
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL5-7cb8-1716-be4d-64e9" type="max" />
