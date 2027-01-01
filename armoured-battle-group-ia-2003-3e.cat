@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-armoured-battle-group-ia-2003-3e" name="Armoured Battle Group Ia 2003 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-f298-79ae-84f3-7cf5" name="Company Command Tank (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-26cc-2252-918d-5d4f" type="max" />
       </constraints>
@@ -56,6 +57,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-f5b1-1f08-e131-4a9c" name="Armoured Fist Company HQ (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-3490-a328-8fd8-b58c" type="max" />
       </constraints>
@@ -83,6 +85,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-1da0-fc2e-aa0b-c0b6" name="Artillery Company Forward Observer (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-10b3-0898-2f25-743b" type="max" />
       </constraints>
@@ -110,6 +113,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-7a35-4674-95d8-118c" name="Squadron Command Tank (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-4e20-831f-bc9e-387d" name="Tank" hidden="false" collective="false" import="true">
           <constraints>
@@ -134,6 +138,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-e5c9-40f3-f32d-ccfa" name="Armoured Fist Platoon Command Section (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <categoryLinks>
         <categoryLink id="3e0-d9e9-d035-b478-ca01" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
@@ -364,6 +369,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-63a1-ac1b-6851-5899" name="Commissar Tank (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-4cea-c5fc-29d3-cd8b" type="max" />
       </constraints>
@@ -442,6 +448,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-e567-a835-e649-6325" name="Salamander Reconnaissance Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <categoryLinks>
         <categoryLink id="3e0-8b67-f717-f3df-4a7b" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
@@ -465,6 +472,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-7892-68b5-3847-91fd" name="Storm Troopers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <infoLinks>
         <infoLink id="3e0-48be-bafa-53e9-9224" name="Hellgun" hidden="false" targetId="efe9-35a9-ba8f-99a9" type="profile" />
         <infoLink id="3e0-97c1-bb98-f4fe-bce9" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile" />
@@ -592,6 +600,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-c296-a03a-693a-5578" name="Cyclops (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <rules>
         <rule id="3e0-e495-ab7e-8f4f-f3ea" name="Remote Controlled" hidden="false">
           <description>The Cyclops is controlled by a single guardsman, or by the crew of a transporting Chimera. It moves independently of its controller, but it must remain with 48" of the controller, otherwise it simple stops and cannot do anything until control is restored.
@@ -666,6 +675,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-f579-7dc4-b90c-94e8" name="Armoured Fist Heavy Weapons Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <categoryLinks>
         <categoryLink id="3e0-4604-16b3-8451-e5db" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
@@ -781,6 +791,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-4a82-92c8-767d-87cd" name="Close Support Artillery (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <categoryLinks>
         <categoryLink id="3e0-43e6-211d-ecde-7a3f" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
@@ -894,6 +905,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-7cc3-71b9-9cb4-834e" name="Imperial Navy Air Support (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <categoryLinks>
         <categoryLink id="3e0-2f65-bdcb-9d1a-2e2c" name="Heavy Support" hidden="false" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
@@ -915,6 +927,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-5d81-14bb-40f4-9a89" name="Sentry Gun Battery (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Battle Group (IA 2003).</description>
       <entryLinks>
         <entryLink id="3e0-532b-f31f-1f41-d791" name="Tarantula Sentry Gun (IA)" hidden="false" collective="false" import="true" targetId="3eL1-82c5-8065-6903-5174" type="selectionEntry">
           <constraints>

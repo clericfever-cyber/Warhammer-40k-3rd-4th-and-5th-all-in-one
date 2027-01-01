@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-armoured-company-2001-3e" name="Armoured Company 2001 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-83ef-b985-4eba-7ace" name="Company Commander (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-4338-6a0c-e97f-b375" name="Improved Comms" hidden="false" />
       </rules>
@@ -47,6 +48,7 @@
       </categoryLinks>
     </selectionEntry>
     <selectionEntry id="3e0-091d-a94d-6911-b235" name="Tank Ace (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-4fdc-dfc0-9f8b-ab86" name="Vehicle" hidden="false" collective="false" import="true">
           <constraints>
@@ -89,6 +91,7 @@
       </categoryLinks>
     </selectionEntry>
     <selectionEntry id="3e0-d60d-dcdb-8b10-93d4" name="Commissar Tank (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-2bae-311c-83bc-b162" name="Veterans" hidden="false" />
       </rules>
@@ -134,6 +137,7 @@
       </categoryLinks>
     </selectionEntry>
     <selectionEntry id="3e0-7daa-4fa7-7965-255a" name="Leman Russ Battle Tank Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-7280-db0f-3154-6ab3" name="Squadron Formation" hidden="false" />
       </rules>
@@ -153,6 +157,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-3164-7eba-8ddf-58f1" name="Leman Russ Exterminator Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-ae03-096c-486d-e0fc" name="Squadron Formation" hidden="false" />
       </rules>
@@ -172,6 +177,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-b8ed-7420-5f47-d678" name="Leman Russ Vanquisher Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-259e-a90d-282e-c4d2" name="Squadron Formation" hidden="false" />
       </rules>
@@ -526,6 +532,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-26ac-5fdf-12da-223d" name="Reconnaissance Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-099a-2af1-fb20-37b8" name="Squadron Formation" hidden="false" />
       </rules>
@@ -555,6 +562,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-0940-530f-ec3b-48e9" name="Armoured Fist Reconnaissance Patrol (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <selectionEntries>
         <selectionEntry id="3e0-bfc3-414f-1cf3-7745" name="Guardsmen" hidden="false" collective="false" import="true" type="model">
           <constraints>
@@ -698,6 +706,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-64c8-53bf-07d7-4bed" name="Leman Russ Conqueror Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-7faf-11ac-fbd8-74c7" name="Squadron Formation" hidden="false" />
       </rules>
@@ -717,6 +726,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-4c9d-49c3-1d70-84ef" name="Leman Russ Demolisher Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-f639-2d00-2ac8-a3ee" name="Squadron Formation" hidden="false" />
       </rules>
@@ -736,6 +746,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-462a-725e-4449-acdc" name="Destroyer Tank Hunter Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-1f5b-39f3-31d7-50a2" name="Squadron Formation" hidden="false" />
       </rules>
@@ -755,6 +766,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-17fc-7926-6a5f-ab17" name="Basilisk Battery (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-64c6-9862-0c16-1d0a" name="Squadron Formation" hidden="false" />
       </rules>
@@ -774,6 +786,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-0f9b-d07e-9d6a-7c7a" name="Griffon Battery (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-62b0-d305-361c-db7d" name="Squadron Formation" hidden="false" />
       </rules>
@@ -793,6 +806,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-a529-c594-ee69-52db" name="Medusa Battery (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-96c2-95bc-2a0e-9c75" name="Squadron Formation" hidden="false" />
       </rules>
@@ -812,6 +826,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-298a-e5b6-faf0-ccea" name="Manticore Battery (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-937f-eb1a-dfbe-b6be" name="Squadron Formation" hidden="false" />
       </rules>
@@ -831,6 +846,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-e96c-00b0-44ea-b4ed" name="Thunderer Siege Tank Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armoured Company (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e0-ec9f-e3c4-c422-8455" name="Squadron Formation" hidden="false" />
       </rules>
