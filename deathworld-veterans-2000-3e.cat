@@ -51,6 +51,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-2fe3-cfe6-022f-be61" name="Booby Traps (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Deathworld Veterans (2000).</description>
       <infoLinks>
         <infoLink id="3e0-e4e9-8f2a-4350-b811" name="Set-Up" hidden="false" targetId="3e0-e3ad-147a-43f5-a00a" type="rule" />
         <infoLink id="3e0-7450-f9ee-660d-429f" name="Ignore Cover Saves" hidden="false" targetId="3e0-ef50-ea59-9c80-ccd7" type="rule" />
@@ -107,6 +108,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-e075-b1b2-d6de-d5c2" name="Mortar Heavy Weapons Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Deathworld Veterans (2000).</description>
       <infoLinks>
         <infoLink id="3e0-2647-3259-66e3-4f54" name="Deathworld Veterans" hidden="false" targetId="3e0-0b0d-c34d-0b36-560d" type="rule">
           <modifiers>
@@ -153,6 +155,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-7d04-f4b5-0f24-e224" name="Deathworld Veterans Patrol (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Deathworld Veterans (2000).</description>
       <infoLinks>
         <infoLink id="3e0-16e2-1fba-5282-b51b" name="Deathworld Veterans" hidden="false" targetId="3e0-0b0d-c34d-0b36-560d" type="rule">
           <modifiers>
@@ -315,6 +318,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-4128-ef2a-7b3f-1202" name="Deathworld Sentinel Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Deathworld Veterans (2000).</description>
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-70a8-aa56-3b99-c85c" name="Sentinels" hidden="false" collective="false" import="true" defaultSelectionEntryId="3e0-7652-9fb2-052c-212b">
           <constraints>
@@ -410,6 +414,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-0159-b061-bb4d-5afb" name="Deathworld Infantry Platoon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Deathworld Veterans (2000).</description>
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-537a-7901-3923-8b6e" name="Platoon Commander" hidden="false" collective="false" import="true" defaultSelectionEntryId="3e0-2435-850b-d681-c514" collapsible="true">
           <constraints>
@@ -746,6 +751,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-e611-965d-d82d-e7c4" name="Deathworld Veteran Snipers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Deathworld Veterans (2000).</description>
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-2aa4-241e-76cd-3ba5" name="Snipers" hidden="false" collective="false" import="true" defaultSelectionEntryId="3e0-f182-59f2-c811-c38c">
           <constraints>
@@ -783,6 +789,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-5798-34fb-74d2-ba71" name="Deathworld Veteran Assault Team (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Deathworld Veterans (2000).</description>
       <modifiers>
         <modifier type="set" field="name" value="Ork Hunters Fire Sweep Team">
           <conditions>
@@ -995,6 +1002,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-64dc-bb42-4ccf-542c" name="Catachan Devils Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Deathworld Veterans (2000).</description>
       <infoLinks>
         <infoLink id="3e0-ab9d-3937-b8eb-2314" name="Deathworld Veterans" hidden="false" targetId="3e0-0b0d-c34d-0b36-560d" type="rule">
           <modifiers>
@@ -1169,6 +1177,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-ab2f-eeaa-e419-04c5" name="Deathworld Veteran Command HQ (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Deathworld Veterans (2000).</description>
       <selectionEntries>
         <selectionEntry id="3e0-5b4b-58eb-0d89-6f10" name="Comm-Link" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>

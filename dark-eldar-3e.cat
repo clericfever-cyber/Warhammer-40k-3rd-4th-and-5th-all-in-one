@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-dark-eldar-3e" name="Dark Eldar (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Archon Lord (3rd Edition)" id="3e0-7a61-a52d-11c2-0a92" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-af5a-56df-7103-7162" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-56fc-b6b8-0945-b008" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -70,6 +71,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Dracon Lord (3rd Edition)" id="3e0-ca59-9bd6-bd62-fd74" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-eefe-275f-5037-119b" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-1b9a-0c7f-1ebe-6b80" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -87,6 +89,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Wych Dracite (3rd Edition)" id="3e0-1807-7f0f-8101-7ef9" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-3c5b-785f-2de7-9579" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-02d5-6e49-0e47-78a8" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -457,6 +460,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Haemonculus (3rd Edition)" id="3e0-ee01-17f7-2e54-3f2e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-823f-e9f4-7556-bafc" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-8418-e4d6-afe9-5190" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -484,6 +488,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Grotesques (3rd Edition)" id="3e0-e8cb-12c6-d071-65aa" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-3869-3adf-dbe7-c3d2" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -526,6 +531,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Mandrakes (3rd Edition)" id="3e0-2aaa-5105-fcf0-2282" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-196b-4b27-0210-c9b7" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -562,6 +568,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Warp Beast Pack (3rd Edition)" id="3e0-9d23-3c32-3e72-68bf" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-73b7-a2a6-2520-dde5" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -600,6 +607,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Warrior Squad (3rd Edition)" id="3e0-90b0-c1c3-0eb5-5751" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-ef69-1848-cc44-7c2b" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -733,6 +741,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Raider Squad (3rd Edition)" id="3e0-db69-fd2e-b675-38ce" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-eabc-5560-7b95-c814" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -863,6 +872,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Venom Squad (3rd Edition)" id="3e0-venom-squad-001" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-venom-squad-troops-002" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -987,6 +997,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Reaver Jetbike Squad (3rd Edition)" id="3e0-89d0-b76f-819a-ffc8" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1058,6 +1069,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hellions (3rd Edition)" id="3e0-f73e-f2f6-1774-94ca" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1127,6 +1139,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dark Eldar Scourges (3rd Edition)" id="3e0-3609-d55b-7004-f5b7" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1223,6 +1236,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ravager (3rd Edition)" id="3e0-349f-55e3-aa81-cbce" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -1316,6 +1330,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Talos (3rd Edition)" id="3e0-2755-50a2-cad5-37ea" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -1332,6 +1347,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </rules>
     </selectionEntry>
     <selectionEntry name="Asdrubael Vect (3rd Edition)" id="3e0-e8e8-6964-113f-e463" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Vehicle" id="3e0-03c4-d043-62c3-cbc5" hidden="false" primary="false" targetId="ca5d-3c3b-217c-c72d" />
         <categoryLink name="Independent Character" id="3e0-3592-5b42-1334-c3a7" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -1385,6 +1401,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </rules>
     </selectionEntry>
     <selectionEntry name="Kruellagh (3rd Edition)" id="3e0-28bb-2ff2-0f7f-da5b" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-1c06-246d-22a8-76cf" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
       </categoryLinks>
@@ -1556,6 +1573,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Decapitator (3rd Edition)" id="3e0-1e2f-7759-ebec-f774" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-5e53-7406-d75b-13fc" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-71f3-a8de-2abb-d02e" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -1592,6 +1610,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
       </rules>
     </selectionEntry>
     <selectionEntry name="Raven (IA) (3rd Edition)" id="3e0-9e22-6546-2603-ccc1" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <comment>Imperial Armour 2 page 22</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="162" />
@@ -1612,6 +1631,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Razorwing (IA) (3rd Edition)" id="3e0-de47-545a-8669-8f10" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar (2001).</description>
       <comment>Imperial Armour 2 page 22</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="187" />
@@ -1715,6 +1735,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Asdrubael Vect (5th Edition)" id="5e1-586d-932e-90f6-ed16" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="240" />
       </costs>
@@ -1941,6 +1962,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Lady Malys (5th Edition)" id="5e1-4f8e-1865-6201-6fc8" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="130" />
       </costs>
@@ -1972,6 +1994,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Drazhar, Master of Blades (5th Edition)" id="5e1-82dd-438d-c828-85de" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="230" />
       </costs>
@@ -2004,6 +2027,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Lelith Hasperax (5th Edition)" id="5e1-851f-8334-aa53-7a21" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -2035,6 +2059,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Urien Rakarth (5th Edition)" id="5e1-032c-4f5e-d141-0f82" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="190" />
       </costs>
@@ -2075,6 +2100,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Duke Sliscus the Serpent (5th Edition)" id="5e1-7e5f-e287-9b08-c869" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -2114,6 +2140,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Kheradruakh, the Decapitator (5th Edition)" id="5e1-6330-898b-9f6b-e483" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -2146,6 +2173,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Baron Sathonyx (5th Edition)" id="5e1-9619-8374-9fae-3d2a" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -2195,6 +2223,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Archon (5th Edition)" id="5e1-4984-6297-3f08-3933" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -2626,6 +2655,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Succubus (5th Edition)" id="5e1-a72d-82c8-61c1-4455" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="65" />
       </costs>
@@ -2776,6 +2806,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Haemonculus (5th Edition)" id="5e1-51db-3ac5-de8a-bd3d" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <modifiers>
         <modifier affects="self.entries.forces.recursive.392e-aaab-8035-166c" field="hidden" scope="f9e0-9be9-a007-5d68" type="set" value="false" />
         <modifier affects="self.entries.forces.recursive.0aeb-8ced-83c5-3dcd" field="hidden" scope="f9e0-9be9-a007-5d68" type="set" value="true" />
@@ -3065,6 +3096,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Incubi (5th Edition)" id="5e1-e2d6-e0ca-23fa-0715" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Fleet" id="5e1-cad5-e942-32f0-5588" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
         <infoLink name="Night Vision" id="5e1-151d-1042-3164-15ce" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
@@ -3195,6 +3227,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grotesques (5th Edition)" id="5e1-e01e-f933-32fb-be08" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Night Vision" id="5e1-2d94-8d77-4b83-577b" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
         <infoLink name="Power from Pain" id="5e1-98ac-f98a-2593-8137" hidden="false" targetId="5e1-1dd1-ffaa-9d8f-ee0f" type="profile" />
@@ -3326,6 +3359,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Wracks (5th Edition)" id="5e1-b0db-84b6-c02e-712d" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Night Vision" id="5e1-e58c-745b-d5a5-5499" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
         <infoLink name="Power from Pain" id="5e1-042c-8600-535f-23a0" hidden="false" targetId="5e1-1dd1-ffaa-9d8f-ee0f" type="profile" />
@@ -3502,6 +3536,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mandrakes (5th Edition)" id="5e1-39f1-2a12-9645-d1f8" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Fleet" id="5e1-65bb-0752-6472-a2ce" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
         <infoLink name="Night Vision" id="5e1-242d-0280-4b7b-5b4a" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
@@ -3544,6 +3579,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Harlequins (5th Edition)" id="5e1-514e-c85a-786b-6794" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Flip Belt" id="5e1-40ac-2910-d815-118c" hidden="false" targetId="5e1-26c8-eaba-c262-44b4" type="profile" />
         <infoLink name="Fleet" id="5e1-188d-41e2-d83c-7e08" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
@@ -3767,6 +3803,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Kabalite Trueborn (5th Edition)" id="5e1-17a8-5fe3-5074-119e" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Fleet" id="5e1-3265-8d7b-8419-db2a" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
         <infoLink name="Night Vision" id="5e1-8c7f-0960-8bb7-9c71" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
@@ -4141,6 +4178,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hekatrix Bloodbrides (5th Edition)" id="5e1-8535-13ba-bbdf-95e8" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Combat Drugs" id="5e1-c000-5d19-735f-90ed" hidden="false" targetId="5e1-1d3c-77f4-2b5c-3785" type="profile" />
         <infoLink name="Plasma Grenades" id="5e1-abea-1bb4-5178-3795" hidden="false" targetId="f199-6b5f-7b3d-f011" type="profile" />
@@ -4376,6 +4414,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Kabalite Warrior (5th Edition)" id="5e1-da24-fb6b-a4ba-09ce" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Splinter Rifle" id="5e1-2db4-0b12-1e67-98fa" hidden="false" targetId="5e1-06a9-be17-626e-08de" type="profile" />
         <infoLink name="Fleet" id="5e1-8a5d-f436-7156-acf1" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
@@ -4621,6 +4660,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Wyches (5th Edition)" id="5e1-e155-c0ea-4134-b7c0" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Combat Drugs" id="5e1-0cea-24dd-d90e-2337" hidden="false" targetId="5e1-1d3c-77f4-2b5c-3785" type="profile" />
         <infoLink name="Night Vision" id="5e1-b404-f80f-d72d-3d96" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
@@ -4866,6 +4906,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hellions (5th Edition)" id="5e1-b633-e1ba-6fd2-bc47" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Combat Drugs" id="5e1-3229-9d6c-9327-9d2e" hidden="false" targetId="5e1-1d3c-77f4-2b5c-3785" type="profile" />
         <infoLink name="Jump Infantry" id="5e1-9fce-c326-8cd1-8cfd" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
@@ -4983,6 +5024,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Scourges (5th Edition)" id="5e1-5329-2522-4020-2847" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e1-c4ce-122b-c390-3e43" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Plasma Grenades" id="5e1-1653-08b1-d027-9782" hidden="false" targetId="f199-6b5f-7b3d-f011" type="profile" />
@@ -5185,6 +5227,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Beastmasters (5th Edition)" id="5e1-c032-69dd-20ff-58dc" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Power from Pain" id="5e1-7850-d25b-08bb-5bd3" hidden="false" targetId="5e1-1dd1-ffaa-9d8f-ee0f" type="profile" />
         <infoLink name="Night Vision" id="5e1-8bdb-e6f6-8727-8a4f" hidden="false" targetId="2c92-8245-2e67-3bd5" type="profile" />
@@ -5390,6 +5433,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Reavers (5th Edition)" id="5e1-14c7-c015-cf17-18fa" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <infoLinks>
         <infoLink name="Reaver Jetbike" id="5e1-14fa-4fed-7cfd-61be" hidden="false" targetId="5e1-a153-039f-1a51-ace7" type="profile" />
         <infoLink name="Combat Drugs" id="5e1-03ab-87e7-9f79-9290" hidden="false" targetId="5e1-1d3c-77f4-2b5c-3785" type="profile" />
@@ -5584,6 +5628,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ravager (5th Edition)" id="5e1-529e-af12-a562-b764" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -5720,6 +5765,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Talos Pain Engine (5th Edition)" id="5e1-45b4-4b58-a045-f399" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -5857,6 +5903,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Cronos Parasite Engine (5th Edition)" id="5e1-38cf-bace-412a-908c" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -5900,6 +5947,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Razorwing Jetfighter (5th Edition)" id="5e1-cae2-455f-f5e7-896f" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -6024,6 +6072,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Voidraven Bomber (5th Edition)" id="5e1-bf80-6369-2df7-433b" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -6108,6 +6157,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tantalus (5th Edition)" id="5e1-2d92-1637-2403-ef9b" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="215" />
       </costs>
@@ -6198,6 +6248,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Reaper (5th Edition)" id="5e1-4671-d97f-7fa6-950d" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -6309,6 +6360,7 @@ DURING THE MOVEMENT PHASE (before moving the Venom): The controlling player may 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Raven Strike Fighter (5th Edition)" id="5e1-c828-4f3a-55f4-00b6" hidden="false" import="true" type="unit">
+      <description>Source: Dark Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="125" />
       </costs>
