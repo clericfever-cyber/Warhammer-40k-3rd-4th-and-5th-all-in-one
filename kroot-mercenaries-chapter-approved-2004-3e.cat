@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-kroot-mercenaries-chapter-approved-2004-3e" name="Kroot Mercenaries Chapter Approved 2004 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-ce11-fef2-381f-7939" name="Master Shaper (3rd Edition)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Kroot Mercenaries (Chapter Approved 2004).</description>
       <modifiers>
         <modifier type="increment" field="4deb-313d-6685-f48b" value="5.0">
           <conditions>
@@ -123,6 +124,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-e896-b7d7-cee0-a2db" name="Shaper Council (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Kroot Mercenaries (Chapter Approved 2004).</description>
       <rules>
         <rule id="3e0-6957-72b9-a718-2cdb" name="Eaters of the Dead" hidden="false">
           <description>Kroot must pass a Leadership test in order to pursue a foe defeated in close combat or make a sweeping advance. If the test is failed the Kroot must instead consolidate. If a Kroot Shaper is in the squad then they MUST consolidate, they have no choice.</description>
@@ -245,6 +247,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-0875-1550-d4bd-1b45" name="Headhunter Kindred (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Kroot Mercenaries (Chapter Approved 2004).</description>
       <rules>
         <rule id="3e0-d64e-a011-30d1-1d3e" name="Poison Adaptation" hidden="false" />
         <rule id="3e0-2d23-0133-1918-c4ee" name="Eaters of the Dead" hidden="false">
@@ -374,6 +377,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-7908-d29b-de7e-16a5" name="Stalker Kindred (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Kroot Mercenaries (Chapter Approved 2004).</description>
       <rules>
         <rule id="3e0-8561-c731-bdd6-09e2" name="Ambush" hidden="false" />
         <rule id="3e0-dce3-0d18-1b86-c4ee" name="Eaters of the Dead" hidden="false">
@@ -502,6 +506,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-8574-d0de-e451-c440" name="Carnivore Kindred (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Kroot Mercenaries (Chapter Approved 2004).</description>
       <rules>
         <rule id="3e0-dbb0-cc97-97f8-20b0" name="Fieldcraft" hidden="false">
           <description>Kroot gain +1 to their cover save in woods or jungles. Kroot in woods or jungles do not roll a Difficult Terrain test; they may always move up to 6". If they do not move in the movement phase they may see and shoot through 12" of woods or jungle terrain rather than the normal 6"</description>
@@ -601,6 +606,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-b69b-5587-54ae-d267" name="Vulture Kindred (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Kroot Mercenaries (Chapter Approved 2004).</description>
       <rules>
         <rule id="3e0-fe02-3017-f64b-6f5b" name="Winged Adaptation" hidden="false" />
         <rule id="3e0-d620-26b9-bf24-0741" name="Eaters of the Dead" hidden="false">
@@ -718,6 +724,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-bb3c-0d6a-37e8-2131" name="Kroot Hound Pack (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Kroot Mercenaries (Chapter Approved 2004).</description>
       <rules>
         <rule id="3e0-78fa-9834-dfbb-81de" name="Kroot Hound Pack" hidden="false" />
         <rule id="3e0-70ae-c68b-a629-2d5e" name="Eaters of the Dead" hidden="false">
@@ -856,6 +863,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-ecc3-d7a1-eb3c-4f4f" name="Hunter Kindred (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Kroot Mercenaries (Chapter Approved 2004).</description>
       <rules>
         <rule id="3e0-9a3e-3758-d4db-2f4c" name="Eaters of the Dead" hidden="false">
           <description>Kroot must pass a Leadership test in order to pursue a foe defeated in close combat or make a sweeping advance. If the test is failed the Kroot must instead consolidate. If a Kroot Shaper is in the squad then they MUST consolidate, they have no choice.</description>
@@ -955,6 +963,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-5bea-5105-6368-8ea1" name="Tracker Kindred (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Kroot Mercenaries (Chapter Approved 2004).</description>
       <rules>
         <rule id="3e0-87f8-01e4-1421-44a5" name="Native Cavalry" hidden="false" />
         <rule id="3e0-d6be-2275-84e3-4fb5" name="Native Trackers" hidden="false" />
@@ -1058,6 +1067,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-18f4-3ef8-85a5-29dd" name="Krootox Herd (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Kroot Mercenaries (Chapter Approved 2004).</description>
       <rules>
         <rule id="3e0-04e5-63af-32bf-320f" name="Krootox Herd" hidden="false" />
         <rule id="3e0-3c8d-32ea-80bd-36e6" name="Eaters of the Dead" hidden="false">
@@ -1168,6 +1178,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-4aa4-c09d-22b4-b749" name="Punji Traps (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Kroot Mercenaries (Chapter Approved 2004).</description>
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-b596-67f5-3f3a-d06d" name="Traps" hidden="false" collective="false" import="true">
           <selectionEntries>

@@ -358,6 +358,7 @@ When a Votann unit makes an attack against a unit with one or more Judgement tok
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry name="Kahl (5th Edition)" id="5e0-8539-8492-3cea-0490" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e0-1c96-9445-4025-bb0c" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -551,6 +552,7 @@ When a Votann unit makes an attack against a unit with one or more Judgement tok
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Brokhyr Iron-Master (5th Edition)" id="5e0-8743-0245-d69f-8136" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e0-3caf-636f-1af7-9b8a" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -656,6 +658,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Einhyr Champion (5th Edition)" id="5e0-c69d-dc1a-63d9-8f48" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e0-e4fe-9a43-d2ba-fe9e" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -790,6 +793,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grimnyr (5th Edition)" id="5e0-7542-57d2-fd30-d0f7" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e0-ff77-1298-fdd9-3989" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -931,6 +935,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Einhyr Hearthguard (5th Edition)" id="5e0-d1b1-f5ef-6c3f-4da6" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e0-2adc-aab9-6081-1869" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -1129,6 +1134,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Cthonian Beserks (5th Edition)" id="5e0-927e-f745-74ab-5a90" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e0-84fe-1ac5-ade0-cb6a" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -1261,6 +1267,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hearthkyn Warriors (5th Edition)" id="5e0-508d-7455-0653-95c0" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="5e0-3de9-b184-e571-6eab" primary="true" targetId="comb-5e-default-category" />
       </categoryLinks>
@@ -1578,6 +1585,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hernkyn Pioneers (5th Edition)" id="5e0-9e2d-efec-1e6e-91ae" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e0-5253-e2a6-0c40-e1da" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -1684,6 +1692,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sagitaur (5th Edition)" id="5e0-376a-90ff-5517-e900" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e0-f1f5-e965-9be4-4228" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -1777,6 +1786,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Brokhyr Thunderkyn (5th Edition)" id="5e0-fb7a-95ec-3b88-1786" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e0-ba41-1277-7686-2771" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -1857,6 +1867,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hekaton Land Fortress (5th Edition)" id="5e0-f167-6546-941e-d637" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e0-f660-a3bf-268f-92fa" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -1984,6 +1995,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hernkyn Yaegirs (5th Edition)" id="5e0-bf56-9d06-4b7b-2551" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="5e0-ac25-3a5f-920d-fc38" primary="true" targetId="comb-5e-default-category" />
       </categoryLinks>
@@ -2167,6 +2179,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Cthonian Earthshakers (5th Edition)" id="5e0-385a-aca6-55d8-b1c1" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e0-6ed2-7718-d148-30e3" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -2252,6 +2265,7 @@ Each E-COG model adds +1 to the repair roll.</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ironkin Steeljacks (5th Edition)" id="5e0-3b76-39c7-0012-975c" hidden="false" import="true" type="unit">
+      <description>Source: Leagues of Votann (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e0-885f-ed5f-2ef6-9a6c" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
