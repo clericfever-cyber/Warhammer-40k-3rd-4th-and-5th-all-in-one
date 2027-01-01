@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-grey-knights-5e" name="Grey Knights (5th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Lord Kaldor Draigo (5th Edition)" id="5e0-38f5-e50a-73ad-ae46" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="275" />
       </costs>
@@ -37,6 +38,7 @@ Any Daemon or Psyker that suffers one or more unsaved wounds from Nemesis Force 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Grand Master Mordrak (5th Edition)" id="5e0-bb32-834d-e7ff-eb87" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -226,6 +228,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Brother-Captain Stern (5th Edition)" id="5e0-5ad3-61f5-383c-82b3" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -264,6 +267,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Castellan Crowe (5th Edition)" id="5e0-e1a2-7fe3-f84b-f06d" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -299,6 +303,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Grey Knight Grand Master (5th Edition)" id="5e0-6a9c-d1e1-3fd9-a39e" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -580,6 +585,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grey Knight Brother-Captain (5th Edition)" id="5e0-ac15-2114-5f18-5acb" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -840,6 +846,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Brother Champion (5th Edition)" id="5e0-c19e-2f88-7e80-a904" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <infoLinks>
         <infoLink name="Brother Champion" id="5e0-6980-cf21-4335-38df" hidden="false" targetId="5e0-a329-7b60-8850-62e9" type="profile" />
         <infoLink name="Storm Bolter" id="5e0-0e39-122d-5e54-4454" hidden="false" targetId="a37b-6942-f8fb-4aee" type="profile" />
@@ -905,6 +912,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Librarian (5th Edition)" id="5e0-95a8-fe00-e8e2-bc3b" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -1192,6 +1200,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Inquisitor Coteaz (5th Edition)" id="5e0-a36c-e932-f7a7-d51e" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -1240,6 +1249,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Inquisitor Karamazov (5th Edition)" id="5e0-c799-6985-b404-9720" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -1277,6 +1287,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Inquisitor Valeria (5th Edition)" id="5e0-b392-9cfc-34ca-8a2f" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -1314,6 +1325,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Ordo Malleus Inquisitor (5th Edition)" id="5e0-3e88-524b-e3b2-9067" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
@@ -1535,6 +1547,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ordo Malleus Inquisitor in Terminator Armour (5th Edition)" id="5e0-d500-51ce-7e73-8949" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="65" />
       </costs>
@@ -1663,6 +1676,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ordo Hereticus Inquisitor (5th Edition)" id="5e0-50d8-f45d-bcb1-b0d4" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
@@ -1870,6 +1884,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ordo Xenos Inquisitor (5th Edition)" id="5e0-c27e-2f8d-3ed2-0592" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
@@ -2095,6 +2110,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Techmarine (5th Edition)" id="5e0-13fa-ba93-e315-4c77" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -2344,6 +2360,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Purifier Squad (5th Edition)" id="5e0-22e5-fe42-46ba-dc7a" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <infoLinks>
         <infoLink name="Frag Grenades" id="5e0-fb47-aff1-6ca5-42b3" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
         <infoLink name="Krak Grenades" id="5e0-9097-35a6-82ca-1d0a" hidden="false" targetId="0a12-b99c-7d80-2ab6" type="profile" />
@@ -3117,6 +3134,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Venerable Dreadnought (5th Edition)" id="5e0-dc28-b8c5-5b90-da9e" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -3368,6 +3386,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Paladin Squad (5th Edition)" id="5e0-e502-aae7-44f1-7263" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <infoLinks>
         <infoLink name="Frag Grenades" id="5e0-3c34-ecd4-9d3e-bc41" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
         <infoLink name="Krak Grenades" id="5e0-5310-7f85-e2cb-e81d" hidden="false" targetId="0a12-b99c-7d80-2ab6" type="profile" />
@@ -3717,6 +3736,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Callidus Assassin (5th Edition)" id="5e0-c613-1305-8702-7598" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -3735,6 +3755,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Culexus Assassin (5th Edition)" id="5e0-5bc6-51e7-0eea-1823" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -3752,6 +3773,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Eversor Assassin (5th Edition)" id="5e0-abb5-7287-da71-e83d" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="130" />
       </costs>
@@ -3776,6 +3798,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Vindicare Assassin (5th Edition)" id="5e0-7dac-7bd0-52cb-8c6d" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -3804,6 +3827,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Inquisitorial Henchmen Warband (5th Edition)" id="5e0-bea2-0489-74dc-3d9e" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <selectionEntryGroups>
         <selectionEntryGroup name="Warband" id="5e0-47c6-8b03-cdbc-b9c6" hidden="false">
           <constraints>
@@ -4387,6 +4411,7 @@ If Mordrak is removed as a casualty, the Ghost Knights lose their connection to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grey Knight Terminator Squad (5th Edition)" id="5e0-4799-f5ac-8188-ca5d" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <infoLinks>
         <infoLink name="Terminator Armour" id="5e0-88d1-40fd-bc58-77b1" hidden="false" targetId="a5fa-5ad7-54d4-fd1a" type="profile" />
         <infoLink name="Frag Grenades" id="5e0-d5aa-1e46-7ad8-15b6" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
@@ -4719,6 +4744,7 @@ Thawn can act normally in a turn in which he 'resurrects' Thawn does not award k
       </profiles>
     </selectionEntry>
     <selectionEntry name="Grey Knight Strike Squad (5th Edition)" id="5e0-fc99-b6f2-1ffe-8a1f" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <infoLinks>
         <infoLink name="Warp Quake" id="5e0-5068-de5c-e30e-a365" hidden="false" targetId="5e0-8957-cc32-ebcb-b80f" type="profile" />
         <infoLink name="Frag Grenades" id="5e0-b60a-c180-534d-1298" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
@@ -5163,6 +5189,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Raider (5th Edition)" id="5e0-78a7-be9b-cf46-e062" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="255" />
       </costs>
@@ -5291,6 +5318,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grey Knight Interceptor Squad (5th Edition)" id="5e0-6c55-6d0f-5fdf-78d8" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <infoLinks>
         <infoLink name="Personal Teleporter" id="5e0-6e6c-74f0-de58-a528" hidden="false" targetId="5e0-0e7d-7a50-9a29-daa7" type="profile" />
         <infoLink name="Warp Quake" id="5e0-ff4a-a8f7-ff6a-b5fd" hidden="false" targetId="5e0-8957-cc32-ebcb-b80f" type="profile" />
@@ -5528,6 +5556,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Purgation Squad (5th Edition)" id="5e0-7444-70e3-05cb-b748" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <infoLinks>
         <infoLink name="Warp Quake" id="5e0-77e8-1a4f-7b14-5e42" hidden="false" targetId="5e0-8957-cc32-ebcb-b80f" type="profile" />
         <infoLink name="Frag Grenades" id="5e0-0779-2838-60ac-06c3" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
@@ -5799,6 +5828,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dreadnought (5th Edition)" id="5e0-c44f-fba3-d3fb-0d7f" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -6038,6 +6068,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Nemesis Dreadknight (5th Edition)" id="5e0-54bd-3f31-a24e-c692" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="130" />
       </costs>
@@ -6147,6 +6178,7 @@ Nominate any point over which the Stormraven moved, and deploy the squad as if i
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Raider Crusader (5th Edition)" id="5e0-63cf-736a-07df-ff8c" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="255" />
       </costs>
@@ -6292,6 +6324,7 @@ Therefore, a Land Raider that has moved at combat speed can fire two weapons, an
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Raider Redeemer (5th Edition)" id="5e0-f1d4-c36b-ad18-b27d" hidden="false" import="true" type="unit">
+      <description>Source: Grey Knights.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="245" />
       </costs>
