@@ -1,6 +1,7 @@
 import glob
 import os
 import xml.etree.ElementTree as ET
+from collections import Counter
 
 OUT = "deliverables/combined_editions"
 
@@ -25,7 +26,7 @@ def main():
     ok = True
     for path in sorted(glob.glob(OUT + "/*.cat")):
         ids, targets, childs = ids_targets(path)
-        dup = {i for i in ids if ids.count(i) > 1}
+        dup = {i for i, n in Counter(ids).items() if n > 1}
         univ = set(ids) | guniv
         unres = [(t, n, x) for t, n, x in targets if x not in univ]
         unch = [c for c in childs if c not in univ]

@@ -23,7 +23,7 @@ def main():
         issues = []
         forces = r.find(q("forceEntries"))
         fn = forces[0].get("name") if forces is not None and len(forces) else ""
-        if not fn or (fn != "Combined Force (all editions)" and not fn.endswith(" Force")):
+        if not fn or (fn != "Combined Force (all editions)" and not fn.endswith(" Force") and not fn.endswith("Edition)")):
             issues.append("first force not a valid edition/combined force")
         byid = {e.get("id"): e for e in r.iter() if e.get("id")}
         se = r.find(q("selectionEntries"))

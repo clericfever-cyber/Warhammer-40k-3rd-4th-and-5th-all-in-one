@@ -201,6 +201,8 @@ def build_gst():
     ET.SubElement(cat_entries, f"{{{G}}}categoryEntry",
                   {"id": "comb-5e-ic", "name": "Independent Character (5th Edition)", "hidden": "false"})
     foc_by_name.setdefault("5e", {})["IC"] = "comb-5e-ic"
+    ET.SubElement(cat_entries, f"{{{G}}}categoryEntry",
+                  {"id": "comb-4e-apoc", "name": "Apocalypse (4th Edition)", "hidden": "false"})
     GST_KEPT.update(all_ids(gst))
     return gst, catmap, costmap, gstremap, forcemap, catname, foc_by_name
 
@@ -535,6 +537,14 @@ def merge_faction(fam, sources, gstmaps, outdir, host=None):
                     hid = foc_by_name[host].get(focid_name[v])
                     if hid:
                         d.set(a, hid)
+        # foreign-edition units must be optional choices, not force auto-includes
+        for e in list(root_se) + list(root_el):
+            s = src_of(e.get("id"))
+            if s is None or s["ed"] == host:
+                continue
+            for c in e.iter(q("constraint")):
+                if c.get("type") == "min" and c.get("scope") in ("force", "roster"):
+                    c.set("value", "0")
     seen = set()
     for d in root.iter():
         i = d.get("id")
@@ -557,10 +567,10 @@ MAPPING = [
     ("sisters-of-battle", [("3e", "Witch Hunters (2003)", "Witch Hunters"),
                            ("3e", "Sisters of Battle (Chapter Approved 2001)", "CA2001"),
                            ("5e", "Sisters of Battle", "Sisters")]),
-    ("imperial-guard-3rd-edition", [("3e", "Imperial Guard (1999)", "1999"),
-                        ("3e", "Imperial Guard (2003)", "2003 / Eye of Terror"),
-                        ("3e", "Cadian Shock Troops (2003)", "Cadian"),
-                        ("3e", "Catachan (2000)", "Catachan")]),
+    ("imperial-guard-3rd-edition", [("3e", "Imperial Guard (1999)", "1999")]),
+    ("imperial-guard-eye-of-terror", [("3e", "Imperial Guard (2003)", "2003 / Eye of Terror")]),
+    ("cadian-shock-troops", [("3e", "Cadian Shock Troops (2003)", "Cadian")]),
+    ("catachan", [("3e", "Catachan (2000)", "Catachan")]),
     ("imperial-guard-5th-edition", [("5e", "Imperial Guard", "5e")]),
     ("space-marines", [("3e", "Space Marines (1999)", "1999"),
                        ("4e", "Space Marines (4E)", "4e"),
@@ -607,6 +617,54 @@ MAPPING = [
 ]
 
 
+APOC_RACES = [("imperial-guard", "Imperial Guard"), ("space-marines", "Space Marines"), ("orks", "Orks"),
+              ("eldar", "Eldar"), ("tyranids", "Tyranids"), ("tau", "Tau"), ("necrons", "Necrons"),
+              ("chaos", "Chaos")]
+
+
+def build_apocalypse(outdir):
+    import apoc_data
+    os.makedirs(outdir, exist_ok=True)
+    outs = []
+    for race, label in APOC_RACES:
+        title = f"Apocalypse Reload {label} (4th Edition)"
+        root = ET.Element(q("catalogue"), {"id": f"comb-apocalypse-reload-{race}-4e", "name": title,
+                                           "revision": "1", "battleScribeVersion": "2.03",
+                                           "gameSystemId": COMB_GST_ID, "author": "homebrew combined-editions generator"})
+        forces = ET.SubElement(root, q("forceEntries"))
+        fe = ET.SubElement(forces, q("forceEntry"), {"id": f"comb-force-apoc-{race}", "name": title})
+        cl = ET.SubElement(fe, q("categoryLinks"))
+        ET.SubElement(cl, q("categoryLink"), {"id": f"apoc-slot-{race}", "name": "Apocalypse", "targetId": "comb-4e-apoc",
+                                              "hidden": "false", "primary": "true"})
+        se = ET.SubElement(root, q("selectionEntries"))
+        for i, a in enumerate(apoc_data.APOC):
+            if a.get("race") != race:
+                continue
+            eid = f"apoc-{race}-{i:02d}"
+            e = ET.SubElement(se, q("selectionEntry"), {"id": eid, "name": a["name"] + f" (4th Edition - {a.get('source', 'Apocalypse Reload')})",
+                                                        "type": "unit", "hidden": "false", "import": "true", "collective": "false"})
+            cl2 = ET.SubElement(e, q("categoryLinks"))
+            ET.SubElement(cl2, q("categoryLink"), {"id": eid + "-cat", "name": "Apocalypse", "targetId": "comb-4e-apoc",
+                                                   "hidden": "false", "primary": "true"})
+            costs = ET.SubElement(e, q("costs"))
+            ET.SubElement(costs, q("cost"), {"name": "Points", "typeId": PTS, "value": str(a["pts"])})
+            desc = "FORMATION:\n" + "\n".join(" - " + c for c in a["comp"])
+            if a.get("stats"):
+                desc += "\n\nDATASHEET: " + a["stats"]
+            desc += "\n\nSPECIAL RULES:\n" + "\n".join(f"{n}: {t}" for n, t in a["rules"])
+            if a["plus"]:
+                desc += f"\n\nPoints: {a['pts']} + {a.get('plus_label', 'models')}."
+            rules = ET.SubElement(e, q("rules"))
+            r = ET.SubElement(rules, q("rule"), {"id": eid + "-rule", "name": a["name"], "hidden": "false"})
+            ET.SubElement(r, q("description"), text=desc)
+        tree = ET.ElementTree(root)
+        ET.indent(tree, space="  ")
+        out = os.path.join(outdir, f"apocalypse-reload-{race}-4e.cat")
+        tree.write(out, encoding="UTF-8", xml_declaration=True)
+        outs.append(out)
+    return outs
+
+
 def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
@@ -646,6 +704,8 @@ def main():
         for host in dict.fromkeys(ed for ed, _, _ in sources):
             out = merge_faction(fam, sources, (catmap, costmap, gstremap, forcemap, catname, foc_by_name), OUT, host=host)
             print("wrote", os.path.basename(out))
+    for out in build_apocalypse(OUT):
+        print("wrote", os.path.basename(out))
 
 
 if __name__ == "__main__":
