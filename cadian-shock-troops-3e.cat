@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-cadian-shock-troops-3e" name="Cadian Shock Troops (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-330d-1cf9-e3cd-b4b6" name="Sanctioned Psyker (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Cadian Shock Troops (Eye of Terror 2003).</description>
       <rules>
         <rule id="3e0-77c4-9fdb-7118-1c29" name="Psychic Powers" hidden="false">
           <description>Roll for one power selected at random at the start of the game:
@@ -42,6 +43,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-bf38-7a87-7691-ffaf" name="Kasrkin Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Cadian Shock Troops (Eye of Terror 2003).</description>
       <selectionEntries>
         <selectionEntry id="3e0-2106-ec4a-a138-054a" name="Kasrkin Veteran Sergeant (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
@@ -193,6 +195,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-bb7d-5aea-3552-f000" name="Youth Army Platoon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Cadian Shock Troops (Eye of Terror 2003).</description>
       <entryLinks>
         <entryLink id="3e0-06ea-6352-524a-2f2b" name="Cadet Squad (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-af1b-5ca3-8f8f-9f65" type="selectionEntry">
           <constraints>
@@ -284,6 +287,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-f090-12d6-e2dc-717a" name="Lord Castellan Ursarkar E. Creed (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Cadian Shock Troops (Eye of Terror 2003).</description>
       <selectionEntries>
         <selectionEntry id="3e0-8589-8c6f-a83d-571f" name="Ursarkar Creed" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
