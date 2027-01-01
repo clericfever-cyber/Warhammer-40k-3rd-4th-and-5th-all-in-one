@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-alien-hunters-3e" name="Alien Hunters (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Ordo Xenos Inquisitor Lord (3rd Edition)" id="3e0-2f5b-253a-02ea-74d9" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-aeee-c862-91ba-f216" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Psyker" id="3e0-a898-0fbd-b291-efeb" primary="false" targetId="3cb1-645b-8bbb-3d49" />
@@ -15,6 +16,7 @@
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Deathwatch Captain (3rd Edition)" id="3e0-6901-980c-4b19-1320" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Deathwatch" id="3e0-9781-37dd-a0ca-9c52" primary="false" targetId="3e0-fb40-23ff-db43-ac2f" />
       </categoryLinks>
@@ -71,6 +73,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Deathwatch Master (3rd Edition)" id="3e0-1a3a-12b4-1d45-47b2" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Deathwatch" id="3e0-28fe-63ad-41e4-b6f9" primary="false" targetId="3e0-fb40-23ff-db43-ac2f" />
       </categoryLinks>
@@ -193,6 +196,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ordo Xenos Inquisitor (3rd Edition)" id="3e0-7765-d1cc-97d7-ab17" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Psyker" id="3e0-b1f9-4fd1-678c-f85a" primary="false" targetId="3cb1-645b-8bbb-3d49" />
         <categoryLink name="Independent Character" id="3e0-99a6-8f49-7f02-60ec" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -204,6 +208,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Deathcult Assassins (3rd Edition)" id="3e0-fff5-d484-2fc9-c03d" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Alien Hunter Elite Choices" id="3e0-1aa6-0739-1ef8-4b54" primary="false" targetId="3e0-ba91-25f8-5631-fc2f" />
       </categoryLinks>
@@ -232,6 +237,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Deathwatch Terminator Kill Team (3rd Edition)" id="3e0-7f5c-a5e2-8857-cb61" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Deathwatch" id="3e0-d60c-29a3-7e58-b41a" primary="false" targetId="3e0-fb40-23ff-db43-ac2f" />
         <categoryLink name="Alien Hunter Elite Choices" id="3e0-b8d0-49ef-c179-9662" primary="false" targetId="3e0-ba91-25f8-5631-fc2f" />
@@ -281,6 +287,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Xenarite Heretek (3rd Edition)" id="3e0-41f4-f4f7-c030-5074" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Alien Hunter Elite Choices" id="3e0-138f-a8a1-23d4-8309" primary="false" targetId="3e0-ba91-25f8-5631-fc2f" />
       </categoryLinks>
@@ -366,6 +373,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Deathwatch Veteran Kill Team (3rd Edition)" id="3e0-3fe2-8c57-a101-4709" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Deathwatch" id="3e0-4ef4-4b74-2622-2295" primary="false" targetId="3e0-fb40-23ff-db43-ac2f" />
         <categoryLink name="Alien Hunter Troop Choices" id="3e0-787d-eb97-8a9a-9a3a" primary="false" targetId="3e0-b59e-e3c9-8a4f-4b32" />
@@ -549,6 +557,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Deathwatch Veteran Bike Squad (3rd Edition)" id="3e0-c504-b0f0-9805-5ab0" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Deathwatch" id="3e0-deee-9d08-4525-af74" primary="false" targetId="3e0-fb40-23ff-db43-ac2f" />
       </categoryLinks>
@@ -675,6 +684,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Deathwatch Fire Support Team (3rd Edition)" id="3e0-9051-85de-0b11-ba22" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Deathwatch" id="3e0-e5c0-9152-d7d8-f604" primary="false" targetId="3e0-fb40-23ff-db43-ac2f" />
         <categoryLink name="Alien Hunter Heavy Choices" id="3e0-5005-04cb-7b86-ec59" primary="false" targetId="3e0-5544-1919-07c4-fba5" />
@@ -834,6 +844,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Deathwatch Dreadnought (3rd Edition)" id="3e0-fc57-007f-d1d1-58e8" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Deathwatch" id="3e0-2d77-4a9c-b477-a655" primary="false" targetId="3e0-fb40-23ff-db43-ac2f" />
         <categoryLink name="Alien Hunter Heavy Choices" id="3e0-f50d-cef2-589b-b662" primary="false" targetId="3e0-5544-1919-07c4-fba5" />
@@ -958,6 +969,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Deathwatch Landraider (3rd Edition)" id="3e0-ce4e-6c4d-96da-5634" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Deathwatch" id="3e0-2158-bc89-70c2-3cc0" primary="false" targetId="3e0-fb40-23ff-db43-ac2f" />
       </categoryLinks>
@@ -1007,6 +1019,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Deathwatch Landraider Crusader (3rd Edition)" id="3e0-3128-58cd-1ecc-9fa0" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Deathwatch" id="3e0-9c18-03fa-e4fd-f725" primary="false" targetId="3e0-fb40-23ff-db43-ac2f" />
       </categoryLinks>
@@ -1053,6 +1066,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </rules>
     </selectionEntry>
     <selectionEntry name="Orbital Strike (3rd Edition)" id="3e0-1408-0bba-0c12-7be6" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Alien Hunter Heavy Choices" id="3e0-193a-4dd4-1f8b-7d45" primary="false" targetId="3e0-5544-1919-07c4-fba5" />
       </categoryLinks>
@@ -1136,6 +1150,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Deathwatch Vanguard Veteran Kill Team (3rd Edition)" id="3e0-b74a-4282-9163-6d3e" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Deathwatch" id="3e0-ed57-a0e9-3a2a-6e24" primary="false" targetId="3e0-fb40-23ff-db43-ac2f" />
       </categoryLinks>
@@ -1250,6 +1265,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Armoured Fist Squad (3rd Edition)" id="3e0-c812-df73-29d4-5235" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-38dc-585e-4f6e-5dac" primary="false" targetId="3e0-9378-6e46-bd71-6b8f" />
         <categoryLink name="Imperial Guard Troop Choice" id="3e0-e3be-ddc1-b874-7763" primary="false" targetId="3e0-d4ac-2322-7cad-5fd2" />
@@ -1633,6 +1649,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Assault Squad (3rd Edition)" id="3e0-7ac9-c169-ce6e-17a3" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Space Marine Ally" id="3e0-9c9b-a1ea-3392-94a5" primary="false" targetId="3e0-aee9-fa95-eb84-4519" />
       </categoryLinks>
@@ -1828,6 +1845,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Bike Squadron (3rd Edition)" id="3e0-ca5f-a6f0-176b-8269" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Space Marine Ally" id="3e0-c2f3-0bb6-383b-c993" primary="false" targetId="3e0-aee9-fa95-eb84-4519" />
       </categoryLinks>
@@ -2018,6 +2036,7 @@ are on the constant search for foreign bio-samples and will take any chance to 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Cyclops (IA) (3rd Edition)" id="3e0-db6d-ea00-3d98-c262" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
@@ -2085,6 +2104,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Devastator Squad (3rd Edition)" id="3e0-6962-7173-4d57-73f2" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Space Marine Ally" id="3e0-eba7-86be-181e-1860" primary="false" targetId="3e0-aee9-fa95-eb84-4519" />
       </categoryLinks>
@@ -2382,6 +2402,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dreadnought (3rd Edition)" id="3e0-822b-097f-42dd-8846" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Space Marine Ally" id="3e0-8063-f8c9-3fc4-02ac" primary="false" targetId="3e0-aee9-fa95-eb84-4519" />
       </categoryLinks>
@@ -2531,6 +2552,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Infantry Platoon (3rd Edition)" id="3e0-04ea-5f6e-bccb-a2ef" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-5ed9-2a71-a682-1acf" primary="false" targetId="3e0-9378-6e46-bd71-6b8f" />
         <categoryLink name="Imperial Guard Troop Choice" id="3e0-93d4-3e98-22d5-b4ae" primary="false" targetId="3e0-d4ac-2322-7cad-5fd2" />
@@ -3186,6 +3208,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Inquisitorial Storm Troopers (3rd Edition)" id="3e0-86cd-9a69-527a-a9e8" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Alien Hunter Troop Choices" id="3e0-ca11-6f85-5771-6d98" primary="false" targetId="3e0-b59e-e3c9-8a4f-4b32" />
       </categoryLinks>
@@ -3487,6 +3510,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Land Speeder Squadron (3rd Edition)" id="3e0-db85-0f20-c007-1fc6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Space Marine Ally" id="3e0-221a-0ae3-8de6-17be" primary="false" targetId="3e0-aee9-fa95-eb84-4519" />
       </categoryLinks>
@@ -3549,6 +3573,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Land Speeder Tornado (3rd Edition)" id="3e0-224d-00d9-9d56-3b52" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Space Marine Ally" id="3e0-e736-1a10-fe79-3a39" primary="false" targetId="3e0-aee9-fa95-eb84-4519" />
       </categoryLinks>
@@ -4444,6 +4469,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Officio Assassinorum Operative (3rd Edition)" id="3e0-a7c0-85dd-3bf6-278d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-357b-99c2-cdb4-3f73" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Alien Hunter Elite Choices" id="3e0-34f1-4914-29b7-325c" primary="false" targetId="3e0-ba91-25f8-5631-fc2f" />
@@ -4802,6 +4828,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Rough Rider Squadron (3rd Edition)" id="3e0-6a22-0c08-047f-c5b5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-58d0-1268-5fb4-dd28" primary="false" targetId="3e0-9378-6e46-bd71-6b8f" />
       </categoryLinks>
@@ -5115,6 +5142,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Salamander Scout Vehicle (IA) (3rd Edition)" id="3e0-5d3e-7a9f-f88d-bc6e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-b7a0-b0d4-6f9b-2d36" primary="false" targetId="3e0-9378-6e46-bd71-6b8f" />
       </categoryLinks>
@@ -5164,6 +5192,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </rules>
     </selectionEntry>
     <selectionEntry name="Scout Squad (3rd Edition)" id="3e0-2cc9-942d-99de-c04f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Space Marine Ally" id="3e0-79d5-0072-850d-0aad" primary="false" targetId="3e0-aee9-fa95-eb84-4519" />
         <categoryLink name="Space Marine Troop Choice" id="3e0-ec0c-dd01-40fd-19d9" primary="false" targetId="3e0-2abb-32b2-f1b9-33e3" />
@@ -5537,6 +5566,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sentinel Squadron (3rd Edition)" id="3e0-cda5-a079-0eab-2090" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-819b-df18-7abb-0412" primary="false" targetId="3e0-9378-6e46-bd71-6b8f" />
       </categoryLinks>
@@ -5640,6 +5670,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Space Marine Tactical Squad (3rd Edition)" id="3e0-91c6-09ee-c119-cc27" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Space Marine Ally" id="3e0-17e7-8827-d3bb-0876" primary="false" targetId="3e0-aee9-fa95-eb84-4519" />
         <categoryLink name="Space Marine Troop Choice" id="3e0-e207-353f-c27d-a6f1" primary="false" targetId="3e0-2abb-32b2-f1b9-33e3" />
@@ -6482,6 +6513,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Deathwatch Corvus Blackstar (3rd Edition)" id="3e0-4902-d863-d129-6744" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <comment>Base 142 from vehicle design rules. Round down to 140 for simplicity.</comment>
       <categoryLinks>
         <categoryLink name="Deathwatch" id="3e0-ef3a-c9be-37aa-ba4f" primary="false" targetId="3e0-fb40-23ff-db43-ac2f" />
@@ -19923,6 +19955,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Imperial Navy (3rd Edition)" id="3e0-9649-7538-72ea-8330" collective="false" hidden="true" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-0676-b3f3-e70b-790f" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -19966,6 +19999,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Predator (3rd Edition)" id="3e0-1c98-4257-13ac-5547" collective="false" hidden="true" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-e831-5fc0-9ef2-c826" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -20013,6 +20047,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ (3rd Edition)" id="3e0-1f11-792a-7e14-be95" collective="false" hidden="true" import="true" type="unit">
+      <description>Source: Alien Hunters (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-47b2-1196-7c37-065e" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>

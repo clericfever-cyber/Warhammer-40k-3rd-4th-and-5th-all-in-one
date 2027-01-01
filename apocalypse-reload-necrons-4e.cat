@@ -8,42 +8,42 @@
     </forceEntry>
   </forceEntries>
   <selectionEntries>
-    <selectionEntry id="apoc-necrons-33" name="Doomsday Phalanx (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+    <selectionEntry id="apoc-necrons-43" name="Doomsday Phalanx (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
       <categoryLinks>
-        <categoryLink id="apoc-necrons-33-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+        <categoryLink id="apoc-necrons-43-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
       <rules>
-        <rule id="apoc-necrons-33-rule" name="Doomsday Phalanx" hidden="false">
-          <description text="FORMATION:&#10; - 1+ Monoliths (one designated Doomsday Monolith)&#10;&#10;SPECIAL RULES:&#10;Gauss Obliterator: The Doomsday Monolith's gauss weapon.&#10;Phase Shift Generator: Phase shift rule.&#10;Energy Grid: Monoliths share an energy grid.&#10;&#10;Points: 150 + models." />
+        <rule id="apoc-necrons-43-rule" name="Doomsday Phalanx" hidden="false">
+          <description text="FORMATION:&#10; - 3+ Monoliths&#10; - One Monolith must be designated as the Doomsday Monolith&#10;&#10;SPECIAL RULES:&#10;Gauss Obliterator: The Doomsday Monolith may discharge its power matrix as a gauss obliterator. It may not use its portal in the same turn in which it does this. Weapon: Gauss Obliterator, range 72&quot;, S9 AP3, Ordnance 1, 7&quot; blast, Gauss.&#10;Phase Shift Generator: The Doomsday Monolith has a 4+ cover save.&#10;Energy Grid: Any of the Phalanx Monoliths within 12&quot; of the Doomsday Monolith may forgo using its power matrix in favour of focusing its energy into the Doomsday Monolith. Declare how many Monoliths in the formation will do this at the start of your Shooting phase. For each Monolith that chooses to act in this fashion, the number of shots fired by the Doomsday Monolith's gauss obliterator is increased by one for that turn. These extra shots may be fired at different targets.&#10;&#10;Points: 150 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 49." />
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry id="apoc-necrons-34" name="Resurrection War Cell (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+    <selectionEntry id="apoc-necrons-44" name="Resurrection War Cell (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
       <categoryLinks>
-        <categoryLink id="apoc-necrons-34-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+        <categoryLink id="apoc-necrons-44-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
       <rules>
-        <rule id="apoc-necrons-34-rule" name="Resurrection War Cell" hidden="false">
-          <description text="FORMATION:&#10; - 1 Necron Lord&#10; - 1-6 existing Immortal squads&#10;&#10;SPECIAL RULES:&#10;Synaptic Dissonance: Resurrection coordination rule.&#10;We'll Be Back: Necron resurrection rule.&#10;&#10;Points: 200 + models." />
+        <rule id="apoc-necrons-44-rule" name="Resurrection War Cell" hidden="false">
+          <description text="FORMATION:&#10; - 1 Necron Lord (Harbinger of Awakening)&#10; - 3-5 ten-strong Immortal squads&#10;&#10;SPECIAL RULES:&#10;Strike Force: All models in the Resurrection War Cell must be deployed within 6&quot; of the Necron Lord or, if coming on from reserve, must enter the table within 6&quot; of the point entered by the Necron Lord.&#10;Awaken Tomb: Reaching out to the dormant tomb complex below, the Necron Lord takes command of its guardians and summons them to the fight. The Necron Lord may use this ability in the Movement phase. Roll a D6 and consult the following table to determine what has been awakened: 1 Nothing!; 2 D3 Scarab Swarms; 3 D6 Scarab Swarms; 4 1 Tomb Spyder; 5 1 Tomb Spyder and D6 Scarab Swarms; 6 D3 Tomb Spyders and 2D6 Scarab Swarms. The awakened models form a single unit that immediately arrives anywhere on the board following the rules for deep strike. Note that the controlling player must have the models for the awakened guardians - any guardians rolled for that cannot be represented are lost. In addition to his normal strategic assets, the Necron player also receives the Reconstruction Scarabs strategic asset.&#10;&#10;Points: 200 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 50." />
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry id="apoc-necrons-35" name="Stormcaller War Cell (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+    <selectionEntry id="apoc-necrons-45" name="Stormcaller War Cell (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
       <categoryLinks>
-        <categoryLink id="apoc-necrons-35-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+        <categoryLink id="apoc-necrons-45-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
       <rules>
-        <rule id="apoc-necrons-35-rule" name="Stormcaller War Cell" hidden="false">
-          <description text="FORMATION:&#10; - 1 Necron Lord (Harbinger of the Storm)&#10; - 3-6 existing Wraith squads&#10;&#10;SPECIAL RULES:&#10;Strike Force: Cell coordination rule.&#10;Phase Disruption: Wraith phase rule.&#10;Cell Lightning: Combined lightning attack.&#10;Ethereal Tempest: The lord summons an ethereal tempest.&#10;&#10;Points: 200 + models." />
+        <rule id="apoc-necrons-45-rule" name="Stormcaller War Cell" hidden="false">
+          <description text="FORMATION:&#10; - 1 Necron Lord (Harbinger of the Storm)&#10; - 3-6 three-strong Wraith squads&#10;&#10;SPECIAL RULES:&#10;Strike Force: All models in the Stormcaller War Cell must be deployed within 6&quot; of the Necron Lord or, if coming on from reserve, must enter the table within 6&quot; of the point entered by the Necron Lord.&#10;Phase Disruption: Teleport Homers, Chaos Icons and other similar pieces of wargear do not function within 24&quot; of the Necron Lord. Any unit attempting to deep strike within 24&quot; of the Necron Lord will suffer a deep strike mishap on the roll of a 4+ - see the mission special rules section of the Warhammer 40,000 rulebook for details.&#10;Ethereal Tempest: Wraith units from the Stormcaller War Cell have their invulnerable save increased to 2+ whilst they are within 12&quot; of the Necron Lord.&#10;Call Lightning: The Necron Lord may Call Lightning in the Shooting phase instead of firing a weapon. This is a shooting attack with the following profile: Range 24&quot;, S7, AP -, Apocalypse Barrage 2, Rending.&#10;&#10;Points: 200 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 51." />
         </rule>
       </rules>
     </selectionEntry>
