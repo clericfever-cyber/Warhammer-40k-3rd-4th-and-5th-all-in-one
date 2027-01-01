@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-orks-4e" name="Orks (4th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-b32d-5cad-2d37-2401" name="Warboss (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-d0d8-472e-4c7d-c038" type="max">
           <comment>Per Q&amp;A Chapter Approved 2001</comment>
@@ -218,6 +219,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-89ad-7891-8c63-1cbd" name="Stormboyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <infoLinks>
         <infoLink id="3e0-3738-3217-6d5b-4d0f" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
         <infoLink id="3e0-f2ee-8f4d-1441-dca7" name="Jump Packs" hidden="false" targetId="2563-092a-a5bc-992f" type="rule" />
@@ -300,6 +302,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-94c0-0e84-8e2c-99fb" name="Kommandos (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <infoLinks>
         <infoLink id="3e0-c50a-ab8f-32be-4d26" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-8c3f-edd1-c395-8a8b" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -470,6 +473,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-c4f1-e2d7-cc90-9cfb" name="'Ard Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <infoLinks>
         <infoLink id="3e0-5ef2-5985-a712-1ae4" name="'Eavy Armor" hidden="false" targetId="3e0-e312-e1c4-31fb-733d" type="rule" />
         <infoLink id="3e0-54d7-adc5-c07b-8a19" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
@@ -627,6 +631,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-4f6d-3a61-ad00-60a4" name="Skarboyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <infoLinks>
         <infoLink id="3e0-1b11-96b5-d87c-31a1" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-3c45-ba04-b83a-b338" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -779,6 +784,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-24cc-91ab-7f7a-8653" name="Flash Gitz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-b462-7d2c-d758-b826" type="max" />
       </constraints>
@@ -908,6 +914,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-285b-4446-6152-f35f" name="Slugga Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <infoLinks>
         <infoLink id="3e0-7fab-ddd2-61fd-fa8a" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-c68f-78db-13b4-e99c" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -983,6 +990,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-89ec-0742-328f-2510" name="Shoota Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <infoLinks>
         <infoLink id="3e0-3647-a72a-4d6f-badb" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-1e1d-473e-fc13-7797" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -1056,6 +1064,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-8af2-a75e-84d4-f4f9" name="Stikk Bommas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f225-f53e-a738-38c3" type="max" />
       </constraints>
@@ -1150,6 +1159,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-541f-ccfc-684a-de6f" name="Burna Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-0616-78e6-1af5-923c" type="max" />
       </constraints>
@@ -1266,6 +1276,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-094b-2b8c-7290-bc19" name="Tankbustas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-d2ec-4f2b-0974-467b" type="max" />
       </constraints>
@@ -1405,6 +1416,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-ac36-01bb-d582-7960" name="Trukk Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <infoLinks>
         <infoLink id="3e0-2e3b-5c64-3f93-e68f" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-8a2d-b736-7e8f-6e44" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -1509,6 +1521,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-fa6d-a3e1-88db-a566" name="Warbuggies (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <selectionEntries>
         <selectionEntry id="3e0-cf13-cf74-9e81-1d38" name="Warbuggy" hidden="false" collective="false" import="true" type="upgrade" collapsible="true">
           <constraints>
@@ -1583,6 +1596,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-7fe1-5292-1d58-9196" name="Warbike Mobz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <infoLinks>
         <infoLink id="3e0-6f67-17a1-7708-bfd3" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
         <infoLink id="3e0-a28d-7c59-7669-69b9" name="Bikes" hidden="false" targetId="6bd6-e738-e144-6db9" type="rule" />
@@ -1747,6 +1761,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-8b9b-622e-a912-7e44" name="Lootas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <infoLinks>
         <infoLink id="3e0-992a-3c99-6609-db81" name="Ork Mob Rule!" hidden="false" targetId="3e0-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3e0-3ac1-3631-0fd0-1739" name="The Power of the WAAAGH!" hidden="false" targetId="3e0-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -2251,6 +2266,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-f2f9-3e63-0705-0d93" name="Ork Deadnought (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <infoLinks>
         <infoLink id="3e0-d0f9-a5dc-7221-17b2" name="Ork Dreadnought" hidden="false" targetId="3e0-4e62-97d5-655f-66b9" type="profile">
           <modifiers>
@@ -2647,6 +2663,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-e34b-7a81-e4da-b497" name="Killer Kanz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <entryLinks>
         <entryLink id="3e0-b3ba-7891-5462-375f" name="Killer Kan (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-b73d-0887-9593-4929" type="selectionEntry" collapsible="true">
           <constraints>
@@ -3187,6 +3204,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-b563-0f4e-01c7-07a0" name="Looted Vehicle (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-f94b-d062-d548-c5a1" type="max" />
       </constraints>
@@ -3234,6 +3252,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-edb7-4d2e-35fd-21b2" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <infoLinks>
         <infoLink id="3e0-e0b4-eb1b-4bc4-c008" name="Battlewagon" hidden="false" targetId="3e0-ac4a-a177-0659-3450" type="profile" />
         <infoLink id="3e0-fc2f-d4ae-3a83-d45e" name="Open-Topped" hidden="false" targetId="4795-fd7c-2846-78ba" type="rule" />
@@ -3357,6 +3376,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-63f3-37b6-de94-f5f6" name="Warlord Ghazghkull Mag Uruk Thraka (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <rules>
         <rule id="3e0-2e1b-ac13-ab83-4b7e" name="Powr of the WAAAGH!" hidden="false">
           <description>Once, during a battle, Ghazghkull can unleash the power of the waaagh!. This can be summoned at any time including during an opponent's turn. For the remainder of that player's turn and all of the following player's turn Ghazghkull gains a 2+ Invulnerable save. In addition, for the duration of the Waaagh! all Orks pass their Leadership tests and Morale checks automatically and recover from pinning immediately. Orks fighting in close combat double their Initiative just as if they had charged and passed a mob size check this turn.</description>
@@ -3488,6 +3508,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-a9e0-22b3-d3be-c67a" name="Warlord Nazdreg Ug Urdgrub (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <rules>
         <rule id="3e0-1431-6826-fe5e-7f4f" name="Kunnin' Plans" hidden="false">
           <description>One Elites or Troops mob in Nazdreg's army can use either the Infiltrators or Deep Strike rules. If the option to Deep Strike is chosen, this may be used regardless of whether the scenario normally uses these rules. The mob chosen must be on foot and may not number more than twenty models.</description>
@@ -3588,6 +3609,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-4805-3831-715e-f40a" name="Boss Zagstruk and Da Vulcha Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-663d-fc2b-56a1-3b5e" type="max" />
       </constraints>
@@ -3733,6 +3755,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-66b8-0644-f61f-4b12" name="Mad Dok Grotsnik (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <rules>
         <rule id="3e0-c792-e5b8-3503-cc66" name="Mad!" hidden="false">
           <description>Nutso, two slices short of a loaf, not playing with a full deck of Grot teeth - you get the picture! Because of this Grotsnik is completely immune to the effects of moral and pinning. During the Ork turn Grotsnik will always move straight towards the nearest enemy and assault if he is within range.</description>
@@ -3830,6 +3853,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-c174-d709-9cb9-c386" name="Boss Snikrot and Da Redskull Kommandos (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="3e0-3a8f-c40b-6120-7b0c" type="max" />
       </constraints>
@@ -4022,6 +4046,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-f69e-6bea-3be8-6f17" name="Wazzdakka Gutzmek (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <rules>
         <rule id="3e0-235b-5972-e99e-fb46" name="Warbiker" hidden="false">
           <description>Wazzdakka is mounted on a warbike and follows all the normal rules for warbikes. He can fire the autocannons during the first round of combat if he charges just like warkikers firing their big shoots, however he may not fire the kustom blasta in close combat.</description>
@@ -4103,6 +4128,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-6371-229b-5720-03f6" name="Gunwagon (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4213,6 +4239,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-e2e8-e321-6af7-930b" name="Battle Fortress (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4365,6 +4392,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-4d7b-5a0c-e271-a9b9" name="Grot Bomb Launcha (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4402,6 +4430,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-2488-6a18-2432-f920" name="Bommer (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4482,6 +4511,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-c5cb-7e0f-0338-db0d" name="Fighta-Bommer (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4590,6 +4620,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-f012-dffc-9e6f-00f4" name="Gargantuan Squiggoth (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -4858,6 +4889,7 @@ Speed: Fast = 20pts</comment>
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-d35c-4cd0-4d45-dd39" name="Attack Fighta (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <comment>Normal Flyer
 Armor 10-10-10 = 0-20-10=30
 Flyer = 40
@@ -4929,6 +4961,7 @@ Flyer = 40
       </categoryLinks>
     </selectionEntry>
     <selectionEntry id="3e0-d74d-e6b5-8f89-cd59" name="Stompa (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Orks (1999).</description>
       <comment>Walker - War Machine - Lumbering
 Armour 13-13-12 = 20 + 60 + 30 = 110
 Lumbering: 20pts
@@ -5048,6 +5081,7 @@ Supa Gatler = 35 * 150% = 85pt</comment>
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-36cb-7dec-78c6-c34a" name="Gorkanaut (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <comment>Super Heavy Walker
 Armour 13-13-12: 20+60+30 = 110
 Lumbering = 20
@@ -5120,6 +5154,7 @@ Gatling Mega-Big Shoota: 15+300% = 60</comment>
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-7783-a4ed-6c10-41e5" name="Morkanaut (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <comment>Super Heavy Walker
 Armour 13-13-12: 20+60+30 = 110
 Lumbering = 20
@@ -5198,6 +5233,7 @@ Kustom Mega Cannon: 20+150%+100%=70
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-4fb4-db5f-551f-a05d" name="Big Squiggoth (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit" publicationId="f5c8-02b4-8873-cb63" page="13">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -6059,6 +6095,7 @@ Unique characters can not be given cybork bodies.</characteristic>
       </profiles>
     </selectionEntry>
     <selectionEntry name="Ghazghkull Thraka (5th Edition)" id="5e2-6abe-ecc3-945d-68ee" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="225" />
       </costs>
@@ -6109,6 +6146,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Mad Dok Grotsnik (5th Edition)" id="5e2-a209-10ec-9860-7ac7" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -6133,6 +6171,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Wazdakka Gutsmek (5th Edition)" id="5e2-9051-10d0-f999-0e20" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="180" />
       </costs>
@@ -6168,6 +6207,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Old Zogwort (5th Edition)" id="5e2-af2e-abbe-0ad6-80f6" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -6207,6 +6247,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Warboss (5th Edition)" id="5e2-46ab-d737-8369-46c1" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -6397,6 +6438,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Warboss in Mega-Armour (5th Edition)" id="5e2-4f2a-e31e-1dbc-7ae8" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -6474,6 +6516,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Big Mek (5th Edition)" id="5e2-cb0d-250a-b8f4-e940" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
@@ -6691,6 +6734,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Weirdboy (5th Edition)" id="5e2-925e-c084-20d4-e745" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="55" />
       </costs>
@@ -6722,6 +6766,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Nobz (5th Edition)" id="5e2-bdf3-6247-488d-f20a" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-2b35-28f7-2e04-ccf2" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-f936-1ace-7823-05c2" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -7087,6 +7132,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Battlewagon (5th Edition)" id="5e2-43ac-0ac9-44bb-185c" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -7306,6 +7352,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Meganobz (5th Edition)" id="5e2-167d-785f-dab8-db03" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Stikkbomb" id="5e2-032d-83ae-84e1-dd7d" hidden="false" targetId="5e2-9e56-a965-6c2e-f383" type="profile" />
         <infoLink name="Mega Armour" id="5e2-a1ee-e599-3d4f-53d1" hidden="false" targetId="5e2-fe2e-b047-c235-e67e" type="profile" />
@@ -7377,6 +7424,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Burna Boyz (5th Edition)" id="5e2-d4c9-5e90-70fc-e5fa" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-5639-b5af-bfd1-469c" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-dab1-ad52-5e4e-c12d" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -7476,6 +7524,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tankbustas (5th Edition)" id="5e2-6578-eb4d-e60d-377f" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-09a4-85ea-69c7-6c81" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-0b05-fcdd-44b1-f64c" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -7604,6 +7653,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Lootas (5th Edition)" id="5e2-891b-80fa-7a66-3f6a" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-2c3d-b0d4-6136-eb6b" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-f27b-c6bb-654d-d4e5" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -7701,6 +7751,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Kommandos (5th Edition)" id="5e2-627a-40d7-c5c0-d5d7" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-fec4-96a9-d4bf-a303" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-2faf-e9b3-7dd5-8dd6" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -7965,6 +8016,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ork Boyz (5th Edition)" id="5e2-3908-2593-d77a-7e00" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-8255-b757-19b8-39a0" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-bb0c-812c-38a1-4764" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -8173,6 +8225,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ork 'Ard Boyz (5th Edition)" id="5e2-ca6a-1c00-8d66-4ce5" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-1353-2fb1-d95a-8699" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-f6ac-4217-0eb8-7d87" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -8361,6 +8414,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gretchin (5th Edition)" id="5e2-d9d6-974f-8a89-d1a7" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <profiles>
         <profile name="It's a Grot's Life" id="5e2-2b44-d751-2eff-f23e" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
           <characteristics>
@@ -8435,6 +8489,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Stormboyz (5th Edition)" id="5e2-921d-59f6-1373-3a97" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e2-ab5d-65e1-b402-27e1" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Stormboyz Rokkit Pack" id="5e2-a98e-c321-ccfa-f781" hidden="false" targetId="5e2-ca15-e261-7493-3e4f" type="profile" />
@@ -8577,6 +8632,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Warbuggies (5th Edition)" id="5e2-a634-68aa-bd9e-e759" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Fast" id="5e2-92fa-cfb4-72e3-ba05" hidden="false" targetId="4d59-8511-a8e5-1f62" type="rule" />
         <infoLink name="Open-topped" id="5e2-aeaa-fecc-2fb0-acc7" hidden="false" targetId="21d9-2669-1dba-9fb2" type="rule" />
@@ -8696,6 +8752,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Warbikes (5th Edition)" id="5e2-2469-a334-374d-3c73" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Warbike" id="5e2-44cb-4ca0-676a-1218" hidden="false" targetId="5e2-719e-aa29-8b6f-e437" type="profile" />
         <infoLink name="Bike" id="5e2-4ce6-1544-ee9b-9309" hidden="false" targetId="3326-67e1-a5e9-b3e7" type="rule" />
@@ -8798,6 +8855,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Deffkoptas (5th Edition)" id="5e2-b5da-d503-9ccf-512c" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Jetbike" id="5e2-7b7f-99dc-b97e-2cd3" hidden="false" targetId="a523-0c5b-eb97-f0a0" type="rule" />
         <infoLink name="Furious Charge" id="5e2-33f8-75ea-bef8-e299" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
@@ -8896,6 +8954,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Deff Dread (5th Edition)" id="5e2-59ba-03b6-7dc2-6369" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -8983,6 +9042,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Killa Kans (5th Edition)" id="5e2-fbdd-cc21-6eba-4a71" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <selectionEntries>
         <selectionEntry name="Killa Kan (5th Edition)" id="5e2-c62a-259b-00c3-6a4e" hidden="false" import="true" type="model">
           <constraints>
@@ -9091,6 +9151,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Flash Gitz (5th Edition)" id="5e2-e18b-6c8a-6f82-70ca" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Furious Charge" id="5e2-8312-886d-5f0d-3f93" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
         <infoLink name="Mob Rule!" id="5e2-3d28-78fb-2612-5a97" hidden="false" targetId="5e2-ae62-4a3e-a956-b78d" type="profile" />
@@ -9258,6 +9319,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Big Gunz (5th Edition)" id="5e2-6bae-4c44-d281-4757" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <infoLinks>
         <infoLink name="Artillery" id="5e2-15d2-06be-2d23-1e8c" hidden="false" targetId="d466-164a-2f8e-6e4a" type="rule" />
       </infoLinks>
@@ -9391,6 +9453,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazghkull cannot 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Looted Wagon (5th Edition)" id="5e2-8814-6340-dc3b-3609" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
@@ -12818,6 +12881,7 @@ Weirdboys must take a Psychic test before determining the power they use. If the
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry name="Warboss (4th Edition)" id="4e1-e6d9-96eb-9fa5-acb6" hidden="false" import="true" type="model">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-b55c-f00d-7396-c6c8" hidden="false" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
         <categoryLink name="Character" id="4e1-52ef-c422-6f7d-5c70" hidden="false" primary="false" targetId="comb-4e-c918-96c1-1ff1-3df1" />
@@ -13012,6 +13076,7 @@ Weirdboys must take a Psychic test before determining the power they use. If the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Big Mek (4th Edition)" id="4e1-fc13-7031-891e-5a41" hidden="false" import="true" type="model">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-aff9-02d2-918b-c128" hidden="false" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
         <categoryLink name="Character" id="4e1-55c5-ffa2-377f-92bf" hidden="false" primary="false" targetId="comb-4e-c918-96c1-1ff1-3df1" />
@@ -13220,6 +13285,7 @@ Roll 2D6 to determine the Strength after placing the template but before rolling
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Weirdboy (4th Edition)" id="4e1-f60b-c820-bccc-c8f2" hidden="false" import="true" type="model">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-4bf1-5369-3d82-7749" hidden="false" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
         <categoryLink name="Character" id="4e1-0341-b1b0-e7c0-98e2" hidden="false" primary="false" targetId="comb-4e-c918-96c1-1ff1-3df1" />
@@ -13313,6 +13379,7 @@ D6 Result
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Nobz (4th Edition - 4e)" id="4e1-1513-d3b2-cb07-d54a" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-ce35-c16a-328f-a946" hidden="false" primary="true" targetId="comb-4e-39ab-2bcd-49d1-cfef" />
       </categoryLinks>
@@ -13514,6 +13581,7 @@ D6 Result
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Meganobz (4th Edition - 4e)" id="4e1-4203-a6b6-4050-01aa" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-1208-6af7-bd6a-9c09" hidden="false" primary="true" targetId="comb-4e-39ab-2bcd-49d1-cfef" />
       </categoryLinks>
@@ -13569,6 +13637,7 @@ D6 Result
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Burna Boyz (4th Edition)" id="4e1-66b9-c3ae-6787-eb21" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-b238-d84d-e3c4-9327" hidden="false" primary="true" targetId="comb-4e-39ab-2bcd-49d1-cfef" />
       </categoryLinks>
@@ -13624,6 +13693,7 @@ D6 Result
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tankbustas (4th Edition)" id="4e1-69ca-8fbf-2484-c452" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-3c1d-29ab-8798-8e38" hidden="false" primary="true" targetId="comb-4e-39ab-2bcd-49d1-cfef" />
       </categoryLinks>
@@ -13739,6 +13809,7 @@ D6 Result
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Lootas (4th Edition)" id="4e1-2d35-a41d-e1ff-cf23" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-7dd8-6065-8af8-aa54" hidden="false" primary="true" targetId="comb-4e-39ab-2bcd-49d1-cfef" />
       </categoryLinks>
@@ -13805,6 +13876,7 @@ D6 Result
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Kommandos (4th Edition)" id="4e1-2451-331d-3e6a-69eb" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-8066-70dc-080f-3643" hidden="false" primary="true" targetId="comb-4e-39ab-2bcd-49d1-cfef" />
       </categoryLinks>
@@ -14021,6 +14093,7 @@ D6 Result
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ork Boyz (4th Edition)" id="4e1-6ea3-fba3-d8b7-8465" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="4e1-ae97-7a9a-71e2-6f57" hidden="false" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -14263,6 +14336,7 @@ D6 Result
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gretchin (4th Edition)" id="4e1-5360-8e60-37da-26f1" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="4e1-94ad-086e-5919-680c" hidden="false" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -14327,6 +14401,7 @@ D6 Result
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Stormboyz (4th Edition)" id="4e1-b1d2-b686-f083-99d9" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="4e1-0650-2898-915c-5290" hidden="false" primary="true" targetId="comb-4e-11cf-dc94-5c14-2c2a" />
       </categoryLinks>
@@ -14565,6 +14640,7 @@ D6 Result
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Warbuggies (4th Edition)" id="4e1-b165-b3e8-a85b-1b69" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="4e1-f4d6-8bf4-f805-9cb9" hidden="false" primary="true" targetId="comb-4e-11cf-dc94-5c14-2c2a" />
       </categoryLinks>
@@ -14679,6 +14755,7 @@ D6 Result
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Warbikers (4th Edition - 4e)" id="4e1-b65a-54b2-f758-29d8" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="4e1-526d-366e-702c-4756" hidden="false" primary="true" targetId="comb-4e-11cf-dc94-5c14-2c2a" />
       </categoryLinks>
@@ -14795,6 +14872,7 @@ D6 Result
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Deffkoptas (4th Edition)" id="4e1-2b4a-ad9b-03e7-42a9" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="4e1-a63f-0aa8-7385-a18c" hidden="false" primary="true" targetId="comb-4e-11cf-dc94-5c14-2c2a" />
       </categoryLinks>
@@ -14913,6 +14991,7 @@ D6 Result
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Battlewagon (4th Edition)" id="4e1-41e0-58c4-016b-cd49" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-0da1-5ebe-0a1f-f13d" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -15158,6 +15237,7 @@ On vehicles, zzap guns are never counted as defensive weapons. If the Strength r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Deff Dread (4th Edition - 4e)" id="4e1-7755-041c-6788-ec28" hidden="false" import="true" type="model">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-9969-936a-c0dc-135e" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -15237,6 +15317,7 @@ On vehicles, zzap guns are never counted as defensive weapons. If the Strength r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Killa Kans (4th Edition)" id="4e1-1921-1244-d36b-6518" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-1a78-a3e0-e985-e5ed" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -15337,6 +15418,7 @@ On vehicles, zzap guns are never counted as defensive weapons. If the Strength r
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Flash Gitz (4th Edition)" id="4e1-3095-fbc5-7939-da10" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-8d4a-4cca-ba9f-1af0" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -15658,6 +15740,7 @@ On vehicles, zzap guns are never counted as defensive weapons. If the Strength r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Big Gunz (4th Edition)" id="4e1-7176-02c2-576e-aa07" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-521d-b4c7-c79e-50cd" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -15809,6 +15892,7 @@ On vehicles, zzap guns are never counted as defensive weapons. If the Strength r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Looted Wagon (4th Edition)" id="4e1-16b1-bb1c-9278-ff8c" hidden="false" import="true" type="unit">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-58e4-3534-4ba5-ae9a" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -16043,6 +16127,7 @@ On vehicles, zzap guns are never counted as defensive weapons. If the Strength r
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Ghazghkull Thraka (4th Edition)" id="4e1-2b4b-c28c-d3be-08aa" hidden="false" import="true" type="model">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-dc44-11f0-8bf3-e4a9" hidden="false" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
         <categoryLink name="Character" id="4e1-8ea0-ae4b-7c12-6c05" hidden="false" primary="false" targetId="comb-4e-c918-96c1-1ff1-3df1" />
@@ -16144,6 +16229,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazhgkull cannot 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Wazdakka Gutsmek (4th Edition)" id="4e1-015b-abf4-2faf-2a2c" hidden="false" import="true" type="model">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-4021-952d-a658-2585" hidden="false" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
         <categoryLink name="Character" id="4e1-177d-6d04-5a11-9364" hidden="false" primary="false" targetId="comb-4e-c918-96c1-1ff1-3df1" />
@@ -16247,6 +16333,7 @@ Note that no more than one Waaagh! can be called per turn, so Ghazhgkull cannot 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Old Zogwort (4th Edition)" id="4e1-1e08-e4a3-92cf-633a" hidden="false" import="true" type="model">
+      <description>Source: Orks (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-697d-454e-f5fe-37d6" hidden="false" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
         <categoryLink name="Character" id="4e1-e41f-929a-4e65-c780" hidden="false" primary="false" targetId="comb-4e-c918-96c1-1ff1-3df1" />
@@ -16525,6 +16612,7 @@ D6 Result
       </profiles>
     </selectionEntry>
     <selectionEntry name="Fighta-Bommer (5th Edition)" id="5e2-e32b-142f-e3b7-9bcd" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e2-9b1a-9706-dd12-4219" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
@@ -16589,6 +16677,7 @@ D6 Result
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Skullhamma Battle Fortress (5th Edition)" id="5e2-8d5e-d0f4-c993-45e0" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e2-5cb1-fa0a-00bc-4dc1" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
@@ -16694,6 +16783,7 @@ D6 Result
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gargantuan Squiggoth (5th Edition)" id="5e2-891e-5870-2c17-b798" hidden="false" import="true" type="unit">
+      <description>Source: Orks.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e2-f442-e94b-0054-c206" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>

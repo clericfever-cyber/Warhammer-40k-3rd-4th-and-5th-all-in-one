@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-lost-and-the-damned-eye-of-terror-2003-3e" name="Lost And The Damned Eye Of Terror 2003 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Big Mutants (3rd Edition)" id="3e0-cafa-eb6a-7d42-10b8" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Lost and the Damned (Eye of Terror 2003).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-59aa-b4c4-0dfa-5fa9" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -135,6 +136,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Traitors (3rd Edition)" id="3e0-43f3-fc9b-c1c2-41fb" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Lost and the Damned (Eye of Terror 2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -744,6 +746,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Hounds (3rd Edition)" id="3e0-2254-e36c-011a-b4b7" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Lost and the Damned (Eye of Terror 2003).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-0fa2-c0f6-191b-306e" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -812,6 +815,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Space Marine Aspiring Champions (3rd Edition)" id="3e0-ccbe-999d-71ba-0d06" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Lost and the Damned (Eye of Terror 2003).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-9163-74bb-25f8-aefa" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -962,6 +966,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gibbering Hordes (3rd Edition)" id="3e0-4285-18fc-2bae-83af" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Lost and the Damned (Eye of Terror 2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-1290-2637-ce3e-238c" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -1006,6 +1011,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Arch Heretic (3rd Edition)" id="3e0-49be-9168-8878-1050" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Lost and the Damned (Eye of Terror 2003).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-5d9f-a014-87c9-46a2" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="HQ" id="3e0-34d1-9aa1-4bf4-0be5" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -1054,6 +1060,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Traitors (3rd Edition)" id="3e0-d3a0-eaf5-1a4d-39d0" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Lost and the Damned (Eye of Terror 2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1331,6 +1338,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Blood Pact Death Brigade (Chapter Approved) (3rd Edition)" id="3e0-6a05-41a8-9d4c-0e11" hidden="false" import="true" type="unit">
+      <description>Source: Lost and the Damned (Eye of Terror 2003).</description>
       <comment>Troop</comment>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
@@ -1569,6 +1577,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Blood Pact Death Brigade (Chapter Approved) (3rd Edition)" id="3e0-b512-7349-8676-a54c" hidden="false" import="true" type="unit">
+      <description>Source: Lost and the Damned (Eye of Terror 2003).</description>
       <comment>Elites</comment>
       <entryLinks>
         <entryLink name="Veteran Skills" id="3e0-f3d7-0022-79ae-db3e" hidden="false" import="true" sortIndex="2" targetId="3eL1-9043-4141-f921-9506" type="selectionEntryGroup">
@@ -30869,6 +30878,7 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry name="Traitor Recon (3rd Edition)" id="3e0-9e50-2aca-32a9-0a24" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Lost and the Damned (Eye of Terror 2003).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-7f74-aab7-d866-132c" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -30910,6 +30920,7 @@ Incompatible with: Warrior Weapons, Light Infantry</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Traitor Tank (3rd Edition)" id="3e0-6607-3ef9-3833-b13c" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Lost and the Damned (Eye of Terror 2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-12ff-0810-8b09-6707" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
