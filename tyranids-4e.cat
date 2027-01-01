@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-tyranids-4e" name="Tyranids (4th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Hive Tyrant (3rd Edition - 2001)" id="3e0-23fb-5a5c-921c-6ebc" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-c72d-622d-b344-b304" hidden="false" primary="false" targetId="comb-4e-0d45-9523-cfd8-4efd" />
       </categoryLinks>
@@ -251,6 +252,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tyrant Guard Brood (3rd Edition - 2001)" id="3e0-b6f8-a570-2d0d-bc4b" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -359,6 +361,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Lictors (3rd Edition - 2001)" id="3e0-dce0-4e85-7b46-b0a5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -446,6 +449,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Warrior Brood (3rd Edition - 2001)" id="3e0-2183-b5ee-51a1-f263" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -678,6 +682,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Genestealer Brood (3rd Edition - 2001)" id="3e0-23ce-e2e4-99d6-0d7e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -842,6 +847,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Termagant Brood (3rd Edition - 2001)" id="3e0-f92d-d366-4ca0-5f4a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -907,6 +913,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hormagaunt Brood (3rd Edition - 2001)" id="3e0-f4a8-7f8b-6899-61ff" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -977,6 +984,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ripper Swarm (3rd Edition - 2001)" id="3e0-6d78-faad-79fd-b133" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1051,6 +1059,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ravener (3rd Edition - 2001)" id="3e0-da56-1de7-9711-7572" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1178,6 +1187,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gargoyle Brood (3rd Edition - 2001)" id="3e0-43f9-9623-b772-57e0" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1252,6 +1262,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Carnifex (3rd Edition - 2001)" id="3e0-bbfd-59b7-4ca8-e5fa" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -1406,6 +1417,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Zoanthropes (3rd Edition - 2001)" id="3e0-7869-3878-3862-1dfe" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1517,6 +1529,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Biovores (3rd Edition - 2001)" id="3e0-e799-65c1-7b1b-6a1e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1650,6 +1663,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
       </rules>
     </selectionEntry>
     <selectionEntry name="Old One Eye (3rd Edition - 2001)" id="3e0-d417-00ea-ef6e-f6fd" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <constraints>
         <constraint id="3e0-2e4b-7e4c-0850-70aa" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -1679,6 +1693,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
       </rules>
     </selectionEntry>
     <selectionEntry name="Scythed Hierodule (IA) (3rd Edition - 2001)" id="3e0-f24a-bf46-43c5-9ee8" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="445" />
       </costs>
@@ -1720,6 +1735,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
       </profiles>
     </selectionEntry>
     <selectionEntry name="Barbed Hierodule (IA) (3rd Edition - 2001)" id="3e0-057b-ca57-e847-8a0b" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="540" />
       </costs>
@@ -1764,6 +1780,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
       </profiles>
     </selectionEntry>
     <selectionEntry name="Harridan (IA) (3rd Edition - 2001)" id="3e0-6ae9-7f32-f095-e5d6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="636" />
       </costs>
@@ -1861,6 +1878,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Mutable Gaunt Brood (3rd Edition - 2001)" id="3e0-9c27-a7dd-097f-d8e5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2339,6 +2357,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mutable Ripper Swarm Brood (3rd Edition - 2001)" id="3e0-028f-e350-5be7-102c" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2623,6 +2642,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mutable Hive Tyrant (3rd Edition - 2001)" id="3e0-dcd8-3fc8-73e4-8b73" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="74" />
       </costs>
@@ -3029,6 +3049,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mutable Warrior Brood (3rd Edition - 2001)" id="3e0-dcfb-1ac8-a2e3-d4a4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3549,6 +3570,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mutable Carnifex (3rd Edition - 2001)" id="3e0-b942-c0dd-8ce7-a0a9" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
@@ -4818,6 +4840,7 @@ A Scythe tail gets D3 attacks at half the creature's Strength (rounding down).</
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Hive Tyrant (5th Edition)" id="5e3-b7df-e825-5bd8-ed62" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -5201,6 +5224,7 @@ A Scythe tail gets D3 attacks at half the creature's Strength (rounding down).</
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="The Swarmlord (5th Edition)" id="5e3-9e34-863a-97d2-500e" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="280" />
       </costs>
@@ -5307,6 +5331,7 @@ A Scythe tail gets D3 attacks at half the creature's Strength (rounding down).</
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Tervigon (5th Edition)" id="5e3-0f36-b514-b951-ac09" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -5491,6 +5516,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tyranid Prime (5th Edition)" id="5e3-6a43-eb42-9048-43cb" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -5659,6 +5685,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="The Parasite of Mortrex (5th Edition)" id="5e3-4124-cde7-60b0-84d5" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -5713,6 +5740,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Hive Guard Brood (5th Edition)" id="5e3-3cf9-a8f8-8d26-0ad5" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Instinctive Behaviour - Lurk" id="5e3-9cdf-79c2-5311-c006" hidden="false" targetId="5e3-b0d0-ba0f-5b54-513e" type="profile" />
       </infoLinks>
@@ -5734,6 +5762,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Lictor Brood (5th Edition)" id="5e3-69da-685f-c2f7-4be7" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Pheromone Trail" id="5e3-d7ee-a42d-90f7-daf4" hidden="false" targetId="5e3-269d-06e3-8000-220c" type="profile" />
         <infoLink name="Chameleonic Skin" id="5e3-b3db-3708-aa11-b090" hidden="false" targetId="5e3-59fd-1cf3-9413-7912" type="profile" />
@@ -5762,6 +5791,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Deathleaper (5th Edition)" id="5e3-1b9e-06be-9a2f-f69e" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -5808,6 +5838,7 @@ Should a Tervigon be slain, every Termagant brood, spawned or otherwise, within 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Venomthrope Brood (5th Edition)" id="5e3-145d-c581-4dda-a684" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <entryLinks>
         <entryLink name="Mycetic Spore (5th Edition)" id="5e3-240d-af9c-6ec1-1feb" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
           <constraints>
@@ -5930,6 +5961,7 @@ A Mycetic Spore can carry a single unit of up to 20 infantry models or a single 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Zoanthrope Brood (5th Edition)" id="5e3-6adf-75d3-9773-652c" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <entryLinks>
         <entryLink name="Mycetic Spore (5th Edition)" id="5e3-74fc-1536-e31d-81ab" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
           <constraints>
@@ -5962,6 +5994,7 @@ A Mycetic Spore can carry a single unit of up to 20 infantry models or a single 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="The Doom of Malan'tai (5th Edition)" id="5e3-be4b-26de-f016-d121" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -6012,6 +6045,7 @@ After this power has been used, but before any additional Wounds are gained due 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Pyrovore Brood (5th Edition)" id="5e3-82a3-852f-7b1e-b597" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <entryLinks>
         <entryLink name="Mycetic Spore (5th Edition)" id="5e3-87cb-1e0f-1ce5-9749" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
           <constraints>
@@ -6049,6 +6083,7 @@ After this power has been used, but before any additional Wounds are gained due 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Ymgarl Genestealer Brood (5th Edition)" id="5e3-e617-087f-8fcf-0ec3" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Brood Telepathy" id="5e3-9721-a010-1964-976f" hidden="false" targetId="5e3-4d6c-98fb-0e8b-b1a1" type="profile" />
         <infoLink name="Rending Claws" id="5e3-a483-39f8-0173-81d3" hidden="false" targetId="5e3-b14f-e98f-bb94-e63f" type="profile" />
@@ -6092,6 +6127,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Tyranid Warrior Brood (5th Edition)" id="5e3-a5b4-8db3-10f6-d26f" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <entryLinks>
         <entryLink name="Mycetic Spore (5th Edition)" id="5e3-8557-4258-e8c6-8029" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
           <constraints>
@@ -6375,6 +6411,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Genestealer Brood (5th Edition)" id="5e3-8033-7f5c-2617-d04c" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <entryLinks>
         <entryLink name="Mycetic Spore (5th Edition)" id="5e3-4a94-9b25-3862-efed" hidden="false" import="true" targetId="5e3-c059-7987-8ef4-3a9c" type="selectionEntry">
           <constraints>
@@ -6501,6 +6538,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Termagant Brood (5th Edition)" id="5e3-4fed-36d0-39a8-e477" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Claws and Teeth" id="5e3-04f2-e39c-98e5-114a" hidden="false" targetId="5e3-7c9d-9e0a-cc00-defb" type="profile" />
         <infoLink name="Move Through Cover" id="5e3-2a0a-2591-1a6d-1bca" hidden="false" targetId="25f7-501a-6b03-6c3b" type="profile" />
@@ -6637,6 +6675,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hormagaunt Brood (5th Edition)" id="5e3-c1ea-33fd-b106-ab15" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Scything Talons" id="5e3-4d76-77ec-4079-cc2c" hidden="false" targetId="5e3-4142-8bec-e73c-f7b7" type="profile" />
         <infoLink name="Instinctive Behaviour - Feed" id="5e3-a6bf-8032-8016-285e" hidden="false" targetId="5e3-033b-00cf-e0e1-c66c" type="profile" />
@@ -6705,6 +6744,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ripper Swarm Brood (5th Edition)" id="5e3-9a92-7c07-f170-c3a9" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Swarm" id="5e3-e14e-0f54-18f2-ec3a" hidden="false" targetId="d74e-1928-0d91-b80a" type="rule" />
         <infoLink name="Claws and Teeth" id="5e3-31c6-8797-0cf7-ca8a" hidden="false" targetId="5e3-7c9d-9e0a-cc00-defb" type="profile" />
@@ -6788,6 +6828,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Tyranid Shrikes (5th Edition)" id="5e3-0189-36bf-3860-ac9c" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e3-f92b-40a2-e1e5-64ab" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Wings" id="5e3-288a-c65e-397e-3206" hidden="false" targetId="5e3-4b5c-7fa6-cbb6-81a9" type="profile" />
@@ -7032,6 +7073,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ravener Brood (5th Edition)" id="5e3-9590-5821-44fe-6866" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Acute Senses" id="5e3-9a16-dfbc-3b4f-66a8" hidden="false" targetId="253f-bb05-f8fd-fffd" type="profile" />
         <infoLink name="Deep Strike" id="5e3-06e8-ce23-7ca0-9fbe" hidden="false" targetId="a4d9-aab7-6c66-e4da" type="profile" />
@@ -7124,6 +7166,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Sky-slasher Swarm Brood (5th Edition)" id="5e3-8f63-c6fc-d36b-9e6a" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Swarm" id="5e3-037c-adbb-49ba-ae38" hidden="false" targetId="d74e-1928-0d91-b80a" type="rule" />
         <infoLink name="Claws and Teeth" id="5e3-6125-59fa-68f2-4db5" hidden="false" targetId="5e3-7c9d-9e0a-cc00-defb" type="profile" />
@@ -7194,6 +7237,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Gargoyle Brood (5th Edition)" id="5e3-a3fe-0404-a74f-efdc" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e3-1595-658b-ece9-c14f" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Claws and Teeth" id="5e3-5175-3166-afb0-f8e5" hidden="false" targetId="5e3-7c9d-9e0a-cc00-defb" type="profile" />
@@ -7252,6 +7296,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Harpy (5th Edition)" id="5e3-640e-1695-a3e4-8fa6" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -7367,6 +7412,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Spore Mine Cluster (5th Edition)" id="5e3-3a5f-ff5d-a0c5-1456" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Living Bomb" id="5e3-79c3-81bf-e2bc-7162" hidden="false" targetId="5e3-d421-bc38-3f2d-7fee" type="profile" />
       </infoLinks>
@@ -7393,6 +7439,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Carnifex Brood (5th Edition)" id="5e3-72b2-b527-e277-7cfc" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Living Battering Ram" id="5e3-020b-3817-6785-c7e8" hidden="false" targetId="5e3-1cf6-a779-a032-78d5" type="profile" />
         <infoLink name="Monstrous Creature" id="5e3-62e9-cfe9-cb01-4777" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
@@ -7558,6 +7605,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Old One Eye (5th Edition)" id="5e3-6f8a-5d1d-1440-5c0f" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="260" />
       </costs>
@@ -7589,6 +7637,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </profiles>
     </selectionEntry>
     <selectionEntry name="Biovore Brood (5th Edition)" id="5e3-ba3e-4974-c2a3-5590" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Claws and Teeth" id="5e3-27e1-b171-8a02-e0f0" hidden="false" targetId="5e3-7c9d-9e0a-cc00-defb" type="profile" />
         <infoLink name="Spore Mine Launcher" id="5e3-5c5f-855a-0b7d-6362" hidden="false" targetId="5e3-4950-2dbf-7422-e7c5" type="profile" />
@@ -7612,6 +7661,7 @@ Protective Carapace: +1 to Toughness</characteristic>
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Trygon (5th Edition)" id="5e3-998f-bf31-8ab5-b716" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Monstrous Creature" id="5e3-cc09-ecb0-89a1-9e27" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
         <infoLink name="Bio-electric Pulse" id="5e3-0ffd-d40a-0483-44df" hidden="false" targetId="5e3-504c-d63e-269f-1d4a" type="profile" />
@@ -7706,6 +7756,7 @@ After the Trygon has emerged, mark the position under the creature's base with a
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mawloc (5th Edition)" id="5e3-482d-fbbb-5430-df9d" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -7774,6 +7825,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tyrannofex (5th Edition)" id="5e3-47b8-e3a1-9068-de42" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -7919,6 +7971,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Norn Emmisary (5th Edition)" id="5e3-4e5a-e0a5-11b7-6098" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="210" />
       </costs>
@@ -7997,6 +8050,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Norn Assimilator (5th Edition)" id="5e3-e028-0196-a332-1a08" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -8019,6 +8073,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Barbgaunt Brood (5th Edition)" id="5e3-35ce-75e3-12a8-f579" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <categoryLinks>
         <categoryLink name="Homebrew" id="5e3-dada-857e-f375-90bb" primary="false" targetId="df0c-6e22-d859-7f22" />
       </categoryLinks>
@@ -8102,6 +8157,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Exocrine Brood (5th Edition)" id="5e3-2cce-e1b5-d622-af70" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Instinctive Behaviour - Lurk" id="5e3-c3ef-524e-7c6a-8b3a" hidden="false" targetId="5e3-b0d0-ba0f-5b54-513e" type="profile" />
         <infoLink name="Monstrous Creature" id="5e3-908a-4ce4-15f9-b1eb" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
@@ -8124,6 +8180,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Haruspex Brood (5th Edition)" id="5e3-6fa3-901c-ff96-9d70" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Monstrous Creature" id="5e3-6560-bbfb-ee14-c817" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
         <infoLink name="Instinctive Behaviour - Feed" id="5e3-7e5f-a4dc-b650-8794" hidden="false" targetId="5e3-033b-00cf-e0e1-c66c" type="profile" />
@@ -8152,6 +8209,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Maleceptor Brood (5th Edition)" id="5e3-c402-878a-7ff1-ce46" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Synapse Creature" id="5e3-b467-21d2-ea7a-d787" hidden="false" targetId="5e3-c532-63f6-20dd-0d6f" type="profile" />
         <infoLink name="Shadow in the Warp" id="5e3-1c9c-d654-76ea-b4ff" hidden="false" targetId="5e3-90e3-72fc-385a-b619" type="profile" />
@@ -8175,6 +8233,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Neurogaunt Brood (5th Edition)" id="5e3-c944-e22d-1fd0-37ef" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Move Through Cover" id="5e3-f72f-b2e1-02ee-0615" hidden="false" targetId="25f7-501a-6b03-6c3b" type="profile" />
       </infoLinks>
@@ -8257,6 +8316,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Neurolictor Brood (5th Edition)" id="5e3-4a3c-e287-30dc-755b" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Chameleonic Skin" id="5e3-d161-3a09-40d7-fec8" hidden="false" targetId="5e3-59fd-1cf3-9413-7912" type="profile" />
         <infoLink name="Rending Claws" id="5e3-a868-8843-a497-c054" hidden="false" targetId="5e3-b14f-e98f-bb94-e63f" type="profile" />
@@ -8291,6 +8351,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Neurotyrant (5th Edition)" id="5e3-5cca-d39e-cecd-f232" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -8535,6 +8596,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Psychophage Brood (5th Edition)" id="5e3-9ba9-0692-ac2c-bb78" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Monstrous Creature" id="5e3-46a5-6963-e7a7-72a6" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
         <infoLink name="Feel No Pain" id="5e3-e72d-5944-5ddc-2a27" hidden="false" targetId="d22d-ca74-1014-8212" type="profile" />
@@ -8587,6 +8649,7 @@ Place the Large blast template directly over the spot the Mawloc is emerging fro
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Toxicrene Brood (5th Edition)" id="5e3-3874-46da-2f62-2da3" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <infoLinks>
         <infoLink name="Monstrous Creature" id="5e3-e255-c7fb-4de1-412c" hidden="false" targetId="6b1b-944b-162c-6851" type="rule" />
         <infoLink name="Instinctive Behaviour - Feed" id="5e3-870c-8558-6a7c-006c" hidden="false" targetId="5e3-033b-00cf-e0e1-c66c" type="profile" />
@@ -10489,6 +10552,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry name="Hive Tyrant (4th Edition)" id="4e1-09e6-6d40-e112-b0ec" hidden="false" import="true" type="model">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-2282-6e0e-1aa1-ca82" hidden="false" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
       </categoryLinks>
@@ -10853,6 +10917,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Broodlord (4th Edition)" id="4e1-0807-a46d-831b-18c7" hidden="false" import="true" type="model">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-1a4a-eea0-bc76-b0f4" hidden="false" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
       </categoryLinks>
@@ -10985,6 +11050,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tyranid Warrior Brood (4th Edition - 4e)" id="4e1-15e4-ce88-e0c8-ab8d" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-3e68-dbe4-e978-b383" hidden="false" primary="true" targetId="comb-4e-39ab-2bcd-49d1-cfef" />
       </categoryLinks>
@@ -11297,6 +11363,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Lictors (4th Edition)" id="4e1-76b6-87c3-e219-9437" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-4529-4f5a-9b97-d4bc" hidden="false" primary="true" targetId="comb-4e-39ab-2bcd-49d1-cfef" />
       </categoryLinks>
@@ -11381,6 +11448,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Genestealer Brood (4th Edition)" id="4e1-3e98-352c-b832-ff8e" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="4e1-8a75-31e4-c80e-93d4" hidden="false" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -11511,6 +11579,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gaunt Brood (4th Edition)" id="4e1-1102-f0e0-56c8-b37d" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="4e1-993a-d2f7-b821-3a04" hidden="false" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -11703,6 +11772,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hormagaunt Brood (4th Edition)" id="4e1-178d-8a7d-19af-9232" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="4e1-bb4f-d24a-5a41-8f19" hidden="false" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -11800,6 +11870,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ripper Swarm (4th Edition - 4e)" id="4e1-7ded-6895-b4d0-7163" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="4e1-5b0c-f4bb-a061-864e" hidden="false" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -11974,6 +12045,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ravener Brood (4th Edition)" id="4e1-ffec-5ddd-e605-f1fb" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="4e1-0448-3f2e-57f0-6ad6" hidden="false" primary="true" targetId="comb-4e-11cf-dc94-5c14-2c2a" />
       </categoryLinks>
@@ -12077,6 +12149,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Gargoyle Brood (4th Edition)" id="4e1-fb68-0d04-5496-6288" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="4e1-b3cf-99f6-db23-5fae" hidden="false" primary="true" targetId="comb-4e-11cf-dc94-5c14-2c2a" />
       </categoryLinks>
@@ -12133,6 +12206,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Spore Mine Cluster (4th Edition)" id="4e1-aa0b-3d20-0fd7-5974" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="4e1-5202-0bc6-0b8b-e1eb" hidden="false" primary="true" targetId="comb-4e-11cf-dc94-5c14-2c2a" />
       </categoryLinks>
@@ -12242,6 +12316,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Zoanthropes (4th Edition)" id="4e1-c6d0-e31f-3e3b-0e12" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-3b18-4390-da97-8c46" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -12338,6 +12413,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Biovores (4th Edition)" id="4e1-0cff-41fa-34d1-6593" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-5db7-4e90-ae20-13a2" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -12456,6 +12532,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Carnifex (4th Edition - 4e)" id="4e1-c2ac-2d27-3d45-16ea" hidden="false" import="true" type="model">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-813b-c0ee-2ae3-108b" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -12695,6 +12772,7 @@ If a Spore Mine suffers a wound, touches an enemy model, impassable terrain, or 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Trygon (IA) (4th Edition)" id="4e1-f008-936e-2953-7289" hidden="false" import="true" type="model">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-bc94-33d9-2ecd-d23d" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -12793,6 +12871,7 @@ Such is the Trygon's size and power that if it emerges with 1" of any enemy mode
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Scythed Hierodule (IA) (4th Edition)" id="4e1-f5a4-8b86-a52d-8db7" hidden="false" import="true" type="model">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-b581-2c44-b3e9-ed45" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -12860,6 +12939,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </rules>
     </selectionEntry>
     <selectionEntry name="Barbed Hierodule (IA) (4th Edition)" id="4e1-4d96-ccfb-e615-80ee" hidden="false" import="true" type="model">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-cdef-b0b0-a232-d945" hidden="false" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -12933,6 +13013,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Malanthrope (IA) (4th Edition)" id="4e1-047b-6d5d-ff62-f397" hidden="false" import="true" type="model">
+      <description>Source: Tyranids (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-85f0-4736-f01a-e287" hidden="false" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
       </categoryLinks>
@@ -13015,6 +13096,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </rules>
     </selectionEntry>
     <selectionEntry name="Hive Tyrant (3rd Edition - 3rd Ed codex)" id="5e2-b9e4-d4d5-328d-8fb9" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e2-ac8d-e59e-9757-ee03" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
       </categoryLinks>
@@ -13342,6 +13424,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Broodlord (3rd Edition)" id="5e2-317a-8a3f-a428-7c27" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e2-fe7e-9f4f-214c-0795" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
         <categoryLink id="ic5e-5e2-317a-8a3f-a428-7c27" name="Independent Character" targetId="comb-4e-c918-96c1-1ff1-3df1" hidden="false" primary="false" />
@@ -13528,6 +13611,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Genestealer Brood (3rd Edition - 3rd Ed codex)" id="5e2-ae5f-aea8-d630-8745" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Troops" id="5e2-00a8-5659-0e67-f978" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -13632,6 +13716,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tyranid Warrior Brood (3rd Edition - 3rd Ed codex)" id="5e2-877d-a0e9-63ae-c51e" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e2-a0e2-cdfa-3179-5a60" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
       </categoryLinks>
@@ -13974,6 +14059,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tyranid Warrior Brood (3rd Edition - 3rd Ed codex)" id="5e2-829c-ec9f-c72e-65cd" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Troops" id="5e2-43f6-c05b-8150-5b85" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -14316,6 +14402,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Winged Tyranid Warrior Brood (3rd Edition)" id="5e2-628e-f9bb-7d7f-aafd" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e2-7cdf-aa98-86a6-9509" primary="true" targetId="comb-4e-11cf-dc94-5c14-2c2a" />
       </categoryLinks>
@@ -14659,6 +14746,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Lictor Brood (3rd Edition)" id="5e2-7d2b-c994-b57c-0ee2" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e2-ef09-922a-4e9a-2eda" primary="true" targetId="comb-4e-39ab-2bcd-49d1-cfef" />
       </categoryLinks>
@@ -14731,6 +14819,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gaunt Brood (3rd Edition)" id="5e2-074e-a040-740e-0bb4" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Troops" id="5e2-be84-cecc-9e46-c549" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -14853,6 +14942,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hormagaunt Brood (3rd Edition - 3rd Ed codex)" id="5e2-e874-8965-5eea-27a1" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Troops" id="5e2-a943-ed8e-7817-eac2" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -14928,6 +15018,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ripper Swarm (3rd Edition - 3rd Ed codex)" id="5e2-8ae6-7e9d-377c-d04f" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Troops" id="5e2-fe7f-7963-5e68-b939" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -15032,6 +15123,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Winged Ripper Swarm (3rd Edition)" id="5e2-4c82-a200-51e9-5dc7" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e2-7c78-33ac-becf-5860" primary="true" targetId="comb-4e-11cf-dc94-5c14-2c2a" />
       </categoryLinks>
@@ -15132,6 +15224,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ravener Brood (3rd Edition)" id="5e2-15c0-444f-eb99-b79e" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e2-5a6d-89a3-c6b0-8f24" primary="true" targetId="comb-4e-11cf-dc94-5c14-2c2a" />
       </categoryLinks>
@@ -15247,6 +15340,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gargoyle Brood (3rd Edition - 3rd Ed codex)" id="5e2-2820-b390-eed5-e35b" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e2-f1b5-ed67-7843-d05c" primary="true" targetId="comb-4e-11cf-dc94-5c14-2c2a" />
       </categoryLinks>
@@ -15294,6 +15388,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Zoanthropes (3rd Edition - 3rd Ed codex)" id="5e2-024e-e916-e6dc-c2ba" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e2-1e42-50d1-5dc4-1d11" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -15413,6 +15508,7 @@ Notes on lethal weapons: Lethal weapons are any weapon which has a special effec
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Biovore Brood (3rd Edition)" id="5e2-05e4-329b-46af-0ce7" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e2-0e56-bf80-5518-b282" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -15558,6 +15654,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Carnifex (3rd Edition - 3rd Ed codex)" id="5e2-3d50-3b38-c1d4-2231" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e2-95fd-dda7-c4d1-b812" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -15783,6 +15880,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Carnifex (3rd Edition - 3rd Ed codex)" id="5e2-b3a8-7238-336a-987f" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e2-0d35-31ab-a9a5-9a9c" primary="true" targetId="comb-4e-39ab-2bcd-49d1-cfef" />
       </categoryLinks>
@@ -16025,6 +16123,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gaunt Brood (Without Number) (3rd Edition)" id="5e2-ce39-1458-21bd-2387" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Troops" id="5e2-a64b-b4be-78c4-5a5e" hidden="false" primary="true" targetId="comb-4e-23e2-2a28-50f4-a3c1" />
       </categoryLinks>
@@ -16157,6 +16256,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tervigon (3rd Edition)" id="5e2-8ee6-615a-a473-27b1" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e2-fdc5-015f-7e1f-5996" primary="true" targetId="comb-4e-0d45-9523-cfd8-4efd" />
       </categoryLinks>
@@ -16267,6 +16367,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tyrannofex (3rd Edition)" id="5e2-59a2-4e91-892c-b4b3" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids (Classic) .</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e2-2235-cb8e-da57-5a37" primary="true" targetId="comb-4e-6a52-1951-5b0c-024e" />
       </categoryLinks>
@@ -16406,6 +16507,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hierophant Bio-Titan (5th Edition)" id="5e3-8366-fe5b-eaba-df83" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e3-5213-3e82-e336-5ec8" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
@@ -16451,6 +16553,7 @@ Movement: Spore Mine Clusters drift D6" in the direction rolled on a Scatter dic
       </profiles>
     </selectionEntry>
     <selectionEntry name="Barbed Hierodule (5th Edition)" id="5e3-2b86-7a40-21a9-725d" hidden="false" import="true" type="unit">
+      <description>Source: Tyranids.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e3-8dc6-25e3-a950-2054" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>

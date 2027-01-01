@@ -137,6 +137,7 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry name="Warlord Titan (5th Edition)" id="5e0-59be-57e8-eb5f-f7e7" hidden="false" import="true" type="unit">
+      <description>Source: The Imperium.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e0-2f1e-f946-eee6-21fc" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
@@ -280,6 +281,7 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Warhound Scout Titan (5th Edition)" id="5e0-c153-ca7a-2142-2e97" hidden="false" import="true" type="unit">
+      <description>Source: The Imperium.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e0-1d3c-4494-9655-8318" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
@@ -354,6 +356,7 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Thunderbolt Fighter (5th Edition)" id="5e0-56b7-d3bf-b69c-ce2c" hidden="false" import="true" type="unit">
+      <description>Source: The Imperium.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e0-595b-860e-1b25-96b8" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
@@ -414,6 +417,7 @@ NO SAVE OF ANY KIND (EVEN INVULNERABLES) ARE ALLOWED!</characteristic>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Marauder Bomber (5th Edition)" id="5e0-8f5a-3e5c-20eb-3eab" hidden="false" import="true" type="unit">
+      <description>Source: The Imperium.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e0-15fd-cf16-9347-fb37" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
