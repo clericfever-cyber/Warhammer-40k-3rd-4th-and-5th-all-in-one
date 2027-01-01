@@ -468,6 +468,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Ku'gath, The Plaguefather (5th Edition)" hidden="false" id="5e1-473f-098f-09ac-d246">
+      <description>Source: Chaos Daemons.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="300" />
       </costs>
@@ -505,6 +506,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </constraints>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Fateweaver, Oracle of Tzeentch (5th Edition)" hidden="false" id="5e1-efc9-6d6a-bfd2-0336">
+      <description>Source: Chaos Daemons.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="333" />
       </costs>
@@ -536,6 +538,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </constraints>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Skarbrand, The Exiled One (5th Edition)" hidden="false" id="5e1-008d-c557-ade8-4acc">
+      <description>Source: Chaos Daemons.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="300" />
       </costs>
@@ -563,6 +566,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </constraints>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Keeper of Secrets (5th Edition)" hidden="false" id="5e1-0fb4-23c3-dd5c-ece6">
+      <description>Source: Chaos Daemons.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -649,6 +653,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Great Unclean One (5th Edition)" hidden="false" id="5e1-2af2-be4b-fe2f-e6b5">
+      <description>Source: Chaos Daemons.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -725,6 +730,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Bloodthirster (5th Edition)" hidden="false" id="5e1-3564-b4f1-0fb6-8e83">
+      <description>Source: Chaos Daemons.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -790,6 +796,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Lord of Change (5th Edition)" hidden="false" id="5e1-b7b0-8dd2-1bdc-f3b7">
+      <description>Source: Chaos Daemons.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -1504,6 +1511,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </constraints>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Fiends of Slaanesh (5th Edition)" hidden="false" id="5e1-f152-e958-6523-fd45">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="unit" import="true" name="Fiend (5th Edition)" hidden="false" id="5e1-7f96-78e9-950c-a1fd">
           <costs>
@@ -1538,6 +1546,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Flamers of Tzeentch (5th Edition)" hidden="false" id="5e1-9d56-9384-95f1-3ef7">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Flamer (5th Edition)" hidden="false" id="5e1-60fa-bfd7-58f9-6112">
           <costs>
@@ -1573,6 +1582,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Bloodcrushers of Khorne (5th Edition)" hidden="false" id="5e1-9ff3-6c78-69c9-20a8">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Bloodcrusher (5th Edition)" hidden="false" id="5e1-a3d5-7ae6-afea-0f1b">
           <costs>
@@ -1636,6 +1646,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Beasts of Nurgle (5th Edition)" hidden="false" id="5e1-2c91-d8fd-ba93-e634">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Beast (5th Edition)" hidden="false" id="5e1-246e-7be8-8a1b-69d9">
           <costs>
@@ -1677,6 +1688,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </profiles>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Bloodletters of Khorne (5th Edition)" hidden="false" id="5e1-3c0e-73e3-7b32-1dea">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Bloodletters" hidden="false" id="5e1-b2ee-1e77-7c33-9b7e">
           <costs>
@@ -1739,6 +1751,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Daemonettes of Slaanesh (5th Edition)" hidden="false" id="5e1-d0b7-b134-9bad-a60d">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Daemonettes" hidden="false" id="5e1-b8d6-4b08-59b2-4465">
           <costs>
@@ -1799,6 +1812,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Plaguebearers of Nurgle (5th Edition)" hidden="false" id="5e1-3eef-7c8c-2627-2961">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Plaguebearer (5th Edition)" hidden="false" id="5e1-2200-7287-a3ee-d97a">
           <costs>
@@ -1859,6 +1873,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Pink Horrors of Tzeentch (5th Edition)" hidden="false" id="5e1-d63f-550f-14d3-8d4d">
+      <description>Source: Chaos Daemons.</description>
       <infoLinks>
         <infoLink name="Warpfire" id="5e1-96df-2cd8-cb76-60c4" hidden="false" type="profile" targetId="5e1-9d60-d031-d9f4-23d8" />
       </infoLinks>
@@ -1944,6 +1959,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Nurglings (5th Edition)" hidden="false" id="5e1-4435-8c54-602e-a018">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Nurglings (5th Edition)" hidden="false" id="5e1-81f9-4cda-0b22-4c97">
           <costs>
@@ -1966,6 +1982,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Flesh Hounds of Khorne (5th Edition)" hidden="false" id="5e1-051d-75cb-8720-0ac4">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Gift one model with Fury of Khorne" hidden="false" id="5e1-383d-0237-560a-2048">
           <costs>
@@ -2025,6 +2042,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Seekers of Slaanesh (5th Edition)" hidden="false" id="5e1-1c6b-f649-9d1b-b82a">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Seekers" hidden="false" id="5e1-e1ac-3b1d-007e-2e9d">
           <costs>
@@ -2085,6 +2103,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Screamers of Tzeentch (5th Edition)" hidden="false" id="5e1-c106-db98-302a-747b">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Screamers" hidden="false" id="5e1-7d43-8471-b5c0-4533">
           <costs>
@@ -2125,6 +2144,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
       </profiles>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Furies of Chaos (5th Edition)" hidden="false" id="5e1-eeb8-1bab-1973-8e15">
+      <description>Source: Chaos Daemons.</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Fury (5th Edition)" hidden="false" id="5e1-fd79-1c03-fd0c-665d">
           <costs>
@@ -2147,6 +2167,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Soul Grinder of Chaos (5th Edition)" hidden="false" id="5e1-387c-9b21-a095-3062">
+      <description>Source: Chaos Daemons.</description>
       <infoLinks>
         <infoLink name="Soul Grinder" id="5e1-3f34-f442-9fce-28d5" hidden="false" type="profile" targetId="5e1-025c-4591-78ec-76cd" />
         <infoLink name="Walker" id="5e1-0d42-aa7e-9761-0184" hidden="false" type="rule" targetId="fea1-2c4a-c33c-5600" />
@@ -2226,6 +2247,7 @@ If the test is failed, the unit must immediately fire all its weapons (no holdin
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Daemon Prince of Chaos (5th Edition)" hidden="false" id="5e1-5890-0cc9-1f81-961c">
+      <description>Source: Chaos Daemons.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -9327,6 +9349,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry type="model" import="true" name="Ku'gath, the Plaguefather (4th Edition)" hidden="false" id="4e0-1818-d139-9eee-ae50">
+      <description>Source: Chaos Daemons (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="300" />
       </costs>
@@ -9416,6 +9439,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </constraints>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Skarbrand, the Exiled One (4th Edition)" hidden="false" id="4e0-a445-5a23-11d0-f8cf">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e0-cad3-2e03-c055-3c68" targetId="comb-5e-ac8d-efba-1884-d3ad" primary="true" />
       </categoryLinks>
@@ -9480,6 +9504,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </constraints>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Fateweaver, Oracle of Tzeentch (4th Edition)" hidden="false" id="4e0-b748-8168-e5f9-96ee">
+      <description>Source: Chaos Daemons (4E).</description>
       <profiles>
         <profile name="Fateweaver, The Oracle of Tzeentch" typeId="556e697423232344415441232323" typeName="Unit" hidden="false" id="4e0-1ee2-6cd5-81a4-3c06">
           <characteristics>
@@ -9572,6 +9597,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </constraints>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Keeper of Secrets (4th Edition)" hidden="false" id="4e0-54ec-ff5f-072a-8a17">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e0-a20b-fa7e-b59f-9c35" targetId="comb-5e-ac8d-efba-1884-d3ad" primary="true" />
       </categoryLinks>
@@ -9663,6 +9689,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Daemonic Heralds (4th Edition)" hidden="false" id="4e0-2a16-a735-b480-dfa1" subType="unit-group">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e0-dda7-1ca7-f27b-550b" targetId="comb-5e-ac8d-efba-1884-d3ad" primary="true" />
       </categoryLinks>
@@ -10462,6 +10489,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </rules>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Great Unclean One (4th Edition)" hidden="false" id="4e0-bc4d-332d-0ab1-6015">
+      <description>Source: Chaos Daemons (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -10546,6 +10574,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Bloodthirster (4th Edition)" hidden="false" id="4e0-60b6-52d6-0395-c781">
+      <description>Source: Chaos Daemons (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -10627,6 +10656,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Lord of Change (4th Edition)" hidden="false" id="4e0-55c9-b286-adc1-1807">
+      <description>Source: Chaos Daemons (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -10727,6 +10757,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Fiends of Slaanesh (4th Edition)" hidden="false" id="4e0-3460-c346-1c9f-fe61">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4e0-e790-fdff-bd70-deab" targetId="comb-5e-978c-e18f-8aeb-f4c1" primary="true" />
       </categoryLinks>
@@ -10791,6 +10822,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Flamers of Tzeentch (4th Edition)" hidden="false" id="4e0-c6d0-1db6-cd8e-620c">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4e0-b0ad-4ec8-8eb9-8f85" targetId="comb-5e-978c-e18f-8aeb-f4c1" primary="true" />
       </categoryLinks>
@@ -10855,6 +10887,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Bloodcrushers of Khorne (4th Edition)" hidden="false" id="4e0-4c58-7096-14b3-5157">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4e0-bdc2-12a7-46cf-e9db" targetId="comb-5e-978c-e18f-8aeb-f4c1" primary="true" />
       </categoryLinks>
@@ -10945,6 +10978,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Beasts of Nurgle (4th Edition)" hidden="false" id="4e0-cd45-07bb-ad10-6ff4">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4e0-0028-bfc6-e6b1-57f2" targetId="comb-5e-978c-e18f-8aeb-f4c1" primary="true" />
       </categoryLinks>
@@ -11004,6 +11038,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Bloodletters of Khorne (4th Edition)" hidden="false" id="4e0-5bd6-5e6f-1917-187f">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e0-8723-d4dc-427b-c4ea" targetId="comb-5e-default-category" primary="true" />
       </categoryLinks>
@@ -11088,6 +11123,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Daemonettes of Slaanesh (4th Edition)" hidden="false" id="4e0-1984-86f0-459c-3a1a">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e0-861f-5b47-b9a5-cfc1" targetId="comb-5e-default-category" primary="true" />
       </categoryLinks>
@@ -11178,6 +11214,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Plaguebearers of Nurgle (4th Edition)" hidden="false" id="4e0-aa04-2ff8-edad-375b">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e0-139f-2dab-d379-ea95" targetId="comb-5e-default-category" primary="true" />
       </categoryLinks>
@@ -11263,6 +11300,7 @@ If the Daemon is an Independent Character and joins a unit, it can choose differ
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Pink Horrors of Tzeentch (4th Edition)" hidden="false" id="4e0-00ab-7d8d-ad1a-0292">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e0-9a58-def5-0230-7305" targetId="comb-5e-default-category" primary="true" />
       </categoryLinks>
@@ -11406,6 +11444,7 @@ If the test is failed, the unit must immediately fire all of its weapons against
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Nurglings (4th Edition)" hidden="false" id="4e0-0a75-5d3b-8238-3781">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e0-fd44-0897-e2a4-199d" targetId="comb-5e-default-category" primary="true" />
       </categoryLinks>
@@ -11445,6 +11484,7 @@ If the test is failed, the unit must immediately fire all of its weapons against
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Flesh Hounds of Khorne (4th Edition)" hidden="false" id="4e0-cf8a-9819-3e48-a790">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4e0-6f34-da8b-4c7b-241c" targetId="comb-5e-74fe-37c3-fbbf-849e" primary="true" />
       </categoryLinks>
@@ -11601,6 +11641,7 @@ If the test is failed, the unit must immediately fire all of its weapons against
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Seekers of Slaanesh (4th Edition)" hidden="false" id="4e0-4d2d-6338-c1e7-aca1">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4e0-b93e-e550-77cf-0422" targetId="comb-5e-74fe-37c3-fbbf-849e" primary="true" />
       </categoryLinks>
@@ -11690,6 +11731,7 @@ If the test is failed, the unit must immediately fire all of its weapons against
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Screamers of Tzeentch (4th Edition)" hidden="false" id="4e0-ab95-adcd-b54d-f168">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4e0-ae44-dd5c-0efa-db52" targetId="comb-5e-74fe-37c3-fbbf-849e" primary="true" />
       </categoryLinks>
@@ -11744,6 +11786,7 @@ If the test is failed, the unit must immediately fire all of its weapons against
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Furies of Chaos (4th Edition)" hidden="false" id="4e0-8f1e-e53d-da36-7c43">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4e0-3623-37d1-10ac-0735" targetId="comb-5e-74fe-37c3-fbbf-849e" primary="true" />
       </categoryLinks>
@@ -11782,6 +11825,7 @@ If the test is failed, the unit must immediately fire all of its weapons against
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Soul Grinder of Chaos (4th Edition)" hidden="false" id="4e0-05b3-9f48-7638-357a">
+      <description>Source: Chaos Daemons (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4e0-43e7-5d8d-5fb6-ff27" targetId="comb-5e-9260-7d57-be5c-bd52" primary="true" />
       </categoryLinks>
@@ -11902,6 +11946,7 @@ If the test is failed, the unit must immediately fire all of its weapons against
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Daemon Prince of Chaos (4th Edition)" hidden="false" id="4e0-8829-4357-18b9-4688">
+      <description>Source: Chaos Daemons (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>

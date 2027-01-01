@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-chaos-space-marines-5e" name="Chaos Space Marines (5th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Exalted Champion (3rd Edition - 1999)" id="3e0-e7e2-63c9-5484-d7d2" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -1467,6 +1468,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mighty Champion (3rd Edition - 1999)" id="3e0-984b-4210-835b-c6fd" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
@@ -2932,6 +2934,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Daemon Prince (3rd Edition - 1999)" id="3e0-b39c-36bc-a368-00af" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <comment>Chapter Approved 2001</comment>
       <categoryLinks>
         <categoryLink name="Psyker" id="3e0-1d93-fa1d-67d1-fc1a" hidden="false" primary="false" targetId="3cb1-645b-8bbb-3d49" />
@@ -2977,6 +2980,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Chaos Sorcerer (3rd Edition - 1999)" id="3e0-2f90-403a-edbe-0fff" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <categoryLinks>
         <categoryLink name="Psyker" id="3e0-96e5-d3d7-8add-df9d" hidden="false" primary="false" targetId="3cb1-645b-8bbb-3d49" />
       </categoryLinks>
@@ -2991,6 +2995,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Bloodthirster (3rd Edition - 1999)" id="3e0-70c2-b7e6-e37a-ed93" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -3005,6 +3010,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Great Unclean One (3rd Edition - 1999)" id="3e0-95b2-2525-b4d5-7264" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -3023,6 +3029,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Lord of Change (3rd Edition - 1999)" id="3e0-7e7e-bd71-3cdc-ea3b" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -3048,6 +3055,7 @@
       </profiles>
     </selectionEntry>
     <selectionEntry name="Keeper of Secrets (3rd Edition - 1999)" id="3e0-c142-503a-7675-ee51" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -3231,6 +3239,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Space Marine Veterans (3rd Edition - 1999)" id="3e0-299d-4149-6f36-ab3e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3403,6 +3412,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Khorne Berzerkers (3rd Edition - 1999)" id="3e0-7850-f691-5fe7-00bb" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <categoryLinks>
         <categoryLink name="Mark of Khorne" id="3e0-7c7e-533a-4bba-3cd8" hidden="false" primary="false" targetId="3e0-f2ef-463f-2bef-7912" />
       </categoryLinks>
@@ -3509,6 +3519,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Thousand Sons (3rd Edition - 1999)" id="3e0-bdca-d072-0f59-aaf2" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <comment>Elites</comment>
       <categoryLinks>
         <categoryLink name="Mark of Tzeentch" id="3e0-3048-f7fb-a2ec-c278" hidden="false" primary="false" targetId="3e0-f475-8c01-144f-84d5" />
@@ -3591,6 +3602,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Space Marines (3rd Edition - 1999)" id="3e0-71c9-afd6-59d9-da22" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3755,6 +3767,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Bloodletters (3rd Edition - 1999)" id="3e0-189b-4201-bf16-b4e6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3782,6 +3795,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plaguebearers (3rd Edition - 1999)" id="3e0-66ad-2a1f-f009-6c8e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3809,6 +3823,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Daemonettes (3rd Edition - 1999)" id="3e0-ec76-4246-f1c5-3e9d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3836,6 +3851,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Pink and Blue Horrors (3rd Edition - 1999)" id="3e0-f8e3-c6a4-7a2f-2399" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3900,6 +3916,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Flesh Hounds (3rd Edition - 1999)" id="3e0-5f90-6850-d011-7789" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3928,6 +3945,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Fiends of Slaanesh (3rd Edition - 1999)" id="3e0-eacb-a506-1884-26cd" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3956,6 +3974,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Flamers (3rd Edition - 1999)" id="3e0-a81a-21b9-6a96-45d7" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3995,6 +4014,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Steeds of Slaanesh (3rd Edition - 1999)" id="3e0-b4df-1c7e-cb87-823c" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4023,6 +4043,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Beasts of Nurgle (3rd Edition - 1999)" id="3e0-be28-9a57-2d74-42b7" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4051,6 +4072,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Disc of Tzeentch (3rd Edition - 1999)" id="3e0-bd35-21b6-47f3-88a5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4082,6 +4104,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Space Marine Bikers (3rd Edition - 1999)" id="3e0-14a9-3b61-8d02-7835" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4196,6 +4219,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Juggernauts of Khorne (3rd Edition - 1999)" id="3e0-9bee-c25b-2f1e-1866" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4223,6 +4247,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Raptors (3rd Edition - 1999)" id="3e0-5ec5-0913-66dc-cc82" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4317,6 +4342,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Havocs (3rd Edition - 1999)" id="3e0-21e4-071d-b370-348a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4404,6 +4430,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marines (3rd Edition - 1999)" id="3e0-81a8-a2d4-a140-4b19" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <categoryLinks>
         <categoryLink name="Mark of Slaanesh" id="3e0-95eb-65cb-6dc4-0775" hidden="false" primary="false" targetId="3e0-9959-dad5-6a75-753e" />
       </categoryLinks>
@@ -4517,6 +4544,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Khorne Berzerker Terminators (3rd Edition - 1999)" id="3e0-db06-9ad4-0494-2900" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4703,6 +4731,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marine Terminators (3rd Edition - 1999)" id="3e0-98ad-5145-72b9-5f8e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4920,6 +4949,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plague Marine Terminators (3rd Edition - 1999)" id="3e0-8a4b-3efc-7e6b-3077" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -5100,6 +5130,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Thousand Sons Terminators (3rd Edition - 1999)" id="3e0-8755-3419-f70e-6b3f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -5146,6 +5177,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Cultists (3rd Edition - 1999)" id="3e0-88d9-3e01-45e5-ff63" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -5299,6 +5331,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plague Marines (3rd Edition - 1999)" id="3e0-f71d-b17a-365c-45f3" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <categoryLinks>
         <categoryLink name="Mark of Nurgle" id="3e0-46af-a6af-fc6f-c2f9" hidden="false" primary="false" targetId="3e0-02a2-ad6f-5769-cd45" />
       </categoryLinks>
@@ -5412,6 +5445,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Obliterators (3rd Edition - 1999)" id="3e0-2234-d548-9095-97d6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -5462,6 +5496,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Dreadnought (3rd Edition - 1999)" id="3e0-9766-b96f-9b19-9789" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -5583,6 +5618,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Predator (3rd Edition - 1999)" id="3e0-a7e3-62e8-7973-0700" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-e9dc-fba4-608f-54dd" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -5683,6 +5719,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Abaddon the Despoiler (3rd Edition - 1999)" id="3e0-8e2e-a5ec-2a2f-ea33" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <categoryLinks>
         <categoryLink name="Cult of Chaos Undivided" id="3e0-c86a-4d32-11c9-5cd0" hidden="false" primary="false" targetId="3e0-fc86-93de-0aac-8e42" />
       </categoryLinks>
@@ -6043,6 +6080,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ahriman of the Thousand Sons (3rd Edition - 1999)" id="3e0-2509-3e8a-8f4c-ebb0" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <categoryLinks>
         <categoryLink name="Cult of Tzeentch" id="3e0-7d07-af86-8e03-b18e" hidden="false" primary="false" targetId="3e0-0ec0-005a-3b1b-a460" />
       </categoryLinks>
@@ -6102,6 +6140,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Doomrider (3rd Edition - 1999)" id="3e0-d272-9f10-9206-3eab" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <categoryLinks>
         <categoryLink name="Cult of Slaanesh" id="3e0-547d-3496-69a8-c554" hidden="false" primary="false" targetId="3e0-fd86-e28d-6210-8a69" />
       </categoryLinks>
@@ -6132,6 +6171,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Cypher (3rd Edition - 1999)" id="3e0-e52c-5606-052c-4136" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="151" />
       </costs>
@@ -6184,6 +6224,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Kharn the Betrayer (3rd Edition - 1999)" id="3e0-d236-8464-41cf-f708" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <categoryLinks>
         <categoryLink name="Cult of Khorne" id="3e0-d1f6-1f53-ca04-efa2" hidden="false" primary="false" targetId="3e0-87be-3159-f33b-2fab" />
         <categoryLink name="HQ" id="3e0-aacb-4d30-0a89-cdaf" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
@@ -6223,6 +6264,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Fabius Bile (3rd Edition - 1999)" id="3e0-7c51-6fd8-2063-8d1b" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <categoryLinks>
         <categoryLink name="Cult of Chaos Undivided" id="3e0-92c6-012d-ebc0-41e8" hidden="false" primary="false" targetId="3e0-fc86-93de-0aac-8e42" />
       </categoryLinks>
@@ -6394,6 +6436,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Fallen Angels (3rd Edition - 1999)" id="3e0-9bdb-b671-3059-e5bf" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (1999).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -6560,6 +6603,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Lord (3rd Edition - 2002)" id="3e1-9fda-9a74-56c3-7c97" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e1-c570-4007-ed32-4e66" hidden="false" primary="false" targetId="comb-5e-ic" />
         <categoryLink name="HQ" id="3e1-1907-89ae-9906-8b7e" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
@@ -7052,6 +7096,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Chaos Lieutenant (3rd Edition - 2002)" id="3e1-0dd6-780b-c869-8d67" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e1-b0c7-95c8-9c10-2cc1" hidden="false" primary="false" targetId="comb-5e-ic" />
         <categoryLink name="HQ" id="3e1-fad6-5863-26ad-6f61" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
@@ -7375,6 +7420,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Greater Daemon (3rd Edition - 2002)" id="3e1-9c6d-d5f0-5bc8-1962" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e1-d6a8-14a8-3626-9735" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -7727,6 +7773,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Possessed Chaos Space Marines (3rd Edition - 2002)" id="3e1-5cb8-f01f-ac12-b0fa" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e1-d5c3-59d9-6705-2d2f" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -8248,6 +8295,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Space Marines (3rd Edition - 2002)" id="3e1-eeac-fbec-cb57-09b9" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e1-fa66-64ca-06b5-5986" hidden="false" primary="true" targetId="comb-5e-default-category" />
       </categoryLinks>
@@ -8650,6 +8698,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Bloodletters Daemon Pack (3rd Edition - 2002)" id="3e1-aaae-ce39-0fdc-6a0f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -8730,6 +8779,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plaguebearer Daemon Pack (3rd Edition - 2002)" id="3e1-b418-2be0-7258-d526" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -8802,6 +8852,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Daemonette Daemon Pack (3rd Edition - 2002)" id="3e1-867a-f2a6-0a64-7648" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -8874,6 +8925,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Horror Daemon Pack (3rd Edition - 2002)" id="3e1-be62-31cf-0875-9538" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -8955,6 +9007,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Nurglings (3rd Edition - 2002)" id="3e1-8aba-c9fe-5499-cfbd" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e1-2c44-b761-e247-fb2d" hidden="false" primary="true" targetId="comb-5e-default-category" />
       </categoryLinks>
@@ -9047,6 +9100,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Raptors (3rd Edition - 2002)" id="3e1-113c-3886-c7d8-db5e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-ebb9-36b1-0725-5fda" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -9191,6 +9245,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Bikers (3rd Edition - 2002)" id="3e1-9238-83a9-94fd-dd48" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-a271-2469-b1ea-3349" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -9364,6 +9419,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Flesh Hounds Daemon Pack (3rd Edition - 2002)" id="3e1-a1ec-8530-63ce-8eb5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-cf8a-e48e-c3bf-0866" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -9444,6 +9500,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Screamer Daemon Pack (3rd Edition - 2002)" id="3e1-2797-d238-1574-7d3c" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-9152-b57b-804a-9119" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -9521,6 +9578,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Furies Daemon Pack (3rd Edition - 2002)" id="3e1-e618-1a94-5fa6-40fe" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-ae9f-fb0f-7854-f9ad" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -9569,6 +9627,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Havocs (3rd Edition - 2002)" id="3e1-3fa5-f9d1-67cf-b133" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e1-2229-5c18-8436-53e4" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -9780,6 +9839,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Predator (3rd Edition - 2002)" id="3e1-40bd-3a33-716d-f2c6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e1-4074-5921-1fd2-7fe9" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -9889,6 +9949,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Dreadnought (3rd Edition - 2002)" id="3e1-f787-e645-f731-b130" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e1-8ac1-b9bd-b3be-416a" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -10233,6 +10294,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Chaos Defiler (3rd Edition - 2002)" id="3e1-893f-8699-a721-0be9" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e1-dfdb-2814-cb4b-46ab" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -11424,6 +11486,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Fabius Bile (3rd Edition - 2002)" id="3e1-228f-2438-d2d1-998b" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e1-57cb-9015-4130-9d59" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
         <categoryLink name="Mark of Chaos Undivided" id="3e1-3d0e-75ef-bde6-fe2c" hidden="false" primary="false" targetId="3e1-e9f2-4b8e-c0b1-bb50" />
@@ -11517,6 +11580,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </rules>
     </selectionEntry>
     <selectionEntry name="Chosen (3rd Edition - 2002)" id="3e1-a8f6-e018-b6b1-fc41" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e1-4e75-df5c-aff0-e3e7" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -11773,6 +11837,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Khorne Berzerkers (3rd Edition - 2002)" id="3e1-df6a-ef9f-483a-2b06" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Mark of Khorne" id="3e1-ce6e-3707-c780-1d82" hidden="false" primary="false" targetId="3e1-039c-5796-7006-0975" />
       </categoryLinks>
@@ -11978,6 +12043,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marines (3rd Edition - 2002)" id="3e1-7ce0-d88a-abf0-8f50" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -12289,6 +12355,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plague Marines (3rd Edition - 2002)" id="3e1-5e2c-55a9-6755-8a23" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -12520,6 +12587,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Rubric Marines (3rd Edition - 2002)" id="3e1-250f-5853-4341-ce44" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -12681,6 +12749,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Khorne Berzerker Bikers (3rd Edition - 2002)" id="3e1-0d50-913a-14bc-960d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -12863,6 +12932,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marine Bikers (3rd Edition - 2002)" id="3e1-ec22-521e-9a8e-4e3c" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -13082,6 +13152,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plague Marine Havocs (3rd Edition - 2002)" id="3e1-3464-512a-2b16-b756" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -13229,6 +13300,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marine Havocs (3rd Edition - 2002)" id="3e1-996e-ebb3-c322-13a4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -13454,6 +13526,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Iron Warrior Exchange Slots (3rd Edition - 2002)" id="3e1-47e0-84a7-126d-212e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-97b8-366b-389f-d017" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -13502,6 +13575,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Night Lord Exchange Slots (3rd Edition - 2002)" id="3e1-bd46-a480-9c57-9aae" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e1-7267-5ef6-f63a-22f3" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -15334,6 +15408,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </costs>
     </selectionEntry>
     <selectionEntry name="Forgefiend (Homebrew) (3rd Edition - 2002)" id="3e1-c743-5d92-38d8-8ad9" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <comment>Based on 7th edition stats and vehicle design rules:
 
 Walker-Normal
@@ -15420,6 +15495,7 @@ Daemonic Possession=20</comment>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Maulerfiend (Homebrew) (3rd Edition - 2002)" id="3e1-f92e-ed72-d3f4-0a71" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <comment>Based on 7th edition stats and vehicle design rules:
 
 Walker-Normal
@@ -15460,6 +15536,7 @@ Daemonic Possession=20</comment>
       </rules>
     </selectionEntry>
     <selectionEntry name="Helldrake (Homebrew) (3rd Edition - 2002)" id="3e1-bc00-24bd-ea7f-3134" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <comment>7th Edition and VDR inspired
 
 Normal-Flyer
@@ -15657,6 +15734,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mounted Daemonette Daemon Pack (3rd Edition - 2002)" id="3e1-ee9c-7446-f48a-f942" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-4449-ec79-cdab-7ee8" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -16337,6 +16415,7 @@ A model with a Plaguebringer has Poisoned Attacks that wound on a 4+.</character
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Land Raider (4th Edition)" hidden="false" id="4e2-ab96-342d-b1a0-3a6f">
+      <description>Source: Chaos Space Marines (4E).</description>
       <profiles>
         <profile name="Chaos Land Raider" typeId="56656869636c6523232344415441232323" typeName="Vehicle" hidden="false" id="4e2-9c37-2bfe-e2c5-8c8c">
           <characteristics>
@@ -16504,6 +16583,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </constraints>
     </selectionEntry>
     <selectionEntry name="Abaddon the Despoiler (5th Edition)" id="5e3-71cf-98df-61ce-bfe0" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="275" />
       </costs>
@@ -16528,6 +16608,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </profiles>
     </selectionEntry>
     <selectionEntry name="Fabius Bile (5th Edition)" id="5e3-ec41-9309-8c97-5d45" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -16567,6 +16648,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </profiles>
     </selectionEntry>
     <selectionEntry name="Huron Blackheart (5th Edition)" id="5e3-f49a-dcbd-85e7-35b2" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -16589,6 +16671,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </profiles>
     </selectionEntry>
     <selectionEntry name="Typhus (5th Edition)" id="5e3-8e8c-08ba-40da-013a" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="225" />
       </costs>
@@ -16621,6 +16704,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </profiles>
     </selectionEntry>
     <selectionEntry name="Kharn The Betrayer (5th Edition)" id="5e3-79df-3f28-1d69-5977" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="165" />
       </costs>
@@ -16654,6 +16738,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </profiles>
     </selectionEntry>
     <selectionEntry name="Ahriman (5th Edition)" id="5e3-763a-7ff3-c597-a8e6" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
       </costs>
@@ -16682,6 +16767,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </profiles>
     </selectionEntry>
     <selectionEntry name="Lucius The Eternal (5th Edition)" id="5e3-7fd7-e6d2-6430-8728" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="160" />
       </costs>
@@ -16710,6 +16796,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </profiles>
     </selectionEntry>
     <selectionEntry name="Daemon Prince (5th Edition)" id="5e3-f9b4-228e-4a58-9ae0" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="110" />
       </costs>
@@ -16875,6 +16962,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Lord (5th Edition)" id="5e3-d7ce-a131-a838-02eb" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -17240,6 +17328,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Lord in Terminator Armour (5th Edition)" id="5e3-5b53-67d8-21da-5600" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
@@ -17429,6 +17518,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Sorcerer (5th Edition)" id="5e3-8d6a-d8ee-6a04-b4b1" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -17707,6 +17797,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Sorcerer in Terminator Armour (5th Edition)" id="5e3-a1df-2b2b-4b1d-2bd8" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -17904,6 +17995,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chosen Chaos Space Marines (5th Edition)" id="5e3-671f-1ebc-962e-cd2d" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <entryLinks>
         <entryLink name="Chaos Rhino (5th Edition)" id="5e3-598d-9885-d8b0-f936" hidden="false" import="true" targetId="5e3-cf1c-dbad-48f1-0ff7" type="selectionEntry">
           <constraints>
@@ -18432,6 +18524,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Terminator (5th Edition)" id="5e3-47b5-bcde-f924-e909" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <entryLinks>
         <entryLink name="Chaos Land Raider (5th Edition)" id="5e3-c9c8-8c58-36f5-d096" hidden="false" import="true" targetId="5e3-a7cf-9bff-99d4-ce35" type="selectionEntry">
           <constraints>
@@ -18808,6 +18901,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Land Raider (5th Edition)" id="5e3-a7cf-9bff-99d4-ce35" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="220" />
       </costs>
@@ -18922,6 +19016,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Possessed Chaos Space Marines (5th Edition)" id="5e3-690d-9646-0423-9a1f" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <entryLinks>
         <entryLink name="Chaos Rhino (5th Edition)" id="5e3-fce5-8d8f-3fd2-2f7f" hidden="false" import="true" targetId="5e3-cf1c-dbad-48f1-0ff7" type="selectionEntry">
           <constraints>
@@ -19026,6 +19121,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Dreadnought (5th Edition)" id="5e3-9b5f-cc2f-e345-95ac" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -19188,6 +19284,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Space Marines (5th Edition)" id="5e3-3c07-d0ce-3431-43fd" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <entryLinks>
         <entryLink name="Chaos Rhino (5th Edition)" id="5e3-025b-1225-6a23-4bbe" hidden="false" import="true" targetId="5e3-cf1c-dbad-48f1-0ff7" type="selectionEntry">
           <constraints>
@@ -19474,6 +19571,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plague Marines (5th Edition)" id="5e3-ec34-244d-1ecd-ded1" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <entryLinks>
         <entryLink name="Chaos Rhino (5th Edition)" id="5e3-288d-ee11-7f2d-ad71" hidden="false" import="true" targetId="5e3-cf1c-dbad-48f1-0ff7" type="selectionEntry">
           <constraints>
@@ -19701,6 +19799,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marines (5th Edition)" id="5e3-4315-9955-a2bf-b263" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <entryLinks>
         <entryLink name="Chaos Rhino (5th Edition)" id="5e3-d88f-b4aa-9927-cb04" hidden="false" import="true" targetId="5e3-cf1c-dbad-48f1-0ff7" type="selectionEntry">
           <constraints>
@@ -19866,6 +19965,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Khorne Berzerkers (5th Edition)" id="5e3-0212-1691-6f7c-f853" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <infoLinks>
         <infoLink name="Frag Grenades" id="5e3-c218-3d0a-aebc-562c" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
         <infoLink name="Krak Grenades" id="5e3-d38d-5bd4-6101-98e0" hidden="false" targetId="0a12-b99c-7d80-2ab6" type="profile" />
@@ -20021,6 +20121,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Thousand Sons (5th Edition)" id="5e3-ea92-869e-1bdd-81b8" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <entryLinks>
         <entryLink name="Chaos Rhino (5th Edition)" id="5e3-c20c-cabe-9113-3d6e" hidden="false" import="true" targetId="5e3-cf1c-dbad-48f1-0ff7" type="selectionEntry">
           <constraints>
@@ -20165,6 +20266,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Bikers (5th Edition)" id="5e3-145d-8cf9-c8b2-d2bf" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <infoLinks>
         <infoLink name="Frag Grenades" id="5e3-a15e-896e-ec2d-5869" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
         <infoLink name="Krak Grenades" id="5e3-99a7-ca4e-d418-a1da" hidden="false" targetId="0a12-b99c-7d80-2ab6" type="profile" />
@@ -20385,6 +20487,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Raptors (5th Edition)" id="5e3-f518-485e-9cac-a493" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <infoLinks>
         <infoLink name="Frag Grenades" id="5e3-f8a1-df90-651f-978b" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
         <infoLink name="Krak Grenades" id="5e3-4946-5e02-1d71-2a47" hidden="false" targetId="0a12-b99c-7d80-2ab6" type="profile" />
@@ -20642,6 +20745,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Spawn (5th Edition)" id="5e3-a43b-7e08-0dd6-328a" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <infoLinks>
         <infoLink name="Beast" id="5e3-09ce-eca1-3973-80b0" hidden="false" targetId="0b22-19ae-f545-c0ba" type="rule" />
         <infoLink name="Slow and Purposeful" id="5e3-e925-f823-1f40-5e1e" hidden="false" targetId="4e36-f773-3571-6ed4" type="profile" />
@@ -20670,6 +20774,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Chaos Havocs (5th Edition)" id="5e3-3b84-4996-7cd2-8d8c" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <entryLinks>
         <entryLink name="Chaos Rhino (5th Edition)" id="5e3-5ac7-7978-5e54-b646" hidden="false" import="true" targetId="5e3-cf1c-dbad-48f1-0ff7" type="selectionEntry">
           <constraints>
@@ -21001,6 +21106,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Obliterator Cult (5th Edition)" id="5e3-5af5-1b53-6c33-3b3f" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <infoLinks>
         <infoLink name="Power Fist" id="5e3-2d51-851e-676a-1e9f" hidden="false" targetId="cc61-3ec6-0369-8cd8" type="profile" />
         <infoLink name="Fearless" id="5e3-fdbe-eaca-d236-34ee" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
@@ -21030,6 +21136,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Chaos Predator (5th Edition)" id="5e3-ac36-6f5a-6cd7-529e" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
@@ -21167,6 +21274,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Vindicator (5th Edition)" id="5e3-91ff-49b8-16a3-ba39" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="125" />
       </costs>
@@ -21258,6 +21366,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Defiler (5th Edition)" id="5e3-6b8e-0a03-e7f6-1fb2" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -21362,6 +21471,7 @@ Daemon Weapons have an additional ability based on which Mark of Chaos they have
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Summoned Greater Daemon (5th Edition)" id="5e3-28b0-11f6-a631-a47e" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -21385,6 +21495,7 @@ If the model that is possessed by the Greater Daemon is inside a transport, the 
       </rules>
     </selectionEntry>
     <selectionEntry name="Summoned Lesser Daemons (5th Edition)" id="5e3-a363-e38a-92bd-2596" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <infoLinks>
         <infoLink name="Summoned Daemon" id="5e3-9ab3-293f-a6d5-558e" hidden="false" targetId="5e3-8a27-2a6a-e114-eec0" type="rule" />
         <infoLink name="Fearless" id="5e3-b80c-97ac-9c11-8d84" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
@@ -21411,6 +21522,7 @@ If the model that is possessed by the Greater Daemon is inside a transport, the 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Cultist Mob (5th Edition)" id="5e3-6cc9-07f1-82ff-462c" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <modifiers>
         <modifier field="hidden" type="set" value="true">
           <conditions>
@@ -21608,6 +21720,7 @@ If the model that is possessed by the Greater Daemon is inside a transport, the 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Maulerfiend (5th Edition)" id="5e3-f151-acf9-59b4-698a" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="125" />
       </costs>
@@ -21679,6 +21792,7 @@ If the model that is possessed by the Greater Daemon is inside a transport, the 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Forgefiend (5th Edition)" id="5e3-74d1-c6ef-3a30-1579" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -21738,6 +21852,7 @@ If the model that is possessed by the Greater Daemon is inside a transport, the 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Venomcrawler (5th Edition)" id="5e3-0666-2920-f070-09c8" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="180" />
       </costs>
@@ -30748,6 +30863,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry type="model" import="true" name="Daemon Prince (4th Edition)" hidden="false" id="4e2-1dcc-8d0c-7819-2bd4">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e2-4cde-ea43-47e7-fe7f" targetId="comb-5e-ac8d-efba-1884-d3ad" primary="true" />
       </categoryLinks>
@@ -30792,6 +30908,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Chaos Lord (4th Edition)" hidden="false" id="4e2-aba6-9f81-6c63-decd">
+      <description>Source: Chaos Space Marines (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -31131,6 +31248,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Chaos Sorceror (4th Edition)" hidden="false" id="4e2-e037-0917-6932-52b9">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e2-0f34-9e0f-c9ed-92e8" targetId="comb-5e-ac8d-efba-1884-d3ad" primary="true" />
         <categoryLink name="Character" hidden="false" id="4e2-ff73-7c57-8e54-bcb0" targetId="comb-5e-ic" primary="false" />
@@ -31340,6 +31458,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </profiles>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chosen Chaos Space Marines (4th Edition)" hidden="false" id="4e2-cc35-516b-f39b-0110">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4e2-b850-253f-f96c-8244" targetId="comb-5e-978c-e18f-8aeb-f4c1" primary="true" />
       </categoryLinks>
@@ -31586,6 +31705,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Terminators (4th Edition)" hidden="false" id="4e2-d503-4889-a8fa-83f5">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4e2-4349-02ab-f6bc-49ff" targetId="comb-5e-978c-e18f-8aeb-f4c1" primary="true" />
       </categoryLinks>
@@ -31825,6 +31945,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Possessed Chaos Space Marines (4th Edition)" hidden="false" id="4e2-2aba-6cd0-b56c-47ad">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4e2-0a23-6537-4043-770d" targetId="comb-5e-978c-e18f-8aeb-f4c1" primary="true" />
       </categoryLinks>
@@ -31933,6 +32054,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Chaos Dreadnought (4th Edition)" hidden="false" id="4e2-5b22-2f70-555f-1d9a">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4e2-5b46-8842-7923-5be8" targetId="comb-5e-978c-e18f-8aeb-f4c1" primary="true" />
       </categoryLinks>
@@ -32111,6 +32233,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </rules>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Space Marines (4th Edition)" hidden="false" id="4e2-ff02-82ad-c35b-4136">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e2-1ed7-7069-3bac-3270" targetId="comb-5e-default-category" primary="true" />
       </categoryLinks>
@@ -32429,6 +32552,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Plague Marines (4th Edition)" hidden="false" id="4e2-8f81-2aab-46db-54b3">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e2-7898-4416-d0b0-39db" targetId="comb-5e-default-category" primary="true" />
       </categoryLinks>
@@ -32778,6 +32902,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Noise Marines (4th Edition)" hidden="false" id="4e2-4406-45cb-a101-8758">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e2-54f1-eb0a-e5a0-1768" targetId="comb-5e-default-category" primary="true" />
       </categoryLinks>
@@ -33147,6 +33272,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Khorne Berzerkers (4th Edition)" hidden="false" id="4e2-39ed-c191-1f11-c3da">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e2-1147-e7d0-f845-77cf" targetId="comb-5e-default-category" primary="true" />
       </categoryLinks>
@@ -33407,6 +33533,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Thousand Sons (4th Edition)" hidden="false" id="4e2-475d-f22d-8a9a-2bc8">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e2-3571-db5b-6a06-30a3" targetId="comb-5e-default-category" primary="true" />
       </categoryLinks>
@@ -33545,6 +33672,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Bikers (4th Edition)" hidden="false" id="4e2-9a47-3a13-4c26-89d5">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4e2-eb78-300a-cb79-e1ae" targetId="comb-5e-74fe-37c3-fbbf-849e" primary="true" />
       </categoryLinks>
@@ -33789,6 +33917,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Raptors (4th Edition)" hidden="false" id="4e2-0f98-287a-07a0-e2b5">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4e2-a8e1-f11b-db12-7460" targetId="comb-5e-74fe-37c3-fbbf-849e" primary="true" />
       </categoryLinks>
@@ -34045,6 +34174,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Spawn (4th Edition)" hidden="false" id="4e2-708f-b16e-59bd-d079">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Additional Units" hidden="false" id="4e2-bfc7-9cf8-6b3a-0eba" targetId="comb-4e-0589-7c29-bfa2-d566" primary="true" />
       </categoryLinks>
@@ -34101,6 +34231,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       <comment>Unit</comment>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Havocs (4th Edition)" hidden="false" id="4e2-5cbd-8a77-880c-310f">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4e2-c727-1a6d-34bd-6ce7" targetId="comb-5e-9260-7d57-be5c-bd52" primary="true" />
       </categoryLinks>
@@ -34358,6 +34489,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Obliterator Cult (4th Edition)" hidden="false" id="4e2-c971-d1b4-8a50-536e">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4e2-ed45-8269-49d7-6a5c" targetId="comb-5e-9260-7d57-be5c-bd52" primary="true" />
       </categoryLinks>
@@ -34452,6 +34584,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Predator (4th Edition)" hidden="false" id="4e2-b532-74bb-225a-3350">
+      <description>Source: Chaos Space Marines (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
@@ -34603,6 +34736,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </profiles>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Chaos Defiler (4th Edition)" hidden="false" id="4e2-5df5-cb4c-d50c-c1f4">
+      <description>Source: Chaos Space Marines (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -34712,6 +34846,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Vindicator (4th Edition)" hidden="false" id="4e2-c2c8-dda9-a55a-c651">
+      <description>Source: Chaos Space Marines (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="125" />
       </costs>
@@ -34825,6 +34960,7 @@ If the player using this power has a Chaos Spawn model available, he may replace
       </profiles>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Summoned Greater Daemon (4th Edition)" hidden="false" id="4e2-2ed3-48f2-29fd-5bad">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Additional Units" hidden="false" id="4e2-a47b-7344-797b-8314" targetId="comb-4e-0589-7c29-bfa2-d566" primary="true" />
       </categoryLinks>
@@ -34877,6 +35013,7 @@ If there are no suitable models on the table at the time the Greater Daemon beco
       </costs>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Summoned Lesser Daemons (4th Edition)" hidden="false" id="4e2-a55d-9e17-0304-8bc4">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Additional Units" hidden="false" id="4e2-74b1-4d39-2465-a580" targetId="comb-4e-0589-7c29-bfa2-d566" primary="true" />
       </categoryLinks>
@@ -34915,6 +35052,7 @@ A unit of Summoned Lesser Daemons is deployed in the same way as a unit that arr
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Abaddon the Despoiler (4th Edition)" hidden="false" id="4e2-6e66-b149-382c-8aaf">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e2-9a51-a4d0-8fa5-353c" targetId="comb-5e-ac8d-efba-1884-d3ad" primary="true" />
         <categoryLink name="Character" hidden="false" id="4e2-8a0a-6f12-32e3-58fa" targetId="comb-5e-ic" primary="false" />
@@ -34992,6 +35130,7 @@ Abaddon get and additional +D6 Attacks from his Daemon Weapon</characteristic>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Khârn the Betrayer (4th Edition)" hidden="false" id="4e2-d293-70fd-35e8-8fdb">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e2-797a-e0c2-436d-0df8" targetId="comb-5e-ac8d-efba-1884-d3ad" primary="true" />
         <categoryLink name="Character" hidden="false" id="4e2-7be7-51dc-f9c3-4f1b" targetId="comb-5e-ic" primary="false" />
@@ -35082,6 +35221,7 @@ Abaddon get and additional +D6 Attacks from his Daemon Weapon</characteristic>
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Ahriman (4th Edition)" hidden="false" id="4e2-fc7c-9699-6ea0-4282">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e2-dd32-787f-b139-232d" targetId="comb-5e-ac8d-efba-1884-d3ad" primary="true" />
         <categoryLink name="Character" hidden="false" id="4e2-3c02-5ee6-f91d-f470" targetId="comb-5e-ic" primary="false" />
@@ -35177,6 +35317,7 @@ Abaddon get and additional +D6 Attacks from his Daemon Weapon</characteristic>
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Fabius Bile (4th Edition)" hidden="false" id="4e2-1ee9-b1d3-cb48-67a7">
+      <description>Source: Chaos Space Marines (4E).</description>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="4e2-bd9e-584c-b253-efe5" includeChildSelections="true" />
       </constraints>
@@ -35285,6 +35426,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Lucius the Eternal (4th Edition)" hidden="false" id="4e2-14be-18f5-2144-080d">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e2-0fc8-8516-d017-1119" targetId="comb-5e-ac8d-efba-1884-d3ad" primary="true" />
         <categoryLink name="Character" hidden="false" id="4e2-2ce3-ae35-2598-cfcd" targetId="comb-5e-ic" primary="false" />
@@ -35409,6 +35551,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </constraints>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Typhus (4th Edition)" hidden="false" id="4e2-a928-042f-e47e-a8e8">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e2-3a6a-004c-8eb7-5e61" targetId="comb-5e-ac8d-efba-1884-d3ad" primary="true" />
         <categoryLink name="Character" hidden="false" id="4e2-6831-f7ff-42d3-0b42" targetId="comb-5e-ic" primary="false" />
@@ -35487,6 +35630,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Huron Blackheart (4th Edition)" hidden="false" id="4e2-c1ae-a866-617c-a854">
+      <description>Source: Chaos Space Marines (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -35579,6 +35723,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </constraints>
     </selectionEntry>
     <selectionEntry name="Plaguereaper of Nurgle (5th Edition)" id="5e3-3cf3-bdfc-c5f4-7cc5" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e3-5407-9e72-7265-a936" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
@@ -35665,6 +35810,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Brass Scorpion of Khorne (5th Edition)" id="5e3-f82d-ee76-7f39-36cd" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e3-b959-6ca5-e369-c9b3" hidden="false" primary="false" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
