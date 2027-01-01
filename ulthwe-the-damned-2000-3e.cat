@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-ulthwe-the-damned-2000-3e" name="Ulthwe The Damned 2000 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-4f2c-5736-d463-fac0" name="Seer Council (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe The Damned (2000).</description>
       <modifiers>
         <modifier type="decrement" field="4deb-313d-6685-f48b" value="80" />
         <modifier type="decrement" field="4deb-313d-6685-f48b" value="33" />
@@ -61,6 +62,7 @@
       </categoryLinks>
     </selectionEntry>
     <selectionEntry id="3e0-148d-380e-0852-ca5e" name="Black Guardian Defender Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe The Damned (2000).</description>
       <infoLinks>
         <infoLink id="3e0-0a5b-726e-0e25-d999" name="Black Guardian Defender" hidden="false" targetId="3e0-f1be-2ec6-3f44-48b2" type="profile" />
         <infoLink id="3e0-fc33-a194-e4f2-3069" name="Shuriken Catapult" hidden="false" targetId="1e3d-a3bb-ef48-bc12" type="profile" />
@@ -200,6 +202,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-b521-78f6-7a23-b6ef" name="Black Guardian Storm Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe The Damned (2000).</description>
       <infoLinks>
         <infoLink id="3e0-779c-3403-2e7d-f396" name="Black Guardian Storm" hidden="false" targetId="3e0-05a4-f47d-329f-15a6" type="profile" />
         <infoLink id="3e0-97d3-a7b1-e205-ceff" name="Shuriken Pistol" hidden="false" targetId="1213-0a13-18ca-92f6" type="profile" />

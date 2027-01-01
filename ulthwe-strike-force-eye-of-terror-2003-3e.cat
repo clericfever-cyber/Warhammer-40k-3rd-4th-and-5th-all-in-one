@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-ulthwe-strike-force-eye-of-terror-2003-3e" name="Ulthwe Strike Force Eye Of Terror 2003 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-5ff3-bb96-1e09-ce01" name="Spear of Khaine (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe Strike Force (Eye of Terror 2003).</description>
       <selectionEntries>
         <selectionEntry id="3e0-891f-5cd2-05a4-1399" name="Avatar of the Bloody-Handed God (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
           <constraints>
@@ -47,6 +48,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-85dc-316a-2bbd-3278" name="Black Guardian Defender Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe Strike Force (Eye of Terror 2003).</description>
       <infoLinks>
         <infoLink id="3e0-2144-0222-ab7a-5eea" name="Black Guardian Defender" hidden="false" targetId="3e0-813b-7f25-46c5-1d7b" type="profile" />
         <infoLink id="3e0-f670-4aea-5ece-3299" name="Fleet of Foot" hidden="false" targetId="3eL1-7a77-8498-1878-5086" type="rule" />
@@ -166,6 +168,7 @@
       </entryLinks>
     </selectionEntry>
     <selectionEntry id="3e0-e0e9-ddc7-503c-3848" name="Black Guardian Storm Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe Strike Force (Eye of Terror 2003).</description>
       <infoLinks>
         <infoLink id="3e0-74cd-ed2e-87b5-3b44" name="Black Guardian Storm" hidden="false" targetId="3e0-d233-b35c-9442-470f" type="profile" />
         <infoLink id="3e0-ea47-bb69-0685-b2a6" name="Close Combat Weapon" hidden="false" targetId="46d5-85f2-d932-f0a2" type="profile" />
@@ -272,6 +275,7 @@
       </entryLinks>
     </selectionEntry>
     <selectionEntry id="3e0-b48a-8c94-93a1-bcd5" name="Black Guardian Jetbike Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe Strike Force (Eye of Terror 2003).</description>
       <infoLinks>
         <infoLink id="3e0-7f5e-8ce8-9720-4490" name="Black Guardian Jetbike" hidden="false" targetId="3e0-0723-768b-390c-3fde" type="profile" />
         <infoLink id="3e0-9534-b0c7-10ed-6284" name="Jetbikes" hidden="false" targetId="4556-3c66-6ed4-87a0" type="rule" />
@@ -348,6 +352,7 @@
       </entryLinks>
     </selectionEntry>
     <selectionEntry id="3e0-c350-2915-9fc5-8c51" name="Black Guardian Vyper Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe Strike Force (Eye of Terror 2003).</description>
       <categoryLinks>
         <categoryLink id="3e0-e2f3-01f6-dda3-ce45" name="Fast Attack" hidden="false" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
@@ -444,6 +449,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-c75a-cb49-2996-e289" name="Black Guardian War Walker Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe Strike Force (Eye of Terror 2003).</description>
       <infoLinks>
         <infoLink id="3e0-3ccd-b109-b0e4-fd9e" name="Eldar Energy Field" hidden="false" targetId="3eL1-7c2f-b369-5f7f-da26" type="rule" />
       </infoLinks>
@@ -570,6 +576,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-7e59-360f-3e5d-6c24" name="Black Guardian Support Weapon Battery (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe Strike Force (Eye of Terror 2003).</description>
       <infoLinks>
         <infoLink id="3e0-486c-dbb3-d877-d06d" name="Black Guardian Defender" hidden="false" targetId="3e0-813b-7f25-46c5-1d7b" type="profile" />
         <infoLink id="3e0-6cfb-1bbb-6994-ea60" name="Weapons Platform" hidden="false" targetId="3eL1-33f8-141c-6263-dfc6" type="rule" />
@@ -619,6 +626,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-041c-b39c-d089-0898" name="Seer Council (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe Strike Force (Eye of Terror 2003).</description>
       <modifiers>
         <modifier type="decrement" field="4deb-313d-6685-f48b" value="80" />
         <modifier type="decrement" field="4deb-313d-6685-f48b" value="33" />

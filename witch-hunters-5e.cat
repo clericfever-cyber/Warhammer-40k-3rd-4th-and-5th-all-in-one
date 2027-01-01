@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-witch-hunters-5e" name="Witch Hunters (5th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Ordo Hereticus Inquisitor Lord (5th Edition)" id="5e0-5158-ba3d-641f-d1be" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
@@ -644,6 +645,7 @@
       </profiles>
     </selectionEntry>
     <selectionEntry name="Canoness (5th Edition)" id="5e0-2a03-9bbb-62f2-4129" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
@@ -1078,6 +1080,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Celestians (5th Edition)" id="5e0-8d0e-a76e-fc08-3627" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-5c76-f985-8a23-3c0b" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
@@ -1646,6 +1649,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Immolator (5th Edition)" id="5e0-26bb-331b-d493-3a9c" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="65" />
       </costs>
@@ -1825,6 +1829,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Palatine (5th Edition)" id="5e0-7031-bb29-1f8a-6305" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="35" />
       </costs>
@@ -2248,6 +2253,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Priest (5th Edition)" id="5e0-0dd2-5532-9a73-29cc" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="40" />
       </costs>
@@ -2660,6 +2666,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ordo Hereticus Inquisitor (5th Edition)" id="5e0-ab39-d3e5-17af-0a68" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="20" />
       </costs>
@@ -3164,6 +3171,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Arco-flagellants (5th Edition)" id="5e0-ea41-6c93-5d98-4ee6" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Electro-flails" id="5e0-1f42-d22b-2a7d-a9cb" hidden="false" targetId="5e0-066e-9e80-3f55-5714" type="profile" />
         <infoLink name="Fearless" id="5e0-c560-e327-2404-50a5" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
@@ -3207,6 +3215,7 @@ In close combat, roll a D6 at the beginning of each Assault phase for each Arco-
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Sisters Repentia (5th Edition)" id="5e0-1d55-7dfb-75f3-af7f" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <profiles>
         <profile name="Sole Repentance" id="5e0-970d-6cd2-5c0c-8175" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
           <characteristics>
@@ -3262,6 +3271,7 @@ It is the duty of the Mistress to drive her charges on towards the cleaning fire
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Officio Assassinorum Operative (5th Edition)" id="5e0-33a7-3ced-6d59-49bd" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Imperial Assassin" id="5e0-cd62-332b-173d-a5ad" hidden="false" targetId="5e0-cceb-3c14-323a-9c4c" type="profile" />
         <infoLink name="Fearless" id="5e0-4899-deb8-379b-c3a6" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
@@ -3396,6 +3406,7 @@ It is the duty of the Mistress to drive her charges on towards the cleaning fire
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Death-Cult Assassins (5th Edition)" id="5e0-33ec-b85b-8f18-43ab" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Power Weapon" id="5e0-2e8c-c3ee-5c55-da69" hidden="false" targetId="31dd-6647-d267-e3c2" type="profile" />
         <infoLink name="Close-Combat Weapon" id="5e0-e598-c364-c321-f1d4" hidden="false" targetId="662b-09f1-bd5b-b334" type="profile" />
@@ -3428,6 +3439,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Battle Sisters Squad (5th Edition)" id="5e0-0ade-4aab-01ef-b222" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-2bb4-4bea-bb7b-df9a" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
@@ -3935,6 +3947,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Inquisitorial Storm Troopers (5th Edition)" id="5e0-2bbc-443c-c8db-6740" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <selectionEntryGroups>
         <selectionEntryGroup name="Squad" id="5e0-4b32-f439-d221-1bfc" hidden="false">
           <constraints>
@@ -4294,6 +4307,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Seraphim Squad (5th Edition)" id="5e0-c7b4-a856-66ea-57f5" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Jump Pack" id="5e0-aa8d-7532-868f-6244" hidden="false" targetId="9fdf-bc3e-5c20-fe0c" type="profile" />
         <infoLink name="Jump Infantry" id="5e0-8660-0844-f165-af5a" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
@@ -4675,6 +4689,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dominion Squad (5th Edition)" id="5e0-6670-9536-fd58-3ba5" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-ecb9-f094-2858-13ec" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
@@ -5211,6 +5226,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Retributor Squad (5th Edition)" id="5e0-37fc-3e5c-ba2e-dbca" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-b5d2-29bc-8c3b-4d98" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
@@ -5663,6 +5679,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Exorcist (5th Edition)" id="5e0-d757-f708-1b87-a482" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -5780,6 +5797,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Penitent Engines (5th Edition)" id="5e0-57d5-d67b-dbd9-88e6" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Holy Rage" id="5e0-1bd8-3413-a6b1-7eb2" hidden="false" targetId="5e0-a51e-630e-c22f-999f" type="profile" />
       </infoLinks>
@@ -5827,6 +5845,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Orbital Strike (5th Edition)" id="5e0-5170-6ce8-858e-d8e3" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <profiles>
         <profile name="Plotting" id="5e0-50f2-5502-c731-3d9b" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
           <characteristics>
@@ -5899,6 +5918,7 @@ Death-cult assassins may not join units or ride in vehicles. This unit can never
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Saint Celestine (5th Edition)" id="5e0-cfb3-ca60-13f1-76a0" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="201" />
       </costs>
@@ -5949,6 +5969,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
       </profiles>
     </selectionEntry>
     <selectionEntry name="Zephyrim Squad (5th Edition)" id="5e0-fc90-1f13-baba-e62d" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Jump Pack" id="5e0-d268-0b43-6003-550a" hidden="false" targetId="9fdf-bc3e-5c20-fe0c" type="profile" />
         <infoLink name="Jump Infantry" id="5e0-de46-ca0c-4297-895c" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
@@ -6265,6 +6286,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Castigator (5th Edition)" id="5e0-4a2d-3b02-04a1-b480" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="85" />
       </costs>
@@ -6356,6 +6378,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Paragon Warsuits (5th Edition)" id="5e0-7f70-8ed9-5021-01b4" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-1161-4e57-856d-7e02" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
@@ -6497,6 +6520,7 @@ For the purposes of calculating Victory Points, Celestine is considered a casual
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Celestian Sacresants (5th Edition)" id="5e0-db93-2874-90e5-dd05" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters.</description>
       <infoLinks>
         <infoLink name="Adepta Sororitas" id="5e0-3035-97de-d45d-7415" hidden="false" targetId="5e0-a905-8dd1-4a18-2273" type="profile" />
       </infoLinks>
