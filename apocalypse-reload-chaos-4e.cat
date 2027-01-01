@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-apocalypse-reload-chaos-4e" name="Apocalypse Reload Chaos (4th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
+  <forceEntries>
+    <forceEntry id="comb-force-apoc-chaos" name="Apocalypse Reload Chaos (4th Edition)">
+      <categoryLinks>
+        <categoryLink id="apoc-slot-chaos" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <selectionEntries>
+    <selectionEntry id="apoc-chaos-36" name="Khorne Tower of Skulls (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-chaos-36-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="700" />
+      </costs>
+      <rules>
+        <rule id="apoc-chaos-36-rule" name="Khorne Tower of Skulls" hidden="false">
+          <description text="FORMATION:&#10; - 1 Tower of Skulls&#10;&#10;DATASHEET: Super-heavy Tank; BS4; Armour 14/14/12; Structure 3; weapons: Balewave Cannon, 2 Skullreaper cannons, twin-linked sponsons.&#10;&#10;SPECIAL RULES:&#10;Massive Form: Super-heavy mass rule.&#10;Dominous Possession: Daemonic possession rule." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-chaos-37" name="Nurgle Plague Tower (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-chaos-37-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="700" />
+      </costs>
+      <rules>
+        <rule id="apoc-chaos-37-rule" name="Nurgle Plague Tower" hidden="false">
+          <description text="FORMATION:&#10; - 1 Plague Tower&#10;&#10;DATASHEET: Super-heavy; BS3; Armour 14/13/12; Transport 30; weapons: Plague Mortar, 2 Demolisher Cannons, Foul Cannon.&#10;&#10;SPECIAL RULES:&#10;Warpling Infestation: Plague infestation rule.&#10;Explosive of Filth: Filth explosion rule." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-chaos-38" name="Lords of the Black Crusade (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-chaos-38-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
+      </costs>
+      <rules>
+        <rule id="apoc-chaos-38-rule" name="Lords of the Black Crusade" hidden="false">
+          <description text="FORMATION:&#10; - Abaddon the Despoiler&#10; - Lord Ravager, Lord Desecrator, Lord Corruptor, Lord Plaguer&#10; - 3-6 Chaos Space Marine / Chosen squads&#10;&#10;SPECIAL RULES:&#10;The Eye of Terror: The lords channel the Eye.&#10;Lord Commander: Abaddon commands.&#10;The Eye Opens: The Eye opens rule.&#10;&#10;Points: 250 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-chaos-39" name="Doombringer Annihilation Force (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-chaos-39-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
+      </costs>
+      <rules>
+        <rule id="apoc-chaos-39-rule" name="Doombringer Annihilation Force" hidden="false">
+          <description text="FORMATION:&#10; - 1-3 Chaos Lords in Terminator armour&#10; - 3+ Chaos Terminator squads&#10;&#10;SPECIAL RULES:&#10;Target Objective: The force targets an objective.&#10;Strike Force: Formation coordination rule.&#10;&#10;Points: 200 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-chaos-40" name="Slaughterfiend Bloodpack (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-chaos-40-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
+      </costs>
+      <rules>
+        <rule id="apoc-chaos-40-rule" name="Slaughterfiend Bloodpack" hidden="false">
+          <description text="FORMATION:&#10; - 1+ Slaughterfiends (Slaanfiend with four close combat weapons)&#10;&#10;DATASHEET: Slaughterfiend: WS5 BS0 S6 T5 W3 I5 A4 Ld10.&#10;&#10;SPECIAL RULES:&#10;Fleet: Fleet of foot.&#10;Furious Charge: Furious charge.&#10;Strike Force: Pack coordination rule.&#10;Blood Rite: Blood rite rule.&#10;&#10;Points: 100 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-chaos-41" name="Tetragon of Darkness (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-chaos-41-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
+      </costs>
+      <rules>
+        <rule id="apoc-chaos-41-rule" name="Tetragon of Darkness" hidden="false">
+          <description text="FORMATION:&#10; - 1 Bloodthirster + 1 unit Bloodletters&#10; - 1 Keeper of Secrets + 1 unit Daemonettes&#10; - 1 Great Unclean One + 1 unit Plaguebearers&#10; - 1 Lord of Change + 1 unit Pink Horrors&#10;&#10;SPECIAL RULES:&#10;The Four Ruinous Powers: The four greater daemons embody the powers.&#10;Dark Tetragon: The tetragon formation rule.&#10;&#10;Points: 200 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-chaos-42" name="Host of the Daemon Forge (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-chaos-42-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
+      </costs>
+      <rules>
+        <rule id="apoc-chaos-42-rule" name="Host of the Daemon Forge" hidden="false">
+          <description text="FORMATION:&#10; - 3-6 Soul Grinders (one designated Keeper of the Forge)&#10;&#10;SPECIAL RULES:&#10;Daemonically Wicker Force: Soul Grinder daemonic rule.&#10;Forge Over: The Keeper of the Forge rule.&#10;&#10;Points: 200 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-chaos-43" name="Skulltaker's Cohort of Blood (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-chaos-43-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="1775" />
+      </costs>
+      <rules>
+        <rule id="apoc-chaos-43-rule" name="Skulltaker's Cohort of Blood" hidden="false">
+          <description text="FORMATION:&#10; - 1 Skulltaker (Champion of Khorne)&#10; - 8 units of 8 Bloodletters of Khorne (with Chaos icons and instruments of Chaos)&#10;&#10;SPECIAL RULES:&#10;Furious by Maniples: The cohort fights in maniples.&#10;Skulls for the Skull Throne: Skulltaker's blood-tithe rule." />
+        </rule>
+      </rules>
+    </selectionEntry>
+  </selectionEntries>
+</catalogue>

@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-apocalypse-reload-imperial-guard-4e" name="Apocalypse Reload Imperial Guard (4th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
+  <forceEntries>
+    <forceEntry id="comb-force-apoc-imperial-guard" name="Apocalypse Reload Imperial Guard (4th Edition)">
+      <categoryLinks>
+        <categoryLink id="apoc-slot-imperial-guard" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <selectionEntries>
+    <selectionEntry id="apoc-imperial-guard-00" name="Lord Castellan's Supreme Command (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-imperial-guard-00-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
+      </costs>
+      <rules>
+        <rule id="apoc-imperial-guard-00-rule" name="Lord Castellan's Supreme Command" hidden="false">
+          <description text="FORMATION:&#10; - Lord Castellan Ursarkar E. Creed&#10; - 1 Command Squad containing a heroic senior officer&#10; - 1 Sanctioned Psyker&#10; - 1 Commissar&#10; - 1 Priest&#10; - 1 Techpriest Enginseer&#10; - 3 Command Squads containing senior officers&#10;&#10;SPECIAL RULES:&#10;Strike Force: Creed and the 4 advisors must all join one of the Command Squads; each Command Squad must deploy within 6&quot; of Creed's Command Squad (or enter within 6&quot; of his entry point if in Reserves).&#10;Masters of Strategy: In addition to the normal strategy mission, the player also gets one of four assets per Command Squad (Careful Planning, Supreme Headquarters, etc.).&#10;High Command: At the start of each turn you may roll for one of the special rules provided by the Supreme Headquarters; the Command Squads benefit from the roll.&#10;&#10;Points: 200 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-imperial-guard-01" name="'Imperial Shield' Infantry Company (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-imperial-guard-01-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
+      </costs>
+      <rules>
+        <rule id="apoc-imperial-guard-01-rule" name="'Imperial Shield' Infantry Company" hidden="false">
+          <description text="FORMATION:&#10; - 1 Command Platoon&#10; - 6-12 Infantry Platoons (may select optional support squads and advisors as normal)&#10;&#10;SPECIAL RULES:&#10;Fighting Men of the Imperium: The platoons gain the listed company benefits.&#10;On My Command: Company command coordination rule.&#10;Scheduled Bombardment: The company may call in a scheduled bombardment.&#10;&#10;Points: 150 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-imperial-guard-02" name="'Armoured Fist' Mechanised Company (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-imperial-guard-02-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0" />
+      </costs>
+      <rules>
+        <rule id="apoc-imperial-guard-02-rule" name="'Armoured Fist' Mechanised Company" hidden="false">
+          <description text="FORMATION:&#10; - 3-6 'Armoured Fist' Mechanised Platoons&#10; - 1 Command Squad (Codex: Imperial Guard) mounted in a Chimera&#10;&#10;SPECIAL RULES:&#10;Strike Force: Company deployment/coordination rule.&#10;Mechanised: All squads are mounted in Chimeras.&#10;&#10;Points: 0 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-imperial-guard-03" name="'Armoured Fist' Mechanised Platoon (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-imperial-guard-03-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="30" />
+      </costs>
+      <rules>
+        <rule id="apoc-imperial-guard-03-rule" name="'Armoured Fist' Mechanised Platoon" hidden="false">
+          <description text="FORMATION:&#10; - 1-3 Armoured Fist squads&#10; - One Chimera designated as the platoon command tank&#10;&#10;SPECIAL RULES:&#10;Strike Force: Platoon coordination rule.&#10;Objective Secured: The platoon holds objectives.&#10;&#10;Points: 30 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-imperial-guard-04" name="Hellstorm Squadron (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-imperial-guard-04-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
+      </costs>
+      <rules>
+        <rule id="apoc-imperial-guard-04-rule" name="Hellstorm Squadron" hidden="false">
+          <description text="FORMATION:&#10; - 3+ Hellhounds (one designated command)&#10;&#10;SPECIAL RULES:&#10;Combined Fire: Hellhounds in the squadron combine their inferno cannons.&#10;Strike Force: Squadron coordination rule.&#10;&#10;Points: 50 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-imperial-guard-05" name="Catachan 'Death Trap' Ambush Patrol (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-imperial-guard-05-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
+      </costs>
+      <rules>
+        <rule id="apoc-imperial-guard-05-rule" name="Catachan 'Death Trap' Ambush Patrol" hidden="false">
+          <description text="FORMATION:&#10; - 5 Hardened Veteran squads&#10; - 1-3 Special Weapons Support squads&#10;&#10;SPECIAL RULES:&#10;Strike Force: Patrol coordination rule.&#10;Ambush Patrol: The patrol may set up an ambush.&#10;Guerrilla Warfare: Catachan jungle-fighting benefits.&#10;Traps: The patrol may lay traps.&#10;&#10;Points: 150 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-imperial-guard-44" name="Shadowsword (4th Edition - White Dwarf 351)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-imperial-guard-44-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="450" />
+      </costs>
+      <rules>
+        <rule id="apoc-imperial-guard-44-rule" name="Shadowsword" hidden="false">
+          <description text="FORMATION:&#10; - 1 Shadowsword&#10;&#10;DATASHEET: Super-heavy tank; BS3; Armour 14/13/12; Structure 3.&#10;&#10;SPECIAL RULES:&#10;Volcano cannon: Hull-mounted: 120&quot; S D AP2; Ordnance 1, 5&quot; Blast, Destroyer; Primary weapon.&#10;Sponsons &amp; hull: 2 sponsons, each with a lascannon (48&quot; S9 AP2 Heavy 1) and a twin-linked heavy flamer (Template S5 AP4 Assault 1) or twin-linked heavy bolter (36&quot; S5 AP4 Heavy 3); searchlight and smoke launchers.&#10;Options: Codex: Imperial Guard upgrades (hunter-killer missile, pintle-mounted heavy stubber or storm bolter). May replace both sponsons with armour plates (Side armour 14) free; or add 2 extra sponsons (lascannon + twin-linked heavy flamer/bolter) for +100 pts; may replace sponson lascannons with targeters (+1 BS) free; hull-mounted twin-linked heavy bolter +25 pts.&#10;Command Tank (+25 pts): Imperial Guard units within 24&quot; of the Shadowsword may re-roll failed Morale checks." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-imperial-guard-45" name="Stormlord (4th Edition - White Dwarf 351)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-imperial-guard-45-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="500" />
+      </costs>
+      <rules>
+        <rule id="apoc-imperial-guard-45-rule" name="Stormlord" hidden="false">
+          <description text="FORMATION:&#10; - 1 Stormlord&#10;&#10;DATASHEET: Super-heavy tank; BS3; Armour 14/13/12; Structure 3; Transport 40 (up to 20 models may fire; treated as open-topped for embark/disembark).&#10;&#10;SPECIAL RULES:&#10;Vulcan mega-bolter: Hull-mounted: 60&quot; S6 AP3 Heavy 15; Primary weapon. Also a hull-mounted twin-linked heavy bolter (36&quot; S5 AP4 Heavy 3).&#10;Sponsons: 2 sponsons, each with a lascannon (48&quot; S9 AP2 Heavy 1) and a twin-linked heavy flamer (Template S5 AP4 Assault 1) or twin-linked heavy bolter; searchlight and smoke launchers.&#10;Options: Codex: Imperial Guard upgrades (hunter-killer missile, pintle-mounted heavy stubber or storm bolter). May replace both sponsons with armour plates (Side armour 14) free; or add 2 extra sponsons (lascannon + twin-linked heavy flamer/bolter) for +100 pts.&#10;All Power to Weapons!: If the Stormlord did not move it may fire its Vulcan mega-bolter twice in the following Shooting phase, at the same or different targets." />
+        </rule>
+      </rules>
+    </selectionEntry>
+  </selectionEntries>
+</catalogue>

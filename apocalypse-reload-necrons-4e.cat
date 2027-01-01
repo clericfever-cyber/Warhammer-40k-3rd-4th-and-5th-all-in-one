@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-apocalypse-reload-necrons-4e" name="Apocalypse Reload Necrons (4th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
+  <forceEntries>
+    <forceEntry id="comb-force-apoc-necrons" name="Apocalypse Reload Necrons (4th Edition)">
+      <categoryLinks>
+        <categoryLink id="apoc-slot-necrons" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <selectionEntries>
+    <selectionEntry id="apoc-necrons-33" name="Doomsday Phalanx (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-necrons-33-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
+      </costs>
+      <rules>
+        <rule id="apoc-necrons-33-rule" name="Doomsday Phalanx" hidden="false">
+          <description text="FORMATION:&#10; - 1+ Monoliths (one designated Doomsday Monolith)&#10;&#10;SPECIAL RULES:&#10;Gauss Obliterator: The Doomsday Monolith's gauss weapon.&#10;Phase Shift Generator: Phase shift rule.&#10;Energy Grid: Monoliths share an energy grid.&#10;&#10;Points: 150 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-necrons-34" name="Resurrection War Cell (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-necrons-34-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
+      </costs>
+      <rules>
+        <rule id="apoc-necrons-34-rule" name="Resurrection War Cell" hidden="false">
+          <description text="FORMATION:&#10; - 1 Necron Lord&#10; - 1-6 existing Immortal squads&#10;&#10;SPECIAL RULES:&#10;Synaptic Dissonance: Resurrection coordination rule.&#10;We'll Be Back: Necron resurrection rule.&#10;&#10;Points: 200 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-necrons-35" name="Stormcaller War Cell (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-necrons-35-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
+      </costs>
+      <rules>
+        <rule id="apoc-necrons-35-rule" name="Stormcaller War Cell" hidden="false">
+          <description text="FORMATION:&#10; - 1 Necron Lord (Harbinger of the Storm)&#10; - 3-6 existing Wraith squads&#10;&#10;SPECIAL RULES:&#10;Strike Force: Cell coordination rule.&#10;Phase Disruption: Wraith phase rule.&#10;Cell Lightning: Combined lightning attack.&#10;Ethereal Tempest: The lord summons an ethereal tempest.&#10;&#10;Points: 200 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+  </selectionEntries>
+</catalogue>

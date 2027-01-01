@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-apocalypse-reload-eldar-4e" name="Apocalypse Reload Eldar (4th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
+  <forceEntries>
+    <forceEntry id="comb-force-apoc-eldar" name="Apocalypse Reload Eldar (4th Edition)">
+      <categoryLinks>
+        <categoryLink id="apoc-slot-eldar" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <selectionEntries>
+    <selectionEntry id="apoc-eldar-18" name="The Phoenix Court of Khaine (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-eldar-18-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
+      </costs>
+      <rules>
+        <rule id="apoc-eldar-18-rule" name="The Phoenix Court of Khaine" hidden="false">
+          <description text="FORMATION:&#10; - 1 Eldar Avatar&#10; - The 6 Eldar Phoenix Lords&#10;&#10;SPECIAL RULES:&#10;Strike Force: Court coordination rule.&#10;The Fury of Khaine: The Avatar and Phoenix Lords channel Khaine's fury.&#10;&#10;Points: 150 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-eldar-19" name="Baharrotth's Tempest (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-eldar-19-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
+      </costs>
+      <rules>
+        <rule id="apoc-eldar-19-rule" name="Baharrotth's Tempest" hidden="false">
+          <description text="FORMATION:&#10; - Baharrotth (the Shining Blade)&#10; - 3-5 Swooping Hawk squads&#10;&#10;SPECIAL RULES:&#10;Strike Force: Tempest coordination rule.&#10;Swooping Hawks: Swooping hawk assault rules.&#10;&#10;Points: 100 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-eldar-20" name="The Sunstorm (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-eldar-20-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0" />
+      </costs>
+      <rules>
+        <rule id="apoc-eldar-20-rule" name="The Sunstorm" hidden="false">
+          <description text="FORMATION:&#10; - 3-6 Fire Prisms (one designated command)&#10;&#10;SPECIAL RULES:&#10;Strike Force: Formation coordination rule.&#10;The Sunstorm: Fire Prisms combine their prism cannons into a sunstorm.&#10;&#10;Points: 0 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-eldar-21" name="Shard of the Void Weaver (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-eldar-21-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="125" />
+      </costs>
+      <rules>
+        <rule id="apoc-eldar-21-rule" name="Shard of the Void Weaver" hidden="false">
+          <description text="FORMATION:&#10; - 4+ squads of Warp Spiders (each led by an Exarch with Surprise Assault and Withdraw Death powers)&#10;&#10;SPECIAL RULES:&#10;Strike Force: Formation coordination rule.&#10;Web Leap: Warp Spider warp-leap movement.&#10;Web of Destruction: Combined warp-spider fire.&#10;&#10;Points: 125 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-eldar-22" name="The Great Court of the Young King (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-eldar-22-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
+      </costs>
+      <rules>
+        <rule id="apoc-eldar-22-rule" name="The Great Court of the Young King" hidden="false">
+          <description text="FORMATION:&#10; - 1 Avatar&#10; - 1 unit each of Dire Avengers, Howling Banshees, Dark Reapers, Striking Scorpions, Fire Dragons, Warp Spiders, Swooping Hawks (each with Exarch)&#10;&#10;SPECIAL RULES:&#10;Strike Force: Court coordination rule.&#10;The Troupe of Khaine: The aspect warriors fight as Khaine's troupe.&#10;&#10;Points: 150 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+  </selectionEntries>
+</catalogue>
