@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-eldar-3e" name="Eldar (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Avatar of the Bloody-Handed God (3rd Edition)" id="3e0-a4ef-a5f7-1009-a021" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <constraints>
         <constraint id="3e0-9250-0161-fd1e-6909" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="1" />
       </constraints>
@@ -25,6 +26,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Farseer (3rd Edition)" id="3e0-cc6c-88bb-a192-34d4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <categoryLinks>
         <categoryLink name="Seer Council" id="3e0-3c24-71a2-ddf5-aff3" primary="false" targetId="3e0-2169-8d5b-499e-5bc6" />
       </categoryLinks>
@@ -178,6 +180,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Warp Spiders (3rd Edition)" id="3e0-b4c8-4720-f8da-ea8f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -271,6 +274,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Striking Scorpions (3rd Edition)" id="3e0-73e4-d8c2-e526-c837" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -382,6 +386,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Howling Banshees (3rd Edition)" id="3e0-31ab-d862-386d-b35c" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -474,6 +479,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Fire Dragons (3rd Edition)" id="3e0-3185-c1b2-d3e6-ab7e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -576,6 +582,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Wraithguard (3rd Edition)" id="3e0-28b2-329c-ceb4-2957" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -637,6 +644,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Rangers (3rd Edition)" id="3e0-9217-1abc-0930-901a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -662,6 +670,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Guardian Storm Squad (3rd Edition)" id="3e0-165b-56e9-5ba9-0a7e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -783,6 +792,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dire Avengers (3rd Edition)" id="3e0-6027-1393-de68-29de" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -875,6 +885,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Guardian Defender Squad (3rd Edition)" id="3e0-3331-9e91-18c4-3976" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -988,6 +999,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Guardian Jetbike Squadron (3rd Edition)" id="3e0-9a65-700b-d909-e56a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <categoryLinks>
         <categoryLink name="Jetbike Guardians" id="3e0-90d7-602c-1c71-2838" primary="false" targetId="3e0-51f4-6f47-39de-5197" />
       </categoryLinks>
@@ -1068,6 +1080,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Shining Spears (3rd Edition)" id="3e0-ac77-965d-6973-5c3a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1153,6 +1166,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Vyper Squadron (3rd Edition)" id="3e0-7dbe-8d04-8340-79dc" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1262,6 +1276,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Swooping Hawks (3rd Edition)" id="3e0-0770-49ae-3aa2-2303" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1355,6 +1370,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Falcon (3rd Edition)" id="3e0-f054-8d9e-24b2-66ed" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
@@ -1449,6 +1465,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Fire Prism (3rd Edition)" id="3e0-23de-7753-fcb1-a747" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -1494,6 +1511,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Wraithlord (3rd Edition)" id="3e0-8f01-0d76-2aa6-7fea" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -1557,6 +1575,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="War Walker Squadron (3rd Edition)" id="3e0-c8fd-b632-f353-4c46" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1679,6 +1698,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Support Weapon Battery (3rd Edition)" id="3e0-bd5c-e29b-e6c4-9757" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1732,6 +1752,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dark Reapers (3rd Edition)" id="3e0-5fe4-0c62-cde4-77c4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1822,6 +1843,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Eldrad Ulthran, Farseer of Ulthwe (3rd Edition)" id="3e0-e80d-5a31-a1ec-f90d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <constraints>
         <constraint id="3e0-a4ce-8a2f-473c-3dca" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -1875,6 +1897,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Nuadha 'Fireheart', Wild Rider of Saim Hann (3rd Edition)" id="3e0-a194-de6c-6011-05e1" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <constraints>
         <constraint id="3e0-dc32-67e8-b9f5-9290" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="1" />
       </constraints>
@@ -1904,6 +1927,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Maugan Ra (3rd Edition)" id="3e0-120a-242e-a90d-4bfe" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <constraints>
         <constraint id="3e0-0ec4-5cbe-ef6f-9174" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -1951,6 +1975,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Karandras (3rd Edition)" id="3e0-ffca-c633-331c-db01" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <constraints>
         <constraint id="3e0-ba00-13f4-50f1-fa46" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -1975,6 +2000,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Baharroth (3rd Edition)" id="3e0-e142-9643-5d4f-f943" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <constraints>
         <constraint id="3e0-8a3b-466b-7447-04ea" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2000,6 +2026,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Fuegan (3rd Edition)" id="3e0-70c8-3226-8d38-ef01" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <constraints>
         <constraint id="3e0-ca4f-7132-7a86-97af" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2034,6 +2061,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Asurmen (3rd Edition)" id="3e0-7f19-b30b-de19-562f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <constraints>
         <constraint id="3e0-d1a3-fd7c-784a-3785" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2062,6 +2090,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Night Spinner (IA) (3rd Edition)" id="3e0-a3c7-1513-ecb5-1cb2" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 13</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
@@ -2094,6 +2123,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Scorpion (IA) (3rd Edition)" id="3e0-d431-bb95-c1e1-fe66" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 15</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="650" />
@@ -2125,6 +2155,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Cobra (IA) (3rd Edition)" id="3e0-8b22-5a58-01b5-dab3" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 17</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="575" />
@@ -2151,6 +2182,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Nightwing (IA) (3rd Edition)" id="3e0-4071-07cc-a2b7-d555" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 18</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="287" />
@@ -2180,6 +2212,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Vampire Raider (IA) (3rd Edition)" id="3e0-15be-6f70-5785-eec5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 21</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="580" />
@@ -2256,6 +2289,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Vampire Hunter (IA) (3rd Edition)" id="3e0-3e81-6444-edc0-185d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 21</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="730" />
@@ -2313,6 +2347,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Phoenix (IA) (3rd Edition)" id="3e0-66f2-0ddd-90f0-daf5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="353" />
       </costs>
@@ -2357,6 +2392,7 @@
       </profiles>
     </selectionEntry>
     <selectionEntry name="Void Dragon Phoenix (IA) (3rd Edition)" id="3e0-cb1a-bfbb-b7a1-4d76" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="360" />
       </costs>
@@ -2552,6 +2588,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Falcon (4th Edition)" id="4e1-803f-fd12-5a92-b508" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -3213,6 +3250,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Autarch (5th Edition)" id="5e2-b9fb-9d94-2b5c-bfe1" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
@@ -3406,6 +3444,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Farseer (5th Edition)" id="5e2-249c-5f61-670e-b70c" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="55" />
       </costs>
@@ -3660,6 +3699,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Avatar of Khaine (5th Edition)" id="5e2-7145-e874-4b23-3180" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="155" />
       </costs>
@@ -3692,6 +3732,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </profiles>
     </selectionEntry>
     <selectionEntry name="Prince Yriel of Iyanden (5th Edition)" id="5e2-fd06-d26f-01b0-0dcc" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="155" />
       </costs>
@@ -3722,6 +3763,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </profiles>
     </selectionEntry>
     <selectionEntry name="Eldrad Ulthran (5th Edition)" id="5e2-3a1d-2234-82ac-f7d7" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="210" />
       </costs>
@@ -3879,6 +3921,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Asurmen (5th Edition)" id="5e2-c8e5-e2d1-c8d2-a9e5" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="230" />
       </costs>
@@ -3911,6 +3954,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </profiles>
     </selectionEntry>
     <selectionEntry name="Jain Zar (5th Edition)" id="5e2-b996-6673-68c0-abda" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="190" />
       </costs>
@@ -3936,6 +3980,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </profiles>
     </selectionEntry>
     <selectionEntry name="Baharroth (5th Edition)" id="5e2-21de-b843-ff6b-1cdb" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -3964,6 +4009,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </profiles>
     </selectionEntry>
     <selectionEntry name="Karandras (5th Edition)" id="5e2-92c8-f497-4675-395b" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="215" />
       </costs>
@@ -3990,6 +4036,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </profiles>
     </selectionEntry>
     <selectionEntry name="Fuegan (5th Edition)" id="5e2-730f-88de-e870-5d44" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="205" />
       </costs>
@@ -4015,6 +4062,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </profiles>
     </selectionEntry>
     <selectionEntry name="Maugan Ra (5th Edition)" id="5e2-f5c1-2026-9a09-1996" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="195" />
       </costs>
@@ -4038,6 +4086,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </profiles>
     </selectionEntry>
     <selectionEntry name="Striking Scorpions (5th Edition)" id="5e2-87fd-2e03-068a-bb47" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <entryLinks>
         <entryLink name="Wave Serpent (5th Edition)" id="5e2-87a7-64c4-a186-c332" hidden="false" import="true" targetId="5e2-c756-f51c-36b3-ff68" type="selectionEntry">
           <constraints>
@@ -4316,6 +4365,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Fire Dragons (5th Edition)" id="5e2-f83d-52d4-a336-229d" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <entryLinks>
         <entryLink name="Wave Serpent (5th Edition)" id="5e2-747f-90b2-f9e1-198b" hidden="false" import="true" targetId="5e2-c756-f51c-36b3-ff68" type="selectionEntry">
           <constraints>
@@ -4422,6 +4472,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Wraithguard (5th Edition)" id="5e2-736f-81c2-3353-c5c6" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <infoLinks>
         <infoLink name="Fearless" id="5e2-4864-1aa7-f46b-0039" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile" />
       </infoLinks>
@@ -4679,6 +4730,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Howling Banshees (5th Edition)" id="5e2-e8cb-b99b-c600-c1e5" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <entryLinks>
         <entryLink name="Wave Serpent (5th Edition)" id="5e2-eb1b-5b50-d008-a3ad" hidden="false" import="true" targetId="5e2-c756-f51c-36b3-ff68" type="selectionEntry">
           <constraints>
@@ -4797,6 +4849,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Harlequin Troupe (5th Edition)" id="5e2-cac8-479b-9339-2781" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <infoLinks>
         <infoLink name="Fleet" id="5e2-a509-6390-56f9-16d4" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
         <infoLink name="Furious Charge" id="5e2-95e2-2fd7-9998-7fb3" hidden="false" targetId="8f63-946f-5992-31e0" type="profile" />
@@ -5029,6 +5082,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dire Avengers (5th Edition)" id="5e2-1f51-c98b-3fab-ecf3" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <entryLinks>
         <entryLink name="Wave Serpent (5th Edition)" id="5e2-05f0-d6f0-6c02-a377" hidden="false" import="true" targetId="5e2-c756-f51c-36b3-ff68" type="selectionEntry">
           <constraints>
@@ -5156,6 +5210,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Rangers (5th Edition)" id="5e2-ef32-30c7-89c1-13e7" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <infoLinks>
         <infoLink name="Fleet" id="5e2-9589-1cb1-f3a8-703a" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
         <infoLink name="Infiltrate" id="5e2-4be1-0689-8666-ba6b" hidden="false" targetId="db64-5b1f-d306-b354" type="profile" />
@@ -5200,6 +5255,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Guardians (5th Edition)" id="5e2-c3e6-0231-0505-5d0a" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <entryLinks>
         <entryLink name="Wave Serpent (5th Edition)" id="5e2-52de-535e-8bc3-0c48" hidden="false" import="true" targetId="5e2-c756-f51c-36b3-ff68" type="selectionEntry">
           <constraints>
@@ -5292,6 +5348,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Storm Guardians (5th Edition)" id="5e2-df33-844a-1c44-a426" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <entryLinks>
         <entryLink name="Wave Serpent (5th Edition)" id="5e2-53de-8abd-3a3f-0572" hidden="false" import="true" targetId="5e2-c756-f51c-36b3-ff68" type="selectionEntry">
           <constraints>
@@ -5369,6 +5426,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Guardian Jetbike Squadron (5th Edition)" id="5e2-7357-fb6c-f147-c490" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <infoLinks>
         <infoLink name="Jetbike" id="5e2-9246-6322-e5ea-5355" hidden="false" targetId="a523-0c5b-eb97-f0a0" type="rule" />
       </infoLinks>
@@ -5496,6 +5554,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Shining Spears (5th Edition)" id="5e2-0ee0-18b5-b41c-de44" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <infoLinks>
         <infoLink name="Jetbike" id="5e2-2caa-9b73-be3e-603b" hidden="false" targetId="a523-0c5b-eb97-f0a0" type="rule" />
       </infoLinks>
@@ -5616,6 +5675,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Warp Spider (5th Edition)" id="5e2-c09c-c5b0-6839-efb3" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <infoLinks>
         <infoLink name="Warp Jump Generator" id="5e2-13e5-0dd2-5d90-d66f" hidden="false" targetId="5e2-0ce7-0a3b-08e1-a0d6" type="profile" />
       </infoLinks>
@@ -5730,6 +5790,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Swooping Hawks (5th Edition)" id="5e2-2fd5-b8ed-9c87-4bed" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <infoLinks>
         <infoLink name="Fleet" id="5e2-fd6b-48b9-6e10-ccbd" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
         <infoLink name="Jump Infantry" id="5e2-102e-7870-4cb5-3425" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
@@ -5835,6 +5896,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Vyper Squadron (5th Edition)" id="5e2-ab04-160a-37cb-d575" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <infoLinks>
         <infoLink name="Skimmer" id="5e2-7bbe-67b6-45ca-a7e6" hidden="false" targetId="5768-8357-f0e3-1484" type="rule" />
         <infoLink name="Open-topped" id="5e2-62f2-e37c-657e-8359" hidden="false" targetId="21d9-2669-1dba-9fb2" type="rule" />
@@ -5987,6 +6049,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Support Weapon Battery (5th Edition)" id="5e2-83b0-3654-be53-3db1" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <entryLinks>
         <entryLink name="Warlock (5th Edition)" id="5e2-3ddb-7f39-273c-7923" hidden="false" import="true" targetId="5e2-9a0c-4c7c-e376-4f1f" type="selectionEntry">
           <costs>
@@ -6169,6 +6232,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dark Reapers (5th Edition)" id="5e2-24ad-3cda-3c7a-c95a" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <entryLinks>
         <entryLink name="Wave Serpent (5th Edition)" id="5e2-bb67-d7a0-c5fb-7e6d" hidden="false" import="true" targetId="5e2-c756-f51c-36b3-ff68" type="selectionEntry">
           <constraints>
@@ -6283,6 +6347,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Wraithlord (5th Edition)" id="5e2-4b93-3a46-eaf1-565b" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -6372,6 +6437,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="War Walker Squadron (5th Edition)" id="5e2-0852-be22-3109-1b78" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <infoLinks>
         <infoLink name="Walker" id="5e2-19e7-5e37-9b15-a981" hidden="false" targetId="fea1-2c4a-c33c-5600" type="rule" />
         <infoLink name="Scouts" id="5e2-8f47-96db-dd2d-a907" hidden="false" targetId="e289-1576-b63b-c142" type="profile" />
@@ -6456,6 +6522,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Falcon (5th Edition)" id="5e2-6169-c675-6c0b-f321" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -6575,6 +6642,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Fire Prism (5th Edition)" id="5e2-5dea-c7ec-51fb-cde3" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -6620,6 +6688,7 @@ A model attacking with Haywire grenades may only make a single attack. If it hit
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Skyreavers (5th Edition)" id="5e2-fb34-9243-7402-06ca" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <infoLinks>
         <infoLink name="Fleet" id="5e2-a303-d7a3-7e46-0c40" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
         <infoLink name="Jump Infantry" id="5e2-c130-93c3-2c00-7236" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
@@ -11247,6 +11316,7 @@ Ignores Armour Saves. A multi-wound model that suffers a wound from a diresword 
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry name="Guardians (4th Edition)" id="4e1-2672-ab14-0350-879b" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="4e1-56fb-ef73-9768-cf13" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -11417,6 +11487,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Farseer (4th Edition)" id="4e1-955d-190c-860c-38f4" hidden="false" import="true" type="model">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-3827-679a-412d-43f8" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Character" id="4e1-59d8-dd76-d9fc-5293" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -11527,6 +11598,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Autarch (4th Edition)" id="4e1-e829-8e1b-6056-f774" hidden="false" import="true" type="model">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-dfa6-88cc-f14e-85f9" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Character" id="4e1-d181-b749-4304-da9c" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -11705,6 +11777,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Fire Dragons (4th Edition)" id="4e1-ef90-ee32-1de5-b7fa" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-45b7-8b48-59c9-1297" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -11823,6 +11896,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Swooping Hawks (4th Edition)" id="4e1-866c-cbea-4640-d4d1" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="4e1-2a43-b434-d259-0f7c" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -11976,6 +12050,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Striking Scorpions (4th Edition)" id="4e1-c78e-c280-f77c-80a3" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-0e36-95bb-14f6-06a0" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -12135,6 +12210,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Howling Banshees (4th Edition)" id="4e1-6afc-3c38-5551-4eb5" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-1365-a5e0-6da9-2dd6" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -12286,6 +12362,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Wraithguard (4th Edition - 4e)" id="4e1-db69-3314-7931-bc6b" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <comment>Elites</comment>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-466d-43e8-da16-1b54" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
@@ -12346,6 +12423,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Wraithlord (4th Edition)" id="4e1-4c1e-ba7f-6b45-0ce3" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-086b-237d-ae79-c7f5" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -12527,6 +12605,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Warp Spiders (4th Edition)" id="4e1-eb64-1909-424f-b4e5" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="4e1-998c-a1d2-e471-7943" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -12671,6 +12750,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Guardian Jetbike Squadron (4th Edition)" id="4e1-b2c9-29c5-ca90-ab90" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="4e1-73ad-79fa-0468-1bfe" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -12744,6 +12824,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Vyper Squadron (4th Edition)" id="4e1-5566-12cf-da3b-e5af" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="4e1-8c33-1e3f-d342-aeae" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -12834,6 +12915,7 @@ One crewman may fire the platform instead of his shuriken catapult, the other ma
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Harlequin Troupe (4th Edition)" id="4e1-55ea-5525-4d31-25af" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="4e1-543f-c52c-63a2-8ee4" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -13244,6 +13326,7 @@ Any unit wishing to target the Shadowseer or the unit she is with must roll 2D6x
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Phoenix Lord Asurmen (4th Edition)" id="4e1-a7ca-4bf4-c6cf-32c8" hidden="false" import="true" type="model">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-4eb4-3130-ee88-3780" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Character" id="4e1-039c-5367-bfa9-11ea" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -13320,6 +13403,7 @@ A diresword is a power weapon. In addition, if a model suffers any unsaved wound
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Phoenix Lord Karandras (4th Edition)" id="4e1-8c19-3cd9-6cd0-fc9b" hidden="false" import="true" type="model">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-ef19-96a4-2242-02ab" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Character" id="4e1-e616-f06e-9d19-18b5" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -13415,6 +13499,7 @@ A diresword is a power weapon. In addition, if a model suffers any unsaved wound
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Phoenix Lord Fuegan (4th Edition)" id="4e1-d2c2-b4ba-dda7-ba7a" hidden="false" import="true" type="model">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-63de-3ec8-3b31-3f4d" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Character" id="4e1-8ae0-6158-4c02-2ac5" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -13498,6 +13583,7 @@ A diresword is a power weapon. In addition, if a model suffers any unsaved wound
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Phoenix Lord Maugan Ra (4th Edition)" id="4e1-6c0b-6b50-bc25-edc8" hidden="false" import="true" type="model">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-d279-d768-9e06-5b74" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Character" id="4e1-5b1e-e969-37fb-bd2e" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -13564,6 +13650,7 @@ A diresword is a power weapon. In addition, if a model suffers any unsaved wound
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Phoenix Lord Baharroth (4th Edition)" id="4e1-fc88-6315-7ab4-0106" hidden="false" import="true" type="model">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-443e-52c8-2365-ba53" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Character" id="4e1-1957-4f18-23c5-8eb4" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -13651,6 +13738,7 @@ A diresword is a power weapon. In addition, if a model suffers any unsaved wound
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Phoenix Lord Jain Zar (4th Edition)" id="4e1-97f8-4f01-c188-f179" hidden="false" import="true" type="model">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-03dd-6720-099f-f131" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Character" id="4e1-640e-8c74-2352-18a8" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -13739,6 +13827,7 @@ A diresword is a power weapon. In addition, if a model suffers any unsaved wound
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Fire Prism (4th Edition)" id="4e1-cdc7-9c9f-7b1e-6ef7" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-8f85-7a1c-bca6-51cc" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -13818,6 +13907,7 @@ A diresword is a power weapon. In addition, if a model suffers any unsaved wound
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="War Walker Squadron (4th Edition)" id="4e1-5a71-9aa6-3c91-983d" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-fbc8-7bfc-1c85-a557" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -13937,6 +14027,7 @@ A diresword is a power weapon. In addition, if a model suffers any unsaved wound
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Dark Reapers (4th Edition)" id="4e1-28dc-35e1-5e46-fe23" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-3e1f-bb90-0b21-a3df" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -14050,6 +14141,7 @@ A diresword is a power weapon. In addition, if a model suffers any unsaved wound
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Support Weapon Battery (4th Edition)" id="4e1-1a34-8d93-92ae-c3a7" hidden="false" import="true" subType="unit-group" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="4e1-5943-752b-8dc5-9a3f" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -14393,6 +14485,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Dire Avengers (4th Edition)" id="4e1-1a08-dd2b-166c-47e9" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="4e1-178a-1c8a-c6ce-3740" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -14535,6 +14628,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Prince Yriel of Iyanden (4th Edition)" id="4e1-7d58-553b-4c30-543b" hidden="false" import="true" type="model">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-461b-95f9-c3d5-c2e6" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Character" id="4e1-5271-ee15-a173-f036" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -14623,6 +14717,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Eldrad Ulthran (4th Edition)" id="4e1-64fa-eb42-3fb3-6b0f" hidden="false" import="true" type="model">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-711e-2f31-6014-1b8f" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Character" id="4e1-80bb-d7db-3b23-9571" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -14725,6 +14820,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="The Avatar of Khaine (4th Edition)" id="4e1-a181-9d61-7bd4-eafc" hidden="false" import="true" type="model">
+      <description>Source: Eldar (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="4e1-0706-21ff-1b43-8d21" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Character" id="4e1-6ff8-764c-1385-99e1" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -14783,6 +14879,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Wraithguard (4th Edition - 4e)" id="4e1-905e-9fb4-5b51-c933" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (4E).</description>
       <comment>Troops</comment>
       <categoryLinks>
         <categoryLink name="Troops" id="4e1-a964-eb08-2674-467c" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
@@ -14942,6 +15039,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Revenant Titan (5th Edition)" id="5e2-9391-5d20-3140-54fa" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e2-c653-e21d-168a-50dc" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
@@ -15013,6 +15111,7 @@ A target with an Armour Value that is hit by a vibro cannon always suffers a sin
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Nightwing Interceptor (5th Edition)" id="5e2-822d-3cd5-d924-ef19" hidden="false" import="true" type="unit">
+      <description>Source: Eldar.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e2-6eb9-a0c4-7a22-5885" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>

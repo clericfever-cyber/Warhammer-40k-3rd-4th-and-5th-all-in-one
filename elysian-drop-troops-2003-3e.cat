@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-elysian-drop-troops-2003-3e" name="Elysian Drop Troops 2003 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-cb3f-af2c-8bf9-7b29" name="Storm Troopers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Elysian Drop Troops (Chapter Approved 2003).</description>
       <infoLinks>
         <infoLink id="3e0-901d-bb8c-f781-33f8" name="Deep Strike" hidden="false" targetId="5715-6219-5059-9bcf" type="rule" />
         <infoLink id="3e0-99e7-351a-c42d-1796" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile" />
@@ -151,6 +152,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-663a-f8bb-38c6-7d46" name="Elysian Veteran Command HQ (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Elysian Drop Troops (Chapter Approved 2003).</description>
       <infoLinks>
         <infoLink id="3e0-c588-7304-c1c2-4595" name="Deep Strike" hidden="false" targetId="5715-6219-5059-9bcf" type="rule" />
       </infoLinks>
@@ -438,6 +440,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-4432-6e38-7c29-a3f0" name="Elysian Veteran Assault Team (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Elysian Drop Troops (Chapter Approved 2003).</description>
       <infoLinks>
         <infoLink id="3e0-22b2-3fb0-c983-be33" name="Deep Strike" hidden="false" targetId="5715-6219-5059-9bcf" type="rule" />
         <infoLink id="3e0-929c-b839-2b60-8c1c" name="Gung Ho" hidden="false" targetId="3e0-3a78-7801-651a-d159" type="rule" />
@@ -641,6 +644,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-425c-60c3-a8af-4f81" name="Elysian Special Weapons Team (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Elysian Drop Troops (Chapter Approved 2003).</description>
       <infoLinks>
         <infoLink id="3e0-a5f1-5789-9eda-c8c1" name="Deep Strike" hidden="false" targetId="5715-6219-5059-9bcf" type="rule" />
         <infoLink id="3e0-cce8-0645-1a5f-0d11" name="Frag Grenades" hidden="false" targetId="9dd4-e950-2419-5934" type="profile" />
@@ -772,6 +776,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-3dfb-2553-c482-944d" name="Elysian Recon Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Elysian Drop Troops (Chapter Approved 2003).</description>
       <infoLinks>
         <infoLink id="3e0-fd7a-18a4-8502-72f4" name="Deep Strike" hidden="false" targetId="5715-6219-5059-9bcf" type="rule" />
         <infoLink id="3e0-dac7-ab70-48bf-bc9c" name="On Time, On Target" hidden="false" targetId="3e0-52f1-333b-4047-dc5c" type="rule" />
@@ -914,6 +919,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-1eaf-cfa7-5cc2-5158" name="Elysian Drop Troop Veterans (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Elysian Drop Troops (Chapter Approved 2003).</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-b2a7-5c9a-e081-0045" type="max" />
       </constraints>
@@ -1223,6 +1229,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-56c1-52de-2ef0-ef54" name="Commissar (3rd Edition)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Elysian Drop Troops (Chapter Approved 2003).</description>
       <constraints>
         <constraint field="selections" scope="force" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-86f2-cd13-66dc-1722" type="max" />
       </constraints>
@@ -1254,6 +1261,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-28f3-4e05-0c61-6d8b" name="Air Strike (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Elysian Drop Troops (Chapter Approved 2003).</description>
       <rules>
         <rule id="3e0-6236-b98d-5d0c-7322" name="Air Strike" hidden="false" />
       </rules>

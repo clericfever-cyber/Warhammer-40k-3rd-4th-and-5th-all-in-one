@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-feral-orks-chapter-approved-2004-3e" name="Feral Orks Chapter Approved 2004 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Warboss (3rd Edition)" id="3e0-99fd-3706-6ee1-9fee" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Feral Orks (Chapter Approved 2004).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -59,6 +60,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Wyrdboy (3rd Edition)" id="3e0-8cd7-d12f-2f54-84c9" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Feral Orks (Chapter Approved 2004).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
@@ -275,6 +277,7 @@ Assault 1, Blast</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Stikk Bommas (3rd Edition)" id="3e0-e329-f1f8-a87a-e5a8" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Feral Orks (Chapter Approved 2004).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -347,6 +350,7 @@ Assault 1, Blast</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Huntas (3rd Edition)" id="3e0-69f8-fcc5-2a29-f9f3" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Feral Orks (Chapter Approved 2004).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -416,6 +420,7 @@ Assault 1, Blast</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Wildboyz (3rd Edition)" id="3e0-8b64-80da-81df-0b11" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Feral Orks (Chapter Approved 2004).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -456,6 +461,7 @@ Assault 1, Blast</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Madboyz (3rd Edition)" id="3e0-85ba-79fd-1992-cb25" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Feral Orks (Chapter Approved 2004).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -502,6 +508,7 @@ Assault 1, Blast</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Boarboyz (3rd Edition)" id="3e0-52c0-da38-133e-8561" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Feral Orks (Chapter Approved 2004).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -598,6 +605,7 @@ Assault 1, Blast</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Herda (3rd Edition)" id="3e0-fbc7-9b03-8dd3-c523" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Feral Orks (Chapter Approved 2004).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -643,6 +651,7 @@ Assault 1, Blast</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Junkas (3rd Edition)" id="3e0-3bd8-db0f-222a-3bb1" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Feral Orks (Chapter Approved 2004).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -769,6 +778,7 @@ Assault 1, Blast</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Squiggoth (3rd Edition)" id="3e0-7913-3cae-9762-7166" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Feral Orks (Chapter Approved 2004).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
