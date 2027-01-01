@@ -8,55 +8,107 @@
     </forceEntry>
   </forceEntries>
   <selectionEntries>
-    <selectionEntry id="apoc-space-marines-06" name="Ultramarines Honour Guard (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+    <selectionEntry id="apoc-space-marines-04" name="Land Raider Terminus Ultra (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-space-marines-04-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="300" />
+      </costs>
+      <rules>
+        <rule id="apoc-space-marines-04-rule" name="Land Raider Terminus Ultra" hidden="false">
+          <description text="FORMATION:&#10; - 1 Land Raider Terminus Ultra&#10;&#10;DATASHEET: Tank; BS4; Armour 14/14/14.&#10;&#10;SPECIAL RULES:&#10;Weapons &amp; equipment: Two sponson-mounted twin-linked lascannons; three sponson-mounted lascannons; one hull-mounted twin-linked lascannon (lascannon 48&quot; S9 AP2 Heavy 1); smoke launchers; searchlight; may take a hunter-killer missile for +10 points.&#10;Power of the Machine Spirit: See Codex: Space Marines.&#10;Power Overload: If you roll four or more 1s to hit with the Terminus Ultra (before re-rolls for its twin-linked weapons) in a single Shooting phase, the tank has suffered a potentially catastrophic power overload. The Terminus Ultra suffers a single penetrating hit after its shooting has been resolved.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 16." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-space-marines-05" name="Skyhammer Orbital Strike Element (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-space-marines-05-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
+      </costs>
+      <rules>
+        <rule id="apoc-space-marines-05-rule" name="Skyhammer Orbital Strike Element" hidden="false">
+          <description text="FORMATION:&#10; - 2 Tactical squads&#10; - One unit chosen from the following: Assault squad, Devastator squad&#10; - All units must be in Drop Pods. One Drop Pod must be designated as the command pod.&#10;&#10;SPECIAL RULES:&#10;Coordinated Assault: When the element arrives, determine the deep strike arrival point of the command pod first. The other Drop Pods in the element must deep strike within 6&quot; of the command pod, but do not scatter.&#10;&#10;Points: 50 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 17." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-space-marines-06" name="Skyhammer Orbital Strike Force (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
       <categoryLinks>
         <categoryLink id="apoc-space-marines-06-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
-      </categoryLinks>
-      <costs>
-        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
-      </costs>
-      <rules>
-        <rule id="apoc-space-marines-06-rule" name="Ultramarines Honour Guard" hidden="false">
-          <description text="FORMATION:&#10; - Marneus Calgar&#10; - 2-3 ten-man Honour Guard squads (one with a Chapter banner)&#10; - 0-1 Land Raider (any type)&#10;&#10;SPECIAL RULES:&#10;Strike Force: Formation coordination rule.&#10;Unmatched Wisdom: Calgar's tactical benefits.&#10;To The Death: The Honour Guard fight to the death.&#10;&#10;Points: 150 + models." />
-        </rule>
-      </rules>
-    </selectionEntry>
-    <selectionEntry id="apoc-space-marines-07" name="Skyhammer Orbital Strike Force (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
-      <categoryLinks>
-        <categoryLink id="apoc-space-marines-07-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
-      </categoryLinks>
-      <costs>
-        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0" />
-      </costs>
-      <rules>
-        <rule id="apoc-space-marines-07-rule" name="Skyhammer Orbital Strike Force" hidden="false">
-          <description text="FORMATION:&#10; - 1 Captain + 1 Command Squad in a Drop Pod&#10; - 3 Skyhammer Orbital Strike Elements (2 Tactical squads + 1 Assault/Devastator squad, all in Drop Pods)&#10;&#10;SPECIAL RULES:&#10;Coordinated Assault: The elements deep strike in a coordinated assault.&#10;Strike Force: Formation coordination rule.&#10;Strategic Assets: May take strategic assets.&#10;&#10;Points: 0 + models." />
-        </rule>
-      </rules>
-    </selectionEntry>
-    <selectionEntry id="apoc-space-marines-08" name="Deathknell Orbital Strike Force (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
-      <categoryLinks>
-        <categoryLink id="apoc-space-marines-08-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
       <rules>
-        <rule id="apoc-space-marines-08-rule" name="Deathknell Orbital Strike Force" hidden="false">
-          <description text="FORMATION:&#10; - 1+ Terminator squads&#10; - 1 Dreadnought (all in Drop Pods)&#10;&#10;SPECIAL RULES:&#10;Deepstrike Assault: The force arrives by Drop Pod in a coordinated assault.&#10;Strike Force: Formation coordination rule.&#10;&#10;Points: 100 + models." />
+        <rule id="apoc-space-marines-06-rule" name="Skyhammer Orbital Strike Force" hidden="false">
+          <description text="FORMATION:&#10; - 1 Captain and 1 Command squad in Drop Pods&#10; - 3 Skyhammer Orbital Strike Elements&#10;&#10;SPECIAL RULES:&#10;Strike Force: All Drop Pods in the strike force must arrive within 24&quot; of the Captain's Drop Pod, but do not scatter.&#10;Strategic Assets: A player's army containing a Skyhammer Orbital Strike Force automatically has the Careful Planning and Spear the Head, Slay the Body strategic assets.&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 17." />
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry id="apoc-space-marines-09" name="Space Marine Scout Company (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+    <selectionEntry id="apoc-space-marines-07" name="Space Marine 1st Company (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
       <categoryLinks>
-        <categoryLink id="apoc-space-marines-09-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+        <categoryLink id="apoc-space-marines-07-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
+      </costs>
+      <rules>
+        <rule id="apoc-space-marines-07-rule" name="Space Marine 1st Company" hidden="false">
+          <description text="FORMATION:&#10; - 1 Captain&#10; - 0-1 Chaplain&#10; - 0-1 Command squad (must be upgraded to contain the Company standard)&#10; - 0-3 Venerable Dreadnoughts&#10; - 10 ten-man units chosen from the following list: Terminator squad, Assault Terminator squad, Veteran squad, Vanguard Veteran squad, Sternguard Veteran squad&#10;&#10;SPECIAL RULES:&#10;First to the Fray: If the 1st Company are held in reserve, they do not count towards the limit of units you may bring on each turn. However, the 1st Company must always arrive from reserve on turn 1 - they cannot be held back to later turns.&#10;Strategic Assets: A player's army containing a Space Marine 1st Company automatically has the Heroic Stand, Hold at All Costs and Careful Planning strategic assets.&#10;&#10;Points: 250 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 19." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-space-marines-08" name="Deathwing Redemption Force (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-space-marines-08-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="180" />
+      </costs>
+      <rules>
+        <rule id="apoc-space-marines-08-rule" name="Deathwing Redemption Force" hidden="false">
+          <description text="FORMATION:&#10; - Belial, Master of the Deathwing, or Interrogator-Chaplain in Terminator Armour, or Librarian in Terminator armour&#10; - 3+ Deathwing Terminator squads&#10;&#10;SPECIAL RULES:&#10;Hunt the Fallen: The Inner Circle believes that one member of the enemy army is a Fallen, or has come into contact with one and may have information that could lead to one of the Chapter's arch-enemies. Before deployment, you must ask your opponent to list his independent characters, and then you must choose one of them as the individual being hunted. However, if you have any team mates, they are not to be trusted (they may even be Fallen themselves) so you must not tell them which enemy model you have chosen until it is killed. If you do, the mission will be called off and the Deathwing Redemption Force immediately removed from play. The target model must be killed during the game, and when it is, you should place a marker to indicate the position of the remains. This marker is a Vital Objective (see strategic assets in the Apocalypse rulebook). The only units that can claim this Vital Objective are those of the Deathwing Redemption Force, who all count as scoring units in relation to it. No other models may do so.&#10;Deep Striking Force: The formation always deploys using the Deathwing Assault special rule (the formation counts as a single unit for the purposes of strategic reserves). When the formation arrives, the Master is deployed first, using the rules for deep strike. All of the Deathwing Terminator Squads in the formation are then placed within 6&quot; of the Master as per deep strike, but will not scatter.&#10;&#10;Points: 180 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 21." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-space-marines-19" name="Ultramarines Honour Guard (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-space-marines-19-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
+      </costs>
+      <rules>
+        <rule id="apoc-space-marines-19-rule" name="Ultramarines Honour Guard" hidden="false">
+          <description text="FORMATION:&#10; - 1 Marneus Calgar, Chapter Master of the Ultramarines&#10; - 2-3 ten-man Honour Guard squads (one unit must carry the Chapter banner)&#10; - 0-3 Land Raiders (any type)&#10;&#10;SPECIAL RULES:&#10;Strike Force: All units in the strike force must be deployed within 12&quot; of Marneus Calgar or, if coming on from reserve, must enter the table within 12&quot; of Marneus Calgar's point of entry.&#10;Accumulated Wisdom: The Ultramarines Honour Guard allows you to choose two additional strategic assets.&#10;To The Death: All non-vehicle models in the strike force within 6&quot; of Marneus Calgar have the feel no pain special rule. All vehicle models in the strike force within 6&quot; of Marneus Calgar ignore all 'Crew Shaken' and 'Crew Stunned' results.&#10;&#10;Points: 150 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 15." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-space-marines-20" name="Deathknell Orbital Strike Force (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-space-marines-20-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
+      </costs>
+      <rules>
+        <rule id="apoc-space-marines-20-rule" name="Deathknell Orbital Strike Force" hidden="false">
+          <description text="FORMATION:&#10; - 5+ Terminator squads&#10; - 1+ Dreadnoughts (of any type - note that a Drop Pod transport must be bought for each Dreadnought in the formation)&#10;&#10;SPECIAL RULES:&#10;Deathknell Assault: The Deathknell Orbital Strike Force always starts the game in strategic reserve. When it arrives from reserve, it always deploys using the following method: 1) Place a counter or other suitable marker (the teleport homer in the Space Marine Terminators box set is ideal for this) anywhere on the board and roll for it as per deep strike - the final position is the location of the Deathknell missile. If the beacon is lost in the deep strike, the remaining units will have to deep strike as normal, otherwise proceed with the Deathknell assault. 2) Once the Deathknell marker has been placed, an orbital bombardment immediately occurs at that location. The Apocalyptic barrage template is centred on the Deathknell marker, although the orbital bombardment is otherwise identical to the strategic asset of the same name. 3) Once the orbital bombardment has been resolved, the strike force's units immediately arrive. They must be placed within 12&quot; of the Deathknell marker and will not scatter - the beacon guides them in safely.&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 18." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-space-marines-21" name="Space Marine Scout Company (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-space-marines-21-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
       <rules>
-        <rule id="apoc-space-marines-09-rule" name="Space Marine Scout Company" hidden="false">
-          <description text="FORMATION:&#10; - 1 Space Marine Captain&#10; - 10-15 Land Speeder Storms&#10; - 5-10 Scout squads (Scout Squad / Scout Bike Squad)&#10;&#10;SPECIAL RULES:&#10;Strategic Assets: The company may take strategic assets.&#10;Strike Force: Company coordination rule.&#10;&#10;Points: 200 + models." />
+        <rule id="apoc-space-marines-21-rule" name="Space Marine Scout Company" hidden="false">
+          <description text="FORMATION:&#10; - 1 Space Marine Captain&#10; - 0-10 Land Speeder Storms&#10; - 10 ten-man units chosen from the following list: Scout squad, Scout Bike squad&#10;&#10;SPECIAL RULES:&#10;Strategic Assets: A player's army containing a Space Marine Scout Company automatically has the Ambush, Recon and Flank March strategic assets.&#10;&#10;Points: 200 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 20." />
         </rule>
       </rules>
     </selectionEntry>

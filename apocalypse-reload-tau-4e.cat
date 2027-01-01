@@ -8,68 +8,68 @@
     </forceEntry>
   </forceEntries>
   <selectionEntries>
-    <selectionEntry id="apoc-tau-28" name="Farstrike Battlesuit Force (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+    <selectionEntry id="apoc-tau-38" name="Farstrike Battlesuit Force (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
       <categoryLinks>
-        <categoryLink id="apoc-tau-28-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+        <categoryLink id="apoc-tau-38-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
       <rules>
-        <rule id="apoc-tau-28-rule" name="Farstrike Battlesuit Force" hidden="false">
-          <description text="FORMATION:&#10; - 2-6 Crisis Teams&#10; - 1+ Broadside Teams&#10;&#10;SPECIAL RULES:&#10;Mounted Tactical Deployment: Battlesuits deploy by mounted tactical deployment.&#10;Failure is not an Option: Battlesuits hold their ground.&#10;&#10;Points: 100 + models." />
+        <rule id="apoc-tau-38-rule" name="Farstrike Battlesuit Force" hidden="false">
+          <description text="FORMATION:&#10; - 2-4 Crisis Teams&#10; - 0-2 Broadside Teams&#10;&#10;SPECIAL RULES:&#10;Mission Critical Deployment: After the battlefield has been set up and deployment zones chosen, but before either side has deployed, secretly nominate an objective marker as the force's target. This must not be in the Tau deployment zone. At the same time, secretly nominate one of your player turns for the force to arrive in. The entire force will arrive on the turn nominated, deep striking as if arriving from reserve. Each unit must arrive within 18&quot; of the nominated objective.&#10;Failure is not an Option: Every unit from the force within 6&quot; of the nominated objective benefit from the fearless special rule.&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 43." />
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry id="apoc-tau-29" name="Fire Warrior Counter-Strike (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+    <selectionEntry id="apoc-tau-39" name="Fire Warrior Counter-Strike (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
       <categoryLinks>
-        <categoryLink id="apoc-tau-29-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+        <categoryLink id="apoc-tau-39-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
       <rules>
-        <rule id="apoc-tau-29-rule" name="Fire Warrior Counter-Strike" hidden="false">
-          <description text="FORMATION:&#10; - 2-6 Fire Warrior Teams in Devilfish transports (one Devilfish designated command tank)&#10;&#10;SPECIAL RULES:&#10;Tactical Surge: The counter-strike surges forward.&#10;Strike Force: Formation coordination rule.&#10;&#10;Points: 100 + models." />
+        <rule id="apoc-tau-39-rule" name="Fire Warrior Counter-Strike" hidden="false">
+          <description text="FORMATION:&#10; - 2-4 Fire Warrior Teams in Devilfish transports&#10; - One Devilfish must be designated as the command tank&#10;&#10;SPECIAL RULES:&#10;Tactical Surge: As long as they are within 12&quot; of the command tank, vehicles in the formation count as Fast vehicles (this includes the command tank itself).&#10;Strike Force: All models in the Counter-Strike must be deployed within 12&quot; of the command tank, or, if coming on from reserve, they must enter the table within 12&quot; of the point entered by the command tank. In addition, all infantry models must be mounted in a transport when they are deployed.&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 44." />
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry id="apoc-tau-30" name="Skysweep Missile Defence Wing (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+    <selectionEntry id="apoc-tau-40" name="Skysweep Missile Defence Wing (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
       <categoryLinks>
-        <categoryLink id="apoc-tau-30-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+        <categoryLink id="apoc-tau-40-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
       <rules>
-        <rule id="apoc-tau-30-rule" name="Skysweep Missile Defence Wing" hidden="false">
-          <description text="FORMATION:&#10; - 2-4 Skyray Missile Defence Gunships (networked markerlights)&#10; - 1 Devilfish Transport (command tank)&#10;&#10;SPECIAL RULES:&#10;Command Override: Command tank overrides.&#10;Area Networked Markerlights: Networked markerlights.&#10;Early Warning: Early warning rule.&#10;Strike Force: Wing coordination rule.&#10;&#10;Points: 150 + models." />
+        <rule id="apoc-tau-40-rule" name="Skysweep Missile Defence Wing" hidden="false">
+          <description text="FORMATION:&#10; - 2-4 Sky Ray Missile Defence Gunships. The networked markerlights on each Gunship are fitted on an anti-aircraft mount.&#10; - 1 Devilfish Transport&#10; - The Devilfish is designated as the command tank. The vehicle is equipped with a networked markerlight on an anti-aircraft mount.&#10;&#10;SPECIAL RULES:&#10;Command Override: While the command tank is in play, any number of seeker missiles in the formation may be fired together against a single enemy flyer per turn. Use of Command Override must be declared before any unit in the formation fires, along with how many seeker missiles each Sky Ray will expend. No further missiles may be fired that turn. The command tank must hit the flyer with its networked markerlight. If it hits, then all seeker missiles declared are fired as per the normal rules. If it misses, all declared seeker missile shots are wasted.&#10;Area Networked Markerlights: Seeker missiles from the Missile Defence Wing's tanks may be fired using networked markerlight hits from any vehicle in the formation.&#10;Early Warning: While the command tank is in play, roll a D6 every time an enemy flyer comes onto the table. On a roll of 2+ the command tank detects the flyer and warns friendly units. All models receive a 4+ cover save against the flyer's shooting in its next Shooting phase.&#10;Strike Force: All Sky Rays in the Skysweep Missile Defence Wing must be deployed within 6&quot; of the command Devilfish or, if coming on from reserve, they must enter the table within 6&quot; of the point entered by the command tank.&#10;&#10;Points: 150 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 45." />
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry id="apoc-tau-31" name="Firestream Piranha Wing (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+    <selectionEntry id="apoc-tau-41" name="Firestream Piranha Wing (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
       <categoryLinks>
-        <categoryLink id="apoc-tau-31-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+        <categoryLink id="apoc-tau-41-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
       <rules>
-        <rule id="apoc-tau-31-rule" name="Firestream Piranha Wing" hidden="false">
-          <description text="FORMATION:&#10; - 1 Piranha (command vehicle)&#10; - 3+ Piranha Gun/Scout Teams&#10; - 1-2 Tetra Scout Speeder Teams&#10;&#10;SPECIAL RULES:&#10;Disruption: Piranhas disrupt the enemy.&#10;Advanced Scouts: Tetra scouting rule.&#10;Strike Force: Wing coordination rule.&#10;&#10;Points: 100 + models." />
+        <rule id="apoc-tau-41-rule" name="Firestream Piranha Wing" hidden="false">
+          <description text="FORMATION:&#10; - 1 Piranha designated as the command vehicle&#10; - 3+ Piranha Light Skimmer Teams&#10; - 0-1 Tetra Scout Speeder Team (see Imperial Armour 3)&#10;&#10;SPECIAL RULES:&#10;Disruption: Firestream Wings are charged with drawing away the foe's reserves, ensuring enemy reinforcements never even reach the battlefield. The Command Piranha counts as having the Disruption Beacon strategic asset.&#10;Advanced Scouts: The Firestream Wing may make a Strategic Redeployment as per the strategic asset in their first turn.&#10;Strike Force: As printed: 'All Sky Rays in the Skysweep Missile Defence Wing must be deployed within 6&quot; of the command Devilfish or, if coming on from reserve, they must enter the table within 6&quot; of the point entered by the command tank.' (The book repeats the Skysweep wording on this page; read as the Firestream Wing's Piranhas deploying within 6&quot; of the command Piranha.)&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 46." />
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry id="apoc-tau-32" name="Nighthunter Stealth Group (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+    <selectionEntry id="apoc-tau-42" name="Nighthunter Stealth Group (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
       <categoryLinks>
-        <categoryLink id="apoc-tau-32-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+        <categoryLink id="apoc-tau-42-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
       </categoryLinks>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
       <rules>
-        <rule id="apoc-tau-32-rule" name="Nighthunter Stealth Group" hidden="false">
-          <description text="FORMATION:&#10; - 3-5 Stealth Teams (one designated command team)&#10;&#10;SPECIAL RULES:&#10;Stealth Cadre: The stealth group operates as a cadre.&#10;Optimised Stealth: Optimised stealth group rule.&#10;&#10;Points: 100 + models." />
+        <rule id="apoc-tau-42-rule" name="Nighthunter Stealth Group" hidden="false">
+          <description text="FORMATION:&#10; - 3-5 Stealth Teams&#10; - 1 Stealth Team must be designated as the command team&#10;&#10;SPECIAL RULES:&#10;Stealth Deployment: The stealth group is not deployed at the start of the battle and is not placed in strategic reserve. At the beginning of the first Tau Movement phase, nominate a point on the table more than 18&quot; from an enemy model, and place the command team with at least one model on this point. The rest of the stealth group is then placed within 12&quot; of the command team. On the turn the stealth group arrives, all of its shooting attacks ignore cover saves.&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 47." />
         </rule>
       </rules>
     </selectionEntry>

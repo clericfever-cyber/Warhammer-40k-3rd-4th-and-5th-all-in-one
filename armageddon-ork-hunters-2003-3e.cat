@@ -9400,6 +9400,7 @@ They may infiltrate into woods or jungles in missions where infiltration is allo
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry id="3e0-dffa-aa56-946c-f2fe" name="Armoured Support Vehicle (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Armageddon Ork Hunters (Chapter Approved 2003).</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-5a16-daa9-3e3d-e2dc" type="max" />
       </constraints>
