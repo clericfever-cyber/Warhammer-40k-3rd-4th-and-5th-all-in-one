@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-sisters-of-battle-5e" name="Sisters Of Battle (5th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Ordo Hereticus Inquisitor Lord (3rd Edition - Witch Hunters)" id="3e0-27ee-b0a2-0c2a-b518" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-f198-488a-225e-7c55" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
         <categoryLink name="Independent Character" id="3e0-01ad-66e9-66c2-4749" hidden="false" primary="false" targetId="comb-5e-ic" />
@@ -299,6 +300,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Armoured Fist Squad (3rd Edition - Witch Hunters)" id="3e0-bc8a-b970-530a-0bf3" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-3de8-6257-c43f-38a6" hidden="false" primary="true" targetId="comb-5e-default-category" />
         <categoryLink name="Inducted Imperial Guard" id="3e0-fa4a-28c3-8ec6-fea8" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
@@ -1082,6 +1084,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Infantry Platoon (3rd Edition - Witch Hunters)" id="3e0-63ec-c342-8998-62bf" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-7945-fe1e-722a-0c64" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
         <categoryLink name="Troops" id="3e0-2a36-6193-d69b-a2eb" hidden="false" primary="true" targetId="comb-5e-default-category" />
@@ -1171,6 +1174,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sentinel Squadron (3rd Edition - Witch Hunters)" id="3e0-7c04-c975-1819-d67e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-a2ff-3abc-ac8b-39c9" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
         <categoryLink name="Fast Attack" id="3e0-561d-8578-ba72-4d4f" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
@@ -1188,6 +1192,7 @@
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Rough Rider Squadron (3rd Edition - Witch Hunters)" id="3e0-a698-14fd-db23-31b7" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-4975-f75e-23f3-3ec3" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
         <categoryLink name="Fast Attack" id="3e0-723f-df26-f9a6-4d0f" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
@@ -1482,6 +1487,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Space Marine Tactical Squad (3rd Edition - Witch Hunters)" id="3e0-bae5-57a7-1274-2455" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-bf01-d6ef-4a10-3eef" hidden="false" primary="true" targetId="comb-5e-default-category" />
         <categoryLink name="Space Marine Ally" id="3e0-e520-3be9-2c6f-7308" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -1804,6 +1810,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Scout Squad (3rd Edition - Witch Hunters)" id="3e0-7327-bb79-feec-855d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-f8fd-4d1b-b0d3-4c87" hidden="false" primary="true" targetId="comb-5e-default-category" />
         <categoryLink name="Space Marine Ally" id="3e0-397f-5453-9463-9806" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2048,6 +2055,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Assault Squad (3rd Edition - Witch Hunters)" id="3e0-eae2-86b0-8269-5b62" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-912e-a373-9964-c917" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
         <categoryLink name="Space Marine Ally" id="3e0-2efa-7861-fbad-fcee" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2232,6 +2240,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Bike Squadron (3rd Edition - Witch Hunters)" id="3e0-856f-846b-69ed-ba13" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-f078-ded7-6d7b-8152" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
         <categoryLink name="Space Marine Ally" id="3e0-05d6-0c46-1996-1159" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2411,6 +2420,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Speeder Tornado (3rd Edition - Witch Hunters)" id="3e0-18b3-c5f3-dc8b-d06f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-5d2e-be39-4af6-5a81" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
         <categoryLink name="Space Marine Ally" id="3e0-65fb-3d1d-dbbc-91f7" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2475,6 +2485,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Speeder Squadron (3rd Edition - Witch Hunters)" id="3e0-7d14-87ca-457a-42a6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-aaef-7dcd-161f-3d8b" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
         <categoryLink name="Space Marine Ally" id="3e0-57ca-1d1e-ca9a-d96d" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2526,6 +2537,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Devastator Squad (3rd Edition - Witch Hunters)" id="3e0-22c7-dbbd-4b48-bae4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-e536-fc72-8540-be72" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
         <categoryLink name="Space Marine Ally" id="3e0-a09a-09a2-c3c1-1d88" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2706,6 +2718,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dreadnought (3rd Edition - Witch Hunters)" id="3e0-6852-d18d-8c5c-5c96" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Space Marine Ally" id="3e0-856c-a5f0-7c8c-c4e7" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
       </categoryLinks>
@@ -2877,6 +2890,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Predator Annihilator (3rd Edition - Witch Hunters)" id="3e0-d7f8-65d3-0542-ffb0" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-6903-3d82-57f0-9689" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
         <categoryLink name="Space Marine Ally" id="3e0-2b3c-5410-eb1a-da37" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2923,6 +2937,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Predator Destructor (3rd Edition - Witch Hunters)" id="3e0-1c3e-fcbe-4b17-5480" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-6939-9409-cd4d-e562" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
         <categoryLink name="Space Marine Ally" id="3e0-2b5e-db73-fb24-db47" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -3017,6 +3032,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Celestian Squad (3rd Edition - Witch Hunters)" id="3e0-ed56-564f-d8bd-b514" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-7671-e529-e74d-58af" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
         <categoryLink name="Adepta Sororitas" id="3e0-dc92-fef7-ba34-001b" hidden="false" primary="false" targetId="3e0-bd50-bb90-bb09-3002" />
@@ -3291,6 +3307,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Canoness (3rd Edition - Witch Hunters)" id="3e0-f9ca-5d42-058f-b429" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-96a5-9588-0620-1a63" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
         <categoryLink name="Independent Character" id="3e0-2c7a-58c1-4e6f-4bd1" hidden="false" primary="false" targetId="comb-5e-ic" />
@@ -3317,6 +3334,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Palatine (3rd Edition - Witch Hunters)" id="3e0-c538-fd25-61e6-ca37" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-8acf-d388-9c55-dba5" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
         <categoryLink name="Independent Character" id="3e0-d0a5-c59a-d047-b274" hidden="false" primary="false" targetId="comb-5e-ic" />
@@ -3343,6 +3361,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Ordo Hereticus Inquisitor (3rd Edition - Witch Hunters)" id="3e0-341c-1d2c-25d8-af97" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-8edd-3e76-a043-dd3d" hidden="false" primary="false" targetId="comb-5e-ic" />
         <categoryLink name="Elites" id="3e0-88fb-f981-1bec-2bea" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
@@ -3375,6 +3394,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Arco-flagellants (3rd Edition - Witch Hunters)" id="3e0-75e8-963b-d44e-77cd" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-9ba6-6d18-1d3a-65b5" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -3412,6 +3432,7 @@ In close combat, roll a D6 at the beginning of each Assault phase to determine t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Immolator (3rd Edition - Witch Hunters)" id="3e0-172c-0e38-a231-9ad8" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-2085-f07d-8e34-56dd" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -3471,6 +3492,7 @@ In close combat, roll a D6 at the beginning of each Assault phase to determine t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sisters Repentia (3rd Edition - Witch Hunters)" id="3e0-4283-2c1e-14e2-b1f1" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-1f87-ef3c-74c7-9c09" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -3524,6 +3546,7 @@ In close combat, roll a D6 at the beginning of each Assault phase to determine t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Officio Assassinorum Operative (3rd Edition - Witch Hunters)" id="3e0-bb35-7be3-e49a-948b" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-31b3-0ae0-c4df-9e3f" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
         <categoryLink name="Independent Character" id="3e0-d6ef-bd3d-1080-654b" hidden="false" primary="false" targetId="comb-5e-ic" />
@@ -3775,6 +3798,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Battle Sisters Squad (3rd Edition - Witch Hunters)" id="3e0-053f-b0a6-cb4b-33c5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-088a-11ef-64da-a709" hidden="false" primary="true" targetId="comb-5e-default-category" />
         <categoryLink name="Adepta Sororitas" id="3e0-0661-11a4-5cc0-e5c3" hidden="false" primary="false" targetId="3e0-bd50-bb90-bb09-3002" />
@@ -3983,6 +4007,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Inquisitorial Storm Troopers (3rd Edition - Witch Hunters)" id="3e0-d993-03c9-2f08-148a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-3482-074e-f53d-c2a6" hidden="false" primary="true" targetId="comb-5e-default-category" />
       </categoryLinks>
@@ -4176,6 +4201,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Adeptus Arbites (3rd Edition - Witch Hunters)" id="3e0-315a-e719-2d33-9f33" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-38da-d428-cfd6-8baa" hidden="false" primary="true" targetId="comb-5e-default-category" />
       </categoryLinks>
@@ -4378,6 +4404,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Seraphim Squad (3rd Edition - Witch Hunters)" id="3e0-dd8b-8f26-9f10-7ab1" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Adepta Sororitas" id="3e0-92c7-a2fb-c9a3-cbbb" hidden="false" primary="false" targetId="3e0-bd50-bb90-bb09-3002" />
         <categoryLink name="Fast Attack" id="3e0-48a6-f6b0-e30c-a070" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
@@ -4544,6 +4571,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dominion Squad (3rd Edition - Witch Hunters)" id="3e0-074d-81dc-6c8a-41e2" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Adepta Sororitas" id="3e0-5038-d768-6190-61ad" hidden="false" primary="false" targetId="3e0-bd50-bb90-bb09-3002" />
         <categoryLink name="Fast Attack" id="3e0-c80b-5499-cae8-f7c2" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
@@ -4764,6 +4792,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Retributor Squad (3rd Edition - Witch Hunters)" id="3e0-20c5-1c46-6b3b-c7d0" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Adepta Sororitas" id="3e0-d953-b954-a6ce-4a8c" hidden="false" primary="false" targetId="3e0-bd50-bb90-bb09-3002" />
         <categoryLink name="Heavy Support" id="3e0-be06-3686-9c63-0523" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
@@ -4956,6 +4985,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Exorcist (3rd Edition - Witch Hunters)" id="3e0-5ec3-ba74-8e16-11cc" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-afa5-6960-c537-aa15" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -4999,6 +5029,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Penitent Engines (3rd Edition - Witch Hunters)" id="3e0-81bd-6c77-4ed1-ea44" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-299e-d9cd-8c04-7552" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -5039,6 +5070,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Orbital Strike (3rd Edition - Witch Hunters)" id="3e0-6b62-c09c-fb16-cdf1" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-bd85-0a5e-84fa-6310" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -5098,6 +5130,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Inquisitor Lord Karamazov (3rd Edition - Witch Hunters)" id="3e0-0f63-46e5-f70b-23d5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-7be6-605d-6044-893c" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
         <categoryLink name="Independent Character" id="3e0-2b20-dbe6-56a2-e37c" hidden="false" primary="false" targetId="comb-5e-ic" />
@@ -5155,6 +5188,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </rules>
     </selectionEntry>
     <selectionEntry name="Saint Celestine (3rd Edition - Witch Hunters)" id="3e0-5e4f-1028-bbed-6aa2" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Adepta Sororitas" id="3e0-727b-5ca1-0c61-04dd" hidden="false" primary="false" targetId="3e0-bd50-bb90-bb09-3002" />
         <categoryLink name="HQ" id="3e0-a6ee-9d1b-5080-07cf" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
@@ -5213,6 +5247,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </rules>
     </selectionEntry>
     <selectionEntry name="Salamander Scout Vehicle (IA) (3rd Edition - Witch Hunters)" id="3e0-734b-8428-7609-69a4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -5249,6 +5284,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </rules>
     </selectionEntry>
     <selectionEntry name="Cyclops (IA) (3rd Edition - Witch Hunters)" id="3e0-c4bd-73dd-7301-aaf6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
@@ -6205,6 +6241,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Priest (3rd Edition - Witch Hunters)" id="3e0-3adf-82c9-2af9-31f3" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Witch Hunters (2003).</description>
       <constraints>
         <constraint id="3e0-43be-aa30-febc-f629" automatic="false" field="selections" includeChildForces="false" includeChildSelections="false" negative="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
         <constraint id="3e0-265e-f487-9515-5c61" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="max" value="5" />
@@ -6254,6 +6291,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Frateris Militia/Zealots (Chapter Approved) (3rd Edition - Witch Hunters)" id="3e0-4ee5-341a-0a38-88b4" hidden="false" import="true" page="55" publicationId="4e98-876c-e24d-4d7d" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-18ea-ec22-0bf6-eb9b" primary="true" targetId="comb-5e-default-category" />
       </categoryLinks>
@@ -6790,6 +6828,7 @@ Number of Models
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e1-b3bb-c4aa-64a1-e24f" name="Canoness (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Sisters of Battle (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e1-9478-86af-4198-c4f6" name="Sacred Rites" hidden="false">
           <description>The Canoness adds +2 Faith Points</description>
@@ -6828,6 +6867,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3e1-6242-4ef1-097e-5e86" name="Celestian Superior (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Sisters of Battle (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e1-6d7c-cb40-e11a-3fc4" name="Sacred Rites" hidden="false">
           <description>The Celestian Superior adds +1 Faith Point</description>
@@ -7137,6 +7177,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3e1-b9c2-edf0-8186-f66d" name="Dominion Squad (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Sisters of Battle (Chapter Approved 2001).</description>
       <selectionEntries>
         <selectionEntry id="3e1-fb98-bd79-6ce0-c39a" name="Sister Superior (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="model" sortIndex="2">
           <constraints>
@@ -7308,6 +7349,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3e1-5b70-96f7-1738-aa72" name="Celestian Squad (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Sisters of Battle (Chapter Approved 2001).</description>
       <infoLinks>
         <infoLink id="3e1-a484-c46a-4be9-147b" name="Holy Hatred" hidden="false" targetId="3e1-0e13-f956-9067-8648" type="rule" />
       </infoLinks>
@@ -7568,6 +7610,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3e1-bc18-2259-650d-40d1" name="Battle Sisters Squad (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Sisters of Battle (Chapter Approved 2001).</description>
       <selectionEntries>
         <selectionEntry id="3e1-f8c3-2d37-75e4-8f07" name="Sister Superior (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="model" sortIndex="2">
           <constraints>
@@ -7713,6 +7756,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3e1-a063-c048-be5d-bf3b" name="Redemptionists (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Sisters of Battle (Chapter Approved 2001).</description>
       <selectionEntries>
         <selectionEntry id="3e1-cdf4-9165-5823-aced" name="Exterminators" hidden="false" collective="false" import="true" type="upgrade" sortIndex="4">
           <modifiers>
@@ -7876,6 +7920,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3e1-87ab-8b2c-4923-a708" name="Seraphim Squad (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Sisters of Battle (Chapter Approved 2001).</description>
       <rules>
         <rule id="3e1-2b33-f0d6-cf96-000b" name="Sacred Rites" hidden="false">
           <description>Each Saraphim squad adds +1 Faith Points.</description>
@@ -8040,6 +8085,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3e1-6fbd-6462-bb0c-4667" name="Retributor Squad (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Sisters of Battle (Chapter Approved 2001).</description>
       <selectionEntries>
         <selectionEntry id="3e1-4376-daa7-a339-c4eb" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
           <modifiers>
@@ -8251,6 +8297,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3e1-36b4-5649-7e1d-76d3" name="Exorcist (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Sisters of Battle (Chapter Approved 2001).</description>
       <infoLinks>
         <infoLink id="3e1-97bc-ef65-30bb-9050" name="Exorcist Launcher" hidden="false" targetId="3e1-6155-b7c9-0c8a-4aff" type="profile" />
         <infoLink id="3e1-7524-410e-4722-8b0f" name="Exorcist" hidden="false" targetId="3e1-9dbc-e987-ca27-a6a3" type="profile" />
@@ -8263,6 +8310,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3e1-1d4b-6911-b35b-d0bb" name="Battle Sisters Squad (3rd Edition - CA2001)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Sisters of Battle (Chapter Approved 2001).</description>
       <selectionEntries>
         <selectionEntry id="3e1-c0e9-f8ac-2c6c-fd83" name="Frag Grenades" hidden="false" collective="false" import="true" type="upgrade" sortIndex="3">
           <modifiers>
@@ -20807,6 +20855,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Leman Russ (3rd Edition)" id="3e0-6070-a00d-1753-fc66" collective="false" hidden="true" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-607e-497c-bc90-b87b" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -20899,6 +20948,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Imperial Navy (3rd Edition)" id="3e0-cf40-c22e-bc0f-9651" collective="false" hidden="true" import="true" type="unit">
+      <description>Source: Witch Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-99b1-ef51-2dad-9423" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -20971,6 +21021,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Saint Celestine (5th Edition)" id="5e2-b8f8-69fb-20f4-a644" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e2-e178-1283-16df-cc9e" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
         <categoryLink id="ic5e-5e2-b8f8-69fb-20f4-a644" name="Independent Character" targetId="comb-5e-ic" hidden="false" primary="false" />
@@ -21024,6 +21075,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </profiles>
     </selectionEntry>
     <selectionEntry name="Canoness (5th Edition)" id="5e2-74e2-4b36-eebb-b9f1" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e2-9391-58a6-c2b0-5d92" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
         <categoryLink id="ic5e-5e2-74e2-4b36-eebb-b9f1" name="Independent Character" targetId="comb-5e-ic" hidden="false" primary="false" />
@@ -21445,6 +21497,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Arch-Confessor Kyrinov (5th Edition)" id="5e2-a1bc-8590-6159-72b8" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e2-730e-cad7-19e1-a23f" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
         <categoryLink id="ic5e-5e2-a1bc-8590-6159-72b8" name="Independent Character" targetId="comb-5e-ic" hidden="false" primary="false" />
@@ -21497,6 +21550,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </profiles>
     </selectionEntry>
     <selectionEntry name="Uriah Jacobus (5th Edition)" id="5e2-35cf-e292-32eb-846a" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e2-07f6-986c-eda5-43f7" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
         <categoryLink id="ic5e-5e2-35cf-e292-32eb-846a" name="Independent Character" targetId="comb-5e-ic" hidden="false" primary="false" />
@@ -21557,6 +21611,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </profiles>
     </selectionEntry>
     <selectionEntry name="Ecclesiarchy Confessor (5th Edition)" id="5e2-dca2-a3bf-2ac5-6f4b" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e2-6bd3-c253-c8a5-77b7" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
         <categoryLink id="ic5e-5e2-dca2-a3bf-2ac5-6f4b" name="Independent Character" targetId="comb-5e-ic" hidden="false" primary="false" />
@@ -21763,6 +21818,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ecclesiarchy Preacher (5th Edition)" id="5e2-c03e-0f95-6893-0d15" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <constraints>
         <constraint id="5e2-ef5c-20bc-baf6-68e6" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="5" />
       </constraints>
@@ -21957,6 +22013,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </categoryLinks>
     </selectionEntry>
     <selectionEntry name="Celestians (5th Edition)" id="5e2-8df8-bbc5-5880-ec56" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e2-68cf-f21e-bff2-934e" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -22363,6 +22420,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Repentia (5th Edition)" id="5e2-0566-21d7-1f9a-bebf" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e2-2ee6-9414-a0bf-e843" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -22462,6 +22520,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Battle Sisters (5th Edition)" id="5e2-40ef-7941-a8e1-0539" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Troops" id="5e2-fb86-50db-5fb4-a293" primary="true" targetId="comb-5e-default-category" />
       </categoryLinks>
@@ -22868,6 +22927,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Seraphim (5th Edition)" id="5e2-22eb-be09-0838-d9b9" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e2-c795-8fb3-8b89-784e" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -23098,6 +23158,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dominion Squad (5th Edition)" id="5e2-04ef-71a9-3c93-2957" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e2-ae88-ffe0-308f-0524" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -23403,6 +23464,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Retributor Squad (5th Edition)" id="5e2-93e1-2b23-042a-f284" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e2-ab13-00e9-f0c8-42cc" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -23707,6 +23769,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Exorcist (5th Edition)" id="5e2-aefa-ca7f-e29b-62d1" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e2-3203-dd3f-7cf6-94f0" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -23797,6 +23860,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Penitent Engine (5th Edition)" id="5e2-0602-92d9-f48f-fc34" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e2-94b2-b907-a317-7776" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -23852,6 +23916,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Castigator (5th Edition)" id="5e2-b2b7-3607-ed54-6cad" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e2-ef21-f76b-a13d-9b12" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -23962,6 +24027,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Celestian Sacresants (5th Edition)" id="5e2-9930-a005-aa60-0b48" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e2-c032-6760-c636-d8f8" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -24150,6 +24216,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Paragon Warsuits (5th Edition)" id="5e2-898f-894f-eea8-3350" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e2-9065-ce59-30c4-7da9" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -24277,6 +24344,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Zephyrim Squad (5th Edition)" id="5e2-2383-d600-af45-3319" hidden="false" import="true" type="unit">
+      <description>Source: Sisters of Battle.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e2-fa9c-2657-2a8a-1ffe" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>

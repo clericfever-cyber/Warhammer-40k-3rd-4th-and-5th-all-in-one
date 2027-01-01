@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-saim-hann-wild-rider-host-2000-3e" name="Saim Hann Wild Rider Host 2000 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-e474-6fd1-755b-bc23" name="Wild Rider Chief (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Saim-Hann Wild Rider Host (2000).</description>
       <rules>
         <rule id="3e0-8c79-aca2-3f0b-f893" name="Chief of the Wild Riders" hidden="false">
           <description>The Chief will never fall back under any circumstances and cannot be pinned. This ability is conferred to any unit led by the Chief.</description>
