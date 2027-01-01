@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-apocalypse-reload-tau-4e" name="Apocalypse Reload Tau (4th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
+  <forceEntries>
+    <forceEntry id="comb-force-apoc-tau" name="Apocalypse Reload Tau (4th Edition)">
+      <categoryLinks>
+        <categoryLink id="apoc-slot-tau" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <selectionEntries>
+    <selectionEntry id="apoc-tau-28" name="Farstrike Battlesuit Force (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-tau-28-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
+      </costs>
+      <rules>
+        <rule id="apoc-tau-28-rule" name="Farstrike Battlesuit Force" hidden="false">
+          <description text="FORMATION:&#10; - 2-6 Crisis Teams&#10; - 1+ Broadside Teams&#10;&#10;SPECIAL RULES:&#10;Mounted Tactical Deployment: Battlesuits deploy by mounted tactical deployment.&#10;Failure is not an Option: Battlesuits hold their ground.&#10;&#10;Points: 100 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-tau-29" name="Fire Warrior Counter-Strike (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-tau-29-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
+      </costs>
+      <rules>
+        <rule id="apoc-tau-29-rule" name="Fire Warrior Counter-Strike" hidden="false">
+          <description text="FORMATION:&#10; - 2-6 Fire Warrior Teams in Devilfish transports (one Devilfish designated command tank)&#10;&#10;SPECIAL RULES:&#10;Tactical Surge: The counter-strike surges forward.&#10;Strike Force: Formation coordination rule.&#10;&#10;Points: 100 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-tau-30" name="Skysweep Missile Defence Wing (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-tau-30-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
+      </costs>
+      <rules>
+        <rule id="apoc-tau-30-rule" name="Skysweep Missile Defence Wing" hidden="false">
+          <description text="FORMATION:&#10; - 2-4 Skyray Missile Defence Gunships (networked markerlights)&#10; - 1 Devilfish Transport (command tank)&#10;&#10;SPECIAL RULES:&#10;Command Override: Command tank overrides.&#10;Area Networked Markerlights: Networked markerlights.&#10;Early Warning: Early warning rule.&#10;Strike Force: Wing coordination rule.&#10;&#10;Points: 150 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-tau-31" name="Firestream Piranha Wing (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-tau-31-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
+      </costs>
+      <rules>
+        <rule id="apoc-tau-31-rule" name="Firestream Piranha Wing" hidden="false">
+          <description text="FORMATION:&#10; - 1 Piranha (command vehicle)&#10; - 3+ Piranha Gun/Scout Teams&#10; - 1-2 Tetra Scout Speeder Teams&#10;&#10;SPECIAL RULES:&#10;Disruption: Piranhas disrupt the enemy.&#10;Advanced Scouts: Tetra scouting rule.&#10;Strike Force: Wing coordination rule.&#10;&#10;Points: 100 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-tau-32" name="Nighthunter Stealth Group (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-tau-32-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
+      </costs>
+      <rules>
+        <rule id="apoc-tau-32-rule" name="Nighthunter Stealth Group" hidden="false">
+          <description text="FORMATION:&#10; - 3-5 Stealth Teams (one designated command team)&#10;&#10;SPECIAL RULES:&#10;Stealth Cadre: The stealth group operates as a cadre.&#10;Optimised Stealth: Optimised stealth group rule.&#10;&#10;Points: 100 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+  </selectionEntries>
+</catalogue>

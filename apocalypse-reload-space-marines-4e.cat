@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-apocalypse-reload-space-marines-4e" name="Apocalypse Reload Space Marines (4th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
+  <forceEntries>
+    <forceEntry id="comb-force-apoc-space-marines" name="Apocalypse Reload Space Marines (4th Edition)">
+      <categoryLinks>
+        <categoryLink id="apoc-slot-space-marines" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <selectionEntries>
+    <selectionEntry id="apoc-space-marines-06" name="Ultramarines Honour Guard (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-space-marines-06-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
+      </costs>
+      <rules>
+        <rule id="apoc-space-marines-06-rule" name="Ultramarines Honour Guard" hidden="false">
+          <description text="FORMATION:&#10; - Marneus Calgar&#10; - 2-3 ten-man Honour Guard squads (one with a Chapter banner)&#10; - 0-1 Land Raider (any type)&#10;&#10;SPECIAL RULES:&#10;Strike Force: Formation coordination rule.&#10;Unmatched Wisdom: Calgar's tactical benefits.&#10;To The Death: The Honour Guard fight to the death.&#10;&#10;Points: 150 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-space-marines-07" name="Skyhammer Orbital Strike Force (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-space-marines-07-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="0" />
+      </costs>
+      <rules>
+        <rule id="apoc-space-marines-07-rule" name="Skyhammer Orbital Strike Force" hidden="false">
+          <description text="FORMATION:&#10; - 1 Captain + 1 Command Squad in a Drop Pod&#10; - 3 Skyhammer Orbital Strike Elements (2 Tactical squads + 1 Assault/Devastator squad, all in Drop Pods)&#10;&#10;SPECIAL RULES:&#10;Coordinated Assault: The elements deep strike in a coordinated assault.&#10;Strike Force: Formation coordination rule.&#10;Strategic Assets: May take strategic assets.&#10;&#10;Points: 0 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-space-marines-08" name="Deathknell Orbital Strike Force (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-space-marines-08-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
+      </costs>
+      <rules>
+        <rule id="apoc-space-marines-08-rule" name="Deathknell Orbital Strike Force" hidden="false">
+          <description text="FORMATION:&#10; - 1+ Terminator squads&#10; - 1 Dreadnought (all in Drop Pods)&#10;&#10;SPECIAL RULES:&#10;Deepstrike Assault: The force arrives by Drop Pod in a coordinated assault.&#10;Strike Force: Formation coordination rule.&#10;&#10;Points: 100 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-space-marines-09" name="Space Marine Scout Company (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-space-marines-09-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
+      </costs>
+      <rules>
+        <rule id="apoc-space-marines-09-rule" name="Space Marine Scout Company" hidden="false">
+          <description text="FORMATION:&#10; - 1 Space Marine Captain&#10; - 10-15 Land Speeder Storms&#10; - 5-10 Scout squads (Scout Squad / Scout Bike Squad)&#10;&#10;SPECIAL RULES:&#10;Strategic Assets: The company may take strategic assets.&#10;Strike Force: Company coordination rule.&#10;&#10;Points: 200 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+  </selectionEntries>
+</catalogue>

@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-apocalypse-reload-orks-4e" name="Apocalypse Reload Orks (4th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
+  <forceEntries>
+    <forceEntry id="comb-force-apoc-orks" name="Apocalypse Reload Orks (4th Edition)">
+      <categoryLinks>
+        <categoryLink id="apoc-slot-orks" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <selectionEntries>
+    <selectionEntry id="apoc-orks-10" name="Goff Klawstompa (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-orks-10-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="450" />
+      </costs>
+      <rules>
+        <rule id="apoc-orks-10-rule" name="Goff Klawstompa" hidden="false">
+          <description text="FORMATION:&#10; - 1 Klawstompa&#10;&#10;DATASHEET: Super-heavy Walker; BS2; Armour 13/12/11; Structure 4; weapons: twin-linked shoota, Klawstompa arm, Big Choppa, Grot Riggers.&#10;&#10;SPECIAL RULES:&#10;Effigy: The Klawstompa is an effigy of Gork (or Mork).&#10;Superheavy: Super-heavy walker rules.&#10;Klawchomp: The Klawstompa arm's grab/chomp attack." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-orks-11" name="Ghazghkull's Bully Boyz (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-orks-11-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
+      </costs>
+      <rules>
+        <rule id="apoc-orks-11-rule" name="Ghazghkull's Bully Boyz" hidden="false">
+          <description text="FORMATION:&#10; - Ghazghkull Thraka&#10; - 1 unit of Nobz&#10; - 3-5 units of Boyz&#10;&#10;SPECIAL RULES:&#10;Strike Force: Formation coordination rule.&#10;Bosses Boisterous: Ghazghkull's boyz benefits.&#10;Rok 'em Boss: Ghazghkull's rokkit/leadership rule.&#10;&#10;Points: 150 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-orks-12" name="Deffkopta Choppa Skwadron (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-orks-12-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="75" />
+      </costs>
+      <rules>
+        <rule id="apoc-orks-12-rule" name="Deffkopta Choppa Skwadron" hidden="false">
+          <description text="FORMATION:&#10; - 3-5 Deffkoptas&#10;&#10;SPECIAL RULES:&#10;Wreckin' Ball: Deffkopta wrecking-ball attack.&#10;Fear It Boyz: Deffkopta fear rule.&#10;&#10;Points: 75 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-orks-13" name="Deffkopta Big Choppa Skwadron (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-orks-13-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="75" />
+      </costs>
+      <rules>
+        <rule id="apoc-orks-13-rule" name="Deffkopta Big Choppa Skwadron" hidden="false">
+          <description text="FORMATION:&#10; - 4 Deffkoptas with Big Choppas&#10;&#10;SPECIAL RULES:&#10;Wreckin' Ball: Deffkopta wrecking-ball attack.&#10;Big Choppas: Armed with big choppas.&#10;&#10;Points: 75 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-orks-14" name="Loota Wreckin' Krew (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-orks-14-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
+      </costs>
+      <rules>
+        <rule id="apoc-orks-14-rule" name="Loota Wreckin' Krew" hidden="false">
+          <description text="FORMATION:&#10; - 3+ Loota squads (each with at least 4 Lootas and one Mob or Big Mek)&#10;&#10;SPECIAL RULES:&#10;Strike Force: Krew coordination rule.&#10;Wreckin' Krews: Lootas wreck enemy vehicles.&#10;Expert Wreckas: Loota anti-vehicle expertise.&#10;&#10;Points: 50 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-orks-15" name="Da Green Tide (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-orks-15-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="75" />
+      </costs>
+      <rules>
+        <rule id="apoc-orks-15-rule" name="Da Green Tide" hidden="false">
+          <description text="FORMATION:&#10; - 1 Ork mob: a Warboss leading a huge mob (Warboss + 20-40 Boyz)&#10; - 1+ additional squads of 10-30 Boyz&#10;&#10;SPECIAL RULES:&#10;Stampede: The tide stamps forward.&#10;Tide of Boyz: The huge mob overwhelms by numbers.&#10;&#10;Points: 75 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-orks-16" name="Ork Flakkatrakk (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-orks-16-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="60" />
+      </costs>
+      <rules>
+        <rule id="apoc-orks-16-rule" name="Ork Flakkatrakk" hidden="false">
+          <description text="FORMATION:&#10; - 1 Flakkatrakk&#10;&#10;DATASHEET: Tank, Open-topped; BS5? (see book); Armour 11/11/10; weapon: Flakka-dakka gun.&#10;&#10;SPECIAL RULES:&#10;Flakka-dakka: Anti-air flakka gun.&#10;Open-topped: Open-topped vehicle rules." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-orks-17" name="Ork Pulsa Rokkit (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-orks-17-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
+      </costs>
+      <rules>
+        <rule id="apoc-orks-17-rule" name="Ork Pulsa Rokkit" hidden="false">
+          <description text="FORMATION:&#10; - 1 Pulsa Rokkit&#10;&#10;DATASHEET: Super-heavy; Structure 2; Armour 12/12/12; weapon: Pulsa Rokkit.&#10;&#10;SPECIAL RULES:&#10;Unstable: The rokkit is unstable.&#10;Pulsa Rokkit: Fires a pulsing rokkit that disrupts enemy units." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-orks-46" name="Kustom Stompa (4th Edition - White Dwarf 351)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-orks-46-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="600" />
+      </costs>
+      <rules>
+        <rule id="apoc-orks-46-rule" name="Kustom Stompa" hidden="false">
+          <description text="FORMATION:&#10; - 1 Kustom Stompa&#10;&#10;DATASHEET: Super-heavy walker; WS4 BS2 S10; Armour 13/13/12; I1 A4; Structure 4; Transport 20 (one rear hatch; 3 hull fire points).&#10;&#10;SPECIAL RULES:&#10;Base weapons: Titan close combat weapon; deth kannon with co-axial supa-gatler or co-axial gigashoota; twin-linked big shoota, 2 big shootas and 3 supa-rokkits (all front arc); 1 big shoota (rear arc). May take any number of the upgrades below.&#10;Weapon profiles: Deth kannon 72&quot; S10 AP1 Ordnance 1, 7&quot; Blast, Primary; gigashoota 48&quot; S6 AP4 Heavy 6D6 (co-axial); supa-gatler 48&quot; S7 AP3 Heavy 2D6 (co-axial, Psycho-Dakka-Blasta!); supa-rokkitt Unlimited S8 AP3 Heavy 1, One-shot (grot-guided, hits on 2+); supa-skorcha Template S6 AP3 Assault 1 (narrow end within 12&quot;); big shoota 36&quot; S5 AP5 Assault 3.&#10;Co-axial: The deth kannon must fire at the last unit the supa-gatler fired at; if that unit suffered at least one hit from the supa-gatler the deth kannon may re-roll its scatter dice.&#10;Psycho-Dakka-Blasta!: After firing, the supa-gatler must target another enemy unit within 12&quot; of the previous target (may be the same unit) and fire again, continuing while ammunition lasts; if any burst after the first rolls a double for its shots the gun runs out of ammunition and stops firing for the rest of the battle (the final target takes no shots).&#10;Effigy: All Ork mobs within 12&quot; of the Stompa are Fearless.&#10;Krusha Ball (+50): Replaces the close combat weapon. If not engaged in close combat, swing it: nominate a direction and roll 2D6 for the path length in inches, 2&quot; wide, measured from below the ball; every model in the path takes a single Destroyer hit (infantry/jump infantry may take an Initiative test to avoid); on a double 1 the Stompa itself also takes a single Destroyer hit; terrain touched is removed and replaced with rubble.&#10;Deff Arsenal (+120): Roll at the start of each Shooting phase for extra shots: 120&quot; S9 AP3 Heavy 3D6, all at the same enemy squad; also fires an extra D3 supa-rokkits each turn, which may target separate units.&#10;Belly Gun (+150): Sacrifices all transport capacity; may fire only every other turn and not on turn 1. Nominate a target and mark the aiming spot, scatter 3D6 (instead of 2D6) to find the impact point, then roll 3D6 for the blast radius: every model within that radius of the epicentre takes a S7 AP3 hit; cover saves allowed.&#10;Red Paint Job (+25): Moves 13&quot; instead of 12&quot;.&#10;Repair Krew (+75): In the Shooting phase may attempt one repair per turn: weapon fixed and may shoot next turn 3+; primary weapon 5+; damaged drive result repaired 5+; structure point regained 6+.&#10;Lifta Droppa (+25): May replace the close combat weapon or deth kannon; lifta-droppa rules as Apocalypse rulebook p131.&#10;Gaze of Mork (or Gork) (+25): Force-beam head weapon; rules as Apocalypse rulebook p131.&#10;&#10;Points: 600 + upgrades." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-orks-47" name="Stompa Mob (4th Edition - White Dwarf 351)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-orks-47-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="200" />
+      </costs>
+      <rules>
+        <rule id="apoc-orks-47-rule" name="Stompa Mob" hidden="false">
+          <description text="FORMATION:&#10; - 3+ Stompas (any type)&#10; - One Stompa designated the Boss Stompa&#10;&#10;SPECIAL RULES:&#10;Strike Force: All Stompas in the mob must deploy within 6&quot; of the Boss Stompa, or enter the table within 6&quot; of it if coming from reserve.&#10;Stompede!: Instead of assaulting normally, at the start of the Assault phase each Stompa within 6&quot; of the Boss (including the Boss) moves its full assault move plus D6&quot; directly ahead. Roll for every model moved over (friend or foe, not super-heavies/gargantuans): on 4+ it takes a single Destroyer hit; immobilised or stunned vehicles in the path are hit automatically; models left underneath are moved the shortest distance to 1&quot; away. Contact with a super-heavy/gargantuan stops the Stompa and it engages in close combat with +D3 attacks for charging instead of +1. Crushable terrain is destroyed; impassable terrain stops the Stompa and inflicts D3 S10 hits on its front armour. At the end of the Stompede roll a D6: on 1-3 the crew is carried away - next turn the Stompa may only move directly ahead and must Stompede again in the same direction; a Stompa that moves off the table edge is removed from play.&#10;&#10;Points: 200 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-orks-48" name="Goff Rok'n'Rolla (4th Edition - White Dwarf 351)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-orks-48-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="520" />
+      </costs>
+      <rules>
+        <rule id="apoc-orks-48-rule" name="Goff Rok'n'Rolla" hidden="false">
+          <description text="FORMATION:&#10; - 1 Goff Rok'n'Rolla&#10;&#10;DATASHEET: Super-heavy walker; WS4 BS2 S10; Armour 13/13/12; I1 A1; Structure 4; Transport 30 (one rear hatch; 3 hull fire points).&#10;&#10;SPECIAL RULES:&#10;Weapons: One megadeff rolla; 5 supa-rokkits (Unlimited S8 AP3 Heavy 1, One-shot); 3 burnas (Template S4 AP5 Assault 1).&#10;Effigy: All Ork mobs within 12&quot; of the Stompa are Fearless.&#10;Megadeff Rolla: Instead of assaulting normally, at the start of the Assault phase the Rok'n'Rolla may move its full assault move plus D6&quot; directly ahead. Roll for every model moved over (friend or foe, not super-heavies/gargantuans): on 4+ a single Destroyer hit; immobilised vehicles in the path hit automatically; models left underneath moved the shortest distance to 1&quot; away. Contact with a super-heavy/gargantuan stops it and it engages in close combat with +D3 attacks for charging instead of +1. Crushable terrain destroyed; impassable terrain stops it and inflicts D3 S10 hits on its front armour." />
+        </rule>
+      </rules>
+    </selectionEntry>
+  </selectionEntries>
+</catalogue>

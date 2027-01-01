@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-apocalypse-reload-tyranids-4e" name="Apocalypse Reload Tyranids (4th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
+  <forceEntries>
+    <forceEntry id="comb-force-apoc-tyranids" name="Apocalypse Reload Tyranids (4th Edition)">
+      <categoryLinks>
+        <categoryLink id="apoc-slot-tyranids" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <selectionEntries>
+    <selectionEntry id="apoc-tyranids-23" name="Genestealer Infestation (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-tyranids-23-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="250" />
+      </costs>
+      <rules>
+        <rule id="apoc-tyranids-23-rule" name="Genestealer Infestation" hidden="false">
+          <description text="FORMATION:&#10; - 1+ Broodlord&#10; - 3+ Genestealer broods&#10; - Lictor broods&#10;&#10;SPECIAL RULES:&#10;Infiltrate: The infestation infiltrates.&#10;Secret Deployment: Genestealers deploy secretly.&#10;Every Man for Himself: Infestation survival rule.&#10;&#10;Points: 250 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-tyranids-24" name="Kraken Tendril Swarm (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-tyranids-24-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
+      </costs>
+      <rules>
+        <rule id="apoc-tyranids-24-rule" name="Kraken Tendril Swarm" hidden="false">
+          <description text="FORMATION:&#10; - 1+ Gaunt broods (each at least 20 models)&#10; - 1+ Gargoyle broods&#10; - 1+ Warrior broods&#10;&#10;SPECIAL RULES:&#10;Strike Force: Swarm coordination rule.&#10;The Tendril: The swarm advances as a tendril of the hive mind.&#10;&#10;Points: 100 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-tyranids-25" name="Behemoth Crusher Brood (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-tyranids-25-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
+      </costs>
+      <rules>
+        <rule id="apoc-tyranids-25-rule" name="Behemoth Crusher Brood" hidden="false">
+          <description text="FORMATION:&#10; - 3+ Carnifexes (Crushing Claws / Bonded Exoskeleton options)&#10; - 1+ Carnifex broods (Powerful Appendages)&#10; - 1-2 Brood Hivefexes&#10;&#10;SPECIAL RULES:&#10;Strike Force: Brood coordination rule.&#10;Tyranid Carnifexes: Carnifex rules.&#10;Hyper-toxic Masses: Bio-toxic mass rule.&#10;&#10;Points: 50 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-tyranids-26" name="Eye of the Hive (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-tyranids-26-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
+      </costs>
+      <rules>
+        <rule id="apoc-tyranids-26-rule" name="Eye of the Hive" hidden="false">
+          <description text="FORMATION:&#10; - 1+ Tyrant Hive broods (at least 3 models each)&#10;&#10;SPECIAL RULES:&#10;Synaptic Monopoly: The hive tyrants dominate the synaptic web.&#10;Alien Evolution: Adaptive evolution rule.&#10;&#10;Points: 150 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="apoc-tyranids-27" name="Living Fortress (4th Edition - Apocalypse Reload)" type="unit" hidden="false" import="true" collective="false">
+      <categoryLinks>
+        <categoryLink id="apoc-tyranids-27-cat" name="Apocalypse" targetId="comb-4e-apoc" hidden="false" primary="true" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="4deb-313d-6685-f48b" value="100" />
+      </costs>
+      <rules>
+        <rule id="apoc-tyranids-27-rule" name="Living Fortress" hidden="false">
+          <description text="FORMATION:&#10; - A single unit of 3 Hive Tyrants and 1+ Tyrant Guard&#10;&#10;SPECIAL RULES:&#10;Fear and Suspended: The fortress inspires fear.&#10;Feel No Pain: Tyrant Guard feel no pain.&#10;Swarms of Order: The fortress issues coordinated orders.&#10;&#10;Points: 100 + models." />
+        </rule>
+      </rules>
+    </selectionEntry>
+  </selectionEntries>
+</catalogue>
