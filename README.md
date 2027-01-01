@@ -35,16 +35,29 @@ Cityfighting, PDF, Steel Legion, Tanith, Salvar, Armageddon, …), because each
 formation's mandatory composition is not compatible with the others. The 5E
 Imperium titans/flyers form their own list. Within a formation list, required
 selections (e.g. an Armoured Company's Command Tank) auto-add as the datasheet
-mandates. Imperial Guard is split by edition (3rd / 5th), with Cadian/Catachan
-as source-labeled copies inside the 3rd-edition list.
+mandates. Imperial Guard is split into separate army lists — 3rd Edition
+(1999), Eye of Terror (2003), Cadian, Catachan, and 5th Edition — because each
+has its own mandatory command/formation selections that would otherwise
+auto-add into a combined list.
+
+Apocalypse Reload: split into one list per race for ease of use — Imperial
+Guard, Space Marines, Orks, Eldar, Tyranids, Tau, Necrons and Chaos (the Chaos
+list pools the Chaos Space Marine and Chaos Daemon formations). Each list
+offers only its race's formations and super-heavy datasheets; every entry
+carries its composition, special rules and points in its description.
+White Dwarf 351 (March 2009) datasheets are included in the same lists,
+source-labeled `(4th Edition - White Dwarf 351)`: Shadowsword and Stormlord
+(Imperial Guard), Kustom Stompa, Stompa Mob and Goff Rok'n'Rolla (Orks).
 
 ## Files
 
 | File | Role |
 |------|------|
 | `Warhammer 40,000 Combined Editions.gst` | Combined game system: union of 3E/4E/5E profile types, per-edition force slots, single Points cost type |
-| `<faction>-<edition>.cat` | One list per faction per edition (91 lists), cross-edition unit pool |
+| `<faction>-<edition>.cat` | One list per faction per edition / army (94 lists), cross-edition unit pool |
+| `apocalypse-reload-<race>-4e.cat` | Apocalypse formations split by race (8 lists, 49 entries): 44 from Apocalypse Reload + 5 datasheets from White Dwarf 351 |
 | `generator/combine_generate.py` | The generator (rebuilds everything from the source repos) |
+| `generator/apoc_data.py` | The Apocalypse Reload transcription (per-race formation data) |
 | `generator/combine_validate.py` | ID/link/condition validator |
 | `generator/combine_audit.py` | Label/force/character audit |
 
@@ -82,3 +95,7 @@ edition's rules while offering cross-edition units.
   rules come from the host edition.
 - Conditions that tested "is this force catalogue X" are remapped to the list's
   own catalogue id.
+- White Dwarf 351's Doomhammer / Banehammer / Banesword / Stormsword variants
+  are illustrated on pp26-27 but their datasheets were web-only ("visit our
+  website to download datasheets for these tanks") and are not in the magazine;
+  they are not included until those sheets are sourced.
