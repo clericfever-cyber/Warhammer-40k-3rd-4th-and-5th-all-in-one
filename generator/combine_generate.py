@@ -239,7 +239,8 @@ def merge_faction(fam, sources, gstmaps, outdir, host=None):
     parsed = []
     for ed, path, short in sources:
         parsed.append({"ed": ed, "path": path, "short": short, "root": parse(path),
-                       "label": label_for(path, ed), "tag": f"{ed}{len(parsed)}"})
+                       "label": label_for(path, ed), "tag": f"{ed}{len(parsed)}",
+                       "book": parse(path).get("name")})
     # pull catalogue-linked libraries as shared-only sources
     pool = list(parsed)
     for _ in range(8):
@@ -522,6 +523,21 @@ def merge_faction(fam, sources, gstmaps, outdir, host=None):
             ty = d.get("type")
             if ty == "unit" or (ty == "model" and (d.get("id") in rootids.get(s["path"], set()) or is_char(d))):
                 d.set("name", n + lab(s))
+    # source attribution at the bottom of each top-level unit/character profile
+    for d in root.iter(q("selectionEntry")):
+        i = d.get("id") or ""
+        s = src_of(i)
+        if s is None or s.get("lib") or d.get("type") not in ("unit", "model"):
+            continue
+        if i not in rootids.get(s["path"], set()):
+            continue
+        book = s.get("book") or s["short"]
+        line = f"Source: {book}."
+        desc = d.find(q("description"))
+        if desc is None:
+            desc = ET.Element(q("description"))
+            d.insert(0, desc)
+        desc.text = (desc.text.rstrip() + "\n\n" + line) if desc.text else line
     if host:
         # normalize every edition's FOC categories onto the host edition's slots
         focid_name = {}
@@ -654,6 +670,9 @@ def build_apocalypse(outdir):
             desc += "\n\nSPECIAL RULES:\n" + "\n".join(f"{n}: {t}" for n, t in a["rules"])
             if a["plus"]:
                 desc += f"\n\nPoints: {a['pts']} + {a.get('plus_label', 'models')}."
+            if a.get("points_note"):
+                desc += f"\n\nPoints: {a['points_note']}"
+            desc += f"\n\nSource: {a.get('source', 'Apocalypse Reload')} (4th Edition), p. {a['page']}."
             rules = ET.SubElement(e, q("rules"))
             r = ET.SubElement(rules, q("rule"), {"id": eid + "-rule", "name": a["name"], "hidden": "false"})
             ET.SubElement(r, q("description"), text=desc)

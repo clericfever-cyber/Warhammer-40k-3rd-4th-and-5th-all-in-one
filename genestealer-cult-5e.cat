@@ -775,6 +775,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chimera (5th Edition)" hidden="false" id="5e0-747b-28ae-fc3c-bd25">
+      <description>Source: Genestealer Cult (Homebrew).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="65" />
       </costs>
@@ -1180,6 +1181,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Aberrants (5th Edition)" hidden="false" id="5e0-2e92-ee4b-b70a-f9bd">
+      <description>Source: Genestealer Cult (Homebrew).</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Aberrant (5th Edition)" hidden="false" id="5e0-372e-3fd7-281c-f633">
           <costs>
@@ -1229,6 +1231,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Armoured Sentinel Squadron (5th Edition)" hidden="false" id="5e0-7089-5ed2-c153-bcf6">
+      <description>Source: Genestealer Cult (Homebrew).</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Armoured Sentinel (5th Edition)" hidden="false" id="5e0-4ace-185c-cbd3-4794">
           <costs>
@@ -1347,6 +1350,7 @@ It is worth pointing out that some armies might use different versions of smoke
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Scout Sentinel Squadron (5th Edition)" hidden="false" id="5e0-28e7-b7ff-f941-eaf6">
+      <description>Source: Genestealer Cult (Homebrew).</description>
       <selectionEntries>
         <selectionEntry type="unit" import="true" name="Scout Sentinel (5th Edition)" hidden="false" id="5e0-b231-9d12-2b79-1884">
           <costs>

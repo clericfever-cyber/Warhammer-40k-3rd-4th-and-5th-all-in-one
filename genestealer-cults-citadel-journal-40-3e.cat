@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-genestealer-cults-citadel-journal-40-3e" name="Genestealer Cults Citadel Journal 40 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-c406-23d3-1c02-6e7f" name="Genestealer Magus (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Genestealer Cults (Citadel Journal 40).</description>
       <rules>
         <rule id="3e0-9d2f-f8aa-24a5-7ab3" name="He Who Runs Away..." hidden="false">
           <description>The Magus can make a Voluntary Fall-back by making a successful Leadership Test, leaving his Bodyguard to keep on fighting in an Assault. He will automatically Regroup after this movement has ended, or if he reaches the edge of the board.</description>
@@ -318,6 +319,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-f3b7-cf64-942c-755e" name="Genestealer Patriarch (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Genestealer Cults (Citadel Journal 40).</description>
       <infoLinks>
         <infoLink id="3e0-0f89-af3c-6762-1010" name="Independent Character" hidden="false" targetId="4a60-7f7e-c37f-a4d6" type="rule" />
         <infoLink id="3e0-dbdb-e41a-fea1-5236" name="Hypnotic Gaze" hidden="false" targetId="3e0-7480-6633-9906-f11b" type="rule" />
@@ -1754,6 +1756,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-7778-7e9b-e1ca-92f8" name="Chimera (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Genestealer Cults (Citadel Journal 40).</description>
       <rules>
         <rule id="3e0-85a3-2605-a4db-6f78" name="Firepoints" hidden="false">
           <description>The Chimera is fitted with six hull lasguns for passengers to use. Up to six passengers can use them to fire at single target. Additionally, one model may fire a weapon from the top hatch using their own weapon, but doing so turns the Chimera into an open topped vehicle until the next turn.</description>
@@ -1846,6 +1849,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-60a2-3961-8deb-e9aa" name="Brood Brothers Initiates (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Genestealer Cults (Citadel Journal 40).</description>
       <rules>
         <rule id="3e0-d1ac-c308-2f5c-7a15" name="Infiltrate" hidden="false">
           <description>One (and only one) Initiate unit may infiltrate if the scenario allows it, as long as the unit does not have any heavy weapons or a relic bearer, contains 20 or fewer models, and is not in a vehicle.</description>
@@ -2148,6 +2152,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-f8e9-87f7-bff2-64fc" name="Manos the Mad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Genestealer Cults (Citadel Journal 40).</description>
       <profiles>
         <profile id="3e0-7549-85db-3399-9b81" name="The Flames of Blood" hidden="false" typeId="b399-8a1b-bf0b-c5b7" typeName="Weapon">
           <characteristics>
