@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-planetary-defence-regiment-2000-3e" name="Planetary Defence Regiment 2000 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-0b43-8b58-3b56-7f61" name="Hive Gang Militia (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Planetary Defence Regiment (Armageddon 2000).</description>
       <categoryLinks>
         <categoryLink id="3e0-899e-3f8e-d2f6-7b06" name="City Fighter" hidden="false" targetId="3eL1-206d-ffb4-6782-8865" primary="false" />
       </categoryLinks>

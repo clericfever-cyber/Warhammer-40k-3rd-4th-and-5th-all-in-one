@@ -45,9 +45,24 @@ Guard, Space Marines, Orks, Eldar, Tyranids, Tau, Necrons and Chaos (the Chaos
 list pools the Chaos Space Marine and Chaos Daemon formations). Each list
 offers only its race's formations and super-heavy datasheets; every entry
 carries its composition, special rules and points in its description.
+The Reload transcription was re-verified against the book's printed contents
+page and every datasheet header: 54 Reload entries (the 51 contents-listed
+formations plus the 'Armoured Fist' Mechanised Platoon, Deffkopta Big Choppa
+Skwadron and Skyhammer Orbital Strike Element variants that share a page with
+another formation), with verbatim special rules and corrected points.
+Every unit and character profile ends with a Source line at the bottom:
+Apocalypse / White Dwarf entries cite the printed page (e.g. "Source:
+Apocalypse Reload (4th Edition), p. 9."), and codex units cite their source
+book (e.g. "Source: Space Marines (4E)."). Page numbers for codex units are
+not yet included because those printed codexes are not held as scans; the
+book title is always given, and pages can be added once the books are sourced.
 White Dwarf 351 (March 2009) datasheets are included in the same lists,
 source-labeled `(4th Edition - White Dwarf 351)`: Shadowsword and Stormlord
 (Imperial Guard), Kustom Stompa, Stompa Mob and Goff Rok'n'Rolla (Orks).
+White Dwarf 352 (April 2009, Liber Apocalyptica: "Titan Killer!") adds two
+Imperial Guard entries, source-labeled `(4th Edition - White Dwarf 352)`:
+the Shadowsword Domination Force formation (200 + models) and The Iron Saint
+(850 pts), the unique Shadowsword of Major Pious Korren.
 
 ## Files
 
@@ -55,9 +70,10 @@ source-labeled `(4th Edition - White Dwarf 351)`: Shadowsword and Stormlord
 |------|------|
 | `Warhammer 40,000 Combined Editions.gst` | Combined game system: union of 3E/4E/5E profile types, per-edition force slots, single Points cost type |
 | `<faction>-<edition>.cat` | One list per faction per edition / army (94 lists), cross-edition unit pool |
-| `apocalypse-reload-<race>-4e.cat` | Apocalypse formations split by race (8 lists, 49 entries): 44 from Apocalypse Reload + 5 datasheets from White Dwarf 351 |
+| `apocalypse-reload-<race>-4e.cat` | Apocalypse formations split by race (8 lists, 61 entries): 54 from Apocalypse Reload + 5 from White Dwarf 351 + 2 from White Dwarf 352 |
 | `generator/combine_generate.py` | The generator (rebuilds everything from the source repos) |
-| `generator/apoc_data.py` | The Apocalypse Reload transcription (per-race formation data) |
+| `generator/apoc_data.py` | Apocalypse entry assembly: verified Reload transcription + White Dwarf 351/352 datasheets, with printed pages |
+| `generator/apoc_reload_data.py` | Verbatim Apocalypse Reload transcription (54 formations, printed page per entry) |
 | `generator/combine_validate.py` | ID/link/condition validator |
 | `generator/combine_audit.py` | Label/force/character audit |
 
@@ -98,4 +114,6 @@ edition's rules while offering cross-edition units.
 - White Dwarf 351's Doomhammer / Banehammer / Banesword / Stormsword variants
   are illustrated on pp26-27 but their datasheets were web-only ("visit our
   website to download datasheets for these tanks") and are not in the magazine;
-  they are not included until those sheets are sourced.
+  they are not included until those sheets are sourced. White Dwarf 352's
+  "Visit our Website" box repeats the same web-only offer; its printed 40k
+  Apocalypse content is the two Imperial Guard entries listed above.

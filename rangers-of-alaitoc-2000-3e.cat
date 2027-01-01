@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-rangers-of-alaitoc-2000-3e" name="Rangers Of Alaitoc 2000 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-aa03-1461-da8e-d1bb" name="Alaitoc Path-finders (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Rangers of Alaitoc (2000).</description>
       <rules>
         <rule id="3e0-29c6-1a2e-298c-f528" name="Superb Infiltrators" hidden="false">
           <description>Path-finders may set up using the Infiltrators rule if the mission allows infiltrators to be used. If there is no special infiltrators rule, the Path-finders may make one free move after both sides have deployed but before the first turn starts. They cannot use Fleet of Foot during this special move. You may also always deploy your Path-finders at the start of the battle, even if they would normally have to be kept in reserve.</description>
