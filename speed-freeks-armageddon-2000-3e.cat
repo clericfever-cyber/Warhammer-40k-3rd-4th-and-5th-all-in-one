@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-speed-freeks-armageddon-2000-3e" name="Speed Freeks Armageddon 2000 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-993d-afd7-8b53-ceb7" name="Nobz Warbike Mob (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Speed Freeks (Armageddon 2000).</description>
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-1229-8c46-ed33-1afe" name="Nobz" hidden="false" collective="false" import="true" defaultSelectionEntryId="3e0-b9c0-101c-769c-3146">
           <constraints>
@@ -38,6 +39,7 @@
       </categoryLinks>
     </selectionEntry>
     <selectionEntry id="3e0-b298-a315-4869-8a32" name="Warbike Outriders (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Speed Freeks (Armageddon 2000).</description>
       <rules>
         <rule id="3e0-00e5-2338-fcdb-4773" name="Scouts" hidden="false" />
       </rules>
@@ -119,6 +121,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-c450-59de-9043-8a76" name="Fighta-Bommerz Raid (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Speed Freeks (Armageddon 2000).</description>
       <rules>
         <rule id="3e0-2081-8a25-4788-d37c" name="Preliminary Barrage" hidden="false" />
         <rule id="3e0-a1b9-83f6-a7f3-b422" name="Friendly Fire" hidden="false" />
@@ -128,6 +131,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-b351-4559-0ff0-ba80" name="Deth Kopta Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Speed Freeks (Armageddon 2000).</description>
       <selectionEntryGroups>
         <selectionEntryGroup id="3e0-3167-985c-4e96-75d8" name="Deth Koptas" hidden="false" collective="false" import="true" defaultSelectionEntryId="3e0-1aaa-6a66-4428-7daa">
           <constraints>
@@ -268,6 +272,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Kult of Speed Warboss (3rd Edition)" hidden="false" id="3e0-ac1b-a16b-f0ee-77f4">
+      <description>Source: Speed Freeks (Armageddon 2000).</description>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Warboss (3rd Edition)" hidden="false" id="3e0-0d26-f94a-7a4b-a042" sortIndex="1" collapsible="true">
           <constraints>

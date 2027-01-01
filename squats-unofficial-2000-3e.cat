@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-squats-unofficial-2000-3e" name="Squats Unofficial 2000 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-74cf-ab79-c089-09f4" name="Great Warlord (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Squats (Unofficial 2000).</description>
       <comment>cualquier escuadra</comment>
       <infoLinks>
         <infoLink id="3e0-9084-36dd-7f08-973b" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
@@ -23,6 +24,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-acf3-d3c7-ef01-0c66" name="Warlord (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Squats (Unofficial 2000).</description>
       <infoLinks>
         <infoLink id="3e0-e32b-aac2-85d7-793f" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
         <infoLink id="3e0-dbf4-eeab-4241-6cca" name="Warlord" hidden="false" targetId="3e0-04ef-fa76-900b-ef97" type="profile" />
@@ -177,6 +179,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-3aba-97ee-9f04-1e25" name="Ancestor (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Squats (Unofficial 2000).</description>
       <modifiers>
         <modifier type="increment" field="4deb-313d-6685-f48b" value="15">
           <conditions>
@@ -242,6 +245,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-bc14-a661-d905-7c24" name="Guardians of the Forge (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Squats (Unofficial 2000).</description>
       <infoLinks>
         <infoLink id="3e0-96c0-fdf6-2730-aaf8" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
       </infoLinks>
@@ -292,6 +296,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-81df-80f6-24d3-43a6" name="Berserkers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Squats (Unofficial 2000).</description>
       <rules>
         <rule id="3e0-4f81-bd51-1d43-6152" name="Thirst For Combat" hidden="false">
           <description>5+ Invulnerable Save against shooting. In close combat the unit has no armour save.</description>
@@ -325,6 +330,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-4349-c2d0-1862-8f80" name="Warriors (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Squats (Unofficial 2000).</description>
       <infoLinks>
         <infoLink id="3e0-5f90-9811-e4f3-7618" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
       </infoLinks>
@@ -470,6 +476,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-a350-ec8f-4b7c-761c" name="Bikers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Squats (Unofficial 2000).</description>
       <infoLinks>
         <infoLink id="3e0-df4f-363a-e987-f016" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
         <infoLink id="3e0-e4b3-087d-cff9-340e" name="Bikes" hidden="false" targetId="6bd6-e738-e144-6db9" type="rule" />
@@ -558,6 +565,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-efcb-dc04-d1e3-8bbd" name="Hellhound (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Squats (Unofficial 2000).</description>
       <infoLinks>
         <infoLink id="3e0-22dc-a24f-e4dd-ed0a" name="Hellhound" hidden="false" targetId="3e0-d0fb-3c2a-2bc3-0b47" type="profile" />
         <infoLink id="3e0-8aa5-5445-d599-5ad8" name="Inferno Cannon" hidden="false" targetId="6a00-06f9-5972-4b79" type="profile" />
@@ -570,6 +578,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-36c5-a1a0-d21a-9583" name="Thunderers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Squats (Unofficial 2000).</description>
       <infoLinks>
         <infoLink id="3e0-cdee-bb64-428f-370b" name="Dangerous Over Short Distances" hidden="false" targetId="3e0-fa84-af1e-096b-0f33" type="rule" />
       </infoLinks>
@@ -711,6 +720,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-47b1-fa16-b419-acdd" name="Basilisk (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Squats (Unofficial 2000).</description>
       <infoLinks>
         <infoLink id="3e0-e7eb-2cf8-d523-8a27" name="Basilisk" hidden="false" targetId="3e0-d47b-ebe4-d6ce-2495" type="profile" />
         <infoLink id="3e0-fed9-4d9d-5776-efb5" name="Earthshaker" hidden="false" targetId="0d02-965c-b2d8-eab5" type="profile" />
@@ -726,6 +736,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-81a5-592d-acb4-9ed7" name="Griffon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Squats (Unofficial 2000).</description>
       <infoLinks>
         <infoLink id="3e0-a542-a9c5-661b-78ce" name="Griffon" hidden="false" targetId="3e0-df4c-8406-2108-01fc" type="profile" />
         <infoLink id="3e0-59e1-b785-5959-9fbc" name="Griffon Mortar" hidden="false" targetId="ebcc-b45a-6232-fc77" type="profile" />

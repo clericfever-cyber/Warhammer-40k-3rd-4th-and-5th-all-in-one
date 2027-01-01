@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-tau-3e" name="Tau (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Shas'el (3rd Edition)" id="3e0-b044-07fe-a372-df49" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-b131-7eb7-6547-a9e5" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-b950-f0dd-8acb-6b41" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -39,6 +40,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Shas'o (3rd Edition)" id="3e0-72b4-c34f-a2ff-9323" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-29d4-812a-af9f-3576" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-2dd9-a9a8-8fb9-34b9" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -76,6 +78,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Ethereal (3rd Edition)" id="3e0-5c47-f243-8283-27cc" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-4a6a-55ea-31bf-7520" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-f49c-500d-9329-0086" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -121,6 +124,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="XV8 Crisis Battlesuit Team (3rd Edition)" id="3e0-4d93-2816-46b0-9ed3" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-cd5c-98b9-8c94-eb1d" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Infantry" id="3e0-60a3-7d8f-befc-344a" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -224,6 +228,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="XV15 Stealth Team (3rd Edition)" id="3e0-0eeb-1f5c-f1a1-ec5a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-26b2-f6c1-5670-fbcd" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Infantry" id="3e0-0337-b952-55c7-3d1a" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -575,6 +580,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Gun Drone Squadron (3rd Edition)" id="3e0-aeed-9d69-09d0-95e0" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-e629-1a4b-7170-ae45" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -651,6 +657,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Kroot Carnivore Squad (3rd Edition)" id="3e0-4a6e-34f4-77b7-2ab9" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-d273-6b10-745c-33d6" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Infantry" id="3e0-6b82-34c2-002a-2c9a" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -787,6 +794,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Pathfinder Team (3rd Edition)" id="3e0-3f57-c38b-95cd-1331" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-448c-e993-e91d-421f" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -991,6 +999,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Kroot Hound Pack (3rd Edition)" id="3e0-55b9-18b3-cd7a-8986" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-6d0b-3d16-8e3b-95b9" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -1031,6 +1040,7 @@ Once attached, the Kroot Hounds function as part of the Carnivore squad they are
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="XV88 Broadside Battlesuit Team (3rd Edition)" id="3e0-0e3b-214a-587d-f617" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-2b7f-be59-06eb-8819" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1143,6 +1153,7 @@ Once attached, the Kroot Hounds function as part of the Carnivore squad they are
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hammerhead Gunship (3rd Edition)" id="3e0-62e3-1a2d-c1ac-213a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-6170-1630-ddfb-4235" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1225,6 +1236,7 @@ Once attached, the Kroot Hounds function as part of the Carnivore squad they are
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Krootox (3rd Edition)" id="3e0-18de-0b66-0b31-85bd" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-c687-cf74-0e7e-adce" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1269,6 +1281,7 @@ Once attached, the Krootox function as part of the Carnivore squad they are atta
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Commander Farsight (3rd Edition)" id="3e0-02dc-e73d-f9f7-357a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-bdbd-9163-9951-4e37" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -1294,6 +1307,7 @@ Once attached, the Krootox function as part of the Carnivore squad they are atta
       </rules>
     </selectionEntry>
     <selectionEntry name="Aun'shi (3rd Edition)" id="3e0-d3e6-c09f-29a2-3804" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-e5da-e4f2-5fd8-38b3" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Infantry" id="3e0-2620-1126-d3da-1d8b" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -1338,6 +1352,7 @@ Additionally, any Tau unit joined by Aun'shi gain +1 I and +1 A in close combat 
       </rules>
     </selectionEntry>
     <selectionEntry name="Tiger Shark (IA) (3rd Edition)" id="3e0-3335-09bc-e144-dc02" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Super-Heavy" id="3e0-c9f1-dda5-b60c-7b8f" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
@@ -1393,6 +1408,7 @@ Additionally, any Tau unit joined by Aun'shi gain +1 I and +1 A in close combat 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Barracuda (IA) (3rd Edition)" id="3e0-fb65-7a01-3259-46bc" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-000f-3c8d-3c71-c3b3" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1447,6 +1463,7 @@ Additionally, any Tau unit joined by Aun'shi gain +1 I and +1 A in close combat 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Heavy Gun Drone Squadron (IA) (3rd Edition)" id="3e0-8113-ccd1-001e-9a96" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1504,6 +1521,7 @@ Additionally, any Tau unit joined by Aun'shi gain +1 I and +1 A in close combat 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sky Ray (IA) (3rd Edition)" id="3e0-3e9c-f3f1-1647-b580" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-5712-1275-03c5-47a5" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1546,6 +1564,7 @@ Additionally, any Tau unit joined by Aun'shi gain +1 I and +1 A in close combat 
       </rules>
     </selectionEntry>
     <selectionEntry name="Piranha (Homebrew) (3rd Edition)" id="3e0-57fa-2e2e-e453-6313" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau (2001).</description>
       <comment>Small-Fast-Skimmer-Opentopped
 Armor 11-10-10 = 5+20+10 = 35
 Fast = 10
@@ -3230,6 +3249,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </profiles>
     </selectionEntry>
     <selectionEntry name="Commander (Shas'el) (5th Edition)" id="5e2-a7b8-c9b0-a065-3d02" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
@@ -3934,6 +3954,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Commander (Shas'o) (5th Edition)" id="5e2-8541-ee65-0a50-dcfc" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -4638,6 +4659,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ethereal (5th Edition)" id="5e2-1985-97b1-f055-ed55" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="50" />
       </costs>
@@ -5055,6 +5077,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Fire Warrior Team (5th Edition)" id="5e2-ef64-74d7-7582-a180" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <selectionEntries>
         <selectionEntry name="Dedicated Transport" id="5e2-55f3-5673-9471-25b8" hidden="false" import="true" type="upgrade">
           <constraints>
@@ -5366,6 +5389,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="XV8 Crisis Battlesuit Team (5th Edition)" id="5e2-f7c6-2d68-72fb-5064" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <infoLinks>
         <infoLink name="Acute Senses" id="5e2-df26-2a68-819b-6355" hidden="false" targetId="253f-bb05-f8fd-fffd" type="profile" />
         <infoLink name="Deep Strike" id="5e2-e0ec-b2a0-ffeb-13e0" hidden="false" targetId="a4d9-aab7-6c66-e4da" type="profile" />
@@ -6463,6 +6487,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Stealth Team (5th Edition)" id="5e2-b375-99c1-f932-029a" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e2-828a-3435-6043-6fa5" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Jump Pack" id="5e2-9d51-3779-d203-6c58" hidden="false" targetId="9fdf-bc3e-5c20-fe0c" type="profile" />
@@ -6991,6 +7016,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Kroot Carnivore Squad (5th Edition)" id="5e2-d2bd-5811-8c85-6079" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <infoLinks>
         <infoLink name="Fieldcraft" id="5e2-f658-02e6-e99e-5555" hidden="false" targetId="5e2-1754-0c8b-286a-5a5e" type="profile" />
       </infoLinks>
@@ -7117,6 +7143,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gun Drone Squadron (5th Edition)" id="5e2-21a4-c405-58c9-86d3" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <infoLinks>
         <infoLink name="Deep Strike" id="5e2-c843-9d41-9bbd-7908" hidden="false" targetId="a4d9-aab7-6c66-e4da" type="profile" />
       </infoLinks>
@@ -7139,6 +7166,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Pathfinder Team (5th Edition)" id="5e2-767c-47d6-8c42-e4a9" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <entryLinks>
         <entryLink name="Devilfish Troop Carrier (5th Edition)" id="5e2-571b-cca8-9991-62e7" hidden="false" import="true" targetId="5e2-3978-d4f8-0bb2-1213" type="selectionEntry">
           <constraints>
@@ -7366,6 +7394,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Piranha Light Skimmer Team (5th Edition)" id="5e2-99bf-3b42-5ecc-37d1" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <constraints>
         <constraint id="5e2-6a97-6d93-fd2b-bd5e" field="selections" scope="self" shared="true" type="min" value="1" />
         <constraint id="5e2-14f1-d468-84c4-5744" field="selections" scope="self" shared="true" type="max" value="5" />
@@ -7533,6 +7562,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Vespid Stingwings (5th Edition)" id="5e2-d42f-d1f2-6dee-1082" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <infoLinks>
         <infoLink name="Jump Infantry" id="5e2-cf70-6af5-18f7-b081" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule" />
         <infoLink name="Fleet" id="5e2-3f4a-f751-3290-c94f" hidden="false" targetId="3748-79f1-e937-8650" type="profile" />
@@ -7578,6 +7608,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="XV88 Broadside Battlesuit Team (5th Edition)" id="5e2-b1f3-6fd3-a351-cc37" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <infoLinks>
         <infoLink name="Acute Senses" id="5e2-7ae4-032d-546f-a5ed" hidden="false" targetId="253f-bb05-f8fd-fffd" type="profile" />
       </infoLinks>
@@ -8326,6 +8357,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sniper Drone Teams (5th Edition)" id="5e2-0395-9a14-610f-3ba1" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <selectionEntryGroups>
         <selectionEntryGroup name="Up to three teams can be taken as a single Heavy Support Choice" id="5e2-0391-f14f-eda2-e472" hidden="false">
           <selectionEntries>
@@ -8402,6 +8434,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hammerhead Gunship (5th Edition)" id="5e2-21e1-8599-9e5e-5189" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -8585,6 +8618,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Skyray Missile Gunship (5th Edition)" id="5e2-be2c-d2c2-7510-55d4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="125" />
       </costs>
@@ -8736,6 +8770,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Aun'Va and Honour Guard (5th Edition)" id="5e2-84fc-0a0c-b091-e728" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="205" />
       </costs>
@@ -9203,6 +9238,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="O'Shaserra - Commander Shadowsun (5th Edition)" id="5e2-1048-8fbd-2e6b-49da" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -12538,6 +12574,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry type="model" import="true" name="Ethereal (4th Edition)" hidden="false" id="4e1-e1f9-3763-f9f9-9013">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e1-32e1-805c-55ba-64f8" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
         <categoryLink name="Character" hidden="false" id="4e1-75ea-77f9-4892-425d" targetId="comb-3e-3c96-248b-affd-e504" primary="false" />
@@ -12649,6 +12686,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </rules>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Commander (4th Edition)" hidden="false" id="4e1-3e58-da3a-5c9a-8cc3">
+      <description>Source: Tau Empire (4E).</description>
       <constraints>
         <constraint type="min" value="0" field="selections" scope="force" shared="true" id="4e1-587e-5051-5289-98cd" includeChildSelections="false" automatic="true" />
       </constraints>
@@ -12733,6 +12771,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Kroot Carnivore Squad (4th Edition)" hidden="false" id="4e1-2ca8-506f-8b6b-9dc9">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e1-9bfe-d738-8400-e89c" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
@@ -12944,6 +12983,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Pathfinder Team (4th Edition)" hidden="false" id="4e1-a551-6ecf-16bc-4ce3">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4e1-72fa-d26a-4bc3-b62e" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
@@ -13091,6 +13131,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="XV88 Broadside Battlesuit Team (4th Edition)" hidden="false" id="4e1-012c-e3ef-2e46-8ea6">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4e1-ee9e-eb59-0c80-ee1d" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
@@ -13193,6 +13234,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="XV8 'Crisis' Battlesuit Team (4th Edition)" hidden="false" id="4e1-8fa0-c4c9-89d3-8a1b">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4e1-6d90-752c-e8ee-046e" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
@@ -13262,6 +13304,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Vespid Stingwings (4th Edition)" hidden="false" id="4e1-e766-a84b-763a-98b4">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4e1-6da5-a7ac-126b-5f88" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
@@ -13354,6 +13397,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </rules>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Sniper Drone Teams (4th Edition)" hidden="false" id="4e1-9014-e649-8814-7182">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4e1-b62f-cb35-3bb3-4831" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
@@ -13468,6 +13512,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Hammerhead Gunship (4th Edition)" hidden="false" id="4e1-b5ae-4023-b000-43e6">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4e1-6ce3-fa1c-43d7-eeb2" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
@@ -13630,6 +13675,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </constraints>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Sky Ray Missile Defence Gunship (4th Edition)" hidden="false" id="4e1-e2a1-a555-3372-33aa">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4e1-983e-4a61-0114-b998" targetId="comb-3e-aacb-8a81-62c0-3db8" primary="true" />
       </categoryLinks>
@@ -13721,6 +13767,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Stealth Team (4th Edition)" hidden="false" id="4e1-3faf-82d6-1fce-5529">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4e1-57d4-b7e4-54d3-1060" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
       </categoryLinks>
@@ -13847,6 +13894,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Gun Drone Squadron (4th Edition)" hidden="false" id="4e1-31c6-b674-56eb-90a7">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4e1-c9ee-55f9-801c-589f" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
@@ -13866,6 +13914,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Piranha Light Skimmer Team (4th Edition)" hidden="false" id="4e1-63b4-fe4f-ad3b-84d4">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4e1-9490-fac9-181f-8445" targetId="comb-3e-34e2-d53c-28ab-44cf" primary="true" />
       </categoryLinks>
@@ -13931,6 +13980,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Aun'va - Master of the Undying Spirit (4th Edition)" hidden="false" id="4e1-cbf6-fdae-7d3f-6cc7">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e1-a9be-975a-0851-2bab" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
         <categoryLink name="Character" hidden="false" id="4e1-af1a-dfef-3960-a80c" targetId="comb-3e-3c96-248b-affd-e504" primary="false" />
@@ -14036,6 +14086,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="O'Shovah - Commander Farsight (4th Edition)" hidden="false" id="4e1-8cd0-38ed-7b85-fde5">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e1-ff1c-f4b1-c793-b78d" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
         <categoryLink name="Character" hidden="false" id="4e1-e9a0-d776-9ca9-db29" targetId="comb-3e-3c96-248b-affd-e504" primary="false" />
@@ -14144,6 +14195,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </rules>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="O'Shaserra - Commander Shadowsun (4th Edition)" hidden="false" id="4e1-935f-2e42-ad1d-7518">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e1-65f7-0b66-cd1e-1df7" targetId="comb-3e-a8a7-7a4b-5f7e-2138" primary="true" />
         <categoryLink name="Character" hidden="false" id="4e1-dadc-b5b1-99aa-874c" targetId="comb-3e-3c96-248b-affd-e504" primary="false" />
@@ -14269,6 +14321,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </costs>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Fire Warrior Team (4th Edition)" hidden="false" id="4e1-7236-993d-fa4b-d6b3">
+      <description>Source: Tau Empire (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4e1-4895-e74b-02bd-c73f" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
       </categoryLinks>
@@ -14305,6 +14358,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </constraints>
     </selectionEntry>
     <selectionEntry name="Barracuda Air Superiority Fighter (5th Edition)" id="5e2-135f-21df-df6d-e515" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e2-0fca-a210-0d72-c272" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
@@ -14343,6 +14397,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Great Knarloc Pack (5th Edition)" id="5e2-2e5c-108a-72a1-e931" hidden="false" import="true" type="unit">
+      <description>Source: Tau Empire.</description>
       <categoryLinks>
         <categoryLink name="Apocalypse" id="5e2-a296-96cf-0c96-c02a" hidden="false" primary="true" targetId="comb-5e-5968-f35e-18fd-612b" />
       </categoryLinks>
