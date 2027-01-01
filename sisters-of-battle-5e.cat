@@ -20785,7 +20785,7 @@ For example, if a Canoness joins a unit of Celestians then you would require two
     <selectionEntry name="Allied Contingents (3rd Edition)" id="3e0-affc-261e-e560-056a" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="3e0-e7af-42e9-eec4-5c09" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="1" />
-        <constraint id="3e0-df72-e468-d0f5-86e8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="min" value="1" />
+        <constraint id="3e0-df72-e468-d0f5-86e8" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="min" value="0" />
       </constraints>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
