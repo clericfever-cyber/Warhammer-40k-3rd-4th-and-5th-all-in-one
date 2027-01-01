@@ -12650,7 +12650,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Commander (4th Edition)" hidden="false" id="4e1-3e58-da3a-5c9a-8cc3">
       <constraints>
-        <constraint type="min" value="1" field="selections" scope="force" shared="true" id="4e1-587e-5051-5289-98cd" includeChildSelections="false" automatic="true" />
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="4e1-587e-5051-5289-98cd" includeChildSelections="false" automatic="true" />
       </constraints>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4e1-00fb-a23f-f83c-c666" targetId="comb-5e-ac8d-efba-1884-d3ad" primary="true" />
@@ -13201,7 +13201,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         <infoLink name="Deep Strike" id="4e1-8c1f-c6ec-1e94-d442" hidden="false" type="rule" targetId="bbf5-b1c2-49b0-f3c2" />
       </infoLinks>
       <constraints>
-        <constraint type="min" value="-1" field="selections" scope="force" shared="true" id="4e1-b079-9ab4-d239-e2f9" includeChildSelections="true" />
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="4e1-b079-9ab4-d239-e2f9" includeChildSelections="true" />
       </constraints>
       <modifiers>
         <modifier type="set" value="1" field="4e1-b079-9ab4-d239-e2f9">
@@ -14301,7 +14301,7 @@ While attached, the Gun Drones may fire as part of the vehicle, using their own 
         </entryLink>
       </entryLinks>
       <constraints>
-        <constraint type="min" value="1" field="selections" scope="force" shared="true" id="4e1-d7e8-64a4-026c-cb42" includeChildSelections="false" />
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="4e1-d7e8-64a4-026c-cb42" includeChildSelections="false" />
       </constraints>
     </selectionEntry>
     <selectionEntry name="Barracuda Air Superiority Fighter (5th Edition)" id="5e2-135f-21df-df6d-e515" hidden="false" import="true" type="unit">
