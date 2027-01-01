@@ -52,6 +52,7 @@
     <categoryEntry name="Forgeworld" id="1d90-693c-460a-0301" hidden="false" />
     <categoryEntry name="Configuration (5th Edition)" id="comb-5e-525f-0a42-3f5c-5613" hidden="false" />
     <categoryEntry id="comb-5e-ic" name="Independent Character (5th Edition)" hidden="false" />
+    <categoryEntry id="comb-4e-apoc" name="Apocalypse (4th Edition)" hidden="false" />
   </categoryEntries>
   <profileTypes>
     <profileType name="Unit" id="1e16-2bd8-7cad-379b">
