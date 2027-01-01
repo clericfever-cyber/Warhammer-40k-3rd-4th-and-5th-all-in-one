@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-daemon-hunters-3e" name="Daemon Hunters (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Ordo Malleus Inquisitor Lord (3rd Edition)" id="3e0-27ee-b0a2-0c2a-b518" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-f198-488a-225e-7c55" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-01ad-66e9-66c2-4749" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -191,6 +192,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Armoured Fist Squad (3rd Edition)" id="3e0-bc8a-b970-530a-0bf3" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-3de8-6257-c43f-38a6" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Inducted Imperial Guard" id="3e0-fa4a-28c3-8ec6-fea8" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
@@ -970,6 +972,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Infantry Platoon (3rd Edition)" id="3e0-63ec-c342-8998-62bf" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-7945-fe1e-722a-0c64" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
         <categoryLink name="Troops" id="3e0-2a36-6193-d69b-a2eb" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
@@ -1059,6 +1062,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sentinel Squadron (3rd Edition)" id="3e0-7c04-c975-1819-d67e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-a2ff-3abc-ac8b-39c9" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
         <categoryLink name="Fast Attack" id="3e0-561d-8578-ba72-4d4f" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
@@ -1076,6 +1080,7 @@
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Rough Rider Squadron (3rd Edition)" id="3e0-a698-14fd-db23-31b7" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Inducted Imperial Guard" id="3e0-4975-f75e-23f3-3ec3" hidden="false" primary="false" targetId="3e0-258f-122f-d9a4-245c" />
         <categoryLink name="Fast Attack" id="3e0-723f-df26-f9a6-4d0f" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
@@ -1370,6 +1375,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Space Marine Tactical Squad (3rd Edition)" id="3e0-bae5-57a7-1274-2455" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-bf01-d6ef-4a10-3eef" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Space Marine Ally" id="3e0-e520-3be9-2c6f-7308" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -1692,6 +1698,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Scout Squad (3rd Edition)" id="3e0-7327-bb79-feec-855d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-f8fd-4d1b-b0d3-4c87" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Space Marine Ally" id="3e0-397f-5453-9463-9806" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -1936,6 +1943,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Assault Squad (3rd Edition)" id="3e0-eae2-86b0-8269-5b62" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-912e-a373-9964-c917" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Space Marine Ally" id="3e0-2efa-7861-fbad-fcee" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2120,6 +2128,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Bike Squadron (3rd Edition)" id="3e0-856f-846b-69ed-ba13" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-f078-ded7-6d7b-8152" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Space Marine Ally" id="3e0-05d6-0c46-1996-1159" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2299,6 +2308,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Speeder Tornado (3rd Edition)" id="3e0-18b3-c5f3-dc8b-d06f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-5d2e-be39-4af6-5a81" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Space Marine Ally" id="3e0-65fb-3d1d-dbbc-91f7" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2363,6 +2373,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Speeder Squadron (3rd Edition)" id="3e0-7d14-87ca-457a-42a6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-aaef-7dcd-161f-3d8b" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Space Marine Ally" id="3e0-57ca-1d1e-ca9a-d96d" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2414,6 +2425,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Devastator Squad (3rd Edition)" id="3e0-22c7-dbbd-4b48-bae4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-e536-fc72-8540-be72" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Space Marine Ally" id="3e0-a09a-09a2-c3c1-1d88" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
@@ -2594,6 +2606,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dreadnought (3rd Edition)" id="3e0-6852-d18d-8c5c-5c96" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Space Marine Ally" id="3e0-856c-a5f0-7c8c-c4e7" hidden="false" primary="false" targetId="3e0-0ebb-2b64-3f2d-fffb" />
         <categoryLink name="Heavy Support" id="3e0-e499-d778-4d62-c7dd" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
@@ -2853,6 +2866,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ordo Malleus Inquisitor (3rd Edition)" id="3e0-341c-1d2c-25d8-af97" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-8edd-3e76-a043-dd3d" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Elites" id="3e0-88fb-f981-1bec-2bea" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
@@ -2870,6 +2884,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Officio Assassinorum Operative (3rd Edition)" id="3e0-bb35-7be3-e49a-948b" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-31b3-0ae0-c4df-9e3f" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Independent Character" id="3e0-d6ef-bd3d-1080-654b" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -3121,6 +3136,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Inquisitorial Storm Troopers (3rd Edition)" id="3e0-d993-03c9-2f08-148a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-3482-074e-f53d-c2a6" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -3323,6 +3339,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Salamander Scout Vehicle (IA) (3rd Edition)" id="3e0-734b-8428-7609-69a4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -3359,6 +3376,7 @@ Hellfire Round: The shot wounds on a 2+.</description>
       </rules>
     </selectionEntry>
     <selectionEntry name="Cyclops (IA) (3rd Edition)" id="3e0-c4bd-73dd-7301-aaf6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
@@ -4435,6 +4453,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Grey Knight Grand Master (3rd Edition)" id="3e0-e607-8fd1-1b42-fd3e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-cb16-a637-cde3-f4bc" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Grey Knight" id="3e0-c2e5-1d64-960b-ff98" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -4531,6 +4550,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Daemonhosts (3rd Edition)" id="3e0-2eda-f8b1-d925-0a07" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-31dd-4cd3-44c5-bfd5" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -4577,6 +4597,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grey Knight Terminators (3rd Edition)" id="3e0-bc58-3d57-04fc-e60f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-8c5c-5b3a-fbad-f297" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Grey Knight" id="3e0-350e-4b97-0ba3-5ed1" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -4699,6 +4720,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grey Knights (3rd Edition)" id="3e0-a595-9a73-545c-932e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Grey Knight" id="3e0-3968-bc97-5d48-4b90" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
       </categoryLinks>
@@ -4772,6 +4794,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grey Knight Purgation Squad (3rd Edition)" id="3e0-3ea9-bc10-33a5-ae2a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-401f-d830-34e5-5538" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Grey Knight" id="3e0-ff04-ffdb-12fb-09af" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -4861,6 +4884,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Orbital Strike (3rd Edition)" id="3e0-c1a4-d583-521f-064b" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-5786-bc0c-be2a-7302" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -4923,6 +4947,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grey Knights Dreadnought (3rd Edition)" id="3e0-f536-8829-3d31-7f92" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-acf9-015d-6072-b70e" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Grey Knight" id="3e0-1070-57fa-2bd1-0972" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -5056,6 +5081,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grey Knights Land Raider (3rd Edition)" id="3e0-2984-3183-a9c0-7270" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-dba8-c181-ec88-3ce2" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Grey Knight" id="3e0-18bc-6995-2e8f-d3c7" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -5091,6 +5117,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Grey Knights Land Raider Crusader (3rd Edition)" id="3e0-e9de-342c-e2ef-90ab" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-db90-fdff-61b3-7d66" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
         <categoryLink name="Grey Knight" id="3e0-3ddc-3f21-248a-9404" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -5238,6 +5265,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grey Knights Thunderhawk Gunship (IA) (3rd Edition)" id="3e0-33a8-5083-5ef0-7ee5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Super-Heavy" id="3e0-9413-fa3d-4ac2-481b" hidden="false" primary="true" targetId="comb-3e-6b90-dc9c-1a49-3fdc" />
       </categoryLinks>
@@ -5356,6 +5384,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Inquisitor Lord Torquemada Coteaz (3rd Edition)" id="3e0-2345-227b-eb20-31cf" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-856b-e0fa-f81b-acd2" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -5401,6 +5430,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Brother-Captain Stern (3rd Edition)" id="3e0-2e61-10ad-9bf7-bd39" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-8252-a280-8743-65ad" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Grey Knight" id="3e0-8a1b-faa3-3935-03e7" hidden="false" primary="false" targetId="3e0-8e77-c08a-2671-f7e7" />
@@ -9468,6 +9498,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Predator (3rd Edition)" id="3e0-6070-a00d-1753-fc66" collective="false" hidden="true" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-607e-497c-bc90-b87b" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -9535,6 +9566,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Imperial Navy (3rd Edition)" id="3e0-cf40-c22e-bc0f-9651" collective="false" hidden="true" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-99b1-ef51-2dad-9423" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -9592,6 +9624,7 @@ Daemons re-enter from the table edge and cannot claim mission objectives.</descr
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ (3rd Edition)" id="3e0-ecec-e8a4-fa96-2d80" collective="false" hidden="true" import="true" type="unit">
+      <description>Source: Daemon Hunters (2003).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-d1b8-5070-9464-1529" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>

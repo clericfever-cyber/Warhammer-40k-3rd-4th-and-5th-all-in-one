@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-daemons-of-chaos-homebrew-3e" name="Daemons Of Chaos Homebrew (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Bloodletters of Khorne (3rd Edition)" hidden="false" id="3e0-1596-d970-76b1-696f" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <rules>
         <rule name="Frenzy" id="3e0-d04b-3dbb-88c9-57db" hidden="false">
           <description>Bloodletters must charge and make sweeping advances when possible</description>
@@ -69,6 +70,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Bloodthirster (3rd Edition)" hidden="false" id="3e0-a95b-d13b-a01b-f387" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <rules>
         <rule name="Khornate Frenzy" id="3e0-7d46-2fba-04aa-e817" hidden="false">
           <description>The Bloodthirster must always assault and perform a sweeping advance whenever possible.</description>
@@ -141,6 +143,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Daemonettes of Slaanesh (3rd Edition)" hidden="false" id="3e0-99a6-b930-9195-b694" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <infoLinks>
         <infoLink name="Instability" id="3e0-dfe3-5c24-3878-efeb" hidden="false" targetId="3e0-2a8b-66d0-f877-0590" type="rule" />
         <infoLink name="Invulnerable" id="3e0-940d-b140-525d-15d3" hidden="false" targetId="3e0-161c-524a-0ed3-10be" type="rule" />
@@ -200,6 +203,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Flesh Hounds of Khorne (3rd Edition)" hidden="false" id="3e0-3117-ee4c-cf81-f807" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <rules>
         <rule name="Frenzy" id="3e0-3081-f818-5d39-f22b" hidden="false">
           <description>Flesh Hounds must charge and make sweeping advances when possible</description>
@@ -268,6 +272,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Furies of Chaos (3rd Edition)" hidden="false" id="3e0-97a5-8540-5b48-4928" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <infoLinks>
         <infoLink name="Daemonic Flight" id="3e0-2932-53e8-8954-683d" hidden="false" targetId="3e0-51ae-ffd1-6467-ee83" type="rule" />
         <infoLink name="Invulnerable" id="3e0-c6d9-014a-2bae-c804" hidden="false" targetId="3e0-161c-524a-0ed3-10be" type="rule" />
@@ -297,6 +302,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Great Unclean One (3rd Edition)" hidden="false" id="3e0-80d3-9206-3a28-14f9" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <infoLinks>
         <infoLink name="Great Unclean One" id="3e0-9da9-71f3-04a9-8ca3" hidden="false" targetId="3e0-b20e-3213-40bb-5b45" type="profile" />
         <infoLink name="Daemonic Visage" id="3e0-cd0f-019b-323f-f411" hidden="false" targetId="3e0-3170-8915-888b-0973" type="rule" />
@@ -438,6 +444,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Horrors of Tzeentch (3rd Edition)" hidden="false" id="3e0-2495-e3c2-fb41-d35d" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <modifiers>
         <modifier type="add" value="Army cannot have both Nurgle and Tzeentch daemons" field="error">
           <conditionGroups>
@@ -493,6 +500,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Keeper of Secrets (3rd Edition)" hidden="false" id="3e0-2b95-cc64-9b50-f6ad" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <infoLinks>
         <infoLink name="Keeper of Secrets" id="3e0-1241-1307-b5b7-6ca5" hidden="false" targetId="3e0-840d-faf0-a204-4e9b" type="profile" />
         <infoLink name="Daemonic Visage" id="3e0-418a-19e2-e6e9-d0dc" hidden="false" targetId="3e0-3170-8915-888b-0973" type="rule" />
@@ -633,6 +641,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Lord of Change (3rd Edition)" hidden="false" id="3e0-6a8c-4cc4-5047-0eed" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <infoLinks>
         <infoLink name="Lord of Change" id="3e0-4be0-7377-73b0-fa97" hidden="false" targetId="3e0-4ba7-0ddf-bfa3-50e8" type="profile" />
         <infoLink name="Daemonic Visage" id="3e0-a78b-c189-94ff-6248" hidden="false" targetId="3e0-3170-8915-888b-0973" type="rule" />
@@ -795,6 +804,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Mounted Daemonettes of Slaanesh (3rd Edition)" hidden="false" id="3e0-2a00-2cb3-f4b6-adee" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <infoLinks>
         <infoLink name="Instability" id="3e0-adf9-c224-6c86-b837" hidden="false" targetId="3e0-2a8b-66d0-f877-0590" type="rule" />
         <infoLink name="Invulnerable" id="3e0-5e9e-98ae-4ae7-e332" hidden="false" targetId="3e0-161c-524a-0ed3-10be" type="rule" />
@@ -885,6 +895,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Nurgling Swarms (3rd Edition)" hidden="false" id="3e0-297b-35b7-fa5b-3017" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <rules>
         <rule name="Small Target" id="3e0-8cc6-e84f-8fe6-2626" hidden="false">
           <description>Nurglings' cover save is at +1. They do not block line of sight to anything behind them.</description>
@@ -939,6 +950,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Plaguebearers of Nurgle (3rd Edition)" hidden="false" id="3e0-6b08-2120-38d4-1ecb" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <infoLinks>
         <infoLink name="Instability" id="3e0-1d1b-2c87-7a2f-940b" hidden="false" targetId="3e0-2a8b-66d0-f877-0590" type="rule" />
         <infoLink name="Invulnerable" id="3e0-bd87-4514-02da-f7f6" hidden="false" targetId="3e0-161c-524a-0ed3-10be" type="rule" />
@@ -1015,6 +1027,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Screamers of Tzeentch (3rd Edition)" hidden="false" id="3e0-3b5c-24b6-abf6-398e" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <infoLinks>
         <infoLink name="Daemonic Flight" id="3e0-66ca-f430-6970-926e" hidden="false" targetId="3e0-51ae-ffd1-6467-ee83" type="rule" />
         <infoLink name="Invulnerable" id="3e0-fea4-bf90-c273-42b8" hidden="false" targetId="3e0-161c-524a-0ed3-10be" type="rule" />
@@ -1125,6 +1138,7 @@ Rage of Khorne 15</comment>
       </categoryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Beasts of Nurgle (3rd Edition)" hidden="false" id="3e0-4900-093b-f834-b642">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <categoryLinks>
         <categoryLink targetId="3e0-3c65-a03d-6aaf-f716" id="3e0-064a-a8d9-2253-6961" primary="false" name="Mark of Nurgle" />
       </categoryLinks>
@@ -1247,6 +1261,7 @@ Rage of Khorne 15</comment>
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Bloodcrushers of Khorne (3rd Edition)" hidden="false" id="3e0-d0ba-3a8d-fbc5-65b3">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <selectionEntryGroups>
         <selectionEntryGroup name="Bloodcrushers" id="3e0-7433-bdbf-01c8-bd0c" hidden="false" collective="false" import="true" defaultSelectionEntryId="e4be-f51a-8afd-9179" sortIndex="1">
           <constraints>
@@ -1313,6 +1328,7 @@ Rage of Khorne 15</comment>
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Fiends of Slaanesh (3rd Edition)" hidden="false" id="3e0-816f-f6c3-ef1c-92a0">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <categoryLinks>
         <categoryLink targetId="3e0-1746-6f05-8bf2-cbbb" id="3e0-7051-91e0-1341-bd2d" primary="false" name="Mark of Slaanesh" />
       </categoryLinks>
@@ -1423,6 +1439,7 @@ Rage of Khorne 15</comment>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Daemon Prince (3rd Edition)" hidden="false" id="3e0-9a8a-70b3-4ba9-7b57">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -3063,6 +3080,7 @@ Rage of Khorne 15</comment>
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Flamers of Tzeentch (3rd Edition)" hidden="false" id="3e0-4697-7f5b-f379-b1fb" collective="false">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <infoLinks>
         <infoLink name="Summoned" id="3e0-d09e-d132-bd14-a40b" hidden="false" targetId="3e0-e7c2-4a6f-5a30-723f" type="rule" />
         <infoLink name="Invulnerable" id="3e0-247f-02b8-20f8-8263" hidden="false" targetId="3e0-161c-524a-0ed3-10be" type="rule" />
@@ -3121,6 +3139,7 @@ Rage of Khorne 15</comment>
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Hellcannon (3rd Edition)" hidden="false" id="3e0-2f04-457f-0522-3790">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="110" />
       </costs>
@@ -4009,6 +4028,7 @@ Daemonic Aura (15)</comment>
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry type="unit" import="true" name="Heralds of Chaos (3rd Edition)" hidden="false" id="3e0-ca7f-6cfa-4d9a-73d3" subType="unit-group">
+      <description>Source: Daemons of Chaos (Homebrew).</description>
       <selectionEntryGroups>
         <selectionEntryGroup name="Herald" id="3e0-048a-e70f-ac2c-4c87" hidden="false" defaultSelectionEntryId="none">
           <constraints>

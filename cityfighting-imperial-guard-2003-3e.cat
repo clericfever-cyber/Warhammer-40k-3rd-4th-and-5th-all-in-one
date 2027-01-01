@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-cityfighting-imperial-guard-2003-3e" name="Cityfighting Imperial Guard 2003 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-a7ab-e288-2609-ed0e" name="Guerrillas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Cityfighting Imperial Guard (Chapter Approved 2003).</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3e0-48bd-5a93-f2b5-fc16" type="max" />
       </constraints>
@@ -308,6 +309,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-66ce-9d76-c9f0-1f07" name="Urban Snipers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Cityfighting Imperial Guard (Chapter Approved 2003).</description>
       <categoryLinks>
         <categoryLink id="3e0-2f0f-ddc3-93a8-b2f6" name="City Fighter" hidden="false" targetId="3eL1-206d-ffb4-6782-8865" primary="false" />
       </categoryLinks>
@@ -341,6 +343,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-206a-a214-db80-5876" name="Ganger Militia (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Cityfighting Imperial Guard (Chapter Approved 2003).</description>
       <categoryLinks>
         <categoryLink id="3e0-f759-4859-0cc7-63e7" name="City Fighter" hidden="false" targetId="3eL1-206d-ffb4-6782-8865" primary="false" />
       </categoryLinks>
@@ -467,6 +470,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-b9f0-d960-4186-b38a" name="Cityfighting Infantry Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Cityfighting Imperial Guard (Chapter Approved 2003).</description>
       <selectionEntries>
         <selectionEntry id="3e0-a172-4558-7c25-79d7" name="Comm-Link" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
