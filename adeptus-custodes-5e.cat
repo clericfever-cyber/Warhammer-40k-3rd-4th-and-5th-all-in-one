@@ -1447,6 +1447,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
   <sharedInfoGroups />
   <selectionEntries>
     <selectionEntry name="Custodian Guard (5th Edition)" id="5e0-163e-07f4-cfe3-8d55" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="5e0-6c56-6bf0-84c0-5be7" primary="true" targetId="comb-5e-default-category" />
       </categoryLinks>
@@ -1475,6 +1476,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Shield Captain (Panoply of Heroes) (5th Edition)" id="5e0-db0d-dc07-66c9-eda7" hidden="true" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e0-0ee2-e921-3361-6101" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -1489,6 +1491,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Custodian Wardens (5th Edition)" id="5e0-e49e-ea0d-b5fa-2aa6" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e0-b786-279a-0602-8552" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -1517,6 +1520,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Blade Champion (5th Edition)" id="5e0-f604-9d29-547b-daa6" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e0-9f67-57e2-cc4c-9371" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -1525,6 +1529,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Allarus Custodians (5th Edition)" id="5e0-40f6-d894-fe55-4b7d" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e0-4c6e-49b1-615b-36ef" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -1553,6 +1558,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Vertus Praetors (5th Edition)" id="5e0-da16-2df8-9258-bd93" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e0-5966-d505-d2d8-7dfd" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -1613,6 +1619,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Venatari Custodians (5th Edition)" id="5e0-36f2-88dc-f9a1-f3c1" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e0-5b86-9fee-d553-028b" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -1661,6 +1668,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Prosecutor Squad (5th Edition)" id="5e0-b21b-2cc3-ab16-7d4d" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="5e0-dd72-194b-32ee-440d" primary="true" targetId="comb-5e-default-category" />
       </categoryLinks>
@@ -1689,6 +1697,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Witchseeker Squad (5th Edition)" id="5e0-9e17-103b-fc13-14b2" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e0-507c-20e2-c734-9f62" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>
@@ -1717,6 +1726,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Vigilator Squad (5th Edition)" id="5e0-2892-3e84-5a85-d159" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e0-5144-6161-6131-e66b" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -1745,6 +1755,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Knight-Centura (5th Edition)" id="5e0-dc29-67d7-8de9-cb02" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e0-1f6f-d33d-a07e-bb1b" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -1753,6 +1764,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Caladius Grav-tank (5th Edition)" id="5e0-1de4-a9be-f32c-47c7" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="5e0-b3fb-4b56-f411-aa87" hidden="false" primary="true" targetId="comb-5e-9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -1761,6 +1773,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Captain-General Trajann Valoris (5th Edition)" id="5e0-a506-c6b7-71fd-d49f" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e0-ee9c-aaa6-c713-d3b0" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -1769,6 +1782,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Shield Captain (5th Edition)" id="5e0-75ff-2ea1-0f78-b52e" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e0-7a58-3aa4-ce7b-0d55" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -1780,6 +1794,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Shield Captain on Jetbike (5th Edition)" id="5e0-4820-1546-5225-ac7c" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e0-a0c0-11e2-c394-cfe3" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -1791,6 +1806,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Terminator Shield Captain (5th Edition)" id="5e0-f118-bfce-e506-3b7b" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e0-56da-b99e-52ec-4fa8" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -1802,6 +1818,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Shield Captain on Jetbike (Panoply of Heroes) (5th Edition)" id="5e0-b6dc-4710-876d-8714" hidden="true" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e0-0108-692f-8438-0136" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>
@@ -1816,6 +1833,7 @@ A unit may only benefit from the effects of one Ka'tah Stance at a time, and may
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Terminator Shield Captain (Panoply of Heroes) (5th Edition)" id="5e0-cfd4-a939-1c13-4892" hidden="true" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="5e0-19a0-0a9c-3819-682d" hidden="false" primary="true" targetId="comb-5e-978c-e18f-8aeb-f4c1" />
       </categoryLinks>

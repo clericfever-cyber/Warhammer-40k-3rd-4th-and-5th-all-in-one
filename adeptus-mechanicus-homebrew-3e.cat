@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-adeptus-mechanicus-homebrew-3e" name="Adeptus Mechanicus Homebrew (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-4a1e-aa8d-557f-d504" name="Skitarii (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Adeptus Mechanicus (Homebrew).</description>
       <comment>Skitarii Rangers and Skitarii Vanguard combined into a single entry</comment>
       <categoryLinks>
         <categoryLink id="3e0-60f5-05df-4119-3799" name="Troops" hidden="false" targetId="comb-3e-0ef5-5056-d52e-3cfd" primary="true" />
@@ -142,6 +143,7 @@ Total = 12 Each</comment>
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-7f36-c7e5-4d91-59bc" name="Tech-Priest Dominus (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Adeptus Mechanicus (Homebrew).</description>
       <rules>
         <rule id="3e0-bac6-086b-b104-7a49" name="Blessing of the Machine-God" hidden="false">
           <description>If the Enginseer starts the turn in contact with a damaged vehicle he may attempt to make a repair. If the vehicle is Immoblisied or has a Weapon Destroyed, one of these is repaired on a roll of 6+. The Techpriest gains +1 on this roll for each Technical Servitor he has with him.</description>
@@ -351,6 +353,7 @@ The extra arm for these guys do nothing (they heavy stubber is just for looks)</
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-69c7-890b-a76c-c9f3" name="Electro-Priests (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Adeptus Mechanicus (Homebrew).</description>
       <comment>Ogryns maybe</comment>
       <categoryLinks>
         <categoryLink id="3e0-3869-c4ca-e300-9fac" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
@@ -382,6 +385,7 @@ The extra arm for these guys do nothing (they heavy stubber is just for looks)</
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-e6e9-c049-2c76-dc74" name="Kastelan Maniple (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Adeptus Mechanicus (Homebrew).</description>
       <comment>These will just be smaller versions of dreadnoughts. Sorta of like KillaKans</comment>
       <categoryLinks>
         <categoryLink id="3e0-ffc3-1913-94d2-6e79" name="Elites" hidden="false" targetId="comb-3e-6d25-b346-c314-6911" primary="true" />
@@ -496,6 +500,7 @@ Fully Armoured = 10
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-8bb6-55e6-ccc6-6a56" name="Sicarian (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Adeptus Mechanicus (Homebrew).</description>
       <comment>Hardened Veterans - Perhaps with hardened fights as an add-on</comment>
       <infoLinks>
         <infoLink id="3e0-abcc-0e98-5c33-2af6" name="Infiltrators" hidden="false" targetId="b4ea-750c-d9a4-e398" type="rule" />
@@ -680,6 +685,7 @@ Close Combat Weapon = 1x3x1 = 3</comment>
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-679a-3179-fe2e-e085" name="Onager Dunecrawler (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Adeptus Mechanicus (Homebrew).</description>
       <comment>Leman Russ walker (use VDR)
 
 Walker - Normal
@@ -1142,6 +1148,7 @@ Armour 12-10-10 = Total = 42</comment>
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-4dd5-f2de-af98-9cd2" name="Kataphron Platoon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Adeptus Mechanicus (Homebrew).</description>
       <entryLinks>
         <entryLink id="3e0-d0d4-5d3e-4445-e326" name="Kataphron Squad (3rd Edition)" hidden="false" collective="false" import="true" targetId="3e0-5bba-16f9-727e-483f" type="selectionEntry">
           <constraints>

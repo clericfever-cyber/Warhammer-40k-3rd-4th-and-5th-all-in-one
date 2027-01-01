@@ -1065,6 +1065,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Tech-priest Dominus (5th Edition)" id="5e0-04fc-4293-c190-9a35" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Mechanicus (Homebrew).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -1597,6 +1598,7 @@ Battle Protocols: Conqueror Protocol, Aegis Protocol, Protector Protocol</charac
       </profiles>
     </selectionEntry>
     <selectionEntry name="Skorpius Disintegrator (5th Edition)" id="5e0-310a-18f6-331c-acb3" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Mechanicus (Homebrew).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="165" />
       </costs>
@@ -3048,6 +3050,7 @@ Cover save bonuses from the Shrouded and Stealth special rules are cumulative (t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Skitarii Marshal (5th Edition)" id="5e0-bc21-0ea2-6f5d-0082" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Mechanicus (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="5e0-f41b-ce45-33b5-dce4" hidden="false" primary="true" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -3081,6 +3084,7 @@ Cover save bonuses from the Shrouded and Stealth special rules are cumulative (t
       </profiles>
     </selectionEntry>
     <selectionEntry name="Pteraxii Skystalkers (5th Edition)" id="5e0-1633-5b28-501a-bcba" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Mechanicus (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="5e0-e853-4497-b939-935e" hidden="false" primary="true" targetId="comb-5e-74fe-37c3-fbbf-849e" />
       </categoryLinks>

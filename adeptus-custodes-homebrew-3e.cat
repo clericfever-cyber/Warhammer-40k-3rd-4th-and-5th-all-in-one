@@ -2,6 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-adeptus-custodes-homebrew-3e" name="Adeptus Custodes Homebrew (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Custodian Wardens (3rd Edition)" id="3e0-a5cf-19cc-91df-6949" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-ae96-a8fa-5c13-5cd0" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Custodian" id="3e0-972b-95d4-8a09-4dea" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
@@ -123,6 +124,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Vertus Preators (3rd Edition)" id="3e0-c65c-9a29-df30-58e7" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-a8a4-3303-6a7a-799f" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Custodian" id="3e0-c6bd-d88f-a8dc-fe5a" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
@@ -188,6 +190,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Custodian Guard Squad (3rd Edition)" id="3e0-2ab1-11d2-809c-4c35" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-7c8e-c7d1-c1ed-a6f0" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Custodian" id="3e0-c5db-2ad8-b140-1fc8" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
@@ -307,6 +310,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Allarus Custodians (3rd Edition)" id="3e0-67b7-f37e-9d14-387d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-1841-d9c6-69ec-4e05" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Custodian" id="3e0-14d2-e71a-19f0-3802" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
@@ -429,6 +433,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Raider (3rd Edition)" id="3e0-e029-5e3a-a561-9179" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-d9fd-b209-9579-7db2" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -477,6 +482,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Captain-General (3rd Edition)" id="3e0-a34c-1965-dd0d-3106" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-e88f-92a3-bd94-5077" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Custodian" id="3e0-3aad-ee4c-d421-7b99" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
@@ -503,6 +509,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Witchseeker Squad (3rd Edition)" id="3e0-66d7-13f3-4f88-8723" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-a002-0242-2b3d-8441" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
         <categoryLink name="Sister of Silence" id="3e0-e149-397b-76bb-a5ef" hidden="false" primary="false" targetId="3e0-602e-26bc-ee3c-0200" />
@@ -562,6 +569,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Prosecutor Squad (3rd Edition)" id="3e0-ce2d-755a-7298-5f72" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-cc60-4930-c8d3-9898" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Sister of Silence" id="3e0-dbdd-b5bd-b7ae-a92e" hidden="false" primary="false" targetId="3e0-602e-26bc-ee3c-0200" />
@@ -613,6 +621,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Vigilator Squad (3rd Edition)" id="3e0-e1cc-b084-f6ca-ce94" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-52a8-fb0e-257c-4d28" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Sister of Silence" id="3e0-943e-add1-8574-adcd" hidden="false" primary="false" targetId="3e0-602e-26bc-ee3c-0200" />
@@ -664,6 +673,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Contemptor Dreadnought (3rd Edition)" id="3e0-6f17-80a1-3077-aa2e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <comment>Based on vehicle design rules and 7th edition stats
 
 Walker-Normal
@@ -762,6 +772,7 @@ Special Force Field = 35</comment>
       </rules>
     </selectionEntry>
     <selectionEntry name="Knight-Centura (3rd Edition)" id="3e0-bba1-77ef-f423-1703" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-6c6f-d119-8092-f506" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Sister of Silence" id="3e0-bee9-bc44-923e-a94f" hidden="false" primary="false" targetId="3e0-602e-26bc-ee3c-0200" />
@@ -820,6 +831,7 @@ Special Force Field = 35</comment>
       </rules>
     </selectionEntry>
     <selectionEntry name="Shield-Captain (3rd Edition)" id="3e0-92c1-92d5-c2eb-bb4d" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Adeptus Custodes (Homebrew).</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-9da7-64f9-3b6a-b5af" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Custodian" id="3e0-bbbb-fdbd-cff2-e92b" hidden="false" primary="false" targetId="3e0-33a1-ef6a-2eee-4f0d" />
