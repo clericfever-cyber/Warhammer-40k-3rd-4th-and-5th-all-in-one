@@ -941,6 +941,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </costs>
     </selectionEntry>
     <selectionEntry name="Command Platoon (3rd Edition)" id="3eL1-f6c9-305b-8827-2cb6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 38.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2772,6 +2773,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sanctioned Psykers (3rd Edition)" id="3eL1-4934-7059-dbb3-0b7a" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 40.</description>
       <categoryLinks>
         <categoryLink name="Psyker" id="3eL1-38d8-636a-90c7-ef2d" hidden="false" primary="false" targetId="3cb1-645b-8bbb-3d49" />
         <categoryLink name="Infantry" id="3eL1-7469-de95-15aa-39c7" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -2824,6 +2826,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Commissars (3rd Edition)" id="3eL1-f4c2-1a41-63e6-f5db" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 41.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3eL1-f53c-b142-f8b8-d4b2" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
       </categoryLinks>
@@ -2850,6 +2853,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Priests (3rd Edition)" id="3eL1-b19d-8b01-61c4-141b" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 41.</description>
       <constraints>
         <constraint id="3eL1-19e6-fb33-4b84-6249" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -2889,6 +2893,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Hardened Veterans (3rd Edition)" id="3eL1-8031-faaf-ab87-704e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 42.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3592,6 +3597,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ogryns (3rd Edition)" id="3eL1-a276-947d-3a1f-67da" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 42.</description>
       <constraints>
         <constraint id="3eL1-c2a4-7684-9ae7-7663" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -3692,6 +3698,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Storm Troopers (3rd Edition)" id="3eL1-df6f-6678-6589-6d19" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 43.</description>
       <constraints>
         <constraint id="3eL1-6d58-a0ae-efad-fb25" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -3922,6 +3929,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ratling Squad (3rd Edition)" id="3eL1-64b7-42bd-2a85-aa5e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 43.</description>
       <constraints>
         <constraint id="3eL1-b71a-3c6b-5795-0722" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -3967,6 +3975,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Techpriest Enginseers (3rd Edition)" id="3eL1-f501-a657-8fb9-c662" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 43.</description>
       <constraints>
         <constraint id="3eL1-18de-466b-2ec2-7da4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -4018,6 +4027,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Infantry Platoon (3rd Edition)" id="3eL1-115c-6cdf-7c28-1c16" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 44.</description>
       <constraints>
         <constraint id="3eL1-d198-ca63-3d8f-66cd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
       </constraints>
@@ -4809,6 +4819,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Conscript Infantry Platoon (3rd Edition)" id="3eL1-143b-6537-b9e9-0348" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 45.</description>
       <constraints>
         <constraint id="3eL1-8836-49d7-fe92-386d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="0" />
         <constraint id="3eL1-3abc-8289-565b-847a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
@@ -4851,6 +4862,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Armoured Fist Squad (3rd Edition)" id="3eL1-ec9a-e3d2-21e5-b14d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 45.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -5540,6 +5552,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hellhound (3rd Edition)" id="3eL1-6dc2-58fe-28b2-a0f3" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 46.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -5553,6 +5566,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Rough Rider Squadron (3rd Edition)" id="3eL1-8cfc-c8e9-3332-4100" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 46.</description>
       <constraints>
         <constraint id="3eL1-17b6-b576-8bb5-3ea7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -5991,6 +6005,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sentinel Squadron (3rd Edition)" id="3eL1-9cf6-483f-4c58-b590" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 47.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -6004,6 +6019,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Heavy Weapons Platoon (3rd Edition)" id="3eL1-5747-8a51-e0e9-f5c4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 48.</description>
       <constraints>
         <constraint id="3eL1-3032-fb20-fe08-2d76" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -6049,6 +6065,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ Battle Tank (3rd Edition)" id="3eL1-28bb-1d07-4c9e-99fd" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 49.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -6128,6 +6145,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ Demolisher (3rd Edition)" id="3eL1-b8b7-d252-86bc-3699" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 49.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -6210,6 +6228,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Basilisk (3rd Edition)" id="3eL1-bd69-5faa-e4ed-c076" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 49.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -6239,6 +6258,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Lord Castellan Ursarkar E. Creed (3rd Edition)" id="3eL1-7378-a24b-e655-ba2b" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 50.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3eL1-6b3d-3bc0-368a-92b6" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
       </categoryLinks>
@@ -6312,6 +6332,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Commissar Yarrick (3rd Edition)" id="3eL1-ff1f-4122-1b75-541e" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 52.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3eL1-8ba2-8689-2731-5b77" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
         <categoryLink name="HQ" id="3eL1-de6a-36c7-282b-550e" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -6343,6 +6364,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Colonel-Commissar Ibram Gaunt (3rd Edition)" id="3eL1-fa26-0ec2-d7c8-1cde" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 53.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3eL1-5718-dc62-ccc6-c238" hidden="false" primary="false" targetId="3eL1-3670-6ad0-8988-c35b" />
         <categoryLink name="HQ" id="3eL1-440b-f49e-905b-d731" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -6371,6 +6393,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Colonel Schaffer's Last Chancers (3rd Edition)" id="3eL1-716e-a8f1-ad1c-56d1" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 54.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-0a61-c8a7-ebb8-d6f8" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Infantry" id="3eL1-82ac-90a4-3486-39c9" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -9409,6 +9432,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grenadiers (3rd Edition)" id="3eL1-54c0-9145-28d2-3ebf" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <constraints>
         <constraint id="3eL1-c803-5a4f-f423-2b78" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="3" />
       </constraints>
@@ -10290,6 +10314,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ Conqueror (IA) (3rd Edition)" id="3eL1-ba67-d2c8-7807-1429" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -10376,6 +10401,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Thunderer Siege Tank (IA) (3rd Edition)" id="3eL1-678b-1f22-52be-a405" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -10400,6 +10426,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Destroyer Tank Hunter (IA) (3rd Edition)" id="3eL1-9861-283f-0380-3030" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -10437,6 +10464,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Leman Russ Vanquisher (IA) (3rd Edition)" id="3eL1-2a2e-11fa-8765-46dd" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -10543,6 +10571,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ Executioner (IA) (3rd Edition)" id="3eL1-7751-0fcb-7fa3-a937" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="165" />
       </costs>
@@ -10629,6 +10658,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Baneblade (IA) (3rd Edition)" id="3eL1-0e4b-7bca-acca-8824" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="634" />
       </costs>
@@ -10718,6 +10748,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Salamander Command Vehicle (IA) (3rd Edition)" id="3eL1-a780-e004-8d28-030f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -10745,6 +10776,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Salamander Scout Vehicle (IA) (3rd Edition)" id="3eL1-ffa7-484a-4aa7-1d4d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -10790,6 +10822,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Sentinel Powerlifter Squadron (IA) (3rd Edition)" id="3eL1-4999-2b7c-a426-e5f0" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -10810,6 +10843,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Trojan Towing Vehicle (IA) (3rd Edition)" id="3eL1-0c34-69e3-aabf-b53c" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
@@ -10835,6 +10869,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Turret Emplacement (IA) (3rd Edition)" id="3eL1-6e17-cba2-a269-bf1d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -10987,6 +11022,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Earthshaker Platform (IA) (3rd Edition)" id="3eL1-a1aa-d6f4-064a-3514" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -11028,6 +11064,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Hydra (IA) (3rd Edition)" id="3eL1-580e-5f01-017e-c7fa" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -11054,6 +11091,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Hydra Flak Platform (IA) (3rd Edition)" id="3eL1-e816-76c5-4936-731d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -11094,6 +11132,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Manticore (IA) (3rd Edition)" id="3eL1-c95b-c897-719c-ee10" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -11115,6 +11154,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Manticore Platform (IA) (3rd Edition)" id="3eL1-32f9-d99a-4605-a0c0" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="110" />
       </costs>
@@ -11153,6 +11193,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Medusa (IA) (3rd Edition)" id="3eL1-49c0-66fa-4bf0-af05" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -11179,6 +11220,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Lightning (IA) (3rd Edition)" id="3eL1-97f5-b08e-fd2e-8440" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -11514,6 +11556,7 @@ Sentry Mode: The gun will fire at the nearest enemy target within 12" that it ca
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Atlas Recovery Vehicle (IA) (3rd Edition)" id="3eL1-a368-8d72-199b-23aa" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="85" />
       </costs>
@@ -11538,6 +11581,7 @@ Sentry Mode: The gun will fire at the nearest enemy target within 12" that it ca
       </rules>
     </selectionEntry>
     <selectionEntry name="Cyclops (IA) (3rd Edition)" id="3eL1-11d2-9ada-a903-a290" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
@@ -11747,6 +11791,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </profiles>
     </selectionEntry>
     <selectionEntry name="Leman Russ Exterminator (IA) (3rd Edition)" id="3eL1-4023-f9e5-10b2-b681" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
@@ -11899,6 +11944,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Captain Obadiah Schfeer (IA) (3rd Edition)" id="3eL1-0f62-9403-92b7-0e71" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="234" />
       </costs>
@@ -11933,6 +11979,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Colonel 'Snake' Stranski (IA) (3rd Edition)" id="3eL1-093f-18d8-3420-4501" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="263" />
       </costs>
@@ -12065,6 +12112,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="General Grizmund (IA) (3rd Edition)" id="3eL1-24fe-bc4d-29e9-ae6e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="194" />
       </costs>
@@ -12094,6 +12142,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Thunderbolt (IA) (3rd Edition)" id="3eL1-4916-2143-0b47-d951" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="180" />
       </costs>
@@ -12242,6 +12291,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Vulture (IA) (3rd Edition)" id="3eL1-7525-0f6e-647b-f492" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -12409,6 +12459,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Griffon (IA) (3rd Edition)" id="3eL1-0aa4-275b-24ff-710b" collective="false" hidden="false" import="true" page="233" publicationId="444a-9c67-bea1-590a" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -12574,6 +12625,7 @@ Transport = 10</comment>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Wyvern (Homebrew) (3rd Edition)" id="3eL1-8656-cf49-e54a-f329" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <comment>Armor:12-10-10=10+10+10=30
 Fully Armoured Upcharge for &lt; 43 armour = 20
 Normal Speed = 10
@@ -12612,6 +12664,7 @@ Stormshard Mortar(4x mortars) = 100</comment>
       </profiles>
     </selectionEntry>
     <selectionEntry name="Deathstrike (Homebrew) (3rd Edition)" id="3eL1-ed4a-1c1c-add9-add6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <comment>Armor:12-10-10=10+10+10=30
 Fully Armoured Upcharge for &lt; 43 armour = 20
 Normal Speed = 10
@@ -12665,6 +12718,7 @@ On a roll of 6 or more, the Deathstrike Missile can be fired. A natural roll of 
       </rules>
     </selectionEntry>
     <selectionEntry name="Rogal Dorn Battle Tank (Homebrew) (3rd Edition)" id="3eL1-6c7f-0481-5c89-073c" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <comment>Rogal Dorm Battle Tank
 - Normal Tank
 - 14-14-13 (30+80+40 = 150pts)
