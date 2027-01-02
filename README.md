@@ -52,10 +52,21 @@ Skwadron and Skyhammer Orbital Strike Element variants that share a page with
 another formation), with verbatim special rules and corrected points.
 Every unit and character profile ends with a Source line at the bottom:
 Apocalypse / White Dwarf entries cite the printed page (e.g. "Source:
-Apocalypse Reload (4th Edition), p. 9."), and codex units cite their source
-book (e.g. "Source: Space Marines (4E)."). Page numbers for codex units are
-not yet included because those printed codexes are not held as scans; the
-book title is always given, and pages can be added once the books are sourced.
+Apocalypse Reload (4th Edition), p. 9."), and 3rd-edition units cite their
+source book plus its printed page where the book is held as a scan (e.g.
+"Source: Space Marines (1999), p. 10."). Pages were read from net-clan scans
+of the 3e codexes and supplements (contents, datasheet headers and page
+folios) — never invented. Books currently page-mapped: Space Marines 1999,
+Blood Angels 1998, Dark Angels 1999, Space Wolves 2000, Chaos Space Marines
+1999 & 2002, Eldar 2000, Dark Eldar 2001, Orks 1999, Tau 2001, Imperial Guard
+1999 & 2003, Tyranids 2001, Necrons 2002, Daemon Hunters 2003, Witch Hunters
+2003, plus Deathworld Veterans/Catachans, Craftworld Eldar, Harlequins BETA,
+Index Astartes III (Iron Hands) and Armageddon 2000 (Black Templars,
+Salamanders, Speed Freeks). Units whose profiles come from books not held as
+scans (4e/5e codexes, Imperial Armour, Chapter Approved / Eye of Terror /
+White Dwarf / Citadel Journal articles, homebrew additions) cite the book
+title only. Entries borrowed across catalogues (e.g. Catachan's Imperial
+Guard vehicles) cite the book that owns the profile.
 White Dwarf 351 (March 2009) datasheets are included in the same lists,
 source-labeled `(4th Edition - White Dwarf 351)`: Shadowsword and Stormlord
 (Imperial Guard), Kustom Stompa, Stompa Mob and Goff Rok'n'Rolla (Orks).
@@ -63,6 +74,18 @@ White Dwarf 352 (April 2009, Liber Apocalyptica: "Titan Killer!") adds two
 Imperial Guard entries, source-labeled `(4th Edition - White Dwarf 352)`:
 the Shadowsword Domination Force formation (200 + models) and The Iron Saint
 (850 pts), the unique Shadowsword of Major Pious Korren.
+
+Datasheets held in the game system's shared pool are source-labeled there:
+Cypher and Fallen Angels are the White Dwarf 281 (UK, May 2003) "Heroes &
+Villains of the 41st Millennium" datasheets (p. 107, verified against the
+magazine scan); the Deathwatch Kill Team cites Chapter Approved 2001; the
+generic 5e Space Marine vehicles (Rhino, Razorback, Predator, Land Raiders,
+Dreadnoughts, Land Speeders, bikes, Repulsor, Gladiator…) cite their owning
+5e codex. A companion package, **White Dwarf Collected** (separate zip),
+gathers every White Dwarf-origin army list — the Index Astartes chapter
+articles (WD248/249/257/259/262/281/283), the WD-insert codexes (Assassins
+WD235, Catachans WD243), the WD281 Fallen, and the WD351/352 Apocalypse
+datasheets — split by faction/formation and edition.
 
 ## Files
 
@@ -76,6 +99,8 @@ the Shadowsword Domination Force formation (200 + models) and The Iron Saint
 | `generator/apoc_reload_data.py` | Verbatim Apocalypse Reload transcription (54 formations, printed page per entry) |
 | `generator/combine_validate.py` | ID/link/condition validator |
 | `generator/combine_audit.py` | Label/force/character audit |
+| `generator/source_pages_3e.py` | Printed-page map per 3e source book (read from scans) |
+| `generator/source_audit.py` | Checks every top-level unit carries a Source line / page |
 
 ## Sources
 
@@ -83,6 +108,8 @@ the Shadowsword Domination Force formation (200 + models) and The Iron Saint
 - 4th Edition: `TrappedInAmber/…4th-Edition…` (Kothra-based), incl. 3E-codex-content files hosted there (labeled 3rd Edition).
 - 5th Edition: `AnonymousCheese/WH40K5E` (the full 23-catalogue 5E set used by NewRecruit); user `5e compressed` pack and `Matt-Tansley/wh40k-5th-edition` as fallbacks.
 - Reference PDFs: the user's 3E/4E/3E-addition/5E MediaFire packs (scanned codices, used for verification).
+- 3e page reference scans: net-clan.com `/PDFS/Warhammer40K3E/` (3e codexes plus Armageddon 2000, Craftworld Eldar, Harlequins BETA, Index Astartes, Catachans/Deathworld Veterans), used to read printed pages for the Source lines.
+- White Dwarf UK scans (issues 248, 249, 257, 259, 262, 281, 283): files.spawningpool.net White Dwarf archive; issue/article/page cross-checks via Lexicanum's Index Astartes article list and White Dwarf issue pages, and Bell of Lost Souls retrospectives.
 
 ## How it works
 
