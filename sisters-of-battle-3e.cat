@@ -2,7 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-sisters-of-battle-3e" name="Sisters Of Battle (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Ordo Hereticus Inquisitor Lord (3rd Edition - Witch Hunters)" id="3e0-27ee-b0a2-0c2a-b518" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Witch Hunters (2003).</description>
+      <description>Source: Witch Hunters (2003), p. 25.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-f198-488a-225e-7c55" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-01ad-66e9-66c2-4749" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -3032,7 +3032,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Celestian Squad (3rd Edition - Witch Hunters)" id="3e0-ed56-564f-d8bd-b514" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Witch Hunters (2003).</description>
+      <description>Source: Witch Hunters (2003), p. 29.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-7671-e529-e74d-58af" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Adepta Sororitas" id="3e0-dc92-fef7-ba34-001b" hidden="false" primary="false" targetId="3e0-bd50-bb90-bb09-3002" />
@@ -3307,7 +3307,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Canoness (3rd Edition - Witch Hunters)" id="3e0-f9ca-5d42-058f-b429" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Witch Hunters (2003).</description>
+      <description>Source: Witch Hunters (2003), p. 26.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-96a5-9588-0620-1a63" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-2c7a-58c1-4e6f-4bd1" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -3334,7 +3334,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Palatine (3rd Edition - Witch Hunters)" id="3e0-c538-fd25-61e6-ca37" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Witch Hunters (2003).</description>
+      <description>Source: Witch Hunters (2003), p. 26.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-8acf-d388-9c55-dba5" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-d0a5-c59a-d047-b274" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -3361,7 +3361,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Ordo Hereticus Inquisitor (3rd Edition - Witch Hunters)" id="3e0-341c-1d2c-25d8-af97" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Witch Hunters (2003).</description>
+      <description>Source: Witch Hunters (2003), p. 27.</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-8edd-3e76-a043-dd3d" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Elites" id="3e0-88fb-f981-1bec-2bea" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
@@ -3546,7 +3546,7 @@ In close combat, roll a D6 at the beginning of each Assault phase to determine t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Officio Assassinorum Operative (3rd Edition - Witch Hunters)" id="3e0-bb35-7be3-e49a-948b" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Witch Hunters (2003).</description>
+      <description>Source: Witch Hunters (2003), p. 30.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-31b3-0ae0-c4df-9e3f" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Independent Character" id="3e0-d6ef-bd3d-1080-654b" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -9888,6 +9888,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-2f85-d305-3fca-4cf7" name="Sentinel Squadron (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 18.</description>
       <entryLinks>
         <entryLink id="3eL3-2fae-45a8-89f2-765f" name="Sentinel (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL3-efb5-65a4-27b8-233d" type="selectionEntry" collapsible="true">
           <constraints>
@@ -9901,6 +9902,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-2ef0-9292-7021-90d0" name="Commissar (3rd Edition)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Imperial Guard (1999), p. 13.</description>
       <constraints>
         <constraint field="selections" scope="force" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL3-ad6b-78ca-6ca7-d43e" type="max" />
       </constraints>
@@ -9955,6 +9957,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-b34c-c7cd-66da-d9b1" name="Hardened Veterans (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 14.</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL3-67e8-6a5a-9695-ae97" type="max" />
       </constraints>
@@ -10340,6 +10343,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-e7cd-a8b8-db28-d34e" name="Storm Troopers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 15.</description>
       <modifiers>
         <modifier type="set" field="4deb-313d-6685-f48b" value="103">
           <conditions>
@@ -10526,6 +10530,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-beba-f3ec-f257-0211" name="Ogryns (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 15.</description>
       <rules>
         <rule id="3eL3-dbcb-ee0e-ee80-c9f0" name="Bulky" hidden="false">
           <description>Ogryns take up two spaces each in a transport vehicle.</description>
@@ -10575,6 +10580,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-050f-b22e-925e-a7f2" name="Ratling Snipers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 16.</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL3-d16b-be22-f27c-9eef" type="max" />
       </constraints>
@@ -10965,6 +10971,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-738a-eeff-6daa-38eb" name="Infantry Platoon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 16.</description>
       <entryLinks>
         <entryLink id="3eL3-8a5e-38bc-f22e-7a8c" name="Command Section (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL3-a945-246a-3c59-c1cc" type="selectionEntry" collapsible="true">
           <modifiers>
@@ -11008,6 +11015,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-584a-7ef5-fc9e-34b4" name="Infantry Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <selectionEntries>
         <selectionEntry id="3eL3-b18f-c999-7eb5-5e09" name="Comm-Link" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -11295,6 +11303,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-f2ac-82ed-d154-87aa" name="Armoured Fist Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 17.</description>
       <selectionEntries>
         <selectionEntry id="3eL3-db59-e437-eb39-cce8" name="Comm-Link" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -11570,6 +11579,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-e7ef-e433-9126-7068" name="Hellhound (3rd Edition)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Imperial Guard (1999), p. 18.</description>
       <rules>
         <rule id="3eL3-df77-fcbc-aa21-5142" name="Move 'n Shoot" hidden="false">
           <description>A Hellhound that moves over 6" can shoot in the shooting phase but only with its Inferno Cannon. If it moves over 6" it must fire the caccnon via a side or rear facing.</description>
@@ -11591,6 +11601,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-2418-a403-e4cb-b865" name="Rough Rider Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 19.</description>
       <rules>
         <rule id="3eL3-9e88-47d6-7c42-1561" name="Trot" hidden="false">
           <description>Rough Rider units may choose to trot during the movement phase. If they do they may move up to 9" in the movement phase. But they may only charge 9" in that turns assault phase and may only shoot pistols and may not enter or cross difficult terrain.</description>
@@ -11836,6 +11847,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-0d18-655f-f1b9-f451" name="Leman Russ Battle Tank (3rd Edition)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Imperial Guard (1999), p. 19.</description>
       <infoLinks>
         <infoLink id="3eL3-f4dd-8fd3-0311-f7df" name="Battle Cannon" hidden="false" targetId="3a2e-94e4-b9a3-bb11" type="profile" />
         <infoLink id="3eL3-bac1-0487-7e5f-e997" name="Leman Russ Battle Tank" hidden="false" targetId="3eL3-9e86-ec2d-9ff5-f5a4" type="profile">
@@ -11915,6 +11927,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-a018-1f62-6d23-1e9b" name="Leman Russ Vanquisher (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 20.</description>
       <infoLinks>
         <infoLink id="3eL3-50d2-45bc-bebf-c272" name="Leman Russ Vanquisher" hidden="false" targetId="3eL3-919f-bf50-b35d-742e" type="profile">
           <modifiers>
@@ -12014,6 +12027,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-8968-eb43-b88e-440c" name="Leman Russ Exterminator (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 20.</description>
       <infoLinks>
         <infoLink id="3eL3-f0f2-30c6-2339-86ca" name="Leman Russ Exterminator" hidden="false" targetId="3eL3-bf20-9b0c-85a7-5632" type="profile">
           <modifiers>
@@ -12089,6 +12103,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-6948-cae5-d6bf-ed92" name="Leman Russ Demolisher (3rd Edition)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Imperial Guard (1999), p. 21.</description>
       <infoLinks>
         <infoLink id="3eL3-ab01-d577-e631-1688" name="Demolisher" hidden="false" targetId="720f-5c52-b5ff-ee75" type="profile" />
         <infoLink id="3eL3-28cf-f238-8111-8c18" name="Leman Russ Demolisher" hidden="false" targetId="3eL3-4aa6-6f73-e44c-e81c" type="profile" />
@@ -12166,6 +12181,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-e602-a0f0-1ad8-92b9" name="Basilisk (3rd Edition)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Imperial Guard (1999), p. 21.</description>
       <infoLinks>
         <infoLink id="3eL3-c242-b3f6-1f18-9042" name="Basilisk" hidden="false" targetId="3eL3-cfdd-8cbf-41f2-ab97" type="profile" />
         <infoLink id="3eL3-b7cb-262b-28aa-1e8f" name="Earthshaker" hidden="false" targetId="0d02-965c-b2d8-eab5" type="profile" />
@@ -12195,6 +12211,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-349f-c266-b9c8-7678" name="Griffon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 21.</description>
       <infoLinks>
         <infoLink id="3eL3-dad1-9890-9b26-331e" name="Griffon" hidden="false" targetId="3eL3-1b3f-5c1c-065a-6248" type="profile" />
         <infoLink id="3eL3-22ea-1505-ee92-bfde" name="Griffon Mortar" hidden="false" targetId="ebcc-b45a-6232-fc77" type="profile" />
@@ -12224,6 +12241,7 @@ Number of Models
       </entryLinks>
     </selectionEntry>
     <selectionEntry id="3eL3-7fe1-28b7-b695-d844" name="Lord Commander Solar Macharius (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 22.</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL3-3c92-9336-0a7c-1f9c" type="max" />
       </constraints>
@@ -12270,6 +12288,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-8134-4533-9bac-ec46" name="Commissar Yarrick (3rd Edition)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Imperial Guard (1999), p. 24.</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL3-7a7c-9172-d332-ba2b" type="max" />
       </constraints>
@@ -12315,6 +12334,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-c596-2da2-eaae-4936" name="Nork Deddog (3rd Edition)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Imperial Guard (1999), p. 25.</description>
       <rules>
         <rule id="3eL3-fcfc-fdcd-e8f3-cd4d" name="Very Loyal" hidden="false">
           <description>So long as the commander is alive, Nork must remain within 2" of him if at all possible.</description>
@@ -12334,6 +12354,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-a5dd-e7c1-f7d2-0ade" name="Colonel Schaeffer's Last Chancers (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999), p. 26.</description>
       <infoLinks>
         <infoLink id="3eL3-c5f9-034f-e652-10c0" name="Steadfast" hidden="false" targetId="ea73-5c36-49dc-dbff" type="rule" />
         <infoLink id="3eL3-b17c-2403-b1a3-925c" name="Hardened Fighters" hidden="false" targetId="17a4-53d8-039c-8f3d" type="rule" />
@@ -12520,6 +12541,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-b618-6741-3be4-995d" name="Leman Russ Conqueror (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <infoLinks>
         <infoLink id="3eL3-fb1a-8c77-c330-615c" name="Leman Russ Conqueror" hidden="false" targetId="3eL3-0ec0-ee8a-5b37-b647" type="profile">
           <modifiers>
@@ -12599,6 +12621,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-b9ed-d6c6-4fe7-14d8" name="Thunderer Siege Tank (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <infoLinks>
         <infoLink id="3eL3-b666-575d-3cb6-5468" name="Thunderer Siege Tank" hidden="false" targetId="3eL3-19b6-08aa-b121-4980" type="profile" />
         <infoLink id="3eL3-515c-eef8-9d21-1be1" name="Demolisher" hidden="false" targetId="720f-5c52-b5ff-ee75" type="profile" />
@@ -12611,6 +12634,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-4ce5-a21f-645a-ebfa" name="Destroyer Tank Hunter (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <infoLinks>
         <infoLink id="3eL3-de7d-249e-be8d-c7d1" name="Destroyer Tank Hunter" hidden="false" targetId="3eL3-b49b-2cfb-64d6-4c3f" type="profile">
           <modifiers>
@@ -12641,6 +12665,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-02b6-bdb8-6935-2cc9" name="Leman Russ Executioner (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <infoLinks>
         <infoLink id="3eL3-cb02-a1c7-c37c-bb81" name="Leman Russ Executioner" hidden="false" targetId="3eL3-da24-2917-438f-7666" type="profile" />
         <infoLink id="3eL3-c251-b3a6-09fd-d37f" name="Plasma Destroyer" hidden="false" targetId="2d7d-d376-d4c2-3f8c" type="profile" />
@@ -12702,6 +12727,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-bb16-f01c-0c2c-4ac3" name="Baneblade (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <rules>
         <rule id="3eL3-d994-18c1-4552-54ca" name="Difficult Terrain" hidden="false">
           <description>The Stormsword can ignore low walls, hedges, bushes and rubble. Going through other difficult terrain they test as normal, but if they roll a 1 they lose D3" of movement, just as if they had suffered an Engines Damaged result, instead of being immobilised.</description>
@@ -12777,6 +12803,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-2aa4-9ffa-1f3a-f926" name="Salamander Command Vehicle (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <rules>
         <rule id="3eL3-5b59-4401-c040-df2f" name="Surveyor" hidden="false">
           <description>If enemy infiltrators set up with 4D6" of a model with a surveyor then the model is allowed to take a 'free' shot at them. If the model is part of a unit, the whole unit may shoot. These shots are taken before the battle begins and may cause the infiltrators to fall back.</description>
@@ -12799,6 +12826,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-c201-5a36-7de4-c131" name="Salamander Scout Vehicle (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <rules>
         <rule id="3eL3-fff2-b674-5031-6d6b" name="Souped-Up Engines" hidden="false">
           <description>A Salamander Scout Vehicle's souped-up engines make it a fast vehicle.</description>
@@ -12837,6 +12865,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-6f09-fa36-300f-5cda" name="Turret Emplacement (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <infoLinks>
         <infoLink id="3eL3-07c3-a485-8443-1ab3" name="Turret Emplacement" hidden="false" targetId="3eL3-f903-c42c-2e2a-8eb5" type="profile" />
         <infoLink id="3eL3-24f4-7f20-f0b6-ee70" name="Immobile" hidden="false" targetId="3eL3-468c-bd45-5505-589a" type="rule" />
@@ -12974,6 +13003,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-5829-a79d-bb5a-4cfe" name="Earthshaker Platform (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <rules>
         <rule id="3eL3-998e-e776-4170-a8cb" name="Indirect Fire" hidden="false">
           <description>May fire the earthshaker in Indirect File mode instead of direct fire. A weapon that does so changes its range to G36"-240".</description>
@@ -13023,6 +13053,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-484c-4ba0-9c6f-7a4e" name="Hydra (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <infoLinks>
         <infoLink id="3eL3-4b61-ba27-01d7-61da" name="Anti-Air" hidden="false" targetId="3eL3-3113-8762-7d4c-7334" type="rule" />
         <infoLink id="3eL3-4bcb-e23b-b277-18da" name="Long Barrelled Autocannon" hidden="false" targetId="48dc-47d4-5d34-3078" type="profile">
@@ -13042,6 +13073,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-6966-2e74-b1c9-64f8" name="Hydra Flak Platform (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <infoLinks>
         <infoLink id="3eL3-34f3-b7ed-77ae-d5bf" name="Immobile" hidden="false" targetId="3eL3-468c-bd45-5505-589a" type="rule" />
         <infoLink id="3eL3-5ba0-3991-af38-cb81" name="Weapon Platform" hidden="false" targetId="3eL3-96fe-e706-c834-c073" type="profile" />
@@ -13075,6 +13107,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-d11b-8c2f-9933-87d3" name="Manticore (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <infoLinks>
         <infoLink id="3eL3-421f-284c-1f2d-86ad" name="Manticore Missile" hidden="false" targetId="5750-93a3-6a3c-49b9" type="profile">
           <modifiers>
@@ -13089,6 +13122,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-a11c-2ef6-cc7c-87af" name="Manticore Platform (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <infoLinks>
         <infoLink id="3eL3-5106-9601-8354-5748" name="Weapon Platform" hidden="false" targetId="3eL3-96fe-e706-c834-c073" type="profile" />
         <infoLink id="3eL3-f653-ded9-bfae-81b8" name="Manticore Missile" hidden="false" targetId="5750-93a3-6a3c-49b9" type="profile">
@@ -13120,6 +13154,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-ca5a-4094-bed9-52ad" name="Medusa (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <rules>
         <rule id="3eL3-b350-8f3f-0fb3-e992" name="Siege Shells" hidden="false">
           <description>May choose to fire siege shells instead of normal shells. Roll 2D6+5 when rolling for Armour penetration for the Medusa siege gun against bunkers.</description>
@@ -13139,6 +13174,7 @@ Number of Models
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-b1e2-3959-e4c1-0c93" name="Lightning (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <infoLinks>
         <infoLink id="3eL3-ff93-828f-7ac1-d3f6" name="Flyers" hidden="false" targetId="3f21-57bb-fb07-54c5" type="rule" />
         <infoLink id="3eL3-986e-8c56-f1a6-1a8f" name="Lightning" hidden="false" targetId="3eL3-e1c3-acdb-f69c-5e51" type="profile" />
@@ -13362,6 +13398,7 @@ Sentry Mode: The gun will fire at the nearest enemy target within 12" that it ca
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-8fde-3c52-65c4-5a56" name="Cyclops (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <rules>
         <rule id="3eL3-ebaa-3e61-2aee-38a7" name="Remote Controlled" hidden="false">
           <description>The Cyclops is controlled by a single guardsman, or by the crew of a transporting Chimera. It moves independently of its controller, but it must remain with 48" of the controller, otherwise it simple stops and cannot do anything until control is restored.
@@ -13441,6 +13478,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-e11a-b8f5-b754-644b" name="Captain Obadiah Schfeer (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <rules>
         <rule id="3eL3-5e28-244d-ab0a-ac19" name="My Boys Love It" hidden="false">
           <description>Obadiah's tank is converted to varry a loud speaker system. Over this, he broadcasts orders to the rest of the company and loud Varolian martial music to inspire the boys and frighten the enemy (Varolian martial music is very loud, long, and to the untrained ear, quite painful). When Obadiah's tank forces a Tank Shock test on an enemy unit, they must make the test at -1 to their Leadership.</description>
@@ -13470,6 +13508,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL3-54dd-59c3-08aa-19aa" name="Colonel 'Snake' Stranski (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Imperial Guard (1999).</description>
       <selectionEntries>
         <selectionEntry id="3eL3-b097-3e90-ba12-1c8e" name="Chimera (3rd Edition)" hidden="false" collective="false" import="true" type="model">
           <constraints>
@@ -14777,6 +14816,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </costs>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Rogal Dorn Battle Tank (Homebrew) (3rd Edition)" hidden="false" id="3eL3-9c71-ea05-fb97-b9fc">
+      <description>Source: Imperial Guard (1999).</description>
       <comment>Rogal Dorm Battle Tank
 - Normal Tank
 - 14-14-13 (30+80+40 = 150pts)
