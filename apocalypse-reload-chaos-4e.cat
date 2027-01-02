@@ -17,7 +17,18 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-11-rule" name="The Hounds of Huron" hidden="false">
-          <description text="FORMATION:&#10; - 1 Chaos Space Marine Lord on bike&#10; - 3+ Chaos Space Marine Biker Squadrons. Each squad must consist of at least five Chaos Space Marine Bikers.&#10;&#10;SPECIAL RULES:&#10;Strike Force: All units in the formation must be deployed within 6&quot; of the Chaos Biker Lord or, if coming on from reserve, they must enter the table within 6&quot; of the point entered by the Chaos Biker Lord.&#10;Sideswipe: The Hounds of Huron use their speed to outflank the enemy and strike at its most vulnerable point. The formation has the Flank March strategic asset.&#10;Lightning Strike: When the Hounds of Huron sight their prey, they gun their throttles and accelerate to reckless speeds, striking their foes with the force of a thunderbolt. Once per game the Chaos Biker Lord, and all other units in the formation with at least one model within 6&quot; of the Lord, may assault even if they have Turbo-boosted during that turn. Any Biker doing so must make a Dangerous Terrain test when assaulting.&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 56." />
+          <description>FORMATION:
+ - 1 Chaos Space Marine Lord on bike
+ - 3+ Chaos Space Marine Biker Squadrons. Each squad must consist of at least five Chaos Space Marine Bikers.
+
+SPECIAL RULES:
+Strike Force: All units in the formation must be deployed within 6" of the Chaos Biker Lord or, if coming on from reserve, they must enter the table within 6" of the point entered by the Chaos Biker Lord.
+Sideswipe: The Hounds of Huron use their speed to outflank the enemy and strike at its most vulnerable point. The formation has the Flank March strategic asset.
+Lightning Strike: When the Hounds of Huron sight their prey, they gun their throttles and accelerate to reckless speeds, striking their foes with the force of a thunderbolt. Once per game the Chaos Biker Lord, and all other units in the formation with at least one model within 6" of the Lord, may assault even if they have Turbo-boosted during that turn. Any Biker doing so must make a Dangerous Terrain test when assaulting.
+
+Points: 100 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 56.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -30,7 +41,17 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-12-rule" name="Cult of Destruction" hidden="false">
-          <description text="FORMATION:&#10; - 3+ Obliterator units each containing 3 Obliterators&#10;&#10;SPECIAL RULES:&#10;Strike Force: Each unit in the Cult of Destruction must be deployed within 6&quot; of another unit in the cult. If coming on from reserve, they must enter the table within 6&quot; of the point entered by another unit from the cult. If deep striking, they must arrive within 6&quot; of another unit from the Cult of Destruction.&#10;Engines of Destruction: So long as at least six models from the formation fire at the same target, you may resolve the shots as a single attack with the following profile: Las-destructer 48&quot;* S D AP1 Heavy 1; Hellflame Hellstorm S4 AP3** Assault 1; Warpblast 48&quot; S5*** AP5 Apocalyptic Blast, Heavy 1. *For every three additional Obliterators firing (after the first six), increase the range by 24&quot;. **For every three additional Obliterators firing (after the first six), decrease the AP by 1 (to a minimum of AP1). ***For every three additional Obliterators firing (after the first six), increase the Strength by 1 (to a maximum of 10).&#10;Orgy of Devastation: Obliterators are single-minded in their pursuit of destruction. If any unit in the cult wants to do anything in the Shooting phase other than shoot (such as running or simply not shooting), roll a D6 for the unit. If they roll a 4+ they may act as they wish. Otherwise they must fire their weapons at the nearest available target.&#10;&#10;Points: 150 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 59." />
+          <description>FORMATION:
+ - 3+ Obliterator units each containing 3 Obliterators
+
+SPECIAL RULES:
+Strike Force: Each unit in the Cult of Destruction must be deployed within 6" of another unit in the cult. If coming on from reserve, they must enter the table within 6" of the point entered by another unit from the cult. If deep striking, they must arrive within 6" of another unit from the Cult of Destruction.
+Engines of Destruction: So long as at least six models from the formation fire at the same target, you may resolve the shots as a single attack with the following profile: Las-destructer 48"* S D AP1 Heavy 1; Hellflame Hellstorm S4 AP3** Assault 1; Warpblast 48" S5*** AP5 Apocalyptic Blast, Heavy 1. *For every three additional Obliterators firing (after the first six), increase the range by 24". **For every three additional Obliterators firing (after the first six), decrease the AP by 1 (to a minimum of AP1). ***For every three additional Obliterators firing (after the first six), increase the Strength by 1 (to a maximum of 10).
+Orgy of Devastation: Obliterators are single-minded in their pursuit of destruction. If any unit in the cult wants to do anything in the Shooting phase other than shoot (such as running or simply not shooting), roll a D6 for the unit. If they roll a 4+ they may act as they wish. Otherwise they must fire their weapons at the nearest available target.
+
+Points: 150 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 59.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -43,7 +64,18 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-13-rule" name="The Great Promenade of Exquisite Excess" hidden="false">
-          <description text="FORMATION:&#10; - The Masque of Slaanesh&#10; - 3-6 units of Daemonettes of Slaanesh&#10; - Each unit must be led by a Herald of Slaanesh (on foot)&#10;&#10;SPECIAL RULES:&#10;Grand Entrance: All of the units in this formation count as a single unit when dividing your Daemon force into two groups during deployment for the purposes of Daemonic Assault. When the formation arrives, the Masque is deployed first, using the rules for deep strike. All of the Daemonettes units in the formation are then placed within 6&quot; of the Masque as per deep strike, but will not scatter!&#10;Arcane Dancers: In addition to his normal strategic assets, the player gains the following assets: Grand Pavane of Slaanesh (must be centred on the Masque); Strategic Redeployment (only affects units in this formation).&#10;&#10;Points: 150 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 64." />
+          <description>FORMATION:
+ - The Masque of Slaanesh
+ - 3-6 units of Daemonettes of Slaanesh
+ - Each unit must be led by a Herald of Slaanesh (on foot)
+
+SPECIAL RULES:
+Grand Entrance: All of the units in this formation count as a single unit when dividing your Daemon force into two groups during deployment for the purposes of Daemonic Assault. When the formation arrives, the Masque is deployed first, using the rules for deep strike. All of the Daemonettes units in the formation are then placed within 6" of the Masque as per deep strike, but will not scatter!
+Arcane Dancers: In addition to his normal strategic assets, the player gains the following assets: Grand Pavane of Slaanesh (must be centred on the Masque); Strategic Redeployment (only affects units in this formation).
+
+Points: 150 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 64.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -56,7 +88,17 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-14-rule" name="Karanak's Hunt" hidden="false">
-          <description text="FORMATION:&#10; - 1 Flesh Hound unit led by Karanak&#10; - 3-7 units of Flesh Hounds&#10;&#10;SPECIAL RULES:&#10;The Infernal Pack: All of the units in this formation count as a single unit when dividing your Daemon force into two groups during deployment for the purposes of Daemonic Assault. When the formation arrives, Karanak and his unit are deployed using the rules for deep strike, anywhere within 18&quot; of their prey. After Karanak's unit is deployed, all other units in the formation are placed within 6&quot; of Karanak as per deep strike, but will not scatter!&#10;The Prey: Before deployment, one opposing player (chosen by the Daemons' player) must list all of the independent characters in his army. The Daemons' player then publicly announces which one of these characters Karanak's Hunt is seeking. All models in Karanak's Hunt re-roll failed rolls to hit and to wound against the model chosen as their prey (and any unit he has joined).&#10;&#10;Points: 50 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 65." />
+          <description>FORMATION:
+ - 1 Flesh Hound unit led by Karanak
+ - 3-7 units of Flesh Hounds
+
+SPECIAL RULES:
+The Infernal Pack: All of the units in this formation count as a single unit when dividing your Daemon force into two groups during deployment for the purposes of Daemonic Assault. When the formation arrives, Karanak and his unit are deployed using the rules for deep strike, anywhere within 18" of their prey. After Karanak's unit is deployed, all other units in the formation are placed within 6" of Karanak as per deep strike, but will not scatter!
+The Prey: Before deployment, one opposing player (chosen by the Daemons' player) must list all of the independent characters in his army. The Daemons' player then publicly announces which one of these characters Karanak's Hunt is seeking. All models in Karanak's Hunt re-roll failed rolls to hit and to wound against the model chosen as their prey (and any unit he has joined).
+
+Points: 50 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 65.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -69,7 +111,19 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-46-rule" name="Khorne Tower of Skulls" hidden="false">
-          <description text="FORMATION:&#10; - 1 Tower of Skulls&#10;&#10;DATASHEET: Super-heavy tank; BS4; Armour 14/13/12; Structure 3.&#10;&#10;SPECIAL RULES:&#10;Weapons &amp; equipment: 1 hull-mounted Balemaw cannon (60&quot; S9 AP3 Ordnance 1, 10&quot; blast, Primary Weapon); 2 hull-mounted Skullreaper cannons (36&quot; S6 AP3 Heavy 6); 2 sponsons, each with one Doomfire cannon (24&quot; S4 AP4 Heavy 2, Large Blast) and 1 twin-linked Skullshredder (24&quot; S4 AP4 Heavy 5).&#10;Reknit Form: If the Tower of Skulls inflicts more than twenty-five wounds in a single Shooting phase, it immediately recovers one Structure Point lost earlier in the game. Naturally, wounds caused by the Tower of Skulls exploding do not count!&#10;Daemonic Possession: The Tower of Skulls ignores all 'Driver Stunned' and 'Gun Crew Shaken' results.&#10;Runes of the Blood God: Any psyker that targets a Tower of Skulls with a psychic power automatically suffers a Perils of the Warp attack, regardless of whether or not they pass the Psychic test.&#10;Doomsday Reactor: The Tower of Skulls receives a +2 modifier when rolling on the Catastrophic Damage table.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 53." />
+          <description>FORMATION:
+ - 1 Tower of Skulls
+
+DATASHEET: Super-heavy tank; BS4; Armour 14/13/12; Structure 3.
+
+SPECIAL RULES:
+Weapons &amp; equipment: 1 hull-mounted Balemaw cannon (60" S9 AP3 Ordnance 1, 10" blast, Primary Weapon); 2 hull-mounted Skullreaper cannons (36" S6 AP3 Heavy 6); 2 sponsons, each with one Doomfire cannon (24" S4 AP4 Heavy 2, Large Blast) and 1 twin-linked Skullshredder (24" S4 AP4 Heavy 5).
+Reknit Form: If the Tower of Skulls inflicts more than twenty-five wounds in a single Shooting phase, it immediately recovers one Structure Point lost earlier in the game. Naturally, wounds caused by the Tower of Skulls exploding do not count!
+Daemonic Possession: The Tower of Skulls ignores all 'Driver Stunned' and 'Gun Crew Shaken' results.
+Runes of the Blood God: Any psyker that targets a Tower of Skulls with a psychic power automatically suffers a Perils of the Warp attack, regardless of whether or not they pass the Psychic test.
+Doomsday Reactor: The Tower of Skulls receives a +2 modifier when rolling on the Catastrophic Damage table.
+
+Source: Apocalypse Reload (4th Edition), p. 53.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -82,7 +136,17 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-47-rule" name="Nurgle Plague Tower" hidden="false">
-          <description text="FORMATION:&#10; - 1 Nurgle Plague Tower&#10;&#10;DATASHEET: Super-heavy vehicle; BS3; Armour 14/13/12; Structure 6. Transport capacity 30; any number of units can embark or disembark to the front, side or rear; ten fire points in its hull.&#10;&#10;SPECIAL RULES:&#10;Weapons &amp; equipment: 1 Plague Mortar (24-72&quot; S7 AP3 Ordnance 1, Barrage 7&quot; Blast, Primary Weapon; no cover saves are allowed against wounds inflicted by the plague mortar); 2 Demolisher Cannons (24&quot; S10 AP2 Ordnance 1, 5&quot; Blast, Primary Weapon); 1 Pus Cannon (Hellstorm S7 AP3 Heavy 1, Primary Weapon; to fire the pus cannon, place the Hellstorm template so that the narrow end is within 18&quot; of the weapon and the large end is no closer to the weapon than the narrow end; the pus cannon is then treated like any other template weapon).&#10;Nurgling Infestation: Any unit assaulting the Plague Tower will be attacked by Nurglings. The enemy units suffers 3D6 Strength 3 hits at Initiative 3 (even if the Plague Tower is destroyed in the assault).&#10;Explosion of Filth: When the Plague Tower is destroyed, tanks of pus stored inside will rupture and spray their contents over anyone close by. If the Plague Tower suffers a Wrecked result on the Catastrophic Damage table, then models within 2D6&quot; are hit, in exactly the same way as an 'explosion' result. All Nurgle-aligned models (those with the Mark of Nurgle, Nurgle Daemons, and so on) are immune to the effects of an Explosion of Filth.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 54." />
+          <description>FORMATION:
+ - 1 Nurgle Plague Tower
+
+DATASHEET: Super-heavy vehicle; BS3; Armour 14/13/12; Structure 6. Transport capacity 30; any number of units can embark or disembark to the front, side or rear; ten fire points in its hull.
+
+SPECIAL RULES:
+Weapons &amp; equipment: 1 Plague Mortar (24-72" S7 AP3 Ordnance 1, Barrage 7" Blast, Primary Weapon; no cover saves are allowed against wounds inflicted by the plague mortar); 2 Demolisher Cannons (24" S10 AP2 Ordnance 1, 5" Blast, Primary Weapon); 1 Pus Cannon (Hellstorm S7 AP3 Heavy 1, Primary Weapon; to fire the pus cannon, place the Hellstorm template so that the narrow end is within 18" of the weapon and the large end is no closer to the weapon than the narrow end; the pus cannon is then treated like any other template weapon).
+Nurgling Infestation: Any unit assaulting the Plague Tower will be attacked by Nurglings. The enemy units suffers 3D6 Strength 3 hits at Initiative 3 (even if the Plague Tower is destroyed in the assault).
+Explosion of Filth: When the Plague Tower is destroyed, tanks of pus stored inside will rupture and spray their contents over anyone close by. If the Plague Tower suffers a Wrecked result on the Catastrophic Damage table, then models within 2D6" are hit, in exactly the same way as an 'explosion' result. All Nurgle-aligned models (those with the Mark of Nurgle, Nurgle Daemons, and so on) are immune to the effects of an Explosion of Filth.
+
+Source: Apocalypse Reload (4th Edition), p. 54.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -95,7 +159,22 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-48-rule" name="Lords of the Black Crusade" hidden="false">
-          <description text="FORMATION:&#10; - Abaddon the Despoiler&#10; - Lord Ravager&#10; - Lord Deceiver&#10; - Lord Corruptor&#10; - Lord Purgator&#10; - (each of the Lords uses the rules for a Chaos Lord or a Chaos Sorcerer)&#10; - 1 squad of Chosen Chaos Space Marines or Chaos Terminators&#10;&#10;SPECIAL RULES:&#10;The Eye of Horus: In battle, the Lords of the Black Crusade fight as a single unit. Each individual Lord provides a specific strategic asset, which can be used once per game, provided the Lord is on the table. If Abaddon or the Lord is dead (or they are in strategic reserve), the strategic asset is not available. Lord Corruptor - Hold at All Costs; Lord Deceiver - Careful Planning; Lord Ravager - Indiscriminate Bombardment; Lord Purgator - Corrupt and Despoil.&#10;The Eye Opens: The Lords of the Black Crusade can call down a devastating orbital strike from the Warmaster's mighty ship, the Planet Killer. So long as Abaddon is on the table at the start of the Shooting phase, the Planet Killer may fire. This counts as an orbital bombardment with the following profile: Apocalyptic Barrage (D3), S8, AP3, Pinning.&#10;&#10;Points: 200 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 55." />
+          <description>FORMATION:
+ - Abaddon the Despoiler
+ - Lord Ravager
+ - Lord Deceiver
+ - Lord Corruptor
+ - Lord Purgator
+ - (each of the Lords uses the rules for a Chaos Lord or a Chaos Sorcerer)
+ - 1 squad of Chosen Chaos Space Marines or Chaos Terminators
+
+SPECIAL RULES:
+The Eye of Horus: In battle, the Lords of the Black Crusade fight as a single unit. Each individual Lord provides a specific strategic asset, which can be used once per game, provided the Lord is on the table. If Abaddon or the Lord is dead (or they are in strategic reserve), the strategic asset is not available. Lord Corruptor - Hold at All Costs; Lord Deceiver - Careful Planning; Lord Ravager - Indiscriminate Bombardment; Lord Purgator - Corrupt and Despoil.
+The Eye Opens: The Lords of the Black Crusade can call down a devastating orbital strike from the Warmaster's mighty ship, the Planet Killer. So long as Abaddon is on the table at the start of the Shooting phase, the Planet Killer may fire. This counts as an orbital bombardment with the following profile: Apocalyptic Barrage (D3), S8, AP3, Pinning.
+
+Points: 200 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 55.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -108,7 +187,17 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-49-rule" name="Doombringer Annihilation Force" hidden="false">
-          <description text="FORMATION:&#10; - 0-1 Chaos Lord equipped with Terminator armour&#10; - 3+ Chaos Terminator squads&#10;&#10;SPECIAL RULES:&#10;Target Objective: In addition to your normal strategic assets, your army gains the Scheduled Bombardment and Precision Strike assets. All three bombardments must be centred on a single objective in the enemy's deployment zone. The Precision Strike must be used on an enemy unit within 6&quot; of that same objective.&#10;Strike Force: The Annihilation Force cannot be deployed at the start of the game. They must be left in strategic reserve and deployed by deep strike, arriving within 12&quot; of the target objective designated above (although they may scatter further away).&#10;&#10;Points: 250 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 57." />
+          <description>FORMATION:
+ - 0-1 Chaos Lord equipped with Terminator armour
+ - 3+ Chaos Terminator squads
+
+SPECIAL RULES:
+Target Objective: In addition to your normal strategic assets, your army gains the Scheduled Bombardment and Precision Strike assets. All three bombardments must be centred on a single objective in the enemy's deployment zone. The Precision Strike must be used on an enemy unit within 6" of that same objective.
+Strike Force: The Annihilation Force cannot be deployed at the start of the game. They must be left in strategic reserve and deployed by deep strike, arriving within 12" of the target objective designated above (although they may scatter further away).
+
+Points: 250 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 57.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -121,7 +210,20 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-50-rule" name="Slaughterfiend Bloodpack" hidden="false">
-          <description text="FORMATION:&#10; - 3+ Slaughterfiends (Defilers with four close combat weapons)&#10;&#10;DATASHEET: Walker; WS5 BS3 S6 I4 A7; Armour 12/12/10. The Slaughterfiend has a single statline to represent its attacks - the Berzerker Champion rider may not be attacked independently and is treated as part of the walker itself.&#10;&#10;SPECIAL RULES:&#10;Weapons &amp; equipment: Four Dreadnought close combat weapons (Attacks included in profile); Battle cannon; Daemonic Possession. Special rules: Fleet, Furious Charge.&#10;Strike Force: All models in a Slaughterfiend pack must be deployed within 6&quot; of another Slaughterfiend or, if coming on from reserve, they must enter the table within 6&quot; of another Slaughterfiend.&#10;Blood Ride: A squad of Khorne Berzerkers that starts its Shooting phase within 2&quot; of a Slaughterfiend may, instead of shooting or running, clamber onto it, hanging on to the Daemon Engine with chainaxes and hooks. The squad is moved the same distance as the Slaughterfiend's run move (see below), remaining within 2&quot; of the Slaughterfiend. The Khorne Berzerkers may then assault as if they too had the fleet rule. Note that the Khorne Berzerkers are not considered to have boarded a transport - they merely hang on temporarily and then jump off again when the 'fleet' movement is over.&#10;Slaughterthirst: The Slaughterfiends have little interest in killing the foe from a distance, sacrificing firepower for speed. Such is their bloodlust that they roll 2D6 for any run move they make. However, if a double is rolled and a Khorne Berzerker squad is using the Blood Ride rule, then one member of the squad is caught and gored to death by the rampaging Slaughterfiend. Remove the unfortunate Berzerker from play.&#10;&#10;Points: 120 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 58." />
+          <description>FORMATION:
+ - 3+ Slaughterfiends (Defilers with four close combat weapons)
+
+DATASHEET: Walker; WS5 BS3 S6 I4 A7; Armour 12/12/10. The Slaughterfiend has a single statline to represent its attacks - the Berzerker Champion rider may not be attacked independently and is treated as part of the walker itself.
+
+SPECIAL RULES:
+Weapons &amp; equipment: Four Dreadnought close combat weapons (Attacks included in profile); Battle cannon; Daemonic Possession. Special rules: Fleet, Furious Charge.
+Strike Force: All models in a Slaughterfiend pack must be deployed within 6" of another Slaughterfiend or, if coming on from reserve, they must enter the table within 6" of another Slaughterfiend.
+Blood Ride: A squad of Khorne Berzerkers that starts its Shooting phase within 2" of a Slaughterfiend may, instead of shooting or running, clamber onto it, hanging on to the Daemon Engine with chainaxes and hooks. The squad is moved the same distance as the Slaughterfiend's run move (see below), remaining within 2" of the Slaughterfiend. The Khorne Berzerkers may then assault as if they too had the fleet rule. Note that the Khorne Berzerkers are not considered to have boarded a transport - they merely hang on temporarily and then jump off again when the 'fleet' movement is over.
+Slaughterthirst: The Slaughterfiends have little interest in killing the foe from a distance, sacrificing firepower for speed. Such is their bloodlust that they roll 2D6 for any run move they make. However, if a double is rolled and a Khorne Berzerker squad is using the Blood Ride rule, then one member of the squad is caught and gored to death by the rampaging Slaughterfiend. Remove the unfortunate Berzerker from play.
+
+Points: 120 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 58.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -134,7 +236,19 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-51-rule" name="Tetragon of Darkness" hidden="false">
-          <description text="FORMATION:&#10; - 1 Bloodthirster and 1 unit of Bloodletters&#10; - 1 Keeper of Secrets and 1 unit of Daemonettes&#10; - 1 Great Unclean One and 1 unit of Plaguebearers&#10; - 1 Lord of Change and 1 unit of Pink Horrors&#10;&#10;SPECIAL RULES:&#10;The Four Have Come: All of the units in this formation count as a single unit when dividing your Daemon force into two groups during deployment for the purposes of Daemonic Assault. When the formation arrives, the four Greater Daemons are deployed first, using the rules for deep strike. Place them one at a time, no further than 24&quot; from another of the four that has already entered by deep strike, and then roll for scatter as normal. All the Lesser Daemons units in the formation are then placed within the Tetragon of Darkness (see below) as per deep strike, but will not scatter!&#10;Dark Tetragon: After the four Greater Daemons have been deployed, they act as a focus for the dark energies of the Warp. As long as all four Greater Daemons are on the table, trace an imaginary line between the bases of the four Greater Daemons models. This imaginary perimeter is the Tetragon of Darkness, which has the following effects on every unit that is at least partially inside it (including the four Greater Daemons), friend and foe: Daemon units deep striking inside the Tetragon do not scatter, as long as the Tetragon was in place at the beginning of the turn; Daemon units inside the Tetragon re-roll failed invulnerable saves; All units inside the Tetragon are subject to the night fighting rules in the Warhammer 40,000 rulebook, both when they shoot and when they are shot at.&#10;&#10;Points: 200 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 61." />
+          <description>FORMATION:
+ - 1 Bloodthirster and 1 unit of Bloodletters
+ - 1 Keeper of Secrets and 1 unit of Daemonettes
+ - 1 Great Unclean One and 1 unit of Plaguebearers
+ - 1 Lord of Change and 1 unit of Pink Horrors
+
+SPECIAL RULES:
+The Four Have Come: All of the units in this formation count as a single unit when dividing your Daemon force into two groups during deployment for the purposes of Daemonic Assault. When the formation arrives, the four Greater Daemons are deployed first, using the rules for deep strike. Place them one at a time, no further than 24" from another of the four that has already entered by deep strike, and then roll for scatter as normal. All the Lesser Daemons units in the formation are then placed within the Tetragon of Darkness (see below) as per deep strike, but will not scatter!
+Dark Tetragon: After the four Greater Daemons have been deployed, they act as a focus for the dark energies of the Warp. As long as all four Greater Daemons are on the table, trace an imaginary line between the bases of the four Greater Daemons models. This imaginary perimeter is the Tetragon of Darkness, which has the following effects on every unit that is at least partially inside it (including the four Greater Daemons), friend and foe: Daemon units deep striking inside the Tetragon do not scatter, as long as the Tetragon was in place at the beginning of the turn; Daemon units inside the Tetragon re-roll failed invulnerable saves; All units inside the Tetragon are subject to the night fighting rules in the Warhammer 40,000 rulebook, both when they shoot and when they are shot at.
+
+Points: 200 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 61.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -147,7 +261,17 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-52-rule" name="Host of the Daemon Forge" hidden="false">
-          <description text="FORMATION:&#10; - 3-9 Soul Grinders&#10; - One Soul Grinder must be designated as the Keeper of the Forge. The Keeper of the Forge has the Instrument of Chaos Daemonic Gift (the cost is included).&#10;&#10;SPECIAL RULES:&#10;Daemonic Strike Force: When the Host of the Daemon Forge becomes available, first deep strike the Keeper of the Forge as normal, then simply deploy all the other Soul Grinders in the formation within 6&quot; of the Keeper of the Forge (do not roll for scatter).&#10;Forge On!: Driven inexorably forward by the mighty will of the Keeper of the Forge, all Soul Grinders in the Host of the Daemon Forge, except for the Keeper itself, are allowed to assault in the Assault phase of the turn they enter the game.&#10;&#10;Points: 250 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 62." />
+          <description>FORMATION:
+ - 3-9 Soul Grinders
+ - One Soul Grinder must be designated as the Keeper of the Forge. The Keeper of the Forge has the Instrument of Chaos Daemonic Gift (the cost is included).
+
+SPECIAL RULES:
+Daemonic Strike Force: When the Host of the Daemon Forge becomes available, first deep strike the Keeper of the Forge as normal, then simply deploy all the other Soul Grinders in the formation within 6" of the Keeper of the Forge (do not roll for scatter).
+Forge On!: Driven inexorably forward by the mighty will of the Keeper of the Forge, all Soul Grinders in the Host of the Daemon Forge, except for the Keeper itself, are allowed to assault in the Assault phase of the turn they enter the game.
+
+Points: 250 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 62.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -160,7 +284,15 @@
       </costs>
       <rules>
         <rule id="apoc-chaos-53-rule" name="Skulltaker's Cohort of Blood" hidden="false">
-          <description text="FORMATION:&#10; - Skulltaker, Champion of Khorne (on foot)&#10; - 8 units of 8 Bloodletters of Khorne (each with Chaos Icon and Instrument of Chaos)&#10;&#10;SPECIAL RULES:&#10;Advance by Maniples: All of the units in this formation count as a single unit when dividing your Daemon force into two groups during deployment for the purposes of Daemonic Assault. When the formation arrives, Skulltaker is deployed first, using the rules for deep strike. All of the Bloodletters units in the formation are then placed within 8&quot; of Skulltaker as per deep strike, but will not scatter!&#10;Skulls for the Skull-Throne!: As long as their unit is within 12&quot; of Skulltaker, every Bloodletter in this formation has both the Unholy Might and Fury of Khorne Daemonic Gifts, and, whenever rolling a six on its roll to wound against a non-vehicle model, it inflicts Instant Death on the victim, regardless of its Toughness (chaos!). In addition, as long as Skulltaker is on the table, the player can employ the Blood Throne of Khorne strategic asset (centred on Skulltaker), once per game.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 63." />
+          <description>FORMATION:
+ - Skulltaker, Champion of Khorne (on foot)
+ - 8 units of 8 Bloodletters of Khorne (each with Chaos Icon and Instrument of Chaos)
+
+SPECIAL RULES:
+Advance by Maniples: All of the units in this formation count as a single unit when dividing your Daemon force into two groups during deployment for the purposes of Daemonic Assault. When the formation arrives, Skulltaker is deployed first, using the rules for deep strike. All of the Bloodletters units in the formation are then placed within 8" of Skulltaker as per deep strike, but will not scatter!
+Skulls for the Skull-Throne!: As long as their unit is within 12" of Skulltaker, every Bloodletter in this formation has both the Unholy Might and Fury of Khorne Daemonic Gifts, and, whenever rolling a six on its roll to wound against a non-vehicle model, it inflicts Instant Death on the victim, regardless of its Toughness (chaos!). In addition, as long as Skulltaker is on the table, the player can employ the Blood Throne of Khorne strategic asset (centred on Skulltaker), once per game.
+
+Source: Apocalypse Reload (4th Edition), p. 63.</description>
         </rule>
       </rules>
     </selectionEntry>

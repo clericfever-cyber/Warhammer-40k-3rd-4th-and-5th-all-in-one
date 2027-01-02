@@ -17,7 +17,16 @@
       </costs>
       <rules>
         <rule id="apoc-eldar-28-rule" name="The Phoenix Court of Khaine" hidden="false">
-          <description text="FORMATION:&#10; - 1 Eldar Avatar and the 6 Eldar Phoenix Lords&#10;&#10;SPECIAL RULES:&#10;Strike Force: All models in the Phoenix Court must be deployed within 6&quot; of the Avatar, or, if coming on from reserve, they must enter the table within 6&quot; of the point entered by the Avatar.&#10;The Fury of Khaine: Fuelled by the bright souls of Exarchs, the Avatar's powers are greatly increased for the duration of the battle. The Avatar has the eternal warrior special rule and it cannot be wounded by any melta, plasma or flame weapons. In addition, the range of both his inspiring special rule and his Wailing Doom are increased to 24&quot;. Finally, it gains a number of additional Attacks equal to the number of Phoenix Lords within 6&quot;.&#10;&#10;Points: 150 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 31." />
+          <description>FORMATION:
+ - 1 Eldar Avatar and the 6 Eldar Phoenix Lords
+
+SPECIAL RULES:
+Strike Force: All models in the Phoenix Court must be deployed within 6" of the Avatar, or, if coming on from reserve, they must enter the table within 6" of the point entered by the Avatar.
+The Fury of Khaine: Fuelled by the bright souls of Exarchs, the Avatar's powers are greatly increased for the duration of the battle. The Avatar has the eternal warrior special rule and it cannot be wounded by any melta, plasma or flame weapons. In addition, the range of both his inspiring special rule and his Wailing Doom are increased to 24". Finally, it gains a number of additional Attacks equal to the number of Phoenix Lords within 6".
+
+Points: 150 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 31.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -30,7 +39,19 @@
       </costs>
       <rules>
         <rule id="apoc-eldar-29-rule" name="Baharroth's Tempest" hidden="false">
-          <description text="FORMATION:&#10; - Baharroth leading a squad of Swooping Hawks&#10; - 2+ squads of Swooping Hawk Aspect Warriors&#10; - Each Swooping Hawk squad must be led by an Exarch with both the Skyleap and Intercept Exarch powers&#10;&#10;SPECIAL RULES:&#10;Strike Force: All units in the Tempest must be deployed within 6&quot; of Baharroth or, if coming on from reserve, they must enter the table within 6&quot; of the point entered by Baharroth. When the formation arrives, Baharroth is deployed first, using the rules for deep strike. All of the remaining Swooping Hawk squads in the formation are then placed within 6&quot; of Baharroth as per deep strike, but will not scatter.&#10;Disciples: All members of the Tempest are fearless and have the hit and run special rule as long as they are within 6&quot; of Baharroth.&#10;Hawk Strike: If, at the beginning of your turn, all units in the Tempest are within 6&quot; of Baharroth, the entire formation can choose to intercept any one flyer within 48&quot;. Move the models into base contact with the flyer. Any model wishing to strike the flyer must first pass an Initiative test; if the test is failed they have been hit by the speeding vehicle and suffer a wound with no armour save allowed. Any model that passes the test may attempt to attach haywire grenades to the flyer exactly as if assaulting a skimmer moving at maximum speed. At the end of the Assault phase the Tempest remains in place. The Tempest may not fire their weapons or use their grenade packs in the same turn they use the Hawk Strike ability.&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 32." />
+          <description>FORMATION:
+ - Baharroth leading a squad of Swooping Hawks
+ - 2+ squads of Swooping Hawk Aspect Warriors
+ - Each Swooping Hawk squad must be led by an Exarch with both the Skyleap and Intercept Exarch powers
+
+SPECIAL RULES:
+Strike Force: All units in the Tempest must be deployed within 6" of Baharroth or, if coming on from reserve, they must enter the table within 6" of the point entered by Baharroth. When the formation arrives, Baharroth is deployed first, using the rules for deep strike. All of the remaining Swooping Hawk squads in the formation are then placed within 6" of Baharroth as per deep strike, but will not scatter.
+Disciples: All members of the Tempest are fearless and have the hit and run special rule as long as they are within 6" of Baharroth.
+Hawk Strike: If, at the beginning of your turn, all units in the Tempest are within 6" of Baharroth, the entire formation can choose to intercept any one flyer within 48". Move the models into base contact with the flyer. Any model wishing to strike the flyer must first pass an Initiative test; if the test is failed they have been hit by the speeding vehicle and suffer a wound with no armour save allowed. Any model that passes the test may attempt to attach haywire grenades to the flyer exactly as if assaulting a skimmer moving at maximum speed. At the end of the Assault phase the Tempest remains in place. The Tempest may not fire their weapons or use their grenade packs in the same turn they use the Hawk Strike ability.
+
+Points: 100 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 32.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -43,7 +64,17 @@
       </costs>
       <rules>
         <rule id="apoc-eldar-30-rule" name="The Sunstorm" hidden="false">
-          <description text="FORMATION:&#10; - 3 Fire Prisms&#10; - One Fire Prism must be designated as the command tank&#10;&#10;SPECIAL RULES:&#10;Strike Force: All tanks in the squadron must be deployed within 12&quot; of the command tank or, if coming on from reserve, they must enter the table within 12&quot; of the point entered by the command tank.&#10;The Sunstorm: Up to three Fire Prisms can combine their firepower as described in Codex: Eldar. Additional Fire Prisms can add their prism cannons to those of their comrades to produce a truly devastating blast. On the following chart, use the appropriate profile for the number of Fire Prisms in the Sunstorm Squadron. Remember that all contributing Fire Prisms must have line of sight to the firing Prism and that the firing Fire Prism's shot counts as twin-linked. No. firing / Range / Str / AP / Special: 3 (focused) 60&quot; S10 AP1 Heavy 1, Blast; 3 (dispersed) 60&quot; S7 AP2 Heavy 1, Large Blast; 4 (focused) 72&quot; S D AP1 Heavy 1, Large Blast; 4 (dispersed) 72&quot; S8 AP1 Heavy 1, 7&quot; Blast; 5 (focused) 84&quot; S D AP1 Heavy 1, 7&quot; Blast, Pinning; 5 (dispersed) 84&quot; S9 AP1 Apocalyptic Barrage 5, Pinning; 6 (focused) Unlimited S D AP1 Heavy 1, 10&quot; Blast, Pinning; 6 (dispersed) Unlimited S10 AP1 Apocalyptic Barrage 6, Pinning.&#10;&#10;Points: As models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 33." />
+          <description>FORMATION:
+ - 3 Fire Prisms
+ - One Fire Prism must be designated as the command tank
+
+SPECIAL RULES:
+Strike Force: All tanks in the squadron must be deployed within 12" of the command tank or, if coming on from reserve, they must enter the table within 12" of the point entered by the command tank.
+The Sunstorm: Up to three Fire Prisms can combine their firepower as described in Codex: Eldar. Additional Fire Prisms can add their prism cannons to those of their comrades to produce a truly devastating blast. On the following chart, use the appropriate profile for the number of Fire Prisms in the Sunstorm Squadron. Remember that all contributing Fire Prisms must have line of sight to the firing Prism and that the firing Fire Prism's shot counts as twin-linked. No. firing / Range / Str / AP / Special: 3 (focused) 60" S10 AP1 Heavy 1, Blast; 3 (dispersed) 60" S7 AP2 Heavy 1, Large Blast; 4 (focused) 72" S D AP1 Heavy 1, Large Blast; 4 (dispersed) 72" S8 AP1 Heavy 1, 7" Blast; 5 (focused) 84" S D AP1 Heavy 1, 7" Blast, Pinning; 5 (dispersed) 84" S9 AP1 Apocalyptic Barrage 5, Pinning; 6 (focused) Unlimited S D AP1 Heavy 1, 10" Blast, Pinning; 6 (dispersed) Unlimited S10 AP1 Apocalyptic Barrage 6, Pinning.
+
+Points: As models.
+
+Source: Apocalypse Reload (4th Edition), p. 33.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -56,7 +87,18 @@
       </costs>
       <rules>
         <rule id="apoc-eldar-31-rule" name="Shard of the Void Weaver" hidden="false">
-          <description text="FORMATION:&#10; - 3+ squads of Warp Spider Aspect Warriors&#10; - Each Warp Spider squad must be led by an Exarch with both the Surprise Assault and Withdraw Exarch powers. A single Exarch must be designated as the Void Weaver.&#10;&#10;SPECIAL RULES:&#10;Strike Force: All units in the Shard must be deployed within 12&quot; of the Void Weaver or, if coming on from reserve, they must enter the table within 12&quot; of the point entered by the Void Weaver. When the formation arrives by deep strike, the Void Weaver is deployed first, using the rules for deep strike. All of the remaining Warp Spider squads in the formation are then placed within 12&quot; of the Void Weaver as per deep strike, but will not scatter.&#10;Void Leap: At the beginning of their Movement phase, the Shard of the Void Weaver may use their Warp jump generators to leap across the battlefield and launch an attack. The entire formation is removed from the table and immediately re-enters using the deep strike rules. If any Warp Spider squads scatter whilst using the Void Leap ability and the distance rolled is a double, remove one of the squad members as a casualty. Any enemy units that were engaged in close combat with one or more squads in the Warp Spider formation may make an immediate consolidation move provided they are not in base contact with another opponent.&#10;Web of Destruction: Instead of firing normally the squads forming a Shard may combine their fire to create a web of monofilament death that indiscriminately blankets their foes. To do this, place the Massive Blast marker such that its centre is within 12&quot; of the Void Weaver. All models hit take a single Strength 6 AP- hit for each Warp Spider unit that has at least one model within 12&quot; of the centre of the template.&#10;&#10;Points: 125 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 34." />
+          <description>FORMATION:
+ - 3+ squads of Warp Spider Aspect Warriors
+ - Each Warp Spider squad must be led by an Exarch with both the Surprise Assault and Withdraw Exarch powers. A single Exarch must be designated as the Void Weaver.
+
+SPECIAL RULES:
+Strike Force: All units in the Shard must be deployed within 12" of the Void Weaver or, if coming on from reserve, they must enter the table within 12" of the point entered by the Void Weaver. When the formation arrives by deep strike, the Void Weaver is deployed first, using the rules for deep strike. All of the remaining Warp Spider squads in the formation are then placed within 12" of the Void Weaver as per deep strike, but will not scatter.
+Void Leap: At the beginning of their Movement phase, the Shard of the Void Weaver may use their Warp jump generators to leap across the battlefield and launch an attack. The entire formation is removed from the table and immediately re-enters using the deep strike rules. If any Warp Spider squads scatter whilst using the Void Leap ability and the distance rolled is a double, remove one of the squad members as a casualty. Any enemy units that were engaged in close combat with one or more squads in the Warp Spider formation may make an immediate consolidation move provided they are not in base contact with another opponent.
+Web of Destruction: Instead of firing normally the squads forming a Shard may combine their fire to create a web of monofilament death that indiscriminately blankets their foes. To do this, place the Massive Blast marker such that its centre is within 12" of the Void Weaver. All models hit take a single Strength 6 AP- hit for each Warp Spider unit that has at least one model within 12" of the centre of the template.
+
+Points: 125 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 34.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -69,7 +111,24 @@
       </costs>
       <rules>
         <rule id="apoc-eldar-32-rule" name="The Great Court of the Young King" hidden="false">
-          <description text="FORMATION:&#10; - 1 Avatar&#10; - 1 unit of Dire Avengers with Exarch&#10; - 1 unit of Howling Banshees with Exarch&#10; - 1 unit of Dark Reapers with Exarch&#10; - 1 unit of Shining Spears with Exarch&#10; - 1 unit of Fire Dragons with Exarch&#10; - 1 unit of Warp Spiders with Exarch&#10; - 1 unit of Striking Scorpions with Exarch&#10; - 1 unit of Swooping Hawks with Exarch&#10;&#10;SPECIAL RULES:&#10;Strike Force: All units in the Great Court of the Young King must be deployed with a model within 12&quot; of the Avatar or, if coming on from Reserve, they must enter the table within 12&quot; of the point entered by the Avatar.&#10;The Favour of Khaine: Each of the Aspects practices a facet of Khaine's puissant skill, bound together and focussed by the presence of the Avatar. As long as they are within 12&quot; of the Avatar, all models in the Great Court have the furious charge special rule and all of their weapons count as twin-linked.&#10;&#10;Points: 150 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 35." />
+          <description>FORMATION:
+ - 1 Avatar
+ - 1 unit of Dire Avengers with Exarch
+ - 1 unit of Howling Banshees with Exarch
+ - 1 unit of Dark Reapers with Exarch
+ - 1 unit of Shining Spears with Exarch
+ - 1 unit of Fire Dragons with Exarch
+ - 1 unit of Warp Spiders with Exarch
+ - 1 unit of Striking Scorpions with Exarch
+ - 1 unit of Swooping Hawks with Exarch
+
+SPECIAL RULES:
+Strike Force: All units in the Great Court of the Young King must be deployed with a model within 12" of the Avatar or, if coming on from Reserve, they must enter the table within 12" of the point entered by the Avatar.
+The Favour of Khaine: Each of the Aspects practices a facet of Khaine's puissant skill, bound together and focussed by the presence of the Avatar. As long as they are within 12" of the Avatar, all models in the Great Court have the furious charge special rule and all of their weapons count as twin-linked.
+
+Points: 150 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 35.</description>
         </rule>
       </rules>
     </selectionEntry>

@@ -17,7 +17,19 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-00-rule" name="'Steel Fury' Baneblade Company" hidden="false">
-          <description text="FORMATION:&#10; - 3+ Baneblades&#10; - One Baneblade must be designated as the command tank&#10;&#10;SPECIAL RULES:&#10;Combined Fire: If any of the company's Baneblade cannons fires and causes an enemy to roll on the Super-heavy Damage table, modify that roll by +1 for each of the company's Baneblade cannon shots that hit the same target that turn.&#10;The Ground Shakes: Enemies wishing to assault any of the company's Baneblades must take a Morale check at -1 for each Baneblade within 12&quot; of the command tank. If failed, they cannot assault that turn.&#10;Strike Force: All Baneblades in the Steel Fury company must be deployed within 12&quot; of the command tank, or, if coming on from reserve, must enter the table within 12&quot; of the point entered by the command tank.&#10;Command Tank: While the command tank is still mobile, any tank in the company within 12&quot; of it (including the command tank itself) may ignore Gun Crew Shaken results on the Super-heavy Damage table.&#10;&#10;Points: 150 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 7." />
+          <description>FORMATION:
+ - 3+ Baneblades
+ - One Baneblade must be designated as the command tank
+
+SPECIAL RULES:
+Combined Fire: If any of the company's Baneblade cannons fires and causes an enemy to roll on the Super-heavy Damage table, modify that roll by +1 for each of the company's Baneblade cannon shots that hit the same target that turn.
+The Ground Shakes: Enemies wishing to assault any of the company's Baneblades must take a Morale check at -1 for each Baneblade within 12" of the command tank. If failed, they cannot assault that turn.
+Strike Force: All Baneblades in the Steel Fury company must be deployed within 12" of the command tank, or, if coming on from reserve, must enter the table within 12" of the point entered by the command tank.
+Command Tank: While the command tank is still mobile, any tank in the company within 12" of it (including the command tank itself) may ignore Gun Crew Shaken results on the Super-heavy Damage table.
+
+Points: 150 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 7.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -30,7 +42,17 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-01-rule" name="Stormlord Super-Heavy Tank" hidden="false">
-          <description text="FORMATION:&#10; - 1 Stormlord&#10;&#10;DATASHEET: Super-heavy tank; BS3; Armour 14/13/12; Structure 3. Transport capacity 40; up to 20 models may fire from the fighting platform; treated as open-topped for passengers embarking and disembarking.&#10;&#10;SPECIAL RULES:&#10;Weapons &amp; equipment: Turret-mounted Vulcan mega-bolter (60&quot; S6 AP3 Heavy 15, Primary weapon); two sponsons, each with one lascannon (48&quot; S9 AP2 Heavy 1) and one twin-linked heavy flamer (Template S5 AP4 Heavy 1); searchlight and smoke launchers.&#10;All Power to Weapons!: The Stormlord's commander can order all power from the tank's formidable reactor to be directed to its main weapon. If the Stormlord does not move, it may fire its Vulcan mega-bolter twice in the following Shooting phase (at the same target or at different targets).&#10;Options: A Stormlord may be given the following upgrades from Codex: Imperial Guard: hunter-killer missile, pintle-mounted heavy stubber, pintle-mounted storm bolter. A Stormlord may replace its two side sponsons with armour plates, increasing its side armour to 14 at no extra cost. It may instead add two extra sponsons, each with one lascannon and one twin-linked heavy flamer for +100 points.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 8." />
+          <description>FORMATION:
+ - 1 Stormlord
+
+DATASHEET: Super-heavy tank; BS3; Armour 14/13/12; Structure 3. Transport capacity 40; up to 20 models may fire from the fighting platform; treated as open-topped for passengers embarking and disembarking.
+
+SPECIAL RULES:
+Weapons &amp; equipment: Turret-mounted Vulcan mega-bolter (60" S6 AP3 Heavy 15, Primary weapon); two sponsons, each with one lascannon (48" S9 AP2 Heavy 1) and one twin-linked heavy flamer (Template S5 AP4 Heavy 1); searchlight and smoke launchers.
+All Power to Weapons!: The Stormlord's commander can order all power from the tank's formidable reactor to be directed to its main weapon. If the Stormlord does not move, it may fire its Vulcan mega-bolter twice in the following Shooting phase (at the same target or at different targets).
+Options: A Stormlord may be given the following upgrades from Codex: Imperial Guard: hunter-killer missile, pintle-mounted heavy stubber, pintle-mounted storm bolter. A Stormlord may replace its two side sponsons with armour plates, increasing its side armour to 14 at no extra cost. It may instead add two extra sponsons, each with one lascannon and one twin-linked heavy flamer for +100 points.
+
+Source: Apocalypse Reload (4th Edition), p. 8.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -43,7 +65,17 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-02-rule" name="'Armoured Fist' Mechanised Platoon" hidden="false">
-          <description text="FORMATION:&#10; - 3 Imperial Guard Armoured Fist squads&#10; - One Chimera must be designated as the platoon command tank&#10;&#10;SPECIAL RULES:&#10;Strike Force: All tanks in the squadron must be deployed within 6&quot; of the platoon command tank, or, if coming on from reserve, they must enter the table within 6&quot; of the point entered by the platoon command tank.&#10;Objective Sighted: Whilst the platoon command tank is still mobile, any tank in the platoon within 6&quot; of it (including the command tank itself) may treat all non-dangerous terrain as roads.&#10;&#10;Points: 25 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 11." />
+          <description>FORMATION:
+ - 3 Imperial Guard Armoured Fist squads
+ - One Chimera must be designated as the platoon command tank
+
+SPECIAL RULES:
+Strike Force: All tanks in the squadron must be deployed within 6" of the platoon command tank, or, if coming on from reserve, they must enter the table within 6" of the point entered by the platoon command tank.
+Objective Sighted: Whilst the platoon command tank is still mobile, any tank in the platoon within 6" of it (including the command tank itself) may treat all non-dangerous terrain as roads.
+
+Points: 25 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 11.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -56,7 +88,17 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-03-rule" name="'Armoured Fist' Mechanised Company" hidden="false">
-          <description text="FORMATION:&#10; - 3 Mechanised Platoons (see opposite)&#10; - 1 Command Squad (from Codex Imperial Guard) mounted in a Chimera&#10;&#10;SPECIAL RULES:&#10;Strike Force: All tanks in the company must be deployed within 24&quot; of the Command squad's Chimera, or, if coming on from reserve, they must enter the table within 24&quot; of the point entered by the company command vehicle.&#10;Secure the Objective: The Command squad's Chimera benefits from the 'Objective Sighted' rule given opposite. All squads in the company, including the Command squad, have the Hold at All Costs strategic asset, as long as they are within 24&quot; of the Command squad.&#10;&#10;Points: 50 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 11." />
+          <description>FORMATION:
+ - 3 Mechanised Platoons (see opposite)
+ - 1 Command Squad (from Codex Imperial Guard) mounted in a Chimera
+
+SPECIAL RULES:
+Strike Force: All tanks in the company must be deployed within 24" of the Command squad's Chimera, or, if coming on from reserve, they must enter the table within 24" of the point entered by the company command vehicle.
+Secure the Objective: The Command squad's Chimera benefits from the 'Objective Sighted' rule given opposite. All squads in the company, including the Command squad, have the Hold at All Costs strategic asset, as long as they are within 24" of the Command squad.
+
+Points: 50 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 11.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -69,7 +111,23 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-15-rule" name="Lord Castellan's Supreme Command" hidden="false">
-          <description text="FORMATION:&#10; - Lord Castellan Ursarkar E. Creed&#10; - 1 Command Squad containing a heroic senior officer&#10; - 1 Sanctioned Psyker&#10; - 1 Commissar&#10; - 1 Priest&#10; - 1 Techpriest Enginseer&#10; - 3 Command Squads containing senior officers&#10;&#10;SPECIAL RULES:&#10;Strike Force: Ursarkar Creed and the 4 advisors must all join one of the Command squads. Each of the Command squads must be deployed within 6&quot; of Creed's Command squad, or, if coming on from reserve, they must enter the table within 6&quot; of the point entered by Creed's Command squad.&#10;Masters of Strategy: In addition to his normal strategic assets, the player gains one of the following four assets per Command squad taken: Bunkers, Careful Planning, Supreme Headquarters, General Staff.&#10;High Command: At the start of each turn, you may pick one of the special rules provided by the Supreme Headquarters stratagem. For the duration of the turn all Imperial Guard units within 24&quot; of the High Command benefit from this rule.&#10;&#10;Points: 200 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 9." />
+          <description>FORMATION:
+ - Lord Castellan Ursarkar E. Creed
+ - 1 Command Squad containing a heroic senior officer
+ - 1 Sanctioned Psyker
+ - 1 Commissar
+ - 1 Priest
+ - 1 Techpriest Enginseer
+ - 3 Command Squads containing senior officers
+
+SPECIAL RULES:
+Strike Force: Ursarkar Creed and the 4 advisors must all join one of the Command squads. Each of the Command squads must be deployed within 6" of Creed's Command squad, or, if coming on from reserve, they must enter the table within 6" of the point entered by Creed's Command squad.
+Masters of Strategy: In addition to his normal strategic assets, the player gains one of the following four assets per Command squad taken: Bunkers, Careful Planning, Supreme Headquarters, General Staff.
+High Command: At the start of each turn, you may pick one of the special rules provided by the Supreme Headquarters stratagem. For the duration of the turn all Imperial Guard units within 24" of the High Command benefit from this rule.
+
+Points: 200 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 9.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -82,7 +140,17 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-16-rule" name="'Imperial Shield' Infantry Company" hidden="false">
-          <description text="FORMATION:&#10; - 1 Command Platoon&#10; - 3-6 Infantry Platoons&#10; - Note: Platoons may select optional support squads and advisors as normal.&#10;&#10;SPECIAL RULES:&#10;Fighting Men of the Imperium: In addition to his normal strategic assets, the player gains the following three assets: On My Coordinates!, Scheduled Bombardment, Defence Lines.&#10;&#10;Points: 150 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 10." />
+          <description>FORMATION:
+ - 1 Command Platoon
+ - 3-6 Infantry Platoons
+ - Note: Platoons may select optional support squads and advisors as normal.
+
+SPECIAL RULES:
+Fighting Men of the Imperium: In addition to his normal strategic assets, the player gains the following three assets: On My Coordinates!, Scheduled Bombardment, Defence Lines.
+
+Points: 150 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 10.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -95,7 +163,17 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-17-rule" name="Hellstorm Squadron" hidden="false">
-          <description text="FORMATION:&#10; - 3+ Hellhounds&#10; - One Hellhound must be designated as the command tank&#10;&#10;SPECIAL RULES:&#10;Combined Fire: If 3 or more Hellhounds fire at the same target using their inferno cannons, they can choose to resolve the attack using a single hellstorm template positioned such that it covers, at least partially, as many members of the target unit as possible and the entire template is within range and line of sight of the command tank. Such is the ferocity of the attack that escaping the blaze unscathed is all but impossible; unsaved wounds suffered inflict instant death, regardless of the target's Toughness. Gargantuan creatures that take unsaved wounds suffer D3 wounds instead.&#10;Strike Force: All units in the Hellstorm Squadron must be deployed within 6&quot; of the command tank, or, if coming on from reserve, they must enter the table within 6&quot; of the point entered by the command tank.&#10;&#10;Points: 50 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 12." />
+          <description>FORMATION:
+ - 3+ Hellhounds
+ - One Hellhound must be designated as the command tank
+
+SPECIAL RULES:
+Combined Fire: If 3 or more Hellhounds fire at the same target using their inferno cannons, they can choose to resolve the attack using a single hellstorm template positioned such that it covers, at least partially, as many members of the target unit as possible and the entire template is within range and line of sight of the command tank. Such is the ferocity of the attack that escaping the blaze unscathed is all but impossible; unsaved wounds suffered inflict instant death, regardless of the target's Toughness. Gargantuan creatures that take unsaved wounds suffer D3 wounds instead.
+Strike Force: All units in the Hellstorm Squadron must be deployed within 6" of the command tank, or, if coming on from reserve, they must enter the table within 6" of the point entered by the command tank.
+
+Points: 50 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 12.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -108,7 +186,19 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-18-rule" name="Catachan 'Death Trap' Ambush Patrol" hidden="false">
-          <description text="FORMATION:&#10; - 3 Hardened Veteran squads&#10; - 0-3 Special Weapons Support squads&#10;&#10;SPECIAL RULES:&#10;Strike Force: All models in the Ambush Patrol must be deployed within 6&quot; of another unit from the formation, or, if coming on from reserve, they must enter the table within 6&quot; of the point entered by another unit from the formation.&#10;Ambush Patrol: So long as the Ambush Patrol is on the table, you get a free Ambush strategic asset at the end of each enemy Movement phase.&#10;Guerrilla Warfare: All members of the formation gain the Infiltrate and Move Through Cover special rules.&#10;Traps: At the start of each enemy turn you may nominate a single terrain feature (sized up to 12&quot;x12&quot;) within 12&quot; of a unit from this formation. For the duration of that player turn the terrain counts as dangerous terrain.&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 13." />
+          <description>FORMATION:
+ - 3 Hardened Veteran squads
+ - 0-3 Special Weapons Support squads
+
+SPECIAL RULES:
+Strike Force: All models in the Ambush Patrol must be deployed within 6" of another unit from the formation, or, if coming on from reserve, they must enter the table within 6" of the point entered by another unit from the formation.
+Ambush Patrol: So long as the Ambush Patrol is on the table, you get a free Ambush strategic asset at the end of each enemy Movement phase.
+Guerrilla Warfare: All members of the formation gain the Infiltrate and Move Through Cover special rules.
+Traps: At the start of each enemy turn you may nominate a single terrain feature (sized up to 12"x12") within 12" of a unit from this formation. For the duration of that player turn the terrain counts as dangerous terrain.
+
+Points: 100 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 13.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -121,7 +211,18 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-54-rule" name="Shadowsword" hidden="false">
-          <description text="FORMATION:&#10; - 1 Shadowsword&#10;&#10;DATASHEET: Super-heavy tank; BS3; Armour 14/13/12; Structure 3.&#10;&#10;SPECIAL RULES:&#10;Volcano cannon: Hull-mounted: 120&quot; S D AP2; Ordnance 1, 5&quot; Blast, Destroyer; Primary weapon.&#10;Sponsons &amp; hull: 2 sponsons, each with a lascannon (48&quot; S9 AP2 Heavy 1) and a twin-linked heavy flamer (Template S5 AP4 Assault 1) or twin-linked heavy bolter (36&quot; S5 AP4 Heavy 3); searchlight and smoke launchers.&#10;Options: Codex: Imperial Guard upgrades (hunter-killer missile, pintle-mounted heavy stubber or storm bolter). May replace both sponsons with armour plates (Side armour 14) free; or add 2 extra sponsons (lascannon + twin-linked heavy flamer/bolter) for +100 pts; may replace sponson lascannons with targeters (+1 BS) free; hull-mounted twin-linked heavy bolter +25 pts.&#10;Command Tank (+25 pts): Imperial Guard units within 24&quot; of the Shadowsword may re-roll failed Morale checks.&#10;&#10;Source: White Dwarf 351 (4th Edition), p. 28." />
+          <description>FORMATION:
+ - 1 Shadowsword
+
+DATASHEET: Super-heavy tank; BS3; Armour 14/13/12; Structure 3.
+
+SPECIAL RULES:
+Volcano cannon: Hull-mounted: 120" S D AP2; Ordnance 1, 5" Blast, Destroyer; Primary weapon.
+Sponsons &amp; hull: 2 sponsons, each with a lascannon (48" S9 AP2 Heavy 1) and a twin-linked heavy flamer (Template S5 AP4 Assault 1) or twin-linked heavy bolter (36" S5 AP4 Heavy 3); searchlight and smoke launchers.
+Options: Codex: Imperial Guard upgrades (hunter-killer missile, pintle-mounted heavy stubber or storm bolter). May replace both sponsons with armour plates (Side armour 14) free; or add 2 extra sponsons (lascannon + twin-linked heavy flamer/bolter) for +100 pts; may replace sponson lascannons with targeters (+1 BS) free; hull-mounted twin-linked heavy bolter +25 pts.
+Command Tank (+25 pts): Imperial Guard units within 24" of the Shadowsword may re-roll failed Morale checks.
+
+Source: White Dwarf 351 (4th Edition), p. 28.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -134,7 +235,18 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-55-rule" name="Stormlord" hidden="false">
-          <description text="FORMATION:&#10; - 1 Stormlord&#10;&#10;DATASHEET: Super-heavy tank; BS3; Armour 14/13/12; Structure 3; Transport 40 (up to 20 models may fire; treated as open-topped for embark/disembark).&#10;&#10;SPECIAL RULES:&#10;Vulcan mega-bolter: Hull-mounted: 60&quot; S6 AP3 Heavy 15; Primary weapon. Also a hull-mounted twin-linked heavy bolter (36&quot; S5 AP4 Heavy 3).&#10;Sponsons: 2 sponsons, each with a lascannon (48&quot; S9 AP2 Heavy 1) and a twin-linked heavy flamer (Template S5 AP4 Assault 1) or twin-linked heavy bolter; searchlight and smoke launchers.&#10;Options: Codex: Imperial Guard upgrades (hunter-killer missile, pintle-mounted heavy stubber or storm bolter). May replace both sponsons with armour plates (Side armour 14) free; or add 2 extra sponsons (lascannon + twin-linked heavy flamer/bolter) for +100 pts.&#10;All Power to Weapons!: If the Stormlord did not move it may fire its Vulcan mega-bolter twice in the following Shooting phase, at the same or different targets.&#10;&#10;Source: White Dwarf 351 (4th Edition), p. 29." />
+          <description>FORMATION:
+ - 1 Stormlord
+
+DATASHEET: Super-heavy tank; BS3; Armour 14/13/12; Structure 3; Transport 40 (up to 20 models may fire; treated as open-topped for embark/disembark).
+
+SPECIAL RULES:
+Vulcan mega-bolter: Hull-mounted: 60" S6 AP3 Heavy 15; Primary weapon. Also a hull-mounted twin-linked heavy bolter (36" S5 AP4 Heavy 3).
+Sponsons: 2 sponsons, each with a lascannon (48" S9 AP2 Heavy 1) and a twin-linked heavy flamer (Template S5 AP4 Assault 1) or twin-linked heavy bolter; searchlight and smoke launchers.
+Options: Codex: Imperial Guard upgrades (hunter-killer missile, pintle-mounted heavy stubber or storm bolter). May replace both sponsons with armour plates (Side armour 14) free; or add 2 extra sponsons (lascannon + twin-linked heavy flamer/bolter) for +100 pts.
+All Power to Weapons!: If the Stormlord did not move it may fire its Vulcan mega-bolter twice in the following Shooting phase, at the same or different targets.
+
+Source: White Dwarf 351 (4th Edition), p. 29.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -147,7 +259,21 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-59-rule" name="Shadowsword Domination Force" hidden="false">
-          <description text="FORMATION:&#10; - 1 Shadowsword super-heavy tank&#10; - 3-6 Leman Russ Battle Tanks&#10; - 0-2 Hydra Flak Tanks&#10; - 0-3 Sentinel Squadrons&#10; - 0-4 Infantry Squads in Chimera armoured transports&#10;&#10;SPECIAL RULES:&#10;Tank Fleet: All Leman Russ Battle tanks and Hydras in the formation must keep within 12&quot; of the Shadowsword. All Sentinels and Chimeras must keep within 12&quot; of a Leman Russ. Any immobilised or stunned vehicle may drop behind, but must move as fast as possible to get back within range if and when it has the chance to do so.&#10;Piquets: The hard truth of service in a formation such as this is that unless you are a crewman on the Shadowsword, you are there to be protecting a more important vehicle. Any structural damage result on the Shadowsword may be taken as a vehicle destroyed result on a Leman Russ or Hydra within 12&quot;. Any vehicle destroyed result taken by a Leman Russ or Hydra may be assigned to a Sentinel instead.&#10;Background: First recorded at the Second Dassinite Uprising, 334.M40: the Shadowsword serves as the formation's command tank, with the Leman Russ battle tanks as a second echelon and the Sentinels as a protective screen. Example organisation: Sword of Cadia (Shadowsword), Emperor's Fire (Hydra), Leman Russ squads and Armoured Fist Squads Renick and Zugar. Use the Shadowsword datasheet from White Dwarf 351 (also in this list).&#10;&#10;Points: 200 + models.&#10;&#10;Source: White Dwarf 352 (4th Edition), p. 35." />
+          <description>FORMATION:
+ - 1 Shadowsword super-heavy tank
+ - 3-6 Leman Russ Battle Tanks
+ - 0-2 Hydra Flak Tanks
+ - 0-3 Sentinel Squadrons
+ - 0-4 Infantry Squads in Chimera armoured transports
+
+SPECIAL RULES:
+Tank Fleet: All Leman Russ Battle tanks and Hydras in the formation must keep within 12" of the Shadowsword. All Sentinels and Chimeras must keep within 12" of a Leman Russ. Any immobilised or stunned vehicle may drop behind, but must move as fast as possible to get back within range if and when it has the chance to do so.
+Piquets: The hard truth of service in a formation such as this is that unless you are a crewman on the Shadowsword, you are there to be protecting a more important vehicle. Any structural damage result on the Shadowsword may be taken as a vehicle destroyed result on a Leman Russ or Hydra within 12". Any vehicle destroyed result taken by a Leman Russ or Hydra may be assigned to a Sentinel instead.
+Background: First recorded at the Second Dassinite Uprising, 334.M40: the Shadowsword serves as the formation's command tank, with the Leman Russ battle tanks as a second echelon and the Sentinels as a protective screen. Example organisation: Sword of Cadia (Shadowsword), Emperor's Fire (Hydra), Leman Russ squads and Armoured Fist Squads Renick and Zugar. Use the Shadowsword datasheet from White Dwarf 351 (also in this list).
+
+Points: 200 + models.
+
+Source: White Dwarf 352 (4th Edition), p. 35.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -160,7 +286,23 @@
       </costs>
       <rules>
         <rule id="apoc-imperial-guard-60-rule" name="The Iron Saint" hidden="false">
-          <description text="FORMATION:&#10; - 1 Iron Saint&#10;&#10;DATASHEET: Super-heavy tank; BS4; Armour 14/13/12; Structure 3.&#10;&#10;SPECIAL RULES:&#10;Weapons &amp; equipment: Hull-mounted Shadowsword volcano cannon (120&quot; S D AP2; Ordnance 1, 5&quot; Blast, Destroyer; Primary weapon); two sponsons, each with one lascannon (48&quot; S9 AP2 Heavy 1) and one twin-linked heavy bolter (36&quot; S5 AP4 Heavy 3); hull-mounted twin-linked heavy bolter; twin-linked pintle-mounted heavy stubbers (standard profile 36&quot; S4 AP6 Heavy 3, twin-linked - not reprinted in the datasheet); searchlight and smoke launchers.&#10;Veteran Crew: The Iron Saint has a number of key crewmen, each of whom confers a special rule on the tank, only in effect so long as the crewman is alive. A crewman may be killed when the tank suffers a structural damage result: instead of the Vehicle Damage table, roll a D6 - on 1-5 the structure point is lost as normal, on a 6 a crewman is killed instead: pick one of the following as a casualty.&#10;Tank Ace Major Kozen: The Iron Saint may make use of the Flank March Strategic Asset. In addition, while Major Kozen (spelled 'Korren' in the rule text) is alive, the Iron Saint is counted as a scoring unit.&#10;Driver 'Tricky' Santuk: While Santuk is alive the Iron Saint is never affected by difficult or dangerous terrain.&#10;Chief Gunner 'Grox-eye' Makony: While Makony is alive you may re-roll the result of any roll on the Super-heavy Damage table caused by the volcano cannon; you must accept the second roll.&#10;Crew Chief 'Grufft' McGruff: While McGruff is alive you may ignore the first driver stunned and gun crew shaken damage result taken in any turn.&#10;Private 'Grot' Olkin: Should the volcano cannon ever suffer a gun crew shaken result, the vehicle's lowly cook takes over the controls: Grot has a BS of 2, but using him allows you to ignore the damage result.&#10;The Curse of Gun Four: The first time a weapon destroyed result is inflicted on the Iron Saint, it will automatically destroy the twin heavy bolter mounted on the left sponson.&#10;Background: The Iron Saint is the Shadowsword of Major Pious Korren, Anthrand Steel Legion commissar, crewed by veterans of the Battle of Anthrand Plain in the Third War for Armageddon. Conversion and markings article: White Dwarf 352 pp36-37.&#10;&#10;Source: White Dwarf 352 (4th Edition), p. 36." />
+          <description>FORMATION:
+ - 1 Iron Saint
+
+DATASHEET: Super-heavy tank; BS4; Armour 14/13/12; Structure 3.
+
+SPECIAL RULES:
+Weapons &amp; equipment: Hull-mounted Shadowsword volcano cannon (120" S D AP2; Ordnance 1, 5" Blast, Destroyer; Primary weapon); two sponsons, each with one lascannon (48" S9 AP2 Heavy 1) and one twin-linked heavy bolter (36" S5 AP4 Heavy 3); hull-mounted twin-linked heavy bolter; twin-linked pintle-mounted heavy stubbers (standard profile 36" S4 AP6 Heavy 3, twin-linked - not reprinted in the datasheet); searchlight and smoke launchers.
+Veteran Crew: The Iron Saint has a number of key crewmen, each of whom confers a special rule on the tank, only in effect so long as the crewman is alive. A crewman may be killed when the tank suffers a structural damage result: instead of the Vehicle Damage table, roll a D6 - on 1-5 the structure point is lost as normal, on a 6 a crewman is killed instead: pick one of the following as a casualty.
+Tank Ace Major Kozen: The Iron Saint may make use of the Flank March Strategic Asset. In addition, while Major Kozen (spelled 'Korren' in the rule text) is alive, the Iron Saint is counted as a scoring unit.
+Driver 'Tricky' Santuk: While Santuk is alive the Iron Saint is never affected by difficult or dangerous terrain.
+Chief Gunner 'Grox-eye' Makony: While Makony is alive you may re-roll the result of any roll on the Super-heavy Damage table caused by the volcano cannon; you must accept the second roll.
+Crew Chief 'Grufft' McGruff: While McGruff is alive you may ignore the first driver stunned and gun crew shaken damage result taken in any turn.
+Private 'Grot' Olkin: Should the volcano cannon ever suffer a gun crew shaken result, the vehicle's lowly cook takes over the controls: Grot has a BS of 2, but using him allows you to ignore the damage result.
+The Curse of Gun Four: The first time a weapon destroyed result is inflicted on the Iron Saint, it will automatically destroy the twin heavy bolter mounted on the left sponson.
+Background: The Iron Saint is the Shadowsword of Major Pious Korren, Anthrand Steel Legion commissar, crewed by veterans of the Battle of Anthrand Plain in the Third War for Armageddon. Conversion and markings article: White Dwarf 352 pp36-37.
+
+Source: White Dwarf 352 (4th Edition), p. 36.</description>
         </rule>
       </rules>
     </selectionEntry>
