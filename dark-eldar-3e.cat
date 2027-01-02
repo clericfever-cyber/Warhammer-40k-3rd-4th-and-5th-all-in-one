@@ -2,7 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-dark-eldar-3e" name="Dark Eldar (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Archon Lord (3rd Edition)" id="3e0-7a61-a52d-11c2-0a92" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 7.</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-af5a-56df-7103-7162" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-56fc-b6b8-0945-b008" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -71,7 +71,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Dracon Lord (3rd Edition)" id="3e0-ca59-9bd6-bd62-fd74" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 7.</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-eefe-275f-5037-119b" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-1b9a-0c7f-1ebe-6b80" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -89,7 +89,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Wych Dracite (3rd Edition)" id="3e0-1807-7f0f-8101-7ef9" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 9.</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-3c5b-785f-2de7-9579" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-02d5-6e49-0e47-78a8" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -460,7 +460,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Haemonculus (3rd Edition)" id="3e0-ee01-17f7-2e54-3f2e" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 7.</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-823f-e9f4-7556-bafc" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-8418-e4d6-afe9-5190" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -488,7 +488,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Grotesques (3rd Edition)" id="3e0-e8cb-12c6-d071-65aa" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 8.</description>
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-3869-3adf-dbe7-c3d2" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -531,7 +531,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Mandrakes (3rd Edition)" id="3e0-2aaa-5105-fcf0-2282" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 8.</description>
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-196b-4b27-0210-c9b7" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -568,7 +568,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Warp Beast Pack (3rd Edition)" id="3e0-9d23-3c32-3e72-68bf" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 9.</description>
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-73b7-a2a6-2520-dde5" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -607,7 +607,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Warrior Squad (3rd Edition)" id="3e0-90b0-c1c3-0eb5-5751" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 10.</description>
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-ef69-1848-cc44-7c2b" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -741,7 +741,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Raider Squad (3rd Edition)" id="3e0-db69-fd2e-b675-38ce" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 10.</description>
       <categoryLinks>
         <categoryLink name="Infantry" id="3e0-eabc-5560-7b95-c814" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
       </categoryLinks>
@@ -997,7 +997,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Reaver Jetbike Squad (3rd Edition)" id="3e0-89d0-b76f-819a-ffc8" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 11.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1069,7 +1069,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hellions (3rd Edition)" id="3e0-f73e-f2f6-1774-94ca" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 11.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1139,7 +1139,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dark Eldar Scourges (3rd Edition)" id="3e0-3609-d55b-7004-f5b7" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 12.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1236,7 +1236,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ravager (3rd Edition)" id="3e0-349f-55e3-aa81-cbce" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 12.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -1330,7 +1330,7 @@ Haywire grenades may only be used against Dreadnoughts if the Dreadnought is imm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Talos (3rd Edition)" id="3e0-2755-50a2-cad5-37ea" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 12.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -1573,7 +1573,7 @@ If the test if ailed the psyker is removed from play with no saves of any kind a
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Decapitator (3rd Edition)" id="3e0-1e2f-7759-ebec-f774" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Dark Eldar (2001).</description>
+      <description>Source: Dark Eldar (2001), p. 37.</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e0-5e53-7406-d75b-13fc" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="Infantry" id="3e0-71f3-a8de-2abb-d02e" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
