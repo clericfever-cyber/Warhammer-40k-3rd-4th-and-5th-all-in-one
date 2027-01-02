@@ -741,6 +741,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry name="Avatar of the Bloody-Handed God (3rd Edition)" id="3eL1-a4ef-a5f7-1009-a021" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 8.</description>
       <constraints>
         <constraint id="3eL1-9250-0161-fd1e-6909" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="1" />
       </constraints>
@@ -764,6 +765,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Farseer (3rd Edition)" id="3eL1-cc6c-88bb-a192-34d4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 8.</description>
       <categoryLinks>
         <categoryLink name="Seer Council" id="3eL1-3c24-71a2-ddf5-aff3" primary="false" targetId="3eL1-2169-8d5b-499e-5bc6" />
       </categoryLinks>
@@ -917,6 +919,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Warp Spiders (3rd Edition)" id="3eL1-b4c8-4720-f8da-ea8f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 9.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1010,6 +1013,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Striking Scorpions (3rd Edition)" id="3eL1-73e4-d8c2-e526-c837" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 10.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1121,6 +1125,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Howling Banshees (3rd Edition)" id="3eL1-31ab-d862-386d-b35c" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 10.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1213,6 +1218,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Fire Dragons (3rd Edition)" id="3eL1-3185-c1b2-d3e6-ab7e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 10.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1315,6 +1321,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Wraithguard (3rd Edition)" id="3eL1-28b2-329c-ceb4-2957" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 11.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1376,6 +1383,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Rangers (3rd Edition)" id="3eL1-9217-1abc-0930-901a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 11.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1401,6 +1409,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Guardian Storm Squad (3rd Edition)" id="3eL1-165b-56e9-5ba9-0a7e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 12.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1522,6 +1531,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dire Avengers (3rd Edition)" id="3eL1-6027-1393-de68-29de" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 12.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1614,6 +1624,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Guardian Defender Squad (3rd Edition)" id="3eL1-3331-9e91-18c4-3976" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1727,6 +1738,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Guardian Jetbike Squadron (3rd Edition)" id="3eL1-9a65-700b-d909-e56a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 13.</description>
       <categoryLinks>
         <categoryLink name="Jetbike Guardians" id="3eL1-90d7-602c-1c71-2838" primary="false" targetId="3eL1-51f4-6f47-39de-5197" />
       </categoryLinks>
@@ -1807,6 +1819,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Shining Spears (3rd Edition)" id="3eL1-ac77-965d-6973-5c3a" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1892,6 +1905,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Vyper Squadron (3rd Edition)" id="3eL1-7dbe-8d04-8340-79dc" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 14.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2001,6 +2015,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Swooping Hawks (3rd Edition)" id="3eL1-0770-49ae-3aa2-2303" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 14.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2094,6 +2109,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Falcon (3rd Edition)" id="3eL1-f054-8d9e-24b2-66ed" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 14.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
@@ -2188,6 +2204,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Fire Prism (3rd Edition)" id="3eL1-23de-7753-fcb1-a747" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 15.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -2233,6 +2250,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Wraithlord (3rd Edition)" id="3eL1-8f01-0d76-2aa6-7fea" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 15.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -2296,6 +2314,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="War Walker Squadron (3rd Edition)" id="3eL1-c8fd-b632-f353-4c46" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 15.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2418,6 +2437,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Support Weapon Battery (3rd Edition)" id="3eL1-bd5c-e29b-e6c4-9757" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 16.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2471,6 +2491,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dark Reapers (3rd Edition)" id="3eL1-5fe4-0c62-cde4-77c4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 16.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2561,6 +2582,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Eldrad Ulthran, Farseer of Ulthwe (3rd Edition)" id="3eL1-e80d-5a31-a1ec-f90d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 37.</description>
       <constraints>
         <constraint id="3eL1-a4ce-8a2f-473c-3dca" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2614,6 +2636,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Nuadha 'Fireheart', Wild Rider of Saim Hann (3rd Edition)" id="3eL1-a194-de6c-6011-05e1" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 39.</description>
       <constraints>
         <constraint id="3eL1-dc32-67e8-b9f5-9290" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="max" value="1" />
       </constraints>
@@ -2643,6 +2666,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Maugan Ra (3rd Edition)" id="3eL1-120a-242e-a90d-4bfe" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 40.</description>
       <constraints>
         <constraint id="3eL1-0ec4-5cbe-ef6f-9174" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2690,6 +2714,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Karandras (3rd Edition)" id="3eL1-ffca-c633-331c-db01" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 40.</description>
       <constraints>
         <constraint id="3eL1-ba00-13f4-50f1-fa46" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2714,6 +2739,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Baharroth (3rd Edition)" id="3eL1-e142-9643-5d4f-f943" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 40.</description>
       <constraints>
         <constraint id="3eL1-8a3b-466b-7447-04ea" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2739,6 +2765,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Fuegan (3rd Edition)" id="3eL1-70c8-3226-8d38-ef01" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 41.</description>
       <constraints>
         <constraint id="3eL1-ca4f-7132-7a86-97af" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2773,6 +2800,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Asurmen (3rd Edition)" id="3eL1-7f19-b30b-de19-562f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000), p. 41.</description>
       <constraints>
         <constraint id="3eL1-d1a3-fd7c-784a-3785" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -2801,6 +2829,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Night Spinner (IA) (3rd Edition)" id="3eL1-a3c7-1513-ecb5-1cb2" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 13</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
@@ -2833,6 +2862,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Scorpion (IA) (3rd Edition)" id="3eL1-d431-bb95-c1e1-fe66" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 15</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="650" />
@@ -2864,6 +2894,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Cobra (IA) (3rd Edition)" id="3eL1-8b22-5a58-01b5-dab3" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 17</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="575" />
@@ -2890,6 +2921,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Nightwing (IA) (3rd Edition)" id="3eL1-4071-07cc-a2b7-d555" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 18</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="287" />
@@ -2919,6 +2951,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Vampire Raider (IA) (3rd Edition)" id="3eL1-15be-6f70-5785-eec5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 21</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="580" />
@@ -2995,6 +3028,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Vampire Hunter (IA) (3rd Edition)" id="3eL1-3e81-6444-edc0-185d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <comment>Imperial Armour 2 Page 21</comment>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="730" />
@@ -3052,6 +3086,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Phoenix (IA) (3rd Edition)" id="3eL1-66f2-0ddd-90f0-daf5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="353" />
       </costs>
@@ -3096,6 +3131,7 @@
       </profiles>
     </selectionEntry>
     <selectionEntry name="Void Dragon Phoenix (IA) (3rd Edition)" id="3eL1-cb1a-bfbb-b7a1-4d76" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Eldar (2000).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="360" />
       </costs>
@@ -3291,6 +3327,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry id="3eL2-4f2c-5736-d463-fac0" name="Seer Council (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe The Damned (2000), p. 23.</description>
       <modifiers>
         <modifier type="decrement" field="4deb-313d-6685-f48b" value="80" />
         <modifier type="decrement" field="4deb-313d-6685-f48b" value="33" />
@@ -3350,6 +3387,7 @@
       </categoryLinks>
     </selectionEntry>
     <selectionEntry id="3eL2-148d-380e-0852-ca5e" name="Black Guardian Defender Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe The Damned (2000), p. 23.</description>
       <infoLinks>
         <infoLink id="3eL2-0a5b-726e-0e25-d999" name="Black Guardian Defender" hidden="false" targetId="3eL2-f1be-2ec6-3f44-48b2" type="profile" />
         <infoLink id="3eL2-fc33-a194-e4f2-3069" name="Shuriken Catapult" hidden="false" targetId="1e3d-a3bb-ef48-bc12" type="profile" />
@@ -3489,6 +3527,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL2-b521-78f6-7a23-b6ef" name="Black Guardian Storm Squad (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Ulthwe The Damned (2000), p. 23.</description>
       <infoLinks>
         <infoLink id="3eL2-779c-3403-2e7d-f396" name="Black Guardian Storm" hidden="false" targetId="3eL2-05a4-f47d-329f-15a6" type="profile" />
         <infoLink id="3eL2-97d3-a7b1-e205-ceff" name="Shuriken Pistol" hidden="false" targetId="1213-0a13-18ca-92f6" type="profile" />

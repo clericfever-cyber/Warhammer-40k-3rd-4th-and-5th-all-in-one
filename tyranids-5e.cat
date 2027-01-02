@@ -2,7 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-tyranids-5e" name="Tyranids (5th Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Hive Tyrant (3rd Edition - 2001)" id="3e0-23fb-5a5c-921c-6ebc" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 10.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-c72d-622d-b344-b304" hidden="false" primary="false" targetId="comb-5e-ac8d-efba-1884-d3ad" />
       </categoryLinks>
@@ -252,7 +252,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Tyrant Guard Brood (3rd Edition - 2001)" id="3e0-b6f8-a570-2d0d-bc4b" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 10.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -361,7 +361,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Lictors (3rd Edition - 2001)" id="3e0-dce0-4e85-7b46-b0a5" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 11.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -449,7 +449,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Warrior Brood (3rd Edition - 2001)" id="3e0-2183-b5ee-51a1-f263" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 12.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -682,7 +682,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Genestealer Brood (3rd Edition - 2001)" id="3e0-23ce-e2e4-99d6-0d7e" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 12.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -847,7 +847,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Termagant Brood (3rd Edition - 2001)" id="3e0-f92d-d366-4ca0-5f4a" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -913,7 +913,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hormagaunt Brood (3rd Edition - 2001)" id="3e0-f4a8-7f8b-6899-61ff" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -984,7 +984,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ripper Swarm (3rd Edition - 2001)" id="3e0-6d78-faad-79fd-b133" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1059,7 +1059,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ravener (3rd Edition - 2001)" id="3e0-da56-1de7-9711-7572" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 14.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1187,7 +1187,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gargoyle Brood (3rd Edition - 2001)" id="3e0-43f9-9623-b772-57e0" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 14.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1262,7 +1262,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Carnifex (3rd Edition - 2001)" id="3e0-bbfd-59b7-4ca8-e5fa" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 15.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -1417,7 +1417,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Zoanthropes (3rd Edition - 2001)" id="3e0-7869-3878-3862-1dfe" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 15.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1529,7 +1529,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Biovores (3rd Edition - 2001)" id="3e0-e799-65c1-7b1b-6a1e" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 16.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1663,7 +1663,7 @@ Models with a Strength of Toughness of 5 or greater, Bikes/Cavalry, and anything
       </rules>
     </selectionEntry>
     <selectionEntry name="Old One Eye (3rd Edition - 2001)" id="3e0-d417-00ea-ef6e-f6fd" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 34.</description>
       <constraints>
         <constraint id="3e0-2e4b-7e4c-0850-70aa" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1" />
       </constraints>
@@ -1878,7 +1878,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Mutable Gaunt Brood (3rd Edition - 2001)" id="3e0-9c27-a7dd-097f-d8e5" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2357,7 +2357,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mutable Ripper Swarm Brood (3rd Edition - 2001)" id="3e0-028f-e350-5be7-102c" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2642,7 +2642,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mutable Hive Tyrant (3rd Edition - 2001)" id="3e0-dcd8-3fc8-73e4-8b73" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 10.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="74" />
       </costs>
@@ -3049,7 +3049,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mutable Warrior Brood (3rd Edition - 2001)" id="3e0-dcfb-1ac8-a2e3-d4a4" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 12.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3570,7 +3570,7 @@ If the Harridan is hit by a blast weapon while the Gargoyles are attacked then t
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mutable Carnifex (3rd Edition - 2001)" id="3e0-b942-c0dd-8ce7-a0a9" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tyranids (2001).</description>
+      <description>Source: Tyranids (2001), p. 15.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
