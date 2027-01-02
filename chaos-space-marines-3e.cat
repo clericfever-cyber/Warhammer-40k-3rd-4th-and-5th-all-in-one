@@ -2,7 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-chaos-space-marines-3e" name="Chaos Space Marines (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Exalted Champion (3rd Edition - 1999)" id="3e0-e7e2-63c9-5484-d7d2" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 7.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -1468,7 +1468,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mighty Champion (3rd Edition - 1999)" id="3e0-984b-4210-835b-c6fd" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 7.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
@@ -2934,7 +2934,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Daemon Prince (3rd Edition - 1999)" id="3e0-b39c-36bc-a368-00af" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 8.</description>
       <comment>Chapter Approved 2001</comment>
       <categoryLinks>
         <categoryLink name="Psyker" id="3e0-1d93-fa1d-67d1-fc1a" hidden="false" primary="false" targetId="3cb1-645b-8bbb-3d49" />
@@ -2980,7 +2980,7 @@
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Chaos Sorcerer (3rd Edition - 1999)" id="3e0-2f90-403a-edbe-0fff" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 8.</description>
       <categoryLinks>
         <categoryLink name="Psyker" id="3e0-96e5-d3d7-8add-df9d" hidden="false" primary="false" targetId="3cb1-645b-8bbb-3d49" />
       </categoryLinks>
@@ -2995,7 +2995,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Bloodthirster (3rd Edition - 1999)" id="3e0-70c2-b7e6-e37a-ed93" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 9.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -3010,7 +3010,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Great Unclean One (3rd Edition - 1999)" id="3e0-95b2-2525-b4d5-7264" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 9.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -3029,7 +3029,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Lord of Change (3rd Edition - 1999)" id="3e0-7e7e-bd71-3cdc-ea3b" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 9.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -3055,7 +3055,7 @@
       </profiles>
     </selectionEntry>
     <selectionEntry name="Keeper of Secrets (3rd Edition - 1999)" id="3e0-c142-503a-7675-ee51" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 9.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="105" />
       </costs>
@@ -3239,7 +3239,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Space Marine Veterans (3rd Edition - 1999)" id="3e0-299d-4149-6f36-ab3e" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 10.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3412,7 +3412,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Khorne Berzerkers (3rd Edition - 1999)" id="3e0-7850-f691-5fe7-00bb" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 11.</description>
       <categoryLinks>
         <categoryLink name="Mark of Khorne" id="3e0-7c7e-533a-4bba-3cd8" hidden="false" primary="false" targetId="3e0-f2ef-463f-2bef-7912" />
       </categoryLinks>
@@ -3519,7 +3519,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Thousand Sons (3rd Edition - 1999)" id="3e0-bdca-d072-0f59-aaf2" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 12.</description>
       <comment>Elites</comment>
       <categoryLinks>
         <categoryLink name="Mark of Tzeentch" id="3e0-3048-f7fb-a2ec-c278" hidden="false" primary="false" targetId="3e0-f475-8c01-144f-84d5" />
@@ -3602,7 +3602,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Space Marines (3rd Edition - 1999)" id="3e0-71c9-afd6-59d9-da22" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3767,7 +3767,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Bloodletters (3rd Edition - 1999)" id="3e0-189b-4201-bf16-b4e6" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3795,7 +3795,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plaguebearers (3rd Edition - 1999)" id="3e0-66ad-2a1f-f009-6c8e" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3823,7 +3823,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Daemonettes (3rd Edition - 1999)" id="3e0-ec76-4246-f1c5-3e9d" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3851,7 +3851,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Pink and Blue Horrors (3rd Edition - 1999)" id="3e0-f8e3-c6a4-7a2f-2399" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 13.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3916,7 +3916,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Flesh Hounds (3rd Edition - 1999)" id="3e0-5f90-6850-d011-7789" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 14.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3945,7 +3945,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Fiends of Slaanesh (3rd Edition - 1999)" id="3e0-eacb-a506-1884-26cd" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 14.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3974,7 +3974,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Flamers (3rd Edition - 1999)" id="3e0-a81a-21b9-6a96-45d7" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 14.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4014,7 +4014,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Steeds of Slaanesh (3rd Edition - 1999)" id="3e0-b4df-1c7e-cb87-823c" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 15.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4043,7 +4043,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Beasts of Nurgle (3rd Edition - 1999)" id="3e0-be28-9a57-2d74-42b7" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 14.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4072,7 +4072,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Disc of Tzeentch (3rd Edition - 1999)" id="3e0-bd35-21b6-47f3-88a5" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 15.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4104,7 +4104,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Space Marine Bikers (3rd Edition - 1999)" id="3e0-14a9-3b61-8d02-7835" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 15.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4219,7 +4219,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Juggernauts of Khorne (3rd Edition - 1999)" id="3e0-9bee-c25b-2f1e-1866" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 15.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4247,7 +4247,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Raptors (3rd Edition - 1999)" id="3e0-5ec5-0913-66dc-cc82" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 16.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4342,7 +4342,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Havocs (3rd Edition - 1999)" id="3e0-21e4-071d-b370-348a" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 16.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4430,7 +4430,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marines (3rd Edition - 1999)" id="3e0-81a8-a2d4-a140-4b19" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 17.</description>
       <categoryLinks>
         <categoryLink name="Mark of Slaanesh" id="3e0-95eb-65cb-6dc4-0775" hidden="false" primary="false" targetId="3e0-9959-dad5-6a75-753e" />
       </categoryLinks>
@@ -5331,7 +5331,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plague Marines (3rd Edition - 1999)" id="3e0-f71d-b17a-365c-45f3" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 11.</description>
       <categoryLinks>
         <categoryLink name="Mark of Nurgle" id="3e0-46af-a6af-fc6f-c2f9" hidden="false" primary="false" targetId="3e0-02a2-ad6f-5769-cd45" />
       </categoryLinks>
@@ -5445,7 +5445,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Obliterators (3rd Edition - 1999)" id="3e0-2234-d548-9095-97d6" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 17.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -5496,7 +5496,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Dreadnought (3rd Edition - 1999)" id="3e0-9766-b96f-9b19-9789" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 18.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -5618,7 +5618,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Predator (3rd Edition - 1999)" id="3e0-a7e3-62e8-7973-0700" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 18.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-e9dc-fba4-608f-54dd" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -5719,7 +5719,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Abaddon the Despoiler (3rd Edition - 1999)" id="3e0-8e2e-a5ec-2a2f-ea33" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 22.</description>
       <categoryLinks>
         <categoryLink name="Cult of Chaos Undivided" id="3e0-c86a-4d32-11c9-5cd0" hidden="false" primary="false" targetId="3e0-fc86-93de-0aac-8e42" />
       </categoryLinks>
@@ -6080,7 +6080,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ahriman of the Thousand Sons (3rd Edition - 1999)" id="3e0-2509-3e8a-8f4c-ebb0" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 24.</description>
       <categoryLinks>
         <categoryLink name="Cult of Tzeentch" id="3e0-7d07-af86-8e03-b18e" hidden="false" primary="false" targetId="3e0-0ec0-005a-3b1b-a460" />
       </categoryLinks>
@@ -6140,7 +6140,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Doomrider (3rd Edition - 1999)" id="3e0-d272-9f10-9206-3eab" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 24.</description>
       <categoryLinks>
         <categoryLink name="Cult of Slaanesh" id="3e0-547d-3496-69a8-c554" hidden="false" primary="false" targetId="3e0-fd86-e28d-6210-8a69" />
       </categoryLinks>
@@ -6171,7 +6171,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Cypher (3rd Edition - 1999)" id="3e0-e52c-5606-052c-4136" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 25.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="151" />
       </costs>
@@ -6224,7 +6224,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Kharn the Betrayer (3rd Edition - 1999)" id="3e0-d236-8464-41cf-f708" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 26.</description>
       <categoryLinks>
         <categoryLink name="Cult of Khorne" id="3e0-d1f6-1f53-ca04-efa2" hidden="false" primary="false" targetId="3e0-87be-3159-f33b-2fab" />
         <categoryLink name="HQ" id="3e0-aacb-4d30-0a89-cdaf" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -6264,7 +6264,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Fabius Bile (3rd Edition - 1999)" id="3e0-7c51-6fd8-2063-8d1b" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 27.</description>
       <categoryLinks>
         <categoryLink name="Cult of Chaos Undivided" id="3e0-92c6-012d-ebc0-41e8" hidden="false" primary="false" targetId="3e0-fc86-93de-0aac-8e42" />
       </categoryLinks>
@@ -6436,7 +6436,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Fallen Angels (3rd Edition - 1999)" id="3e0-9bdb-b671-3059-e5bf" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (1999).</description>
+      <description>Source: Chaos Space Marines (1999), p. 25.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -6603,7 +6603,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Lord (3rd Edition - 2002)" id="3e1-9fda-9a74-56c3-7c97" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 22.</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e1-c570-4007-ed32-4e66" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="HQ" id="3e1-1907-89ae-9906-8b7e" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -7096,7 +7096,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Chaos Lieutenant (3rd Edition - 2002)" id="3e1-0dd6-780b-c869-8d67" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 22.</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3e1-b0c7-95c8-9c10-2cc1" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="HQ" id="3e1-fad6-5863-26ad-6f61" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -7420,7 +7420,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Greater Daemon (3rd Edition - 2002)" id="3e1-9c6d-d5f0-5bc8-1962" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 23.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e1-d6a8-14a8-3626-9735" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -7773,7 +7773,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Possessed Chaos Space Marines (3rd Edition - 2002)" id="3e1-5cb8-f01f-ac12-b0fa" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 26.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e1-d5c3-59d9-6705-2d2f" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -8295,7 +8295,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Space Marines (3rd Edition - 2002)" id="3e1-eeac-fbec-cb57-09b9" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 28.</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e1-fa66-64ca-06b5-5986" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -8698,7 +8698,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Bloodletters Daemon Pack (3rd Edition - 2002)" id="3e1-aaae-ce39-0fdc-6a0f" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 30.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -8779,7 +8779,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plaguebearer Daemon Pack (3rd Edition - 2002)" id="3e1-b418-2be0-7258-d526" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 30.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -8852,7 +8852,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Daemonette Daemon Pack (3rd Edition - 2002)" id="3e1-867a-f2a6-0a64-7648" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 30.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -8925,7 +8925,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Horror Daemon Pack (3rd Edition - 2002)" id="3e1-be62-31cf-0875-9538" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 30.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -9007,7 +9007,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Nurglings (3rd Edition - 2002)" id="3e1-8aba-c9fe-5499-cfbd" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 31.</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e1-2c44-b761-e247-fb2d" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -9100,7 +9100,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Raptors (3rd Edition - 2002)" id="3e1-113c-3886-c7d8-db5e" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 32.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-ebb9-36b1-0725-5fda" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -9245,7 +9245,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Bikers (3rd Edition - 2002)" id="3e1-9238-83a9-94fd-dd48" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-a271-2469-b1ea-3349" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -9419,7 +9419,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Flesh Hounds Daemon Pack (3rd Edition - 2002)" id="3e1-a1ec-8530-63ce-8eb5" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-cf8a-e48e-c3bf-0866" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -9500,7 +9500,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Screamer Daemon Pack (3rd Edition - 2002)" id="3e1-2797-d238-1574-7d3c" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-9152-b57b-804a-9119" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -9578,7 +9578,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Furies Daemon Pack (3rd Edition - 2002)" id="3e1-e618-1a94-5fa6-40fe" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-ae9f-fb0f-7854-f9ad" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -9627,7 +9627,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Havocs (3rd Edition - 2002)" id="3e1-3fa5-f9d1-67cf-b133" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 34.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e1-2229-5c18-8436-53e4" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -9839,7 +9839,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Predator (3rd Edition - 2002)" id="3e1-40bd-3a33-716d-f2c6" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 34.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e1-4074-5921-1fd2-7fe9" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -9949,7 +9949,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Dreadnought (3rd Edition - 2002)" id="3e1-f787-e645-f731-b130" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 35.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e1-8ac1-b9bd-b3be-416a" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -10294,7 +10294,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Chaos Defiler (3rd Edition - 2002)" id="3e1-893f-8699-a721-0be9" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 37.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e1-dfdb-2814-cb4b-46ab" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -11486,7 +11486,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Fabius Bile (3rd Edition - 2002)" id="3e1-228f-2438-d2d1-998b" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 39.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e1-57cb-9015-4130-9d59" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Mark of Chaos Undivided" id="3e1-3d0e-75ef-bde6-fe2c" hidden="false" primary="false" targetId="3e1-e9f2-4b8e-c0b1-bb50" />
@@ -11580,7 +11580,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </rules>
     </selectionEntry>
     <selectionEntry name="Chosen (3rd Edition - 2002)" id="3e1-a8f6-e018-b6b1-fc41" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 24.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e1-4e75-df5c-aff0-e3e7" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -11837,7 +11837,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Khorne Berzerkers (3rd Edition - 2002)" id="3e1-df6a-ef9f-483a-2b06" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 29.</description>
       <categoryLinks>
         <categoryLink name="Mark of Khorne" id="3e1-ce6e-3707-c780-1d82" hidden="false" primary="false" targetId="3e1-039c-5796-7006-0975" />
       </categoryLinks>
@@ -12043,7 +12043,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marines (3rd Edition - 2002)" id="3e1-7ce0-d88a-abf0-8f50" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 29.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -12355,7 +12355,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plague Marines (3rd Edition - 2002)" id="3e1-5e2c-55a9-6755-8a23" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 29.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -12587,7 +12587,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Rubric Marines (3rd Edition - 2002)" id="3e1-250f-5853-4341-ce44" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 29.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -12749,7 +12749,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Khorne Berzerker Bikers (3rd Edition - 2002)" id="3e1-0d50-913a-14bc-960d" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -12932,7 +12932,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marine Bikers (3rd Edition - 2002)" id="3e1-ec22-521e-9a8e-4e3c" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -13152,7 +13152,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plague Marine Havocs (3rd Edition - 2002)" id="3e1-3464-512a-2b16-b756" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 34.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -13300,7 +13300,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marine Havocs (3rd Edition - 2002)" id="3e1-996e-ebb3-c322-13a4" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 34.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -13526,7 +13526,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Iron Warrior Exchange Slots (3rd Edition - 2002)" id="3e1-47e0-84a7-126d-212e" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 41.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e1-97b8-366b-389f-d017" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -13575,7 +13575,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Night Lord Exchange Slots (3rd Edition - 2002)" id="3e1-bd46-a480-9c57-9aae" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Chaos Space Marines (2002).</description>
+      <description>Source: Chaos Space Marines (2002), p. 42.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e1-7267-5ef6-f63a-22f3" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
