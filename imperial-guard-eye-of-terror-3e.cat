@@ -2,7 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-imperial-guard-eye-of-terror-3e" name="Imperial Guard Eye Of Terror (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Command Platoon (3rd Edition)" id="3e0-f6c9-305b-8827-2cb6" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 38.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -1834,7 +1834,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sanctioned Psykers (3rd Edition)" id="3e0-4934-7059-dbb3-0b7a" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 40.</description>
       <categoryLinks>
         <categoryLink name="Psyker" id="3e0-38d8-636a-90c7-ef2d" hidden="false" primary="false" targetId="3cb1-645b-8bbb-3d49" />
         <categoryLink name="Infantry" id="3e0-7469-de95-15aa-39c7" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -1887,7 +1887,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Commissars (3rd Edition)" id="3e0-f4c2-1a41-63e6-f5db" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 41.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3e0-f53c-b142-f8b8-d4b2" hidden="false" primary="false" targetId="3e0-3670-6ad0-8988-c35b" />
       </categoryLinks>
@@ -1914,7 +1914,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Priests (3rd Edition)" id="3e0-b19d-8b01-61c4-141b" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 41.</description>
       <constraints>
         <constraint id="3e0-19e6-fb33-4b84-6249" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -1954,7 +1954,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Hardened Veterans (3rd Edition)" id="3e0-8031-faaf-ab87-704e" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 42.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -2658,7 +2658,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ogryns (3rd Edition)" id="3e0-a276-947d-3a1f-67da" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 42.</description>
       <constraints>
         <constraint id="3e0-c2a4-7684-9ae7-7663" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -2759,7 +2759,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Storm Troopers (3rd Edition)" id="3e0-df6f-6678-6589-6d19" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 43.</description>
       <constraints>
         <constraint id="3e0-6d58-a0ae-efad-fb25" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -2990,7 +2990,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ratling Squad (3rd Edition)" id="3e0-64b7-42bd-2a85-aa5e" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 43.</description>
       <constraints>
         <constraint id="3e0-b71a-3c6b-5795-0722" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -3036,7 +3036,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Techpriest Enginseers (3rd Edition)" id="3e0-f501-a657-8fb9-c662" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 43.</description>
       <constraints>
         <constraint id="3e0-18de-466b-2ec2-7da4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -3088,7 +3088,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Infantry Platoon (3rd Edition)" id="3e0-115c-6cdf-7c28-1c16" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 44.</description>
       <constraints>
         <constraint id="3e0-d198-ca63-3d8f-66cd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
       </constraints>
@@ -3880,7 +3880,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Conscript Infantry Platoon (3rd Edition)" id="3e0-143b-6537-b9e9-0348" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 45.</description>
       <constraints>
         <constraint id="3e0-8836-49d7-fe92-386d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="0" />
         <constraint id="3e0-3abc-8289-565b-847a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
@@ -3923,7 +3923,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Armoured Fist Squad (3rd Edition)" id="3e0-ec9a-e3d2-21e5-b14d" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 45.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -4613,7 +4613,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hellhound (3rd Edition)" id="3e0-6dc2-58fe-28b2-a0f3" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 46.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -4627,7 +4627,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Rough Rider Squadron (3rd Edition)" id="3e0-8cfc-c8e9-3332-4100" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 46.</description>
       <constraints>
         <constraint id="3e0-17b6-b576-8bb5-3ea7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -5066,7 +5066,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sentinel Squadron (3rd Edition)" id="3e0-9cf6-483f-4c58-b590" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 47.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -5080,7 +5080,7 @@
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Heavy Weapons Platoon (3rd Edition)" id="3e0-5747-8a51-e0e9-f5c4" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 48.</description>
       <constraints>
         <constraint id="3e0-3032-fb20-fe08-2d76" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -5126,7 +5126,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ Battle Tank (3rd Edition)" id="3e0-28bb-1d07-4c9e-99fd" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 49.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -5206,7 +5206,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ Demolisher (3rd Edition)" id="3e0-b8b7-d252-86bc-3699" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 49.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -5289,7 +5289,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Basilisk (3rd Edition)" id="3e0-bd69-5faa-e4ed-c076" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 49.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -5319,7 +5319,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Lord Castellan Ursarkar E. Creed (3rd Edition)" id="3e0-7378-a24b-e655-ba2b" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 50.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3e0-6b3d-3bc0-368a-92b6" hidden="false" primary="false" targetId="3e0-3670-6ad0-8988-c35b" />
       </categoryLinks>
@@ -5393,7 +5393,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Commissar Yarrick (3rd Edition)" id="3e0-ff1f-4122-1b75-541e" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 52.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3e0-8ba2-8689-2731-5b77" hidden="false" primary="false" targetId="3e0-3670-6ad0-8988-c35b" />
         <categoryLink name="HQ" id="3e0-de6a-36c7-282b-550e" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -5425,7 +5425,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Colonel-Commissar Ibram Gaunt (3rd Edition)" id="3e0-fa26-0ec2-d7c8-1cde" collective="false" hidden="false" import="true" type="model">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 53.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3e0-5718-dc62-ccc6-c238" hidden="false" primary="false" targetId="3e0-3670-6ad0-8988-c35b" />
         <categoryLink name="HQ" id="3e0-440b-f49e-905b-d731" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -5454,7 +5454,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Colonel Schaffer's Last Chancers (3rd Edition)" id="3e0-716e-a8f1-ad1c-56d1" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Imperial Guard (2003).</description>
+      <description>Source: Imperial Guard (2003), p. 54.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-0a61-c8a7-ebb8-d6f8" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Infantry" id="3e0-82ac-90a4-3486-39c9" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
