@@ -3093,6 +3093,7 @@ A model with a Plaguebringer has Poisoned Attacks that wound on a 4+.</character
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Land Raider (4th Edition)" hidden="false" id="4eL2-ab96-342d-b1a0-3a6f">
+      <description>Source: Chaos Space Marines (4E).</description>
       <profiles>
         <profile name="Chaos Land Raider" typeId="56656869636c6523232344415441232323" typeName="Vehicle" hidden="false" id="4eL2-9c37-2bfe-e2c5-8c8c">
           <characteristics>
@@ -3260,6 +3261,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </constraints>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Daemon Prince (4th Edition)" hidden="false" id="4eL2-1dcc-8d0c-7819-2bd4">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-4cde-ea43-47e7-fe7f" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
       </categoryLinks>
@@ -3304,6 +3306,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Chaos Lord (4th Edition)" hidden="false" id="4eL2-aba6-9f81-6c63-decd">
+      <description>Source: Chaos Space Marines (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="90" />
       </costs>
@@ -3643,6 +3646,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Chaos Sorceror (4th Edition)" hidden="false" id="4eL2-e037-0917-6932-52b9">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-0f34-9e0f-c9ed-92e8" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-ff73-7c57-8e54-bcb0" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -3852,6 +3856,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </profiles>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chosen Chaos Space Marines (4th Edition)" hidden="false" id="4eL2-cc35-516b-f39b-0110">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4eL2-b850-253f-f96c-8244" targetId="comb-4e-39ab-2bcd-49d1-cfef" primary="true" />
       </categoryLinks>
@@ -4098,6 +4103,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Terminators (4th Edition)" hidden="false" id="4eL2-d503-4889-a8fa-83f5">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4eL2-4349-02ab-f6bc-49ff" targetId="comb-4e-39ab-2bcd-49d1-cfef" primary="true" />
       </categoryLinks>
@@ -4337,6 +4343,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </selectionEntries>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Possessed Chaos Space Marines (4th Edition)" hidden="false" id="4eL2-2aba-6cd0-b56c-47ad">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4eL2-0a23-6537-4043-770d" targetId="comb-4e-39ab-2bcd-49d1-cfef" primary="true" />
       </categoryLinks>
@@ -4445,6 +4452,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Chaos Dreadnought (4th Edition)" hidden="false" id="4eL2-5b22-2f70-555f-1d9a">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Elites" hidden="false" id="4eL2-5b46-8842-7923-5be8" targetId="comb-4e-39ab-2bcd-49d1-cfef" primary="true" />
       </categoryLinks>
@@ -4623,6 +4631,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </rules>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Space Marines (4th Edition)" hidden="false" id="4eL2-ff02-82ad-c35b-4136">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4eL2-1ed7-7069-3bac-3270" targetId="comb-4e-23e2-2a28-50f4-a3c1" primary="true" />
       </categoryLinks>
@@ -4941,6 +4950,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Plague Marines (4th Edition)" hidden="false" id="4eL2-8f81-2aab-46db-54b3">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4eL2-7898-4416-d0b0-39db" targetId="comb-4e-23e2-2a28-50f4-a3c1" primary="true" />
       </categoryLinks>
@@ -5290,6 +5300,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Noise Marines (4th Edition)" hidden="false" id="4eL2-4406-45cb-a101-8758">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4eL2-54f1-eb0a-e5a0-1768" targetId="comb-4e-23e2-2a28-50f4-a3c1" primary="true" />
       </categoryLinks>
@@ -5659,6 +5670,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Khorne Berzerkers (4th Edition)" hidden="false" id="4eL2-39ed-c191-1f11-c3da">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4eL2-1147-e7d0-f845-77cf" targetId="comb-4e-23e2-2a28-50f4-a3c1" primary="true" />
       </categoryLinks>
@@ -5919,6 +5931,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Thousand Sons (4th Edition)" hidden="false" id="4eL2-475d-f22d-8a9a-2bc8">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Troops" hidden="false" id="4eL2-3571-db5b-6a06-30a3" targetId="comb-4e-23e2-2a28-50f4-a3c1" primary="true" />
       </categoryLinks>
@@ -6057,6 +6070,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Bikers (4th Edition)" hidden="false" id="4eL2-9a47-3a13-4c26-89d5">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4eL2-eb78-300a-cb79-e1ae" targetId="comb-4e-11cf-dc94-5c14-2c2a" primary="true" />
       </categoryLinks>
@@ -6301,6 +6315,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Raptors (4th Edition)" hidden="false" id="4eL2-0f98-287a-07a0-e2b5">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" hidden="false" id="4eL2-a8e1-f11b-db12-7460" targetId="comb-4e-11cf-dc94-5c14-2c2a" primary="true" />
       </categoryLinks>
@@ -6557,6 +6572,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Spawn (4th Edition)" hidden="false" id="4eL2-708f-b16e-59bd-d079">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Additional Units" hidden="false" id="4eL2-bfc7-9cf8-6b3a-0eba" targetId="comb-4e-0589-7c29-bfa2-d566" primary="true" />
       </categoryLinks>
@@ -6613,6 +6629,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       <comment>Unit</comment>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Havocs (4th Edition)" hidden="false" id="4eL2-5cbd-8a77-880c-310f">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4eL2-c727-1a6d-34bd-6ce7" targetId="comb-4e-6a52-1951-5b0c-024e" primary="true" />
       </categoryLinks>
@@ -6870,6 +6887,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Obliterator Cult (4th Edition)" hidden="false" id="4eL2-c971-d1b4-8a50-536e">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" hidden="false" id="4eL2-ed45-8269-49d7-6a5c" targetId="comb-4e-6a52-1951-5b0c-024e" primary="true" />
       </categoryLinks>
@@ -6964,6 +6982,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Predator (4th Edition)" hidden="false" id="4eL2-b532-74bb-225a-3350">
+      <description>Source: Chaos Space Marines (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="70" />
       </costs>
@@ -7115,6 +7134,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </profiles>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Chaos Defiler (4th Edition)" hidden="false" id="4eL2-5df5-cb4c-d50c-c1f4">
+      <description>Source: Chaos Space Marines (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -7224,6 +7244,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Chaos Vindicator (4th Edition)" hidden="false" id="4eL2-c2c8-dda9-a55a-c651">
+      <description>Source: Chaos Space Marines (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="125" />
       </costs>
@@ -7337,6 +7358,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </profiles>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Summoned Greater Daemon (4th Edition)" hidden="false" id="4eL2-2ed3-48f2-29fd-5bad">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Additional Units" hidden="false" id="4eL2-a47b-7344-797b-8314" targetId="comb-4e-0589-7c29-bfa2-d566" primary="true" />
       </categoryLinks>
@@ -7389,6 +7411,7 @@ If there are no suitable models on the table at the time the Greater Daemon beco
       </costs>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Summoned Lesser Daemons (4th Edition)" hidden="false" id="4eL2-a55d-9e17-0304-8bc4">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="Additional Units" hidden="false" id="4eL2-74b1-4d39-2465-a580" targetId="comb-4e-0589-7c29-bfa2-d566" primary="true" />
       </categoryLinks>
@@ -7427,6 +7450,7 @@ A unit of Summoned Lesser Daemons is deployed in the same way as a unit that arr
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Abaddon the Despoiler (4th Edition)" hidden="false" id="4eL2-6e66-b149-382c-8aaf">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-9a51-a4d0-8fa5-353c" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-8a0a-6f12-32e3-58fa" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -7504,6 +7528,7 @@ Abaddon get and additional +D6 Attacks from his Daemon Weapon</characteristic>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Khârn the Betrayer (4th Edition)" hidden="false" id="4eL2-d293-70fd-35e8-8fdb">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-797a-e0c2-436d-0df8" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-7be7-51dc-f9c3-4f1b" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -7594,6 +7619,7 @@ Abaddon get and additional +D6 Attacks from his Daemon Weapon</characteristic>
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Ahriman (4th Edition)" hidden="false" id="4eL2-fc7c-9699-6ea0-4282">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-dd32-787f-b139-232d" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-3c02-5ee6-f91d-f470" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -7689,6 +7715,7 @@ Abaddon get and additional +D6 Attacks from his Daemon Weapon</characteristic>
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Fabius Bile (4th Edition)" hidden="false" id="4eL2-1ee9-b1d3-cb48-67a7">
+      <description>Source: Chaos Space Marines (4E).</description>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="4eL2-bd9e-584c-b253-efe5" includeChildSelections="true" />
       </constraints>
@@ -7797,6 +7824,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Lucius the Eternal (4th Edition)" hidden="false" id="4eL2-14be-18f5-2144-080d">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-0fc8-8516-d017-1119" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-2ce3-ae35-2598-cfcd" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -7921,6 +7949,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </constraints>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Typhus (4th Edition)" hidden="false" id="4eL2-a928-042f-e47e-a8e8">
+      <description>Source: Chaos Space Marines (4E).</description>
       <categoryLinks>
         <categoryLink name="HQ" hidden="false" id="4eL2-3a6a-004c-8eb7-5e61" targetId="comb-4e-0d45-9523-cfd8-4efd" primary="true" />
         <categoryLink name="Character" hidden="false" id="4eL2-6831-f7ff-42d3-0b42" targetId="comb-4e-c918-96c1-1ff1-3df1" primary="false" />
@@ -7999,6 +8028,7 @@ D6 - Created a Monster: The warriors are Fearless and add +2 to their Strength f
       </costs>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Huron Blackheart (4th Edition)" hidden="false" id="4eL2-c1ae-a866-617c-a854">
+      <description>Source: Chaos Space Marines (4E).</description>
       <costs>
         <cost name="Points" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
