@@ -5050,6 +5050,7 @@ Place the Apocalyptic Barrage Template centred on the target point, then resolve
   </sharedProfiles>
   <sharedSelectionEntries>
     <selectionEntry name="Deathwatch Kill Team (Chapter Approved)" id="1004-74e9-5ee6-c51f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chapter Approved 2001.</description>
       <costs>
         <cost name="pts" typeId="4ed5-2f92-9abc-2870" value="0" />
       </costs>
@@ -5879,6 +5880,7 @@ Place the Apocalyptic Barrage Template centred on the target point, then resolve
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Cypher (White Dwarf 281)" id="8fef-9ae0-66c3-1628" hidden="false" import="true" page="107" publicationId="267e-a57c-ba7a-1ad1" type="unit">
+      <description>Source: White Dwarf 281, p. 107.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="6aa6-f51a-f520-82b5" primary="true" targetId="6d25-b346-c314-6911" />
         <categoryLink name="Independent Character" id="8bd9-0201-b186-5055" primary="false" targetId="3c96-248b-affd-e504" />
@@ -5941,6 +5943,7 @@ Such is his skill with his pistols that he continues to fight with them in close
       </rules>
     </selectionEntry>
     <selectionEntry name="Fallen Angels (White Dwarf 281)" id="0f82-b6c4-2a66-d15f" hidden="false" import="true" page="107" publicationId="267e-a57c-ba7a-1ad1" type="unit">
+      <description>Source: White Dwarf 281, p. 107.</description>
       <categoryLinks>
         <categoryLink name="Troops" id="7189-302f-ad6c-5fcc" primary="true" targetId="0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -7771,6 +7774,7 @@ Against vehicles, plasma grenades roll D6+5 for armour penetration.</characteris
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Venerable Dreadnought" id="0d60-dbbe-9e17-5648" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="165" />
       </costs>
@@ -8173,6 +8177,7 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Rhino" id="0761-9e60-dce9-7b3d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="dd18-b143-8247-a562" primary="true" targetId="168b-a772-94f7-83f5" />
       </categoryLinks>
@@ -8259,6 +8264,7 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Predator" id="392a-15f6-d475-8511" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="60" />
       </costs>
@@ -8373,6 +8379,7 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Razorback" id="5abf-2c54-24ab-27ec" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="11f1-2a72-d1b3-22db" hidden="false" primary="true" targetId="168b-a772-94f7-83f5" />
       </categoryLinks>
@@ -8499,6 +8506,7 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Raider" id="4960-81b0-2a4d-29ff" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="250" />
       </costs>
@@ -8592,6 +8600,7 @@ Therefore, a Land Raider that has moved at combat speed can fire two weapons, an
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Raider Crusader" id="99ba-d906-b347-e4e3" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="250" />
       </costs>
@@ -8690,6 +8699,7 @@ Therefore, a Land Raider that has moved at combat speed can fire two weapons, an
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Raider Redeemer" id="8cc0-a205-f73d-4ff9" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="250" />
       </costs>
@@ -8788,6 +8798,7 @@ Therefore, a Land Raider that has moved at combat speed can fire two weapons, an
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Dreadnought" id="4e7d-fd20-d351-dac9" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="105" />
       </costs>
@@ -9002,6 +9013,7 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Drop Pod" id="57d0-d692-2492-52c0" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="e0a7-8f7f-f905-5cdc" primary="true" targetId="168b-a772-94f7-83f5" />
       </categoryLinks>
@@ -9090,6 +9102,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Land Speeder Squadron" id="4a6e-2df9-cfdb-f638" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <infoLinks>
         <infoLink name="Deep Strike" id="8378-28ab-0f6c-adaf" hidden="false" targetId="a4d9-aab7-6c66-e4da" type="profile" />
         <infoLink name="Skimmer" id="baab-476d-71a6-159e" hidden="false" targetId="5768-8357-f0e3-1484" type="rule" />
@@ -9194,6 +9207,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Space Marine Bike Squad" id="b6e6-1b4f-3612-da46" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <infoLinks>
         <infoLink name="Krak Grenades" id="f3eb-4b33-fe91-25f8" hidden="false" targetId="0a12-b99c-7d80-2ab6" type="profile" />
         <infoLink name="Frag Grenades" id="55c2-6bc2-c87e-2517" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile" />
@@ -9428,6 +9442,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Attack Bike Squad" id="b998-d706-044f-7ce1" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <infoLinks>
         <infoLink name="And They Shall Know No Fear" id="1125-b47e-47b3-ba9f" hidden="false" targetId="73f8-658e-9da5-beba" type="rule" />
         <infoLink name="Bike" id="c329-3fef-bd1f-95cb" hidden="false" targetId="3326-67e1-a5e9-b3e7" type="rule" />
@@ -9496,6 +9511,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Repulsor" id="b556-6668-cc88-ab99" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="0d52-29d1-f91c-323b" primary="true" targetId="9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -9742,6 +9758,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Gladiator" id="b8fb-3d05-1547-38bc" hidden="false" import="true" type="unit">
+      <description>Source: Space Marines.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="24c5-a830-40d8-e88a" primary="true" targetId="9260-7d57-be5c-bd52" />
       </categoryLinks>
@@ -9948,6 +9965,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Blood Angel Rhino" id="5def-579e-0664-ce34" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Blood Angels.</description>
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="a85f-bb71-685c-7b2a" hidden="false" primary="true" targetId="168b-a772-94f7-83f5" />
       </categoryLinks>
@@ -10035,6 +10053,7 @@ Once the Drop Pod has landed, all passengers must immediately disembark, as norm
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Blood Angel Razorback" id="6d09-26ec-be7b-fadd" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Blood Angels.</description>
       <categoryLinks>
         <categoryLink name="Dedicated Transport" id="586b-0e1c-f5ab-ce7a" hidden="false" primary="true" targetId="168b-a772-94f7-83f5" />
       </categoryLinks>
