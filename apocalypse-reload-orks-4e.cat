@@ -17,7 +17,16 @@
       </costs>
       <rules>
         <rule id="apoc-orks-09-rule" name="Deffkopta Choppa Skwadron" hidden="false">
-          <description text="FORMATION:&#10; - A single unit of 6+ Deffkoptas&#10;&#10;SPECIAL RULES:&#10;Whirlin' Deff: Though they would normally shy away from damaging their beloved Deffkoptas unless necessary, when large groups of Deffkopta pilots gather they can't help but show off by flying at an angle and driving the blades of their 'koptas into the enemy, usually causing limbs to fly in all directions. Instead of making his normal close combat attacks, a Deffkopta pilot may opt to make D6+1 attacks at Strength 6 (no bonuses for charging). Any Deffkopta that rolls a 1 when making this Whirlin' Deff attack is removed from play at the end of the combat round as he and his vehicle crash and burn spectacularly in a tangle of blades and severed green limbs.&#10;Floor It Boyz: Deffkoptas can attain breakneck speeds in a very short space of time. A Deffkopta formation may opt to make a Strategic Redeployment move once per game. Because of the manoeuvrability of the Deffkopta, this move may pass within 12&quot; of enemy units.&#10;&#10;Points: 75 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 25." />
+          <description>FORMATION:
+ - A single unit of 6+ Deffkoptas
+
+SPECIAL RULES:
+Whirlin' Deff: Though they would normally shy away from damaging their beloved Deffkoptas unless necessary, when large groups of Deffkopta pilots gather they can't help but show off by flying at an angle and driving the blades of their 'koptas into the enemy, usually causing limbs to fly in all directions. Instead of making his normal close combat attacks, a Deffkopta pilot may opt to make D6+1 attacks at Strength 6 (no bonuses for charging). Any Deffkopta that rolls a 1 when making this Whirlin' Deff attack is removed from play at the end of the combat round as he and his vehicle crash and burn spectacularly in a tangle of blades and severed green limbs.
+Floor It Boyz: Deffkoptas can attain breakneck speeds in a very short space of time. A Deffkopta formation may opt to make a Strategic Redeployment move once per game. Because of the manoeuvrability of the Deffkopta, this move may pass within 12" of enemy units.
+
+Points: 75 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 25.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -30,7 +39,16 @@
       </costs>
       <rules>
         <rule id="apoc-orks-10-rule" name="Deffkopta Big Choppa Skwadron" hidden="false">
-          <description text="FORMATION:&#10; - A single unit of 10+ Deffkoptas&#10;&#10;SPECIAL RULES:&#10;Whirlin' Deff, Floor It Boyz: See opposite.&#10;Bomms Away: A Big Choppa Skwadron will often equip their Deffkoptas with extra bomms, dropping them in a hail of high explosive upon enemy formations. Once per game, when the Big Choppa Skwadron opts to use its 'Floor It Boyz' move, you may resolve the following attack on a unit that the Skwadron has passed over in the Movement phase of that turn. This will not 'use up' any Bigbomms the unit is equipped with. Bomms Away: STR 4, AP 5, Type Apocalyptic Barrage N (N is the number of Deffkoptas in the unit).&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 25." />
+          <description>FORMATION:
+ - A single unit of 10+ Deffkoptas
+
+SPECIAL RULES:
+Whirlin' Deff, Floor It Boyz: See opposite.
+Bomms Away: A Big Choppa Skwadron will often equip their Deffkoptas with extra bomms, dropping them in a hail of high explosive upon enemy formations. Once per game, when the Big Choppa Skwadron opts to use its 'Floor It Boyz' move, you may resolve the following attack on a unit that the Skwadron has passed over in the Movement phase of that turn. This will not 'use up' any Bigbomms the unit is equipped with. Bomms Away: STR 4, AP 5, Type Apocalyptic Barrage N (N is the number of Deffkoptas in the unit).
+
+Points: 100 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 25.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -43,7 +61,18 @@
       </costs>
       <rules>
         <rule id="apoc-orks-22-rule" name="Goff Klawstompa" hidden="false">
-          <description text="FORMATION:&#10; - 1 Klawstompa&#10;&#10;DATASHEET: Super-heavy walker; WS4 BS2 S10 I1 A7; Armour 13/13/12; Structure 4. Transport capacity 30; one rear hatch; three fire points in its hull.&#10;&#10;SPECIAL RULES:&#10;Weapons &amp; equipment: Two Titan close combat weapons (extra Attacks included in profile) and the following weapons that can be fired in its front arc: Flamebelcha, twin-linked big shoota, two big shootas, three supa-rokkits. It also has a rear-mounted big shoota that can only fire in a 180-degree fire arc to the Stompa's rear. Supa-Rokkit: Unlimited range, S8 AP3, Heavy 1, One-shot; Flamebelcha: Hellstorm Template, S6 AP3, Assault 1; Big Shoota: 36&quot; S5 AP5 Assault 3. A supa-rokkit is a Grot-guided weapon that hits on a result of 2+; it can only be fired once per game. To fire the Flamebelcha place the Hellstorm template so that the narrow end is within 12&quot; of the Klawstompa's head and the large end is no closer to the head than the narrow end; the Flamebelcha is then treated like any other template weapon.&#10;Effigy: The Stompa is a roaring, smoke-belching personification of the warrior god Gork (or possibly Mork) that hums with pure Orkiness. All Ork mobs within 12&quot; gain the fearless special rule.&#10;Supercharger: Goff Meks frequently supercharge their Klawstompas, rerouting systems that would normally be used to operate heavy weapons into fuelling a thunderous charge. A Klawstompa may assault 12&quot; instead of the usual 6&quot; assault move allowed to super-heavy walkers.&#10;Klawfrenzy: A Klawstompa in close combat is a terrifying sight, strong enough to rip enemy super heavy-vehicles to pieces, or even to pick up an enemy vehicle and hurl it across the battlefield. It has the following special abilities: A Klawstompa is specifically built to rip other vehicles to pieces - it gains a +2 bonus on all rolls on the Vehicle Damage table, the Super-heavy Damage table and the Catastrophic Damage table (this includes the usual +1 bonus for using a Titan close combat weapon). If a Klawstompa destroys a vehicle in the Assault phase, it may immediately throw the wreck exactly as if it were using a lifta-droppa (see page 131 of the Apocalypse rulebook). When making a 'Stomp' attack against an enemy unit, a Klawstompa can reroll its 'to hit' rolls.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 23." />
+          <description>FORMATION:
+ - 1 Klawstompa
+
+DATASHEET: Super-heavy walker; WS4 BS2 S10 I1 A7; Armour 13/13/12; Structure 4. Transport capacity 30; one rear hatch; three fire points in its hull.
+
+SPECIAL RULES:
+Weapons &amp; equipment: Two Titan close combat weapons (extra Attacks included in profile) and the following weapons that can be fired in its front arc: Flamebelcha, twin-linked big shoota, two big shootas, three supa-rokkits. It also has a rear-mounted big shoota that can only fire in a 180-degree fire arc to the Stompa's rear. Supa-Rokkit: Unlimited range, S8 AP3, Heavy 1, One-shot; Flamebelcha: Hellstorm Template, S6 AP3, Assault 1; Big Shoota: 36" S5 AP5 Assault 3. A supa-rokkit is a Grot-guided weapon that hits on a result of 2+; it can only be fired once per game. To fire the Flamebelcha place the Hellstorm template so that the narrow end is within 12" of the Klawstompa's head and the large end is no closer to the head than the narrow end; the Flamebelcha is then treated like any other template weapon.
+Effigy: The Stompa is a roaring, smoke-belching personification of the warrior god Gork (or possibly Mork) that hums with pure Orkiness. All Ork mobs within 12" gain the fearless special rule.
+Supercharger: Goff Meks frequently supercharge their Klawstompas, rerouting systems that would normally be used to operate heavy weapons into fuelling a thunderous charge. A Klawstompa may assault 12" instead of the usual 6" assault move allowed to super-heavy walkers.
+Klawfrenzy: A Klawstompa in close combat is a terrifying sight, strong enough to rip enemy super heavy-vehicles to pieces, or even to pick up an enemy vehicle and hurl it across the battlefield. It has the following special abilities: A Klawstompa is specifically built to rip other vehicles to pieces - it gains a +2 bonus on all rolls on the Vehicle Damage table, the Super-heavy Damage table and the Catastrophic Damage table (this includes the usual +1 bonus for using a Titan close combat weapon). If a Klawstompa destroys a vehicle in the Assault phase, it may immediately throw the wreck exactly as if it were using a lifta-droppa (see page 131 of the Apocalypse rulebook). When making a 'Stomp' attack against an enemy unit, a Klawstompa can reroll its 'to hit' rolls.
+
+Source: Apocalypse Reload (4th Edition), p. 23.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -56,7 +85,19 @@
       </costs>
       <rules>
         <rule id="apoc-orks-23-rule" name="Ghazghkull's Bully Boyz" hidden="false">
-          <description text="FORMATION:&#10; - Ghazghkull Thraka&#10; - 3+ units of Ork Nobz. Each unit must contain at least 5 models and be joined by a Warboss. No Orks in the Bully Boyz formation may ride Warbikes, as Ghazghkull feels &quot;it ain't da way to go ter battle&quot;.&#10; - 1+ unit of Meganobz&#10;&#10;SPECIAL RULES:&#10;Strike Force: All units in Ghazghkull's Bully Boyz must be deployed within 12&quot; of Ghazghkull or, if coming on from reserve, they must enter the table within 12&quot; of the point entered by the big Ork himself.&#10;Insane Bravery: Even when it would be tactically advisable to withdraw, such as being faced with an enemy Titan at close range, Ghazghkull and his lads will never back down. All units in the Bully Boyz formation are treated as fearless.&#10;Rok 'em Boyz: Ghazghkull and his Bully Boyz are invariably supported by a fleet of Ork spacecraft in close orbit. At a prearranged signal, Ghazghkull can order his flagship to launch captured asteroids into the enemy army using its incredibly powerful repulsor beam. This is a hopelessly inaccurate attack, but it inevitably causes extreme damage, much to the amusement of the Bully Boyz. Ghazghkull has a bonus Rok 'em Boyz Strategic asset, but instead of utilising D3 templates, it always utilises the maximum of three.&#10;&#10;Points: 150 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 24." />
+          <description>FORMATION:
+ - Ghazghkull Thraka
+ - 3+ units of Ork Nobz. Each unit must contain at least 5 models and be joined by a Warboss. No Orks in the Bully Boyz formation may ride Warbikes, as Ghazghkull feels "it ain't da way to go ter battle".
+ - 1+ unit of Meganobz
+
+SPECIAL RULES:
+Strike Force: All units in Ghazghkull's Bully Boyz must be deployed within 12" of Ghazghkull or, if coming on from reserve, they must enter the table within 12" of the point entered by the big Ork himself.
+Insane Bravery: Even when it would be tactically advisable to withdraw, such as being faced with an enemy Titan at close range, Ghazghkull and his lads will never back down. All units in the Bully Boyz formation are treated as fearless.
+Rok 'em Boyz: Ghazghkull and his Bully Boyz are invariably supported by a fleet of Ork spacecraft in close orbit. At a prearranged signal, Ghazghkull can order his flagship to launch captured asteroids into the enemy army using its incredibly powerful repulsor beam. This is a hopelessly inaccurate attack, but it inevitably causes extreme damage, much to the amusement of the Bully Boyz. Ghazghkull has a bonus Rok 'em Boyz Strategic asset, but instead of utilising D3 templates, it always utilises the maximum of three.
+
+Points: 150 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 24.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -69,7 +110,20 @@
       </costs>
       <rules>
         <rule id="apoc-orks-24-rule" name="Loota Wreckin' Krew" hidden="false">
-          <description text="FORMATION:&#10; - 3+ Trukks&#10; - Each Trukk must carry at least 4 Lootas and one Mek or Big Mek&#10; - 0+ Looted Wagon&#10;&#10;SPECIAL RULES:&#10;Strike Force: All units in a Wreckin' Krew must be deployed within 6&quot; of each other or, if coming on from reserve, they must enter the table within 6&quot; of the point entered by the first Trukk or Loota squad.&#10;Oops, sorry mate: Wreckin' Krews like to open fire with their deffguns even when their vehicles are roaring along at speed. Up to half the Lootas riding in a Wreckin' Krew vehicle may fire their deffguns, provided their vehicle is open-topped and has moved no further than 12&quot; that turn. If a natural &quot;1&quot; is rolled on the D3 to determine how many shots the Lootas get that turn, one of the Lootas has been cut to pieces by indiscriminate shooting and is removed as a casualty after the shooting is resolved.&#10;Expert Wreckas: Each vehicle in the Wreckin' Krew formation has the wreckin' ball upgrade free of charge. So practiced are the Wreckin' Krews at using these unsubtle weapons that these wreckin' balls hit their targets on the roll of a 3+ instead of the usual 4+.&#10;Loot 'em Ladz: Enemy super-heavy vehicle wrecks are treated as extra objectives that can only be claimed by Wreckin' Krews. The presence of enemy units can deny the claim of such an objective as per the usual rules for objectives.&#10;&#10;Points: 50 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 26." />
+          <description>FORMATION:
+ - 3+ Trukks
+ - Each Trukk must carry at least 4 Lootas and one Mek or Big Mek
+ - 0+ Looted Wagon
+
+SPECIAL RULES:
+Strike Force: All units in a Wreckin' Krew must be deployed within 6" of each other or, if coming on from reserve, they must enter the table within 6" of the point entered by the first Trukk or Loota squad.
+Oops, sorry mate: Wreckin' Krews like to open fire with their deffguns even when their vehicles are roaring along at speed. Up to half the Lootas riding in a Wreckin' Krew vehicle may fire their deffguns, provided their vehicle is open-topped and has moved no further than 12" that turn. If a natural "1" is rolled on the D3 to determine how many shots the Lootas get that turn, one of the Lootas has been cut to pieces by indiscriminate shooting and is removed as a casualty after the shooting is resolved.
+Expert Wreckas: Each vehicle in the Wreckin' Krew formation has the wreckin' ball upgrade free of charge. So practiced are the Wreckin' Krews at using these unsubtle weapons that these wreckin' balls hit their targets on the roll of a 3+ instead of the usual 4+.
+Loot 'em Ladz: Enemy super-heavy vehicle wrecks are treated as extra objectives that can only be claimed by Wreckin' Krews. The presence of enemy units can deny the claim of such an objective as per the usual rules for objectives.
+
+Points: 50 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 26.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -82,7 +136,18 @@
       </costs>
       <rules>
         <rule id="apoc-orks-25-rule" name="Da Green Tide" hidden="false">
-          <description text="FORMATION:&#10; - A single unit consisting of a Warboss leading a 'Uge mob&#10; - A 'Uge mob is identical to a normal Ork Boyz mob and has all the same options with the exception that the unit numbers at least 100 models. There is no maximum size this unit may reach. The Warboss may not leave this unit. The entire formation goes to battle on foot and as such may not ride in any troop transports. The Warboss may not take a Warbike.&#10; - Note that the 'Uge Mob counts as a Troops choice for the purposes of being a scoring unit.&#10;&#10;SPECIAL RULES:&#10;Stampede: Nothing can stand in the way of so many stomping Orks. The formation has the move through cover rule to represent the momentum of the Boyz have barrelling through terrain. In addition, the sheer number of Orks whips the Boyz into a constant state of bloodlust. The formation may call upon the Waaagh! each and every turn. If the rest of the army also calls upon the Waaagh! then Da Green Tide may roll two dice and pick the highest when determining the extra distance moved.&#10;Follow Me Ladz!: Nearby mobs tend to be caught up and swept along when such a large horde of Orks stampedes across the battlefield. Any Ork Boyz mob that falls back within 48&quot; of the Warboss is removed and immediately placed in the unit led by the Warboss (or if by some miracle ALL his Boyz have been shot up, they form a unit which he then leads). The models are placed such that they are in unit coherency and are no closer to the enemy than the Warboss. There is no limit to the size this unit may reach.&#10;&#10;Points: 75 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 27." />
+          <description>FORMATION:
+ - A single unit consisting of a Warboss leading a 'Uge mob
+ - A 'Uge mob is identical to a normal Ork Boyz mob and has all the same options with the exception that the unit numbers at least 100 models. There is no maximum size this unit may reach. The Warboss may not leave this unit. The entire formation goes to battle on foot and as such may not ride in any troop transports. The Warboss may not take a Warbike.
+ - Note that the 'Uge Mob counts as a Troops choice for the purposes of being a scoring unit.
+
+SPECIAL RULES:
+Stampede: Nothing can stand in the way of so many stomping Orks. The formation has the move through cover rule to represent the momentum of the Boyz have barrelling through terrain. In addition, the sheer number of Orks whips the Boyz into a constant state of bloodlust. The formation may call upon the Waaagh! each and every turn. If the rest of the army also calls upon the Waaagh! then Da Green Tide may roll two dice and pick the highest when determining the extra distance moved.
+Follow Me Ladz!: Nearby mobs tend to be caught up and swept along when such a large horde of Orks stampedes across the battlefield. Any Ork Boyz mob that falls back within 48" of the Warboss is removed and immediately placed in the unit led by the Warboss (or if by some miracle ALL his Boyz have been shot up, they form a unit which he then leads). The models are placed such that they are in unit coherency and are no closer to the enemy than the Warboss. There is no limit to the size this unit may reach.
+
+Points: 75 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 27.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -95,7 +160,19 @@
       </costs>
       <rules>
         <rule id="apoc-orks-26-rule" name="Ork Flakkatrakk" hidden="false">
-          <description text="FORMATION:&#10; - 1 Flakkatrakk&#10;&#10;DATASHEET: Fast, Open-topped; BS2; Armour 11/11/10.&#10;&#10;SPECIAL RULES:&#10;Weapons &amp; equipment: Flakka-dakka guns (48&quot; S7 AP4 Assault 4, AA mount). Optional Grot glowygun (48&quot; S4 AP5 Assault 2, AA mount, co-axial).&#10;Options: A Flakkatrakk may have the following upgrades at the points listed: Grot glowygun +15 points; Red paint job +5 points; Grot riggers +5 points; Armour plates +5 points; Wreckin' ball +5 points; Reinforced ram +5 points.&#10;Go go go!: When a Flakkatrakk has an enemy aircraft in its sights, the driver will floor the accelerator and engage the squig-fuel injection in an attempt to keep up with the target aircraft's strafing run. A Flakkatrakk can move flat out and still fire its flakka-dakka guns, provided their target is a flyer.&#10;&#10;Points: 60 + upgrades.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 28." />
+          <description>FORMATION:
+ - 1 Flakkatrakk
+
+DATASHEET: Fast, Open-topped; BS2; Armour 11/11/10.
+
+SPECIAL RULES:
+Weapons &amp; equipment: Flakka-dakka guns (48" S7 AP4 Assault 4, AA mount). Optional Grot glowygun (48" S4 AP5 Assault 2, AA mount, co-axial).
+Options: A Flakkatrakk may have the following upgrades at the points listed: Grot glowygun +15 points; Red paint job +5 points; Grot riggers +5 points; Armour plates +5 points; Wreckin' ball +5 points; Reinforced ram +5 points.
+Go go go!: When a Flakkatrakk has an enemy aircraft in its sights, the driver will floor the accelerator and engage the squig-fuel injection in an attempt to keep up with the target aircraft's strafing run. A Flakkatrakk can move flat out and still fire its flakka-dakka guns, provided their target is a flyer.
+
+Points: 60 + upgrades.
+
+Source: Apocalypse Reload (4th Edition), p. 28.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -108,7 +185,19 @@
       </costs>
       <rules>
         <rule id="apoc-orks-27-rule" name="Ork Pulsa Rokkit" hidden="false">
-          <description text="FORMATION:&#10; - 1 Ork Pulsa Rokkit&#10;&#10;DATASHEET: Super-heavy; Armour 12/12/12; Structure 2. Weapon: Pulsa Rokkit (one shot).&#10;&#10;SPECIAL RULES:&#10;Unknown Quantity: The Rokkit is an ordnance barrage with a range of 120&quot; that deviates 4D6&quot; on a miss. Place the Rokkit itself on the point of impact, or otherwise use a marker. When it has landed, and again at the beginning of each of your turns, roll on the chart below: D6 1 Fzzzcrack - The Pulsa Rokkit sends out a short sharp pulse of force; all units within 2D6&quot; must take a Pinning test. D6 2-3 Thrrrummm - The ground itself trembles and shakes; all units with a model within 3D6&quot; of the Pulsa Rokkit must take a Pinning test and have their WS and BS reduced to 1 until the beginning of the next Ork turn. D6 4-6 Wohhhm - The Pulsa Rokkit thrums and shakes, sending out waves of suppressive energy; all units within 4D6&quot; must automatically go to ground, if able to, and take 3D6 S4 hits; vehicles take D3 glancing hits instead.&#10;One-shot wonder: Pulsa Rokkits cannot move and can be fired once per battle, after which they count as destroyed. Until then, they ignore all damage results except 'Structural Damage' and 'Chain Reaction'.&#10;Options: The Pulsa Rokkit can be upgraded to a Big Pulsa Rokkit at a cost of +50 points; Big Pulsa Rokkits add +1 to their rolls on the Pulsa Rokkit chart and have an additional Structure Point. The Pulsa Rokkit can have a Grot pilot at +30 points; a Grot pilot enables you to re-roll the scatter dice to determine where the Pulsa Rokkit lands. The Pulsa Rokkit can be upgraded to have a Besta Force Field at the cost of +75 points; a Pulsa Rokkit with this upgrade has the same effect as a Force Field Generator strategic asset until it is launched.&#10;&#10;Points: 200 + upgrades.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 29." />
+          <description>FORMATION:
+ - 1 Ork Pulsa Rokkit
+
+DATASHEET: Super-heavy; Armour 12/12/12; Structure 2. Weapon: Pulsa Rokkit (one shot).
+
+SPECIAL RULES:
+Unknown Quantity: The Rokkit is an ordnance barrage with a range of 120" that deviates 4D6" on a miss. Place the Rokkit itself on the point of impact, or otherwise use a marker. When it has landed, and again at the beginning of each of your turns, roll on the chart below: D6 1 Fzzzcrack - The Pulsa Rokkit sends out a short sharp pulse of force; all units within 2D6" must take a Pinning test. D6 2-3 Thrrrummm - The ground itself trembles and shakes; all units with a model within 3D6" of the Pulsa Rokkit must take a Pinning test and have their WS and BS reduced to 1 until the beginning of the next Ork turn. D6 4-6 Wohhhm - The Pulsa Rokkit thrums and shakes, sending out waves of suppressive energy; all units within 4D6" must automatically go to ground, if able to, and take 3D6 S4 hits; vehicles take D3 glancing hits instead.
+One-shot wonder: Pulsa Rokkits cannot move and can be fired once per battle, after which they count as destroyed. Until then, they ignore all damage results except 'Structural Damage' and 'Chain Reaction'.
+Options: The Pulsa Rokkit can be upgraded to a Big Pulsa Rokkit at a cost of +50 points; Big Pulsa Rokkits add +1 to their rolls on the Pulsa Rokkit chart and have an additional Structure Point. The Pulsa Rokkit can have a Grot pilot at +30 points; a Grot pilot enables you to re-roll the scatter dice to determine where the Pulsa Rokkit lands. The Pulsa Rokkit can be upgraded to have a Besta Force Field at the cost of +75 points; a Pulsa Rokkit with this upgrade has the same effect as a Force Field Generator strategic asset until it is launched.
+
+Points: 200 + upgrades.
+
+Source: Apocalypse Reload (4th Edition), p. 29.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -121,7 +210,28 @@
       </costs>
       <rules>
         <rule id="apoc-orks-56-rule" name="Kustom Stompa" hidden="false">
-          <description text="FORMATION:&#10; - 1 Kustom Stompa&#10;&#10;DATASHEET: Super-heavy walker; WS4 BS2 S10; Armour 13/13/12; I1 A4; Structure 4; Transport 20 (one rear hatch; 3 hull fire points).&#10;&#10;SPECIAL RULES:&#10;Base weapons: Titan close combat weapon; deth kannon with co-axial supa-gatler or co-axial gigashoota; twin-linked big shoota, 2 big shootas and 3 supa-rokkits (all front arc); 1 big shoota (rear arc). May take any number of the upgrades below.&#10;Weapon profiles: Deth kannon 72&quot; S10 AP1 Ordnance 1, 7&quot; Blast, Primary; gigashoota 48&quot; S6 AP4 Heavy 6D6 (co-axial); supa-gatler 48&quot; S7 AP3 Heavy 2D6 (co-axial, Psycho-Dakka-Blasta!); supa-rokkitt Unlimited S8 AP3 Heavy 1, One-shot (grot-guided, hits on 2+); supa-skorcha Template S6 AP3 Assault 1 (narrow end within 12&quot;); big shoota 36&quot; S5 AP5 Assault 3.&#10;Co-axial: The deth kannon must fire at the last unit the supa-gatler fired at; if that unit suffered at least one hit from the supa-gatler the deth kannon may re-roll its scatter dice.&#10;Psycho-Dakka-Blasta!: After firing, the supa-gatler must target another enemy unit within 12&quot; of the previous target (may be the same unit) and fire again, continuing while ammunition lasts; if any burst after the first rolls a double for its shots the gun runs out of ammunition and stops firing for the rest of the battle (the final target takes no shots).&#10;Effigy: All Ork mobs within 12&quot; of the Stompa are Fearless.&#10;Krusha Ball (+50): Replaces the close combat weapon. If not engaged in close combat, swing it: nominate a direction and roll 2D6 for the path length in inches, 2&quot; wide, measured from below the ball; every model in the path takes a single Destroyer hit (infantry/jump infantry may take an Initiative test to avoid); on a double 1 the Stompa itself also takes a single Destroyer hit; terrain touched is removed and replaced with rubble.&#10;Deff Arsenal (+120): Roll at the start of each Shooting phase for extra shots: 120&quot; S9 AP3 Heavy 3D6, all at the same enemy squad; also fires an extra D3 supa-rokkits each turn, which may target separate units.&#10;Belly Gun (+150): Sacrifices all transport capacity; may fire only every other turn and not on turn 1. Nominate a target and mark the aiming spot, scatter 3D6 (instead of 2D6) to find the impact point, then roll 3D6 for the blast radius: every model within that radius of the epicentre takes a S7 AP3 hit; cover saves allowed.&#10;Red Paint Job (+25): Moves 13&quot; instead of 12&quot;.&#10;Repair Krew (+75): In the Shooting phase may attempt one repair per turn: weapon fixed and may shoot next turn 3+; primary weapon 5+; damaged drive result repaired 5+; structure point regained 6+.&#10;Lifta Droppa (+25): May replace the close combat weapon or deth kannon; lifta-droppa rules as Apocalypse rulebook p131.&#10;Gaze of Mork (or Gork) (+25): Force-beam head weapon; rules as Apocalypse rulebook p131.&#10;&#10;Points: 600 + upgrades.&#10;&#10;Source: White Dwarf 351 (4th Edition), p. 46." />
+          <description>FORMATION:
+ - 1 Kustom Stompa
+
+DATASHEET: Super-heavy walker; WS4 BS2 S10; Armour 13/13/12; I1 A4; Structure 4; Transport 20 (one rear hatch; 3 hull fire points).
+
+SPECIAL RULES:
+Base weapons: Titan close combat weapon; deth kannon with co-axial supa-gatler or co-axial gigashoota; twin-linked big shoota, 2 big shootas and 3 supa-rokkits (all front arc); 1 big shoota (rear arc). May take any number of the upgrades below.
+Weapon profiles: Deth kannon 72" S10 AP1 Ordnance 1, 7" Blast, Primary; gigashoota 48" S6 AP4 Heavy 6D6 (co-axial); supa-gatler 48" S7 AP3 Heavy 2D6 (co-axial, Psycho-Dakka-Blasta!); supa-rokkitt Unlimited S8 AP3 Heavy 1, One-shot (grot-guided, hits on 2+); supa-skorcha Template S6 AP3 Assault 1 (narrow end within 12"); big shoota 36" S5 AP5 Assault 3.
+Co-axial: The deth kannon must fire at the last unit the supa-gatler fired at; if that unit suffered at least one hit from the supa-gatler the deth kannon may re-roll its scatter dice.
+Psycho-Dakka-Blasta!: After firing, the supa-gatler must target another enemy unit within 12" of the previous target (may be the same unit) and fire again, continuing while ammunition lasts; if any burst after the first rolls a double for its shots the gun runs out of ammunition and stops firing for the rest of the battle (the final target takes no shots).
+Effigy: All Ork mobs within 12" of the Stompa are Fearless.
+Krusha Ball (+50): Replaces the close combat weapon. If not engaged in close combat, swing it: nominate a direction and roll 2D6 for the path length in inches, 2" wide, measured from below the ball; every model in the path takes a single Destroyer hit (infantry/jump infantry may take an Initiative test to avoid); on a double 1 the Stompa itself also takes a single Destroyer hit; terrain touched is removed and replaced with rubble.
+Deff Arsenal (+120): Roll at the start of each Shooting phase for extra shots: 120" S9 AP3 Heavy 3D6, all at the same enemy squad; also fires an extra D3 supa-rokkits each turn, which may target separate units.
+Belly Gun (+150): Sacrifices all transport capacity; may fire only every other turn and not on turn 1. Nominate a target and mark the aiming spot, scatter 3D6 (instead of 2D6) to find the impact point, then roll 3D6 for the blast radius: every model within that radius of the epicentre takes a S7 AP3 hit; cover saves allowed.
+Red Paint Job (+25): Moves 13" instead of 12".
+Repair Krew (+75): In the Shooting phase may attempt one repair per turn: weapon fixed and may shoot next turn 3+; primary weapon 5+; damaged drive result repaired 5+; structure point regained 6+.
+Lifta Droppa (+25): May replace the close combat weapon or deth kannon; lifta-droppa rules as Apocalypse rulebook p131.
+Gaze of Mork (or Gork) (+25): Force-beam head weapon; rules as Apocalypse rulebook p131.
+
+Points: 600 + upgrades.
+
+Source: White Dwarf 351 (4th Edition), p. 46.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -134,7 +244,17 @@
       </costs>
       <rules>
         <rule id="apoc-orks-57-rule" name="Stompa Mob" hidden="false">
-          <description text="FORMATION:&#10; - 3+ Stompas (any type)&#10; - One Stompa designated the Boss Stompa&#10;&#10;SPECIAL RULES:&#10;Strike Force: All Stompas in the mob must deploy within 6&quot; of the Boss Stompa, or enter the table within 6&quot; of it if coming from reserve.&#10;Stompede!: Instead of assaulting normally, at the start of the Assault phase each Stompa within 6&quot; of the Boss (including the Boss) moves its full assault move plus D6&quot; directly ahead. Roll for every model moved over (friend or foe, not super-heavies/gargantuans): on 4+ it takes a single Destroyer hit; immobilised or stunned vehicles in the path are hit automatically; models left underneath are moved the shortest distance to 1&quot; away. Contact with a super-heavy/gargantuan stops the Stompa and it engages in close combat with +D3 attacks for charging instead of +1. Crushable terrain is destroyed; impassable terrain stops the Stompa and inflicts D3 S10 hits on its front armour. At the end of the Stompede roll a D6: on 1-3 the crew is carried away - next turn the Stompa may only move directly ahead and must Stompede again in the same direction; a Stompa that moves off the table edge is removed from play.&#10;&#10;Points: 200 + models.&#10;&#10;Source: White Dwarf 351 (4th Edition), p. 48." />
+          <description>FORMATION:
+ - 3+ Stompas (any type)
+ - One Stompa designated the Boss Stompa
+
+SPECIAL RULES:
+Strike Force: All Stompas in the mob must deploy within 6" of the Boss Stompa, or enter the table within 6" of it if coming from reserve.
+Stompede!: Instead of assaulting normally, at the start of the Assault phase each Stompa within 6" of the Boss (including the Boss) moves its full assault move plus D6" directly ahead. Roll for every model moved over (friend or foe, not super-heavies/gargantuans): on 4+ it takes a single Destroyer hit; immobilised or stunned vehicles in the path are hit automatically; models left underneath are moved the shortest distance to 1" away. Contact with a super-heavy/gargantuan stops the Stompa and it engages in close combat with +D3 attacks for charging instead of +1. Crushable terrain is destroyed; impassable terrain stops the Stompa and inflicts D3 S10 hits on its front armour. At the end of the Stompede roll a D6: on 1-3 the crew is carried away - next turn the Stompa may only move directly ahead and must Stompede again in the same direction; a Stompa that moves off the table edge is removed from play.
+
+Points: 200 + models.
+
+Source: White Dwarf 351 (4th Edition), p. 48.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -147,7 +267,17 @@
       </costs>
       <rules>
         <rule id="apoc-orks-58-rule" name="Goff Rok'n'Rolla" hidden="false">
-          <description text="FORMATION:&#10; - 1 Goff Rok'n'Rolla&#10;&#10;DATASHEET: Super-heavy walker; WS4 BS2 S10; Armour 13/13/12; I1 A1; Structure 4; Transport 30 (one rear hatch; 3 hull fire points).&#10;&#10;SPECIAL RULES:&#10;Weapons: One megadeff rolla; 5 supa-rokkits (Unlimited S8 AP3 Heavy 1, One-shot); 3 burnas (Template S4 AP5 Assault 1).&#10;Effigy: All Ork mobs within 12&quot; of the Stompa are Fearless.&#10;Megadeff Rolla: Instead of assaulting normally, at the start of the Assault phase the Rok'n'Rolla may move its full assault move plus D6&quot; directly ahead. Roll for every model moved over (friend or foe, not super-heavies/gargantuans): on 4+ a single Destroyer hit; immobilised vehicles in the path hit automatically; models left underneath moved the shortest distance to 1&quot; away. Contact with a super-heavy/gargantuan stops it and it engages in close combat with +D3 attacks for charging instead of +1. Crushable terrain destroyed; impassable terrain stops it and inflicts D3 S10 hits on its front armour.&#10;&#10;Source: White Dwarf 351 (4th Edition), p. 49." />
+          <description>FORMATION:
+ - 1 Goff Rok'n'Rolla
+
+DATASHEET: Super-heavy walker; WS4 BS2 S10; Armour 13/13/12; I1 A1; Structure 4; Transport 30 (one rear hatch; 3 hull fire points).
+
+SPECIAL RULES:
+Weapons: One megadeff rolla; 5 supa-rokkits (Unlimited S8 AP3 Heavy 1, One-shot); 3 burnas (Template S4 AP5 Assault 1).
+Effigy: All Ork mobs within 12" of the Stompa are Fearless.
+Megadeff Rolla: Instead of assaulting normally, at the start of the Assault phase the Rok'n'Rolla may move its full assault move plus D6" directly ahead. Roll for every model moved over (friend or foe, not super-heavies/gargantuans): on 4+ a single Destroyer hit; immobilised vehicles in the path hit automatically; models left underneath moved the shortest distance to 1" away. Contact with a super-heavy/gargantuan stops it and it engages in close combat with +D3 attacks for charging instead of +1. Crushable terrain destroyed; impassable terrain stops it and inflicts D3 S10 hits on its front armour.
+
+Source: White Dwarf 351 (4th Edition), p. 49.</description>
         </rule>
       </rules>
     </selectionEntry>

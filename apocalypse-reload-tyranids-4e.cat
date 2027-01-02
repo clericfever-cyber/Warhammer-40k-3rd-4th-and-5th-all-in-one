@@ -17,7 +17,18 @@
       </costs>
       <rules>
         <rule id="apoc-tyranids-33-rule" name="Genestealer Infestation" hidden="false">
-          <description text="FORMATION:&#10; - 1+ Broodlord&#10; - 3+ Genestealer Broods&#10; - 3+ Lictors&#10;&#10;SPECIAL RULES:&#10;Secret Deployment: Genestealer Infestations thrive in the tunnels, mines and sewer systems of their prey worlds, rising up as one when the signal is sent by the Hive Mind. All models in a Genestealer Infestation are always held in strategic reserve and enter play by Secret Deployment, not just the Lictors (see the Lictor entry in Codex Tyranids). Any unit that cannot enter play by Secret Deployment because there is not enough terrain on the table must instead enter play by deep strike. In this case its chosen entry point must be within 12&quot; of another model from the Genestealer Infestation.&#10;Every Man For Himself: When a Genestealer Infestation attacks, comm-links are garbled with panicked messages and vox-casters broadcast little more than the screams of the dying. On the turn a Genestealer Infestation enters play, no non-Tyranid model in the enemy army may benefit from another model's Leadership (i.e. use the lowest Ld in the unit for all of its Ld tests).&#10;&#10;Points: 200 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 37." />
+          <description>FORMATION:
+ - 1+ Broodlord
+ - 3+ Genestealer Broods
+ - 3+ Lictors
+
+SPECIAL RULES:
+Secret Deployment: Genestealer Infestations thrive in the tunnels, mines and sewer systems of their prey worlds, rising up as one when the signal is sent by the Hive Mind. All models in a Genestealer Infestation are always held in strategic reserve and enter play by Secret Deployment, not just the Lictors (see the Lictor entry in Codex Tyranids). Any unit that cannot enter play by Secret Deployment because there is not enough terrain on the table must instead enter play by deep strike. In this case its chosen entry point must be within 12" of another model from the Genestealer Infestation.
+Every Man For Himself: When a Genestealer Infestation attacks, comm-links are garbled with panicked messages and vox-casters broadcast little more than the screams of the dying. On the turn a Genestealer Infestation enters play, no non-Tyranid model in the enemy army may benefit from another model's Leadership (i.e. use the lowest Ld in the unit for all of its Ld tests).
+
+Points: 200 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 37.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -30,7 +41,18 @@
       </costs>
       <rules>
         <rule id="apoc-tyranids-34-rule" name="Kraken Tendril Swarm" hidden="false">
-          <description text="FORMATION:&#10; - 3+ Gaunt Broods. Each Gaunt Brood must be at least 20 models strong&#10; - 1+ Warrior Broods&#10; - 1+ Gargoyle Broods&#10;&#10;SPECIAL RULES:&#10;Strike Force: All units in the Tendril Swarm must enter play within 6&quot; of a Tendril Swarm Tyranid Warrior Brood or, if coming on from reserve, they must enter the table within 6&quot; of the point entered by a Tendril Swarm Tyranid Warrior Brood.&#10;The Tendril Constricts: Tendril Swarms have an uncanny ability to locate a weak point in the enemy line and push through in a great surge to surround the foe. A Tendril Swarm has the Strategic Redeployment asset. However, when using this asset no part of the move may take place within 3&quot; of an enemy model (instead of the usual 12&quot; restriction on Strategic Redeployment moves). This allows the Tyranid player to take advantage of even a small break in the enemy line, surrounding him and potentially grabbing an objective or two into the bargain!&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 38." />
+          <description>FORMATION:
+ - 3+ Gaunt Broods. Each Gaunt Brood must be at least 20 models strong
+ - 1+ Warrior Broods
+ - 1+ Gargoyle Broods
+
+SPECIAL RULES:
+Strike Force: All units in the Tendril Swarm must enter play within 6" of a Tendril Swarm Tyranid Warrior Brood or, if coming on from reserve, they must enter the table within 6" of the point entered by a Tendril Swarm Tyranid Warrior Brood.
+The Tendril Constricts: Tendril Swarms have an uncanny ability to locate a weak point in the enemy line and push through in a great surge to surround the foe. A Tendril Swarm has the Strategic Redeployment asset. However, when using this asset no part of the move may take place within 3" of an enemy model (instead of the usual 12" restriction on Strategic Redeployment moves). This allows the Tyranid player to take advantage of even a small break in the enemy line, surrounding him and potentially grabbing an objective or two into the bargain!
+
+Points: 100 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 38.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -43,7 +65,19 @@
       </costs>
       <rules>
         <rule id="apoc-tyranids-35-rule" name="Behemoth Crusher Brood" hidden="false">
-          <description text="FORMATION:&#10; - 3+ Carnifexes. These must have at least the Extended Carapace, Crushing Claws and Bonded Exoskeleton biomorphs&#10; - 0+ Stonecrusher Carnifexes (see Imperial Armour Apocalypse)&#10; - 0-2 Scythed Hierodules (see Imperial Armour Apocalypse)&#10;&#10;SPECIAL RULES:&#10;Strike Force: Crusher Brood models must be deployed within 6&quot; of another model from the Crusher Brood or, if coming on from reserve, they must enter the table within 6&quot; of another model from the Crusher Brood.&#10;'Crusher' Carnifexes: Unlike normal Carnifexes, any Carnifex in a Crusher Brood may have two sets of Crushing Claws, giving it 2D6 Attacks. This can be further increased by charge bonuses, tail weapons and so forth.&#10;Hyperactive Assault: All Carnifexes in the formation have the fleet universal special rule.&#10;&#10;Points: 50 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 39." />
+          <description>FORMATION:
+ - 3+ Carnifexes. These must have at least the Extended Carapace, Crushing Claws and Bonded Exoskeleton biomorphs
+ - 0+ Stonecrusher Carnifexes (see Imperial Armour Apocalypse)
+ - 0-2 Scythed Hierodules (see Imperial Armour Apocalypse)
+
+SPECIAL RULES:
+Strike Force: Crusher Brood models must be deployed within 6" of another model from the Crusher Brood or, if coming on from reserve, they must enter the table within 6" of another model from the Crusher Brood.
+'Crusher' Carnifexes: Unlike normal Carnifexes, any Carnifex in a Crusher Brood may have two sets of Crushing Claws, giving it 2D6 Attacks. This can be further increased by charge bonuses, tail weapons and so forth.
+Hyperactive Assault: All Carnifexes in the formation have the fleet universal special rule.
+
+Points: 50 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 39.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -56,7 +90,17 @@
       </costs>
       <rules>
         <rule id="apoc-tyranids-36-rule" name="Eye of the Hive" hidden="false">
-          <description text="FORMATION:&#10; - 3+ Tyranid Warrior Broods numbering at least 5 models each&#10;&#10;SPECIAL RULES:&#10;Strike Force: All units in the Eye of the Hive must be deployed within 6&quot; of another unit from the same formation, or, if coming on from reserve, they must enter the table within 6&quot; of another unit from the same formation.&#10;Alien Evolution: If any models from the Eye of the Hive survive a game of Apocalypse, then the controlling player gets a bonus strategic asset in the next game of Apocalypse he plays against at least one of the same opponents. For instance, Jake the Tyranid player makes sure that his Eye of the Hive formation is still above half strength at the end of his Apocalypse game with Lucas the Eldar player. Next time Jake plays a game with his Tyranids against Lucas' Eldar, even if it is as part of a multi-player game, he gets a bonus strategic asset. These bonus assets are not cumulative.&#10;Synaptic Mastery: The gestalt psychic presence of a score of Tyranid Warriors is far greater than that of even the most highly evolved Hive Tyrant. During the Tyranid Shooting phase, the Eye of the Hive can employ the following psychic power in addition to using its normal Synapse Creature powers. They must pass a Psychic test in order to use this power. Conduit: All Tyranid units within 12&quot; of a Tyranid from the Eye of the Hive formation gain the preferred enemy special rule against all their opponents and are under the effects of the Catalyst psychic power until the beginning of the next Tyranid turn.&#10;&#10;Points: 130 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 40." />
+          <description>FORMATION:
+ - 3+ Tyranid Warrior Broods numbering at least 5 models each
+
+SPECIAL RULES:
+Strike Force: All units in the Eye of the Hive must be deployed within 6" of another unit from the same formation, or, if coming on from reserve, they must enter the table within 6" of another unit from the same formation.
+Alien Evolution: If any models from the Eye of the Hive survive a game of Apocalypse, then the controlling player gets a bonus strategic asset in the next game of Apocalypse he plays against at least one of the same opponents. For instance, Jake the Tyranid player makes sure that his Eye of the Hive formation is still above half strength at the end of his Apocalypse game with Lucas the Eldar player. Next time Jake plays a game with his Tyranids against Lucas' Eldar, even if it is as part of a multi-player game, he gets a bonus strategic asset. These bonus assets are not cumulative.
+Synaptic Mastery: The gestalt psychic presence of a score of Tyranid Warriors is far greater than that of even the most highly evolved Hive Tyrant. During the Tyranid Shooting phase, the Eye of the Hive can employ the following psychic power in addition to using its normal Synapse Creature powers. They must pass a Psychic test in order to use this power. Conduit: All Tyranid units within 12" of a Tyranid from the Eye of the Hive formation gain the preferred enemy special rule against all their opponents and are under the effects of the Catalyst psychic power until the beginning of the next Tyranid turn.
+
+Points: 130 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 40.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -69,7 +113,17 @@
       </costs>
       <rules>
         <rule id="apoc-tyranids-37-rule" name="Living Fortress" hidden="false">
-          <description text="FORMATION:&#10; - A single unit consisting of 2+ Hive Tyrants and 5+ Tyrant Guard. The Hive Tyrants must have the Enhanced Senses and Extended Carapace biomorphs.&#10;&#10;SPECIAL RULES:&#10;Slow and Purposeful: A Living Fortress moves forward implacably but slowly, laying down a hail of bio-electric ammunition and monitoring incoming fire the better to shield against it. A Living Fortress has the slow and purposeful special rule.&#10;Feel No Pain: A Living Fortress, though comparatively slow, is specially adapted to shrug off the most punishing volleys of fire. It has the feel no pain universal special rule.&#10;Fortress of Chitin: When a Living Fortress opts to go to ground, as well as enjoying an improved cover save, their armour save is also bolstered by 1. This means that models in a Living Fortress will have an armour save of 2+ when going to ground.&#10;&#10;Points: 100 + models.&#10;&#10;Source: Apocalypse Reload (4th Edition), p. 41." />
+          <description>FORMATION:
+ - A single unit consisting of 2+ Hive Tyrants and 5+ Tyrant Guard. The Hive Tyrants must have the Enhanced Senses and Extended Carapace biomorphs.
+
+SPECIAL RULES:
+Slow and Purposeful: A Living Fortress moves forward implacably but slowly, laying down a hail of bio-electric ammunition and monitoring incoming fire the better to shield against it. A Living Fortress has the slow and purposeful special rule.
+Feel No Pain: A Living Fortress, though comparatively slow, is specially adapted to shrug off the most punishing volleys of fire. It has the feel no pain universal special rule.
+Fortress of Chitin: When a Living Fortress opts to go to ground, as well as enjoying an improved cover save, their armour save is also bolstered by 1. This means that models in a Living Fortress will have an armour save of 2+ when going to ground.
+
+Points: 100 + models.
+
+Source: Apocalypse Reload (4th Edition), p. 41.</description>
         </rule>
       </rules>
     </selectionEntry>
