@@ -2,7 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-tau-3e" name="Tau (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry name="Shas'el (3rd Edition)" id="3e0-b044-07fe-a372-df49" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 22.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-b131-7eb7-6547-a9e5" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-b950-f0dd-8acb-6b41" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -40,7 +40,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Shas'o (3rd Edition)" id="3e0-72b4-c34f-a2ff-9323" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 22.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-29d4-812a-af9f-3576" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-2dd9-a9a8-8fb9-34b9" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -78,7 +78,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Ethereal (3rd Edition)" id="3e0-5c47-f243-8283-27cc" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 23.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-4a6a-55ea-31bf-7520" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Independent Character" id="3e0-f49c-500d-9329-0086" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
@@ -124,7 +124,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="XV8 Crisis Battlesuit Team (3rd Edition)" id="3e0-4d93-2816-46b0-9ed3" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 24.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-cd5c-98b9-8c94-eb1d" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Infantry" id="3e0-60a3-7d8f-befc-344a" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -228,7 +228,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="XV15 Stealth Team (3rd Edition)" id="3e0-0eeb-1f5c-f1a1-ec5a" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 25.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3e0-26b2-f6c1-5670-fbcd" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
         <categoryLink name="Infantry" id="3e0-0337-b952-55c7-3d1a" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -580,7 +580,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Gun Drone Squadron (3rd Edition)" id="3e0-aeed-9d69-09d0-95e0" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 28.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-e629-1a4b-7170-ae45" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -657,7 +657,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Kroot Carnivore Squad (3rd Edition)" id="3e0-4a6e-34f4-77b7-2ab9" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 27.</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3e0-d273-6b10-745c-33d6" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
         <categoryLink name="Infantry" id="3e0-6b82-34c2-002a-2c9a" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -794,7 +794,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Pathfinder Team (3rd Edition)" id="3e0-3f57-c38b-95cd-1331" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 28.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-448c-e993-e91d-421f" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -999,7 +999,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Kroot Hound Pack (3rd Edition)" id="3e0-55b9-18b3-cd7a-8986" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 29.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3e0-6d0b-3d16-8e3b-95b9" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -1040,7 +1040,7 @@ Once attached, the Kroot Hounds function as part of the Carnivore squad they are
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="XV88 Broadside Battlesuit Team (3rd Edition)" id="3e0-0e3b-214a-587d-f617" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 30.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-2b7f-be59-06eb-8819" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1153,7 +1153,7 @@ Once attached, the Kroot Hounds function as part of the Carnivore squad they are
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hammerhead Gunship (3rd Edition)" id="3e0-62e3-1a2d-c1ac-213a" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 31.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3e0-6170-1630-ddfb-4235" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -1281,7 +1281,7 @@ Once attached, the Krootox function as part of the Carnivore squad they are atta
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Commander Farsight (3rd Edition)" id="3e0-02dc-e73d-f9f7-357a" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 50.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-bdbd-9163-9951-4e37" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -1307,7 +1307,7 @@ Once attached, the Krootox function as part of the Carnivore squad they are atta
       </rules>
     </selectionEntry>
     <selectionEntry name="Aun'shi (3rd Edition)" id="3e0-d3e6-c09f-29a2-3804" collective="false" hidden="false" import="true" type="unit">
-      <description>Source: Tau (2001).</description>
+      <description>Source: Tau (2001), p. 52.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3e0-e5da-e4f2-5fd8-38b3" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Infantry" id="3e0-2620-1126-d3da-1d8b" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
