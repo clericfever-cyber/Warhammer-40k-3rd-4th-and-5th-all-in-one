@@ -1824,6 +1824,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Lord (3rd Edition)" id="3eL1-9fda-9a74-56c3-7c97" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 22.</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-c570-4007-ed32-4e66" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="HQ" id="3eL1-1907-89ae-9906-8b7e" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -2316,6 +2317,7 @@
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Chaos Lieutenant (3rd Edition)" id="3eL1-0dd6-780b-c869-8d67" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 22.</description>
       <categoryLinks>
         <categoryLink name="Independent Character" id="3eL1-b0c7-95c8-9c10-2cc1" hidden="false" primary="false" targetId="comb-3e-3c96-248b-affd-e504" />
         <categoryLink name="HQ" id="3eL1-fad6-5863-26ad-6f61" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -2639,6 +2641,7 @@
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Greater Daemon (3rd Edition)" id="3eL1-9c6d-d5f0-5bc8-1962" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 23.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-d6a8-14a8-3626-9735" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
       </categoryLinks>
@@ -2991,6 +2994,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Possessed Chaos Space Marines (3rd Edition)" id="3eL1-5cb8-f01f-ac12-b0fa" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 26.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-d5c3-59d9-6705-2d2f" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -3512,6 +3516,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Space Marines (3rd Edition)" id="3eL1-eeac-fbec-cb57-09b9" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 28.</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-fa66-64ca-06b5-5986" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -3914,6 +3919,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Bloodletters Daemon Pack (3rd Edition)" id="3eL1-aaae-ce39-0fdc-6a0f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 30.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -3994,6 +4000,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plaguebearer Daemon Pack (3rd Edition)" id="3eL1-b418-2be0-7258-d526" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 30.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4066,6 +4073,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Daemonette Daemon Pack (3rd Edition)" id="3eL1-867a-f2a6-0a64-7648" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 30.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4138,6 +4146,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Horror Daemon Pack (3rd Edition)" id="3eL1-be62-31cf-0875-9538" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 30.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -4219,6 +4228,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Nurglings (3rd Edition)" id="3eL1-8aba-c9fe-5499-cfbd" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 31.</description>
       <categoryLinks>
         <categoryLink name="Troops" id="3eL1-2c44-b761-e247-fb2d" hidden="false" primary="true" targetId="comb-3e-0ef5-5056-d52e-3cfd" />
       </categoryLinks>
@@ -4311,6 +4321,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Raptors (3rd Edition)" id="3eL1-113c-3886-c7d8-db5e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 32.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-ebb9-36b1-0725-5fda" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -4455,6 +4466,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Bikers (3rd Edition)" id="3eL1-9238-83a9-94fd-dd48" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-a271-2469-b1ea-3349" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -4628,6 +4640,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Flesh Hounds Daemon Pack (3rd Edition)" id="3eL1-a1ec-8530-63ce-8eb5" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-cf8a-e48e-c3bf-0866" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -4708,6 +4721,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Screamer Daemon Pack (3rd Edition)" id="3eL1-2797-d238-1574-7d3c" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-9152-b57b-804a-9119" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -4785,6 +4799,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Furies Daemon Pack (3rd Edition)" id="3eL1-e618-1a94-5fa6-40fe" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-ae9f-fb0f-7854-f9ad" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -4833,6 +4848,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Havocs (3rd Edition)" id="3eL1-3fa5-f9d1-67cf-b133" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 34.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-2229-5c18-8436-53e4" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -5044,6 +5060,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Predator (3rd Edition)" id="3eL1-40bd-3a33-716d-f2c6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 34.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-4074-5921-1fd2-7fe9" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -5153,6 +5170,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaos Dreadnought (3rd Edition)" id="3eL1-f787-e645-f731-b130" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 35.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-8ac1-b9bd-b3be-416a" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -5497,6 +5515,7 @@
       </rules>
     </selectionEntry>
     <selectionEntry name="Chaos Defiler (3rd Edition)" id="3eL1-893f-8699-a721-0be9" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 37.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-dfdb-2814-cb4b-46ab" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -6688,6 +6707,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Fabius Bile (3rd Edition)" id="3eL1-228f-2438-d2d1-998b" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 39.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3eL1-57cb-9015-4130-9d59" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Mark of Chaos Undivided" id="3eL1-3d0e-75ef-bde6-fe2c" hidden="false" primary="false" targetId="3eL1-e9f2-4b8e-c0b1-bb50" />
@@ -6781,6 +6801,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </rules>
     </selectionEntry>
     <selectionEntry name="Chosen (3rd Edition)" id="3eL1-a8f6-e018-b6b1-fc41" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 24.</description>
       <categoryLinks>
         <categoryLink name="Elites" id="3eL1-4e75-df5c-aff0-e3e7" hidden="false" primary="true" targetId="comb-3e-6d25-b346-c314-6911" />
       </categoryLinks>
@@ -7037,6 +7058,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Khorne Berzerkers (3rd Edition)" id="3eL1-df6a-ef9f-483a-2b06" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 29.</description>
       <categoryLinks>
         <categoryLink name="Mark of Khorne" id="3eL1-ce6e-3707-c780-1d82" hidden="false" primary="false" targetId="3eL1-039c-5796-7006-0975" />
       </categoryLinks>
@@ -7242,6 +7264,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marines (3rd Edition)" id="3eL1-7ce0-d88a-abf0-8f50" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 29.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -7553,6 +7576,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plague Marines (3rd Edition)" id="3eL1-5e2c-55a9-6755-8a23" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 29.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -7784,6 +7808,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Rubric Marines (3rd Edition)" id="3eL1-250f-5853-4341-ce44" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 29.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -7945,6 +7970,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Khorne Berzerker Bikers (3rd Edition)" id="3eL1-0d50-913a-14bc-960d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -8127,6 +8153,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marine Bikers (3rd Edition)" id="3eL1-ec22-521e-9a8e-4e3c" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 33.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -8346,6 +8373,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Plague Marine Havocs (3rd Edition)" id="3eL1-3464-512a-2b16-b756" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 34.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -8493,6 +8521,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Noise Marine Havocs (3rd Edition)" id="3eL1-996e-ebb3-c322-13a4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 34.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -8718,6 +8747,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Iron Warrior Exchange Slots (3rd Edition)" id="3eL1-47e0-84a7-126d-212e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 41.</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-97b8-366b-389f-d017" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -8766,6 +8796,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Night Lord Exchange Slots (3rd Edition)" id="3eL1-bd46-a480-9c57-9aae" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002), p. 42.</description>
       <categoryLinks>
         <categoryLink name="Heavy Support" id="3eL1-7267-5ef6-f63a-22f3" hidden="false" primary="true" targetId="comb-3e-aacb-8a81-62c0-3db8" />
       </categoryLinks>
@@ -10598,6 +10629,7 @@ Weapon Destroyed results may choose to remove this weapon.</description>
       </costs>
     </selectionEntry>
     <selectionEntry name="Forgefiend (Homebrew) (3rd Edition)" id="3eL1-c743-5d92-38d8-8ad9" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <comment>Based on 7th edition stats and vehicle design rules:
 
 Walker-Normal
@@ -10684,6 +10716,7 @@ Daemonic Possession=20</comment>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Maulerfiend (Homebrew) (3rd Edition)" id="3eL1-f92e-ed72-d3f4-0a71" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <comment>Based on 7th edition stats and vehicle design rules:
 
 Walker-Normal
@@ -10724,6 +10757,7 @@ Daemonic Possession=20</comment>
       </rules>
     </selectionEntry>
     <selectionEntry name="Helldrake (Homebrew) (3rd Edition)" id="3eL1-bc00-24bd-ea7f-3134" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <comment>7th Edition and VDR inspired
 
 Normal-Flyer
@@ -10921,6 +10955,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Mounted Daemonette Daemon Pack (3rd Edition)" id="3eL1-ee9c-7446-f48a-f942" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Chaos Space Marines (2002).</description>
       <categoryLinks>
         <categoryLink name="Fast Attack" id="3eL1-4449-ec79-cdab-7ee8" hidden="false" primary="true" targetId="comb-3e-34e2-d53c-28ab-44cf" />
       </categoryLinks>
@@ -11065,6 +11100,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Command Platoon (3rd Edition)" id="3eL2-f6c9-305b-8827-2cb6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 38.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -12896,6 +12932,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sanctioned Psykers (3rd Edition)" id="3eL2-4934-7059-dbb3-0b7a" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 40.</description>
       <categoryLinks>
         <categoryLink name="Psyker" id="3eL2-38d8-636a-90c7-ef2d" hidden="false" primary="false" targetId="3cb1-645b-8bbb-3d49" />
         <categoryLink name="Infantry" id="3eL2-7469-de95-15aa-39c7" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -12948,6 +12985,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Commissars (3rd Edition)" id="3eL2-f4c2-1a41-63e6-f5db" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 41.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3eL2-f53c-b142-f8b8-d4b2" hidden="false" primary="false" targetId="3eL2-3670-6ad0-8988-c35b" />
       </categoryLinks>
@@ -12974,6 +13012,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Priests (3rd Edition)" id="3eL2-b19d-8b01-61c4-141b" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 41.</description>
       <constraints>
         <constraint id="3eL2-19e6-fb33-4b84-6249" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -13013,6 +13052,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Hardened Veterans (3rd Edition)" id="3eL2-8031-faaf-ab87-704e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 42.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -13716,6 +13756,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ogryns (3rd Edition)" id="3eL2-a276-947d-3a1f-67da" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 42.</description>
       <constraints>
         <constraint id="3eL2-c2a4-7684-9ae7-7663" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -13816,6 +13857,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Storm Troopers (3rd Edition)" id="3eL2-df6f-6678-6589-6d19" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 43.</description>
       <constraints>
         <constraint id="3eL2-6d58-a0ae-efad-fb25" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -14046,6 +14088,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Ratling Squad (3rd Edition)" id="3eL2-64b7-42bd-2a85-aa5e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 43.</description>
       <constraints>
         <constraint id="3eL2-b71a-3c6b-5795-0722" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -14091,6 +14134,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Techpriest Enginseers (3rd Edition)" id="3eL2-f501-a657-8fb9-c662" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 43.</description>
       <constraints>
         <constraint id="3eL2-18de-466b-2ec2-7da4" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -14142,6 +14186,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Infantry Platoon (3rd Edition)" id="3eL2-115c-6cdf-7c28-1c16" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 44.</description>
       <constraints>
         <constraint id="3eL2-d198-ca63-3d8f-66cd" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="5" />
       </constraints>
@@ -14933,6 +14978,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Conscript Infantry Platoon (3rd Edition)" id="3eL2-143b-6537-b9e9-0348" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 45.</description>
       <constraints>
         <constraint id="3eL2-8836-49d7-fe92-386d" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="0" />
         <constraint id="3eL2-3abc-8289-565b-847a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
@@ -14975,6 +15021,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Armoured Fist Squad (3rd Edition)" id="3eL2-ec9a-e3d2-21e5-b14d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 45.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="60" />
       </costs>
@@ -15664,6 +15711,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Hellhound (3rd Edition)" id="3eL2-6dc2-58fe-28b2-a0f3" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 46.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="115" />
       </costs>
@@ -15677,6 +15725,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </infoLinks>
     </selectionEntry>
     <selectionEntry name="Rough Rider Squadron (3rd Edition)" id="3eL2-8cfc-c8e9-3332-4100" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 46.</description>
       <constraints>
         <constraint id="3eL2-17b6-b576-8bb5-3ea7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -16115,6 +16164,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Sentinel Squadron (3rd Edition)" id="3eL2-9cf6-483f-4c58-b590" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 47.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -16128,6 +16178,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </entryLinks>
     </selectionEntry>
     <selectionEntry name="Heavy Weapons Platoon (3rd Edition)" id="3eL2-5747-8a51-e0e9-f5c4" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 48.</description>
       <constraints>
         <constraint id="3eL2-3032-fb20-fe08-2d76" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="-1" />
       </constraints>
@@ -16173,6 +16224,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ Battle Tank (3rd Edition)" id="3eL2-28bb-1d07-4c9e-99fd" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 49.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -16252,6 +16304,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ Demolisher (3rd Edition)" id="3eL2-b8b7-d252-86bc-3699" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 49.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="150" />
       </costs>
@@ -16334,6 +16387,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Basilisk (3rd Edition)" id="3eL2-bd69-5faa-e4ed-c076" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 49.</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -16363,6 +16417,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Lord Castellan Ursarkar E. Creed (3rd Edition)" id="3eL2-7378-a24b-e655-ba2b" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 50.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3eL2-6b3d-3bc0-368a-92b6" hidden="false" primary="false" targetId="3eL2-3670-6ad0-8988-c35b" />
       </categoryLinks>
@@ -16436,6 +16491,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Commissar Yarrick (3rd Edition)" id="3eL2-ff1f-4122-1b75-541e" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 52.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3eL2-8ba2-8689-2731-5b77" hidden="false" primary="false" targetId="3eL2-3670-6ad0-8988-c35b" />
         <categoryLink name="HQ" id="3eL2-de6a-36c7-282b-550e" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -16467,6 +16523,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Colonel-Commissar Ibram Gaunt (3rd Edition)" id="3eL2-fa26-0ec2-d7c8-1cde" collective="false" hidden="false" import="true" type="model">
+      <description>Source: Imperial Guard (2003), p. 53.</description>
       <categoryLinks>
         <categoryLink name="Officer" id="3eL2-5718-dc62-ccc6-c238" hidden="false" primary="false" targetId="3eL2-3670-6ad0-8988-c35b" />
         <categoryLink name="HQ" id="3eL2-440b-f49e-905b-d731" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
@@ -16495,6 +16552,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Colonel Schaffer's Last Chancers (3rd Edition)" id="3eL2-716e-a8f1-ad1c-56d1" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003), p. 54.</description>
       <categoryLinks>
         <categoryLink name="HQ" id="3eL2-0a61-c8a7-ebb8-d6f8" hidden="false" primary="true" targetId="comb-3e-a8a7-7a4b-5f7e-2138" />
         <categoryLink name="Infantry" id="3eL2-82ac-90a4-3486-39c9" hidden="false" primary="false" targetId="6953-6bba-0bb9-d49d" />
@@ -19533,6 +19591,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Grenadiers (3rd Edition)" id="3eL2-54c0-9145-28d2-3ebf" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <constraints>
         <constraint id="3eL2-c803-5a4f-f423-2b78" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="force" shared="true" type="max" value="3" />
       </constraints>
@@ -20414,6 +20473,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ Conqueror (IA) (3rd Edition)" id="3eL2-ba67-d2c8-7807-1429" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -20500,6 +20560,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Thunderer Siege Tank (IA) (3rd Edition)" id="3eL2-678b-1f22-52be-a405" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="140" />
       </costs>
@@ -20524,6 +20585,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Destroyer Tank Hunter (IA) (3rd Edition)" id="3eL2-9861-283f-0380-3030" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="170" />
       </costs>
@@ -20561,6 +20623,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Leman Russ Vanquisher (IA) (3rd Edition)" id="3eL2-2a2e-11fa-8765-46dd" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="175" />
       </costs>
@@ -20667,6 +20730,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Leman Russ Executioner (IA) (3rd Edition)" id="3eL2-7751-0fcb-7fa3-a937" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="165" />
       </costs>
@@ -20753,6 +20817,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Baneblade (IA) (3rd Edition)" id="3eL2-0e4b-7bca-acca-8824" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="634" />
       </costs>
@@ -20842,6 +20907,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Salamander Command Vehicle (IA) (3rd Edition)" id="3eL2-a780-e004-8d28-030f" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -20869,6 +20935,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Salamander Scout Vehicle (IA) (3rd Edition)" id="3eL2-ffa7-484a-4aa7-1d4d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -20914,6 +20981,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Sentinel Powerlifter Squadron (IA) (3rd Edition)" id="3eL2-4999-2b7c-a426-e5f0" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="0" />
       </costs>
@@ -20934,6 +21002,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Trojan Towing Vehicle (IA) (3rd Edition)" id="3eL2-0c34-69e3-aabf-b53c" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="45" />
       </costs>
@@ -20959,6 +21028,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Turret Emplacement (IA) (3rd Edition)" id="3eL2-6e17-cba2-a269-bf1d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="80" />
       </costs>
@@ -21111,6 +21181,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Earthshaker Platform (IA) (3rd Edition)" id="3eL2-a1aa-d6f4-064a-3514" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -21152,6 +21223,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Hydra (IA) (3rd Edition)" id="3eL2-580e-5f01-017e-c7fa" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="200" />
       </costs>
@@ -21178,6 +21250,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Hydra Flak Platform (IA) (3rd Edition)" id="3eL2-e816-76c5-4936-731d" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -21218,6 +21291,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Manticore (IA) (3rd Edition)" id="3eL2-c95b-c897-719c-ee10" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -21239,6 +21313,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Manticore Platform (IA) (3rd Edition)" id="3eL2-32f9-d99a-4605-a0c0" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="110" />
       </costs>
@@ -21277,6 +21352,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Medusa (IA) (3rd Edition)" id="3eL2-49c0-66fa-4bf0-af05" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="135" />
       </costs>
@@ -21303,6 +21379,7 @@ A Dreadnought with Destroyer upgrade may re-roll one close combat miss in each r
       </rules>
     </selectionEntry>
     <selectionEntry name="Lightning (IA) (3rd Edition)" id="3eL2-97f5-b08e-fd2e-8440" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="145" />
       </costs>
@@ -21662,6 +21739,7 @@ Sentry Mode: The gun will fire at the nearest enemy target within 12" that it ca
       </rules>
     </selectionEntry>
     <selectionEntry name="Cyclops (IA) (3rd Edition)" id="3eL2-11d2-9ada-a903-a290" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="25" />
       </costs>
@@ -21871,6 +21949,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </profiles>
     </selectionEntry>
     <selectionEntry name="Leman Russ Exterminator (IA) (3rd Edition)" id="3eL2-4023-f9e5-10b2-b681" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="120" />
       </costs>
@@ -22023,6 +22102,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="Captain Obadiah Schfeer (IA) (3rd Edition)" id="3eL2-0f62-9403-92b7-0e71" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="234" />
       </costs>
@@ -22057,6 +22137,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Colonel 'Snake' Stranski (IA) (3rd Edition)" id="3eL2-093f-18d8-3420-4501" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="263" />
       </costs>
@@ -22189,6 +22270,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntries>
     </selectionEntry>
     <selectionEntry name="General Grizmund (IA) (3rd Edition)" id="3eL2-24fe-bc4d-29e9-ae6e" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="194" />
       </costs>
@@ -22218,6 +22300,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </rules>
     </selectionEntry>
     <selectionEntry name="Thunderbolt (IA) (3rd Edition)" id="3eL2-4916-2143-0b47-d951" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="180" />
       </costs>
@@ -22366,6 +22449,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Vulture (IA) (3rd Edition)" id="3eL2-7525-0f6e-647b-f492" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="100" />
       </costs>
@@ -22533,6 +22617,7 @@ During the Imperial Guard Shooting Phase the Cyclops can be detonated. Place the
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Griffon (IA) (3rd Edition)" id="3eL2-0aa4-275b-24ff-710b" collective="false" hidden="false" import="true" page="233" publicationId="444a-9c67-bea1-590a" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <costs>
         <cost name="pts" typeId="4deb-313d-6685-f48b" value="75" />
       </costs>
@@ -22698,6 +22783,7 @@ Transport = 10</comment>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Wyvern (Homebrew) (3rd Edition)" id="3eL2-8656-cf49-e54a-f329" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <comment>Armor:12-10-10=10+10+10=30
 Fully Armoured Upcharge for &lt; 43 armour = 20
 Normal Speed = 10
@@ -22736,6 +22822,7 @@ Stormshard Mortar(4x mortars) = 100</comment>
       </profiles>
     </selectionEntry>
     <selectionEntry name="Deathstrike (Homebrew) (3rd Edition)" id="3eL2-ed4a-1c1c-add9-add6" collective="false" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <comment>Armor:12-10-10=10+10+10=30
 Fully Armoured Upcharge for &lt; 43 armour = 20
 Normal Speed = 10
@@ -22789,6 +22876,7 @@ On a roll of 6 or more, the Deathstrike Missile can be fired. A natural roll of 
       </rules>
     </selectionEntry>
     <selectionEntry name="Rogal Dorn Battle Tank (Homebrew) (3rd Edition)" id="3eL2-6c7f-0481-5c89-073c" hidden="false" import="true" type="unit">
+      <description>Source: Imperial Guard (2003).</description>
       <comment>Rogal Dorm Battle Tank
 - Normal Tank
 - 14-14-13 (30+80+40 = 150pts)
