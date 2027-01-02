@@ -1,9 +1,11 @@
 import glob
 import os
+import sys
 import xml.etree.ElementTree as ET
 from collections import Counter
 
-OUT = "deliverables/combined_editions"
+OUT = sys.argv[1] if len(sys.argv) > 1 else "deliverables/combined_editions"
+GST_NAME = sys.argv[2] if len(sys.argv) > 2 else "Warhammer 40,000 Combined Editions.gst"
 
 
 def ids_targets(path):
@@ -21,7 +23,7 @@ def ids_targets(path):
 
 
 def main():
-    gst = os.path.join(OUT, "Warhammer 40,000 Combined Editions.gst")
+    gst = os.path.join(OUT, GST_NAME)
     guniv = {e.get("id") for e in ET.parse(gst).getroot().iter() if e.get("id")}
     ok = True
     for path in sorted(glob.glob(OUT + "/*.cat")):

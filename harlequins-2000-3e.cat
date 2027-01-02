@@ -2,7 +2,7 @@
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="comb-harlequins-2000-3e" name="Harlequins 2000 (3rd Edition)" revision="1" battleScribeVersion="2.03" gameSystemId="sys-c0mb-345e-0001" author="homebrew combined-editions generator">
   <sharedSelectionEntries>
     <selectionEntry id="3e0-4e40-cac9-11af-d23e" name="Great Harlequin (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
-      <description>Source: Harlequins (2000).</description>
+      <description>Source: Harlequins (2000), p. 7.</description>
       <infoLinks>
         <infoLink id="3e0-47c8-b409-f003-5ed8" name="Great Harlequin" hidden="false" targetId="3e0-edb1-625b-d7a7-3d9a" type="profile" />
         <infoLink id="3e0-1de9-d68c-fb8e-d07a" name="Harlequin Special Rules" hidden="false" targetId="3e0-47a3-9120-0e0d-5c04" type="infoGroup" />
@@ -19,7 +19,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-d40b-c05a-e5d2-4f8c" name="Shadowseer (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
-      <description>Source: Harlequins (2000).</description>
+      <description>Source: Harlequins (2000), p. 7.</description>
       <infoLinks>
         <infoLink id="3e0-ef93-37b5-b844-8b4e" name="Shadowseer" hidden="false" targetId="3e0-9abc-0b95-e0fa-8fcd" type="profile" />
         <infoLink id="3e0-36ed-75bc-5009-ed39" name="Misdirection" hidden="false" targetId="3e0-ad37-aaf4-4bc5-2f5d" type="rule" />
@@ -38,7 +38,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-ed1e-4c1e-b38c-7e1f" name="Solitaire (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
-      <description>Source: Harlequins (2000).</description>
+      <description>Source: Harlequins (2000), p. 8.</description>
       <rules>
         <rule id="3e0-6267-6879-e2d7-691f" name="Individual" hidden="false">
           <description>Solitaires may never join any other unit.</description>
@@ -62,7 +62,7 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="3e0-0b61-1e50-aa52-89e8" name="Death Jesters (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
-      <description>Source: Harlequins (2000).</description>
+      <description>Source: Harlequins (2000), p. 8.</description>
       <categoryLinks>
         <categoryLink id="3e0-945e-9da0-2814-6b96" name="Independent Character" hidden="false" targetId="comb-3e-3c96-248b-affd-e504" primary="false" />
       </categoryLinks>
@@ -151,7 +151,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-45a4-9f9a-4faa-5117" name="Harlequin Troupe (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
-      <description>Source: Harlequins (2000).</description>
+      <description>Source: Harlequins (2000), p. 9.</description>
       <selectionEntries>
         <selectionEntry id="3e0-37bb-b12c-bbdb-40e6" name="Troupe Leader" hidden="false" collective="false" import="true" type="upgrade" sortIndex="2">
           <constraints>
@@ -289,7 +289,7 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3e0-6d7f-032e-0d77-09c3" name="Harlequin Jetbike Troupe (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
-      <description>Source: Harlequins (2000).</description>
+      <description>Source: Harlequins (2000), p. 9.</description>
       <selectionEntries>
         <selectionEntry id="3e0-88cb-c162-d79f-f590" name="Troupe Leader" hidden="false" collective="false" import="true" type="upgrade" sortIndex="2">
           <constraints>
