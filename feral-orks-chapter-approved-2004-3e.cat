@@ -1096,6 +1096,7 @@ Assault 1, Blast</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry id="3eL1-b32d-5cad-2d37-2401" name="Warboss (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 8.</description>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-d0d8-472e-4c7d-c038" type="max">
           <comment>Per Q&amp;A Chapter Approved 2001</comment>
@@ -1312,6 +1313,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-89ad-7891-8c63-1cbd" name="Stormboyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 10.</description>
       <infoLinks>
         <infoLink id="3eL1-3738-3217-6d5b-4d0f" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
         <infoLink id="3eL1-f2ee-8f4d-1441-dca7" name="Jump Packs" hidden="false" targetId="2563-092a-a5bc-992f" type="rule" />
@@ -1394,6 +1396,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-94c0-0e84-8e2c-99fb" name="Kommandos (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 10.</description>
       <infoLinks>
         <infoLink id="3eL1-c50a-ab8f-32be-4d26" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-8c3f-edd1-c395-8a8b" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -1564,6 +1567,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-c4f1-e2d7-cc90-9cfb" name="'Ard Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 10.</description>
       <infoLinks>
         <infoLink id="3eL1-5ef2-5985-a712-1ae4" name="'Eavy Armor" hidden="false" targetId="3eL1-e312-e1c4-31fb-733d" type="rule" />
         <infoLink id="3eL1-54d7-adc5-c07b-8a19" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
@@ -1721,6 +1725,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-4f6d-3a61-ad00-60a4" name="Skarboyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 11.</description>
       <infoLinks>
         <infoLink id="3eL1-1b11-96b5-d87c-31a1" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-3c45-ba04-b83a-b338" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -1873,6 +1878,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-24cc-91ab-7f7a-8653" name="Flash Gitz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 11.</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-b462-7d2c-d758-b826" type="max" />
       </constraints>
@@ -2002,6 +2008,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-285b-4446-6152-f35f" name="Slugga Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 11.</description>
       <infoLinks>
         <infoLink id="3eL1-7fab-ddd2-61fd-fa8a" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-c68f-78db-13b4-e99c" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -2077,6 +2084,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-89ec-0742-328f-2510" name="Shoota Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 11.</description>
       <infoLinks>
         <infoLink id="3eL1-3647-a72a-4d6f-badb" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-1e1d-473e-fc13-7797" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -2150,6 +2158,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-8af2-a75e-84d4-f4f9" name="Stikk Bommas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 12.</description>
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-f225-f53e-a738-38c3" type="max" />
       </constraints>
@@ -2244,6 +2253,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-541f-ccfc-684a-de6f" name="Burna Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 12.</description>
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-0616-78e6-1af5-923c" type="max" />
       </constraints>
@@ -2360,6 +2370,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-094b-2b8c-7290-bc19" name="Tankbustas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 12.</description>
       <constraints>
         <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-d2ec-4f2b-0974-467b" type="max" />
       </constraints>
@@ -2499,6 +2510,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-ac36-01bb-d582-7960" name="Trukk Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 13.</description>
       <infoLinks>
         <infoLink id="3eL1-2e3b-5c64-3f93-e68f" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-8a2d-b736-7e8f-6e44" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -2603,6 +2615,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-fa6d-a3e1-88db-a566" name="Warbuggies (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 13.</description>
       <selectionEntries>
         <selectionEntry id="3eL1-cf13-cf74-9e81-1d38" name="Warbuggy" hidden="false" collective="false" import="true" type="upgrade" collapsible="true">
           <constraints>
@@ -2677,6 +2690,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-7fe1-5292-1d58-9196" name="Warbike Mobz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 14.</description>
       <infoLinks>
         <infoLink id="3eL1-6f67-17a1-7708-bfd3" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
         <infoLink id="3eL1-a28d-7c59-7669-69b9" name="Bikes" hidden="false" targetId="6bd6-e738-e144-6db9" type="rule" />
@@ -2841,6 +2855,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-8b9b-622e-a912-7e44" name="Lootas (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 15.</description>
       <infoLinks>
         <infoLink id="3eL1-992a-3c99-6609-db81" name="Ork Mob Rule!" hidden="false" targetId="3eL1-1586-dbe5-3b2e-7590" type="rule" />
         <infoLink id="3eL1-3ac1-3631-0fd0-1739" name="The Power of the WAAAGH!" hidden="false" targetId="3eL1-7bb4-34ca-51f3-bb8c" type="rule" />
@@ -3345,6 +3360,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-f2f9-3e63-0705-0d93" name="Ork Deadnought (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 15.</description>
       <infoLinks>
         <infoLink id="3eL1-d0f9-a5dc-7221-17b2" name="Ork Dreadnought" hidden="false" targetId="3eL1-4e62-97d5-655f-66b9" type="profile">
           <modifiers>
@@ -3741,6 +3757,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-e34b-7a81-e4da-b497" name="Killer Kanz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 15.</description>
       <entryLinks>
         <entryLink id="3eL1-b3ba-7891-5462-375f" name="Killer Kan (3rd Edition)" hidden="false" collective="false" import="true" targetId="3eL1-b73d-0887-9593-4929" type="selectionEntry" collapsible="true">
           <constraints>
@@ -4281,6 +4298,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-b563-0f4e-01c7-07a0" name="Looted Vehicle (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 16.</description>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-f94b-d062-d548-c5a1" type="max" />
       </constraints>
@@ -4328,6 +4346,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-edb7-4d2e-35fd-21b2" name="Battlewagon (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 16.</description>
       <infoLinks>
         <infoLink id="3eL1-e0b4-eb1b-4bc4-c008" name="Battlewagon" hidden="false" targetId="3eL1-ac4a-a177-0659-3450" type="profile" />
         <infoLink id="3eL1-fc2f-d4ae-3a83-d45e" name="Open-Topped" hidden="false" targetId="4795-fd7c-2846-78ba" type="rule" />
@@ -4451,6 +4470,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-63f3-37b6-de94-f5f6" name="Warlord Ghazghkull Mag Uruk Thraka (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 40.</description>
       <rules>
         <rule id="3eL1-2e1b-ac13-ab83-4b7e" name="Powr of the WAAAGH!" hidden="false">
           <description>Once, during a battle, Ghazghkull can unleash the power of the waaagh!. This can be summoned at any time including during an opponent's turn. For the remainder of that player's turn and all of the following player's turn Ghazghkull gains a 2+ Invulnerable save. In addition, for the duration of the Waaagh! all Orks pass their Leadership tests and Morale checks automatically and recover from pinning immediately. Orks fighting in close combat double their Initiative just as if they had charged and passed a mob size check this turn.</description>
@@ -4582,6 +4602,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-a9e0-22b3-d3be-c67a" name="Warlord Nazdreg Ug Urdgrub (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 41.</description>
       <rules>
         <rule id="3eL1-1431-6826-fe5e-7f4f" name="Kunnin' Plans" hidden="false">
           <description>One Elites or Troops mob in Nazdreg's army can use either the Infiltrators or Deep Strike rules. If the option to Deep Strike is chosen, this may be used regardless of whether the scenario normally uses these rules. The mob chosen must be on foot and may not number more than twenty models.</description>
@@ -4682,6 +4703,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-4805-3831-715e-f40a" name="Boss Zagstruk and Da Vulcha Boyz (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 42.</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3eL1-663d-fc2b-56a1-3b5e" type="max" />
       </constraints>
@@ -4827,6 +4849,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-66b8-0644-f61f-4b12" name="Mad Dok Grotsnik (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 42.</description>
       <rules>
         <rule id="3eL1-c792-e5b8-3503-cc66" name="Mad!" hidden="false">
           <description>Nutso, two slices short of a loaf, not playing with a full deck of Grot teeth - you get the picture! Because of this Grotsnik is completely immune to the effects of moral and pinning. During the Ork turn Grotsnik will always move straight towards the nearest enemy and assault if he is within range.</description>
@@ -4924,6 +4947,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-c174-d709-9cb9-c386" name="Boss Snikrot and Da Redskull Kommandos (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 43.</description>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="3eL1-3a8f-c40b-6120-7b0c" type="max" />
       </constraints>
@@ -5116,6 +5140,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-f69e-6bea-3be8-6f17" name="Wazzdakka Gutzmek (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999), p. 44.</description>
       <rules>
         <rule id="3eL1-235b-5972-e99e-fb46" name="Warbiker" hidden="false">
           <description>Wazzdakka is mounted on a warbike and follows all the normal rules for warbikes. He can fire the autocannons during the first round of combat if he charges just like warkikers firing their big shoots, however he may not fire the kustom blasta in close combat.</description>
@@ -5197,6 +5222,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-6371-229b-5720-03f6" name="Gunwagon (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -5307,6 +5333,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-e2e8-e321-6af7-930b" name="Battle Fortress (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -5459,6 +5486,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-4d7b-5a0c-e271-a9b9" name="Grot Bomb Launcha (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -5496,6 +5524,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-2488-6a18-2432-f920" name="Bommer (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -5576,6 +5605,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-c5cb-7e0f-0338-db0d" name="Fighta-Bommer (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -5684,6 +5714,7 @@ Assault 1, Blast</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-f012-dffc-9e6f-00f4" name="Gargantuan Squiggoth (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -5952,6 +5983,7 @@ Speed: Fast = 20pts</comment>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-d35c-4cd0-4d45-dd39" name="Attack Fighta (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <comment>Normal Flyer
 Armor 10-10-10 = 0-20-10=30
 Flyer = 40
@@ -6023,6 +6055,7 @@ Flyer = 40
       </categoryLinks>
     </selectionEntry>
     <selectionEntry id="3eL1-d74d-e6b5-8f89-cd59" name="Stompa (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="model">
+      <description>Source: Orks (1999).</description>
       <comment>Walker - War Machine - Lumbering
 Armour 13-13-12 = 20 + 60 + 30 = 110
 Lumbering: 20pts
@@ -6142,6 +6175,7 @@ Supa Gatler = 35 * 150% = 85pt</comment>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-36cb-7dec-78c6-c34a" name="Gorkanaut (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <comment>Super Heavy Walker
 Armour 13-13-12: 20+60+30 = 110
 Lumbering = 20
@@ -6214,6 +6248,7 @@ Gatling Mega-Big Shoota: 15+300% = 60</comment>
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-7783-a4ed-6c10-41e5" name="Morkanaut (Homebrew) (3rd Edition)" hidden="false" collective="false" import="true" type="unit">
+      <description>Source: Orks (1999).</description>
       <comment>Super Heavy Walker
 Armour 13-13-12: 20+60+30 = 110
 Lumbering = 20
@@ -6292,6 +6327,7 @@ Kustom Mega Cannon: 20+150%+100%=70
       </costs>
     </selectionEntry>
     <selectionEntry id="3eL1-4fb4-db5f-551f-a05d" name="Big Squiggoth (IA) (3rd Edition)" hidden="false" collective="false" import="true" type="unit" publicationId="f5c8-02b4-8873-cb63" page="13">
+      <description>Source: Orks (1999).</description>
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>

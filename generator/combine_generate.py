@@ -13,6 +13,8 @@ import os
 import re
 import xml.etree.ElementTree as ET
 
+import source_pages_3e
+
 C = "http://www.battlescribe.net/schema/catalogueSchema"
 G = "http://www.battlescribe.net/schema/gameSystemSchema"
 ET.register_namespace("", C)
@@ -95,6 +97,28 @@ def id_index():
                     _ID_INDEX.setdefault(i, (ed, f))
     return _ID_INDEX
 
+
+GST_SRC = {
+    "8fef-9ae0-66c3-1628": "Source: White Dwarf 281, p. 107.",
+    "0f82-b6c4-2a66-d15f": "Source: White Dwarf 281, p. 107.",
+    "1004-74e9-5ee6-c51f": "Source: Chapter Approved 2001.",
+    "0d60-dbbe-9e17-5648": "Source: Space Marines.",
+    "0761-9e60-dce9-7b3d": "Source: Space Marines.",
+    "392a-15f6-d475-8511": "Source: Space Marines.",
+    "5abf-2c54-24ab-27ec": "Source: Space Marines.",
+    "4960-81b0-2a4d-29ff": "Source: Space Marines.",
+    "99ba-d906-b347-e4e3": "Source: Space Marines.",
+    "8cc0-a205-f73d-4ff9": "Source: Space Marines.",
+    "4e7d-fd20-d351-dac9": "Source: Space Marines.",
+    "57d0-d692-2492-52c0": "Source: Space Marines.",
+    "4a6e-2df9-cfdb-f638": "Source: Space Marines.",
+    "b6e6-1b4f-3612-da46": "Source: Space Marines.",
+    "b998-d706-044f-7ce1": "Source: Space Marines.",
+    "b556-6668-cc88-ab99": "Source: Space Marines.",
+    "b8fb-3d05-1547-38bc": "Source: Space Marines.",
+    "5def-579e-0664-ce34": "Source: Blood Angels.",
+    "6d09-26ec-be7b-fadd": "Source: Blood Angels.",
+}
 
 GST_KEPT = set()
 
@@ -523,16 +547,40 @@ def merge_faction(fam, sources, gstmaps, outdir, host=None):
             ty = d.get("type")
             if ty == "unit" or (ty == "model" and (d.get("id") in rootids.get(s["path"], set()) or is_char(d))):
                 d.set("name", n + lab(s))
+    # top-level entryLinks that borrow their entry from a library catalogue
+    lib_linked = {}
+    for s in parsed:
+        elc = s["root"].find(q("entryLinks"))
+        if elc is None:
+            continue
+        own = all_ids(s["root"])
+        for e in elc:
+            t = e.get("targetId")
+            if t in own:
+                continue
+            for ls in parsed:
+                if ls.get("lib") and t in all_ids(ls["root"]):
+                    lib_linked[ls["tag"] + "-" + t] = ls
     # source attribution at the bottom of each top-level unit/character profile
     for d in root.iter(q("selectionEntry")):
         i = d.get("id") or ""
+        if d.get("type") not in ("unit", "model"):
+            continue
         s = src_of(i)
-        if s is None or s.get("lib") or d.get("type") not in ("unit", "model"):
+        if s is None:
             continue
-        if i not in rootids.get(s["path"], set()):
+        if i in lib_linked:
+            owner = lib_linked[i]
+            book = owner.get("book") or parse(owner["path"]).get("name") or owner["short"]
+            key = os.path.basename(owner["path"])
+        elif i in rootids.get(s["path"], set()):
+            book = s.get("book") or parse(s["path"]).get("name") or s["short"]
+            key = os.path.basename(s["path"])
+        else:
             continue
-        book = s.get("book") or s["short"]
-        line = f"Source: {book}."
+        base = re.sub(r" \((?:3rd|4th|5th) Edition(?: - [^)]*)?\)$", "", d.get("name") or "")
+        page = source_pages_3e.PAGES.get(key, {}).get(base)
+        line = f"Source: {book}, p. {page}." if page else f"Source: {book}."
         desc = d.find(q("description"))
         if desc is None:
             desc = ET.Element(q("description"))
@@ -675,7 +723,7 @@ def build_apocalypse(outdir):
             desc += f"\n\nSource: {a.get('source', 'Apocalypse Reload')} (4th Edition), p. {a['page']}."
             rules = ET.SubElement(e, q("rules"))
             r = ET.SubElement(rules, q("rule"), {"id": eid + "-rule", "name": a["name"], "hidden": "false"})
-            ET.SubElement(r, q("description"), text=desc)
+            ET.SubElement(r, q("description")).text = desc
         tree = ET.ElementTree(root)
         ET.indent(tree, space="  ")
         out = os.path.join(outdir, f"apocalypse-reload-{race}-4e.cat")
@@ -690,6 +738,17 @@ def slug(name):
 
 def main():
     gst, catmap, costmap, gstremap, forcemap, catname, foc_by_name = build_gst()
+    # Cypher / Fallen Angels are WD281 datasheets held in the gst shared pool;
+    # the 5e gst pools generic SM vehicles reused by every chapter catalogue
+    for d in gst.iter(f"{{{G}}}selectionEntry"):
+        line = GST_SRC.get(d.get("id"))
+        if not line:
+            continue
+        desc = d.find(f"{{{G}}}description")
+        if desc is None:
+            desc = ET.Element(f"{{{G}}}description")
+            d.insert(0, desc)
+        desc.text = (desc.text.rstrip() + "\n\n" + line) if desc.text else line
     os.makedirs(OUT, exist_ok=True)
     gt = ET.ElementTree(gst)
     ET.indent(gt, space="  ")
